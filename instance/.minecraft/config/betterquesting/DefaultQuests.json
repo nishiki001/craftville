@@ -1,0 +1,4404 @@
+{
+  "format:8": "2.1.0",
+  "questSettings:10": {
+    "betterquesting:10": {
+      "pack_name:8": "",
+      "pack_version:3": 1,
+      "editmode:1": 0,
+      "hardcore:1": 0,
+      "party_enable:1": 1
+    }
+  },
+  "questDatabase:9": {
+    "0:10": {
+      "questID:3": 0,
+      "preRequisites:11": [],
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "Welcome to Craftville",
+          "desc:8": "This book shows the way from a hand crank to a rocket. Big quests are the road; small ones are side trips and never hold you up.\n\nLook up any item in the item list on the right of your inventory: it shows how to make it, and what it is good for.\n\nTick this off to begin.",
+          "icon:10": {
+            "id:8": "minecraft:book",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          },
+          "ismain:1": 1,
+          "visibility:8": "ALWAYS",
+          "autoclaim:1": 0,
+          "questlogic:8": "AND",
+          "tasklogic:8": "AND",
+          "lockedprogress:1": 0
+        }
+      },
+      "tasks:9": {
+        "0:10": {
+          "taskID:8": "bq_standard:checkbox",
+          "index:3": 0
+        }
+      },
+      "rewards:9": {
+        "0:10": {
+          "rewardID:8": "bq_standard:item",
+          "index:3": 0,
+          "rewards:9": {
+            "0:10": {
+              "id:8": "minecraft:bread",
+              "Count:3": 8,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      }
+    },
+    "1:10": {
+      "questID:3": 1,
+      "preRequisites:11": [
+        0
+      ],
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "What have I been eating?",
+          "desc:8": "The same food again and again fills you less and less. Your food journal lists what you have eaten lately. Hold food in your hand and the hunger bar shows how much hunger and saturation it gives.\n\nNew players start with a journal. If you lost yours, make another.",
+          "icon:10": {
+            "id:8": "spiceoflife:bookfoodjournal",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          },
+          "ismain:1": 0,
+          "visibility:8": "ALWAYS",
+          "autoclaim:1": 0,
+          "questlogic:8": "AND",
+          "tasklogic:8": "AND",
+          "lockedprogress:1": 0
+        }
+      },
+      "tasks:9": {
+        "0:10": {
+          "taskID:8": "bq_standard:retrieval",
+          "index:3": 0,
+          "partialMatch:1": 1,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 0,
+          "autoConsume:1": 0,
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "spiceoflife:bookfoodjournal",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {
+        "0:10": {
+          "rewardID:8": "bq_standard:item",
+          "index:3": 0,
+          "rewards:9": {
+            "0:10": {
+              "id:8": "minecraft:apple",
+              "Count:3": 6,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      }
+    },
+    "2:10": {
+      "questID:3": 2,
+      "preRequisites:11": [
+        0
+      ],
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "Gears",
+          "desc:8": "Better With Mods machines are linked by axles and gearboxes. It all starts with wooden gears. BuildCraft uses the same ones later.",
+          "icon:10": {
+            "id:8": "betterwithmods:material",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          },
+          "ismain:1": 1,
+          "visibility:8": "ALWAYS",
+          "autoclaim:1": 0,
+          "questlogic:8": "AND",
+          "tasklogic:8": "AND",
+          "lockedprogress:1": 0
+        }
+      },
+      "tasks:9": {
+        "0:10": {
+          "taskID:8": "bq_standard:retrieval",
+          "index:3": 0,
+          "partialMatch:1": 1,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 0,
+          "autoConsume:1": 0,
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "betterwithmods:material",
+              "Count:3": 4,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {}
+    },
+    "3:10": {
+      "questID:3": 3,
+      "preRequisites:11": [
+        2
+      ],
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "The mill stone",
+          "desc:8": "Turn it with a hand crank for now. It grinds hemp into fibres, among other things. Windmills and water wheels take over later.",
+          "icon:10": {
+            "id:8": "betterwithmods:single_machine",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          },
+          "ismain:1": 1,
+          "visibility:8": "ALWAYS",
+          "autoclaim:1": 0,
+          "questlogic:8": "AND",
+          "tasklogic:8": "AND",
+          "lockedprogress:1": 0
+        }
+      },
+      "tasks:9": {
+        "0:10": {
+          "taskID:8": "bq_standard:retrieval",
+          "index:3": 0,
+          "partialMatch:1": 1,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 0,
+          "autoConsume:1": 0,
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "betterwithmods:single_machine",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            },
+            "1:10": {
+              "id:8": "betterwithmods:hand_crank",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {
+        "0:10": {
+          "rewardID:8": "bq_standard:item",
+          "index:3": 0,
+          "rewards:9": {
+            "0:10": {
+              "id:8": "betterwithmods:hemp",
+              "Count:3": 8,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      }
+    },
+    "4:10": {
+      "questID:3": 4,
+      "preRequisites:11": [
+        3
+      ],
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "Hemp cloth",
+          "desc:8": "Grind hemp to fibres and weave them. You need cloth for the sails of a windmill.",
+          "icon:10": {
+            "id:8": "betterwithmods:material",
+            "Count:3": 1,
+            "Damage:2": 4,
+            "OreDict:8": ""
+          },
+          "ismain:1": 0,
+          "visibility:8": "ALWAYS",
+          "autoclaim:1": 0,
+          "questlogic:8": "AND",
+          "tasklogic:8": "AND",
+          "lockedprogress:1": 0
+        }
+      },
+      "tasks:9": {
+        "0:10": {
+          "taskID:8": "bq_standard:retrieval",
+          "index:3": 0,
+          "partialMatch:1": 1,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 0,
+          "autoConsume:1": 0,
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "betterwithmods:material",
+              "Count:3": 4,
+              "Damage:2": 4,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {}
+    },
+    "5:10": {
+      "questID:3": 5,
+      "preRequisites:11": [
+        4
+      ],
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "The spinning wheel",
+          "desc:8": "Put a spindle on it, give it power and it winds fibres, cloth and rope into bolts. A bolt of hemp cloth is the strainer in the fruit press.",
+          "icon:10": {
+            "id:8": "betterwithaddons:loom",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          },
+          "ismain:1": 0,
+          "visibility:8": "ALWAYS",
+          "autoclaim:1": 0,
+          "questlogic:8": "AND",
+          "tasklogic:8": "AND",
+          "lockedprogress:1": 0
+        }
+      },
+      "tasks:9": {
+        "0:10": {
+          "taskID:8": "bq_standard:retrieval",
+          "index:3": 0,
+          "partialMatch:1": 1,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 0,
+          "autoConsume:1": 0,
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "betterwithaddons:loom",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            },
+            "1:10": {
+              "id:8": "betterwithaddons:bolt",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {}
+    },
+    "6:10": {
+      "questID:3": 6,
+      "preRequisites:11": [
+        5
+      ],
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "First brew",
+          "desc:8": "The fruit press takes a bolt of hemp cloth. Growthcraft turns grapes, apples, rice and hops into drinks in the kettle and the fermentation barrel.",
+          "icon:10": {
+            "id:8": "growthcraft_cellar:fruit_press",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          },
+          "ismain:1": 0,
+          "visibility:8": "ALWAYS",
+          "autoclaim:1": 0,
+          "questlogic:8": "AND",
+          "tasklogic:8": "AND",
+          "lockedprogress:1": 0
+        }
+      },
+      "tasks:9": {
+        "0:10": {
+          "taskID:8": "bq_standard:retrieval",
+          "index:3": 0,
+          "partialMatch:1": 1,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 0,
+          "autoConsume:1": 0,
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "growthcraft_cellar:fruit_press",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            },
+            "1:10": {
+              "id:8": "growthcraft_cellar:ferment_barrel",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {
+        "0:10": {
+          "rewardID:8": "bq_standard:item",
+          "index:3": 0,
+          "rewards:9": {
+            "0:10": {
+              "id:8": "growthcraft_grapes:grape",
+              "Count:3": 8,
+              "Damage:2": 10,
+              "OreDict:8": ""
+            }
+          }
+        }
+      }
+    },
+    "7:10": {
+      "questID:3": 7,
+      "preRequisites:11": [
+        3
+      ],
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "Leather belts",
+          "desc:8": "Scour and tan leather, cut it into straps and sew them into belts. The first big Railcraft machine runs on two of them.",
+          "icon:10": {
+            "id:8": "betterwithmods:material",
+            "Count:3": 1,
+            "Damage:2": 9,
+            "OreDict:8": ""
+          },
+          "ismain:1": 1,
+          "visibility:8": "ALWAYS",
+          "autoclaim:1": 0,
+          "questlogic:8": "AND",
+          "tasklogic:8": "AND",
+          "lockedprogress:1": 0
+        }
+      },
+      "tasks:9": {
+        "0:10": {
+          "taskID:8": "bq_standard:retrieval",
+          "index:3": 0,
+          "partialMatch:1": 1,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 0,
+          "autoConsume:1": 0,
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "betterwithmods:material",
+              "Count:3": 2,
+              "Damage:2": 9,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {}
+    },
+    "8:10": {
+      "questID:3": 8,
+      "preRequisites:11": [
+        3
+      ],
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "Concentrated hellfire",
+          "desc:8": "Grind netherrack, sift it through soul sand in a filtered hopper and boil the hellfire dust down in a cauldron. The blast furnace is built with it.",
+          "icon:10": {
+            "id:8": "betterwithmods:material",
+            "Count:3": 1,
+            "Damage:2": 17,
+            "OreDict:8": ""
+          },
+          "ismain:1": 1,
+          "visibility:8": "ALWAYS",
+          "autoclaim:1": 0,
+          "questlogic:8": "AND",
+          "tasklogic:8": "AND",
+          "lockedprogress:1": 0
+        }
+      },
+      "tasks:9": {
+        "0:10": {
+          "taskID:8": "bq_standard:retrieval",
+          "index:3": 0,
+          "partialMatch:1": 1,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 0,
+          "autoConsume:1": 0,
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "betterwithmods:material",
+              "Count:3": 5,
+              "Damage:2": 17,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {}
+    },
+    "9:10": {
+      "questID:3": 9,
+      "preRequisites:11": [
+        8
+      ],
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "Turntable and kiln",
+          "desc:8": "The turntable shapes wet clay into pots, urns and vases, which are then fired in a kiln.",
+          "icon:10": {
+            "id:8": "betterwithmods:single_machine",
+            "Count:3": 1,
+            "Damage:2": 3,
+            "OreDict:8": ""
+          },
+          "ismain:1": 0,
+          "visibility:8": "ALWAYS",
+          "autoclaim:1": 0,
+          "questlogic:8": "AND",
+          "tasklogic:8": "AND",
+          "lockedprogress:1": 0
+        }
+      },
+      "tasks:9": {
+        "0:10": {
+          "taskID:8": "bq_standard:retrieval",
+          "index:3": 0,
+          "partialMatch:1": 1,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 0,
+          "autoConsume:1": 0,
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "betterwithmods:single_machine",
+              "Count:3": 1,
+              "Damage:2": 3,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {}
+    },
+    "10:10": {
+      "questID:3": 10,
+      "preRequisites:11": [
+        8
+      ],
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "The filtered hopper",
+          "desc:8": "A hopper with a filter sorts, sifts and packs. With soul sand as its filter it also catches souls.",
+          "icon:10": {
+            "id:8": "betterwithmods:single_machine",
+            "Count:3": 1,
+            "Damage:2": 2,
+            "OreDict:8": ""
+          },
+          "ismain:1": 0,
+          "visibility:8": "ALWAYS",
+          "autoclaim:1": 0,
+          "questlogic:8": "AND",
+          "tasklogic:8": "AND",
+          "lockedprogress:1": 0
+        }
+      },
+      "tasks:9": {
+        "0:10": {
+          "taskID:8": "bq_standard:retrieval",
+          "index:3": 0,
+          "partialMatch:1": 1,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 0,
+          "autoConsume:1": 0,
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "betterwithmods:single_machine",
+              "Count:3": 1,
+              "Damage:2": 2,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {}
+    },
+    "11:10": {
+      "questID:3": 11,
+      "preRequisites:11": [
+        3
+      ],
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "The aqueduct",
+          "desc:8": "A channel that carries water up to 128 blocks from a river to wherever you want it. Lay the blocks as a floor, put a rim of any block along both sides, and let a water source flow onto the first one.\n\nOne of its blocks also goes into every batch of water tank siding for the steam boiler.",
+          "icon:10": {
+            "id:8": "betterwithaddons:aqueduct",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          },
+          "ismain:1": 0,
+          "visibility:8": "ALWAYS",
+          "autoclaim:1": 0,
+          "questlogic:8": "AND",
+          "tasklogic:8": "AND",
+          "lockedprogress:1": 0
+        }
+      },
+      "tasks:9": {
+        "0:10": {
+          "taskID:8": "bq_standard:retrieval",
+          "index:3": 0,
+          "partialMatch:1": 1,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 0,
+          "autoConsume:1": 0,
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "betterwithaddons:aqueduct",
+              "Count:3": 6,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {
+        "0:10": {
+          "rewardID:8": "bq_standard:item",
+          "index:3": 0,
+          "rewards:9": {
+            "0:10": {
+              "id:8": "minecraft:clay",
+              "Count:3": 12,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      }
+    },
+    "12:10": {
+      "questID:3": 12,
+      "preRequisites:11": [
+        3
+      ],
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "Diamond ingots",
+          "desc:8": "Shear a creeper and you get an oyster. With an iron ingot and a diamond it makes a diamond ingot, the heart of every laser later on.",
+          "icon:10": {
+            "id:8": "betterwithmods:material",
+            "Count:3": 1,
+            "Damage:2": 45,
+            "OreDict:8": ""
+          },
+          "ismain:1": 1,
+          "visibility:8": "ALWAYS",
+          "autoclaim:1": 0,
+          "questlogic:8": "AND",
+          "tasklogic:8": "AND",
+          "lockedprogress:1": 0
+        }
+      },
+      "tasks:9": {
+        "0:10": {
+          "taskID:8": "bq_standard:retrieval",
+          "index:3": 0,
+          "partialMatch:1": 1,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 0,
+          "autoConsume:1": 0,
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "betterwithmods:material",
+              "Count:3": 1,
+              "Damage:2": 45,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {}
+    },
+    "13:10": {
+      "questID:3": 13,
+      "preRequisites:11": [
+        3
+      ],
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "Odd sensors",
+          "desc:8": "The block matcher tells you whether two blocks are the same. The weight sensor feels what sits on it. BuildCraft's architect table and Railcraft's item loaders are built from them.",
+          "icon:10": {
+            "id:8": "betterwithaddons:block_matcher",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          },
+          "ismain:1": 0,
+          "visibility:8": "ALWAYS",
+          "autoclaim:1": 0,
+          "questlogic:8": "AND",
+          "tasklogic:8": "AND",
+          "lockedprogress:1": 0
+        }
+      },
+      "tasks:9": {
+        "0:10": {
+          "taskID:8": "bq_standard:retrieval",
+          "index:3": 0,
+          "partialMatch:1": 1,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 0,
+          "autoConsume:1": 0,
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "betterwithaddons:block_matcher",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            },
+            "1:10": {
+              "id:8": "betterwithaddons:weight_wood",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {}
+    },
+    "14:10": {
+      "questID:3": 14,
+      "preRequisites:11": [
+        3
+      ],
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "Fertilizer",
+          "desc:8": "Boil food and dung in a cauldron. Better With Mods fertilizer turns into Forestry's and back, one for one, and a multi-farm takes either.",
+          "icon:10": {
+            "id:8": "betterwithmods:fertilizer",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          },
+          "ismain:1": 0,
+          "visibility:8": "ALWAYS",
+          "autoclaim:1": 0,
+          "questlogic:8": "AND",
+          "tasklogic:8": "AND",
+          "lockedprogress:1": 0
+        }
+      },
+      "tasks:9": {
+        "0:10": {
+          "taskID:8": "bq_standard:retrieval",
+          "index:3": 0,
+          "partialMatch:1": 1,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 0,
+          "autoConsume:1": 0,
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "betterwithmods:fertilizer",
+              "Count:3": 8,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {}
+    },
+    "15:10": {
+      "questID:3": 15,
+      "preRequisites:11": [
+        8
+      ],
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "Bottled ancestry",
+          "desc:8": "Some zombies know karate. Beat them and their spirits come loose. Soul sand that has been given a bottle of ancestry pulls in the spirits around it.",
+          "icon:10": {
+            "id:8": "betterwithaddons:ancestry_bottle",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          },
+          "ismain:1": 0,
+          "visibility:8": "ALWAYS",
+          "autoclaim:1": 0,
+          "questlogic:8": "AND",
+          "tasklogic:8": "AND",
+          "lockedprogress:1": 0
+        }
+      },
+      "tasks:9": {
+        "0:10": {
+          "taskID:8": "bq_standard:retrieval",
+          "index:3": 0,
+          "partialMatch:1": 1,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 0,
+          "autoConsume:1": 0,
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "betterwithaddons:ancestry_bottle",
+              "Count:3": 2,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {}
+    },
+    "16:10": {
+      "questID:3": 16,
+      "preRequisites:11": [
+        15
+      ],
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "The ancestral infuser",
+          "desc:8": "Place it on infused soul sand, somewhere dark, with a gap of one block all around. It turns red when there are spirits to work with. It makes rice and rush seeds, mulberry and sakura saplings, and the soaking and drying units.",
+          "icon:10": {
+            "id:8": "betterwithaddons:ancestry_infuser",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          },
+          "ismain:1": 0,
+          "visibility:8": "ALWAYS",
+          "autoclaim:1": 0,
+          "questlogic:8": "AND",
+          "tasklogic:8": "AND",
+          "lockedprogress:1": 0
+        }
+      },
+      "tasks:9": {
+        "0:10": {
+          "taskID:8": "bq_standard:retrieval",
+          "index:3": 0,
+          "partialMatch:1": 1,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 0,
+          "autoConsume:1": 0,
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "betterwithaddons:ancestry_infuser",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {}
+    },
+    "17:10": {
+      "questID:3": 17,
+      "preRequisites:11": [
+        16
+      ],
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "The soaking unit",
+          "desc:8": "It soaks bamboo, rice and mulberry bark in cold water. It has to stand in water with a block of ice on top.",
+          "icon:10": {
+            "id:8": "betterwithaddons:cherrybox",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          },
+          "ismain:1": 0,
+          "visibility:8": "ALWAYS",
+          "autoclaim:1": 0,
+          "questlogic:8": "AND",
+          "tasklogic:8": "AND",
+          "lockedprogress:1": 0
+        }
+      },
+      "tasks:9": {
+        "0:10": {
+          "taskID:8": "bq_standard:retrieval",
+          "index:3": 0,
+          "partialMatch:1": 1,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 0,
+          "autoConsume:1": 0,
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "betterwithaddons:cherrybox",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {}
+    },
+    "18:10": {
+      "questID:3": 18,
+      "preRequisites:11": [
+        16
+      ],
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "The drying unit",
+          "desc:8": "It dries soaked bark, bamboo and rice stalks in the sun. It sits on sandstone with sand around it and a dead bush beside it, under an open sky, and it is twice as fast in a hot place.",
+          "icon:10": {
+            "id:8": "betterwithaddons:cherrybox",
+            "Count:3": 1,
+            "Damage:2": 1,
+            "OreDict:8": ""
+          },
+          "ismain:1": 0,
+          "visibility:8": "ALWAYS",
+          "autoclaim:1": 0,
+          "questlogic:8": "AND",
+          "tasklogic:8": "AND",
+          "lockedprogress:1": 0
+        }
+      },
+      "tasks:9": {
+        "0:10": {
+          "taskID:8": "bq_standard:retrieval",
+          "index:3": 0,
+          "partialMatch:1": 1,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 0,
+          "autoConsume:1": 0,
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "betterwithaddons:cherrybox",
+              "Count:3": 1,
+              "Damage:2": 1,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {}
+    },
+    "19:10": {
+      "questID:3": 19,
+      "preRequisites:11": [
+        17,
+        18
+      ],
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "Washi",
+          "desc:8": "Soak mulberry bark, dry it to pulp, press the pulp into sheets and pass them through a netted screen. Washi insulates the BatBox, so you will want some before you turn to electricity.",
+          "icon:10": {
+            "id:8": "betterwithaddons:japanmat",
+            "Count:3": 1,
+            "Damage:2": 11,
+            "OreDict:8": ""
+          },
+          "ismain:1": 1,
+          "visibility:8": "ALWAYS",
+          "autoclaim:1": 0,
+          "questlogic:8": "AND",
+          "tasklogic:8": "AND",
+          "lockedprogress:1": 0
+        }
+      },
+      "tasks:9": {
+        "0:10": {
+          "taskID:8": "bq_standard:retrieval",
+          "index:3": 0,
+          "partialMatch:1": 1,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 0,
+          "autoConsume:1": 0,
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "betterwithaddons:japanmat",
+              "Count:3": 4,
+              "Damage:2": 11,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {}
+    },
+    "20:10": {
+      "questID:3": 20,
+      "preRequisites:11": [
+        16
+      ],
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "The nabe",
+          "desc:8": "A pot for tea, and for less friendly things. Mix tea leaves with milk and sugar for different effects.",
+          "icon:10": {
+            "id:8": "betterwithaddons:nabe",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          },
+          "ismain:1": 0,
+          "visibility:8": "ALWAYS",
+          "autoclaim:1": 0,
+          "questlogic:8": "AND",
+          "tasklogic:8": "AND",
+          "lockedprogress:1": 0
+        }
+      },
+      "tasks:9": {
+        "0:10": {
+          "taskID:8": "bq_standard:retrieval",
+          "index:3": 0,
+          "partialMatch:1": 1,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 0,
+          "autoConsume:1": 0,
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "betterwithaddons:nabe",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {}
+    },
+    "21:10": {
+      "questID:3": 21,
+      "preRequisites:11": [
+        16
+      ],
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "Tamahagane",
+          "desc:8": "The tatara smelts iron sand with rice ash into Japanese steel. Fold it and finish it. The best blades are made of it, and so is a part of the first rocket's computer.",
+          "icon:10": {
+            "id:8": "betterwithaddons:tatara",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          },
+          "ismain:1": 0,
+          "visibility:8": "ALWAYS",
+          "autoclaim:1": 0,
+          "questlogic:8": "AND",
+          "tasklogic:8": "AND",
+          "lockedprogress:1": 0
+        }
+      },
+      "tasks:9": {
+        "0:10": {
+          "taskID:8": "bq_standard:retrieval",
+          "index:3": 0,
+          "partialMatch:1": 1,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 0,
+          "autoConsume:1": 0,
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "betterwithaddons:tatara",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            },
+            "1:10": {
+              "id:8": "betterwithaddons:japanmat",
+              "Count:3": 1,
+              "Damage:2": 24,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {}
+    },
+    "22:10": {
+      "questID:3": 22,
+      "preRequisites:11": [
+        2
+      ],
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "Coke oven",
+          "desc:8": "Twenty-six coke oven bricks, three wide, three deep, three high and hollow. It turns coal into coke and gives creosote oil.",
+          "icon:10": {
+            "id:8": "railcraft:coke_oven",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          },
+          "ismain:1": 1,
+          "visibility:8": "ALWAYS",
+          "autoclaim:1": 0,
+          "questlogic:8": "AND",
+          "tasklogic:8": "AND",
+          "lockedprogress:1": 0
+        }
+      },
+      "tasks:9": {
+        "0:10": {
+          "taskID:8": "bq_standard:retrieval",
+          "index:3": 0,
+          "partialMatch:1": 1,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 0,
+          "autoConsume:1": 0,
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "railcraft:coke_oven",
+              "Count:3": 26,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {}
+    },
+    "23:10": {
+      "questID:3": 23,
+      "preRequisites:11": [
+        7
+      ],
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "Plates",
+          "desc:8": "The rolling machine runs on two leather belts. Every plate comes out of it, and from here on nearly everything needs plates.",
+          "icon:10": {
+            "id:8": "railcraft:equipment",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          },
+          "ismain:1": 1,
+          "visibility:8": "ALWAYS",
+          "autoclaim:1": 0,
+          "questlogic:8": "AND",
+          "tasklogic:8": "AND",
+          "lockedprogress:1": 0
+        }
+      },
+      "tasks:9": {
+        "0:10": {
+          "taskID:8": "bq_standard:retrieval",
+          "index:3": 0,
+          "partialMatch:1": 1,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 0,
+          "autoConsume:1": 0,
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "railcraft:equipment",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            },
+            "1:10": {
+              "id:8": "railcraft:plate",
+              "Count:3": 4,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {}
+    },
+    "24:10": {
+      "questID:3": 24,
+      "preRequisites:11": [
+        22,
+        8
+      ],
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "Steel",
+          "desc:8": "The blast furnace makes steel from iron and coke. Its bricks are held together with concentrated hellfire.",
+          "icon:10": {
+            "id:8": "railcraft:blast_furnace",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          },
+          "ismain:1": 1,
+          "visibility:8": "ALWAYS",
+          "autoclaim:1": 0,
+          "questlogic:8": "AND",
+          "tasklogic:8": "AND",
+          "lockedprogress:1": 0
+        }
+      },
+      "tasks:9": {
+        "0:10": {
+          "taskID:8": "bq_standard:retrieval",
+          "index:3": 0,
+          "partialMatch:1": 1,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 0,
+          "autoConsume:1": 0,
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "railcraft:blast_furnace",
+              "Count:3": 34,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            },
+            "1:10": {
+              "id:8": "railcraft:ingot",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {}
+    },
+    "25:10": {
+      "questID:3": 25,
+      "preRequisites:11": [
+        23,
+        11
+      ],
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "Water for the boiler",
+          "desc:8": "A water tank collects rain, slowly. An aqueduct brings a river.",
+          "icon:10": {
+            "id:8": "railcraft:tank_water",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          },
+          "ismain:1": 0,
+          "visibility:8": "ALWAYS",
+          "autoclaim:1": 0,
+          "questlogic:8": "AND",
+          "tasklogic:8": "AND",
+          "lockedprogress:1": 0
+        }
+      },
+      "tasks:9": {
+        "0:10": {
+          "taskID:8": "bq_standard:retrieval",
+          "index:3": 0,
+          "partialMatch:1": 1,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 0,
+          "autoConsume:1": 0,
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "railcraft:tank_water",
+              "Count:3": 26,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {}
+    },
+    "26:10": {
+      "questID:3": 26,
+      "preRequisites:11": [
+        25
+      ],
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "A head of steam",
+          "desc:8": "A firebox with boiler tanks on top makes steam. Never let water into a hot, dry boiler: it explodes.",
+          "icon:10": {
+            "id:8": "railcraft:boiler_firebox_solid",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          },
+          "ismain:1": 0,
+          "visibility:8": "ALWAYS",
+          "autoclaim:1": 0,
+          "questlogic:8": "AND",
+          "tasklogic:8": "AND",
+          "lockedprogress:1": 0
+        }
+      },
+      "tasks:9": {
+        "0:10": {
+          "taskID:8": "bq_standard:retrieval",
+          "index:3": 0,
+          "partialMatch:1": 1,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 0,
+          "autoConsume:1": 0,
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "railcraft:boiler_firebox_solid",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            },
+            "1:10": {
+              "id:8": "railcraft:boiler_tank_pressure_low",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {}
+    },
+    "27:10": {
+      "questID:3": 27,
+      "preRequisites:11": [
+        26
+      ],
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "Steam engines",
+          "desc:8": "Steam engines drive BuildCraft machines, which makes them a good first source of power for lasers. The hobbyist's engine makes its own steam; the bigger ones want a boiler.",
+          "icon:10": {
+            "id:8": "railcraft:engine_steam_hobby",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          },
+          "ismain:1": 0,
+          "visibility:8": "ALWAYS",
+          "autoclaim:1": 0,
+          "questlogic:8": "AND",
+          "tasklogic:8": "AND",
+          "lockedprogress:1": 0
+        }
+      },
+      "tasks:9": {
+        "0:10": {
+          "taskID:8": "bq_standard:retrieval",
+          "index:3": 0,
+          "partialMatch:1": 1,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 0,
+          "autoConsume:1": 0,
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "railcraft:engine_steam_hobby",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {}
+    },
+    "28:10": {
+      "questID:3": 28,
+      "preRequisites:11": [
+        23,
+        13
+      ],
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "Loaders",
+          "desc:8": "Item loaders fill and empty carts, and weigh them while they do it.",
+          "icon:10": {
+            "id:8": "railcraft:manipulator",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          },
+          "ismain:1": 0,
+          "visibility:8": "ALWAYS",
+          "autoclaim:1": 0,
+          "questlogic:8": "AND",
+          "tasklogic:8": "AND",
+          "lockedprogress:1": 0
+        }
+      },
+      "tasks:9": {
+        "0:10": {
+          "taskID:8": "bq_standard:retrieval",
+          "index:3": 0,
+          "partialMatch:1": 1,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 0,
+          "autoConsume:1": 0,
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "railcraft:manipulator",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            },
+            "1:10": {
+              "id:8": "railcraft:manipulator",
+              "Count:3": 1,
+              "Damage:2": 1,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {}
+    },
+    "29:10": {
+      "questID:3": 29,
+      "preRequisites:11": [
+        23
+      ],
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "Iron tanks",
+          "desc:8": "Better tanks, one upgrade at a time. An upgrade keeps what is in the tank.",
+          "icon:10": {
+            "id:8": "irontanks:iron_tank",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          },
+          "ismain:1": 0,
+          "visibility:8": "ALWAYS",
+          "autoclaim:1": 0,
+          "questlogic:8": "AND",
+          "tasklogic:8": "AND",
+          "lockedprogress:1": 0
+        }
+      },
+      "tasks:9": {
+        "0:10": {
+          "taskID:8": "bq_standard:retrieval",
+          "index:3": 0,
+          "partialMatch:1": 1,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 0,
+          "autoConsume:1": 0,
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "irontanks:iron_tank",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {}
+    },
+    "30:10": {
+      "questID:3": 30,
+      "preRequisites:11": [
+        24
+      ],
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "The sands of Atum",
+          "desc:8": "Build a pool of water, at least three by three, with a sandstone floor and rim, and throw a scarab in. Bring back khnumite: BuildCraft's assembly table is set with it.",
+          "icon:10": {
+            "id:8": "atum:scarab",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          },
+          "ismain:1": 1,
+          "visibility:8": "ALWAYS",
+          "autoclaim:1": 0,
+          "questlogic:8": "AND",
+          "tasklogic:8": "AND",
+          "lockedprogress:1": 0
+        }
+      },
+      "tasks:9": {
+        "0:10": {
+          "taskID:8": "bq_standard:retrieval",
+          "index:3": 0,
+          "partialMatch:1": 1,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 0,
+          "autoConsume:1": 0,
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "atum:scarab",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            },
+            "1:10": {
+              "id:8": "atum:khnumite",
+              "Count:3": 2,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {}
+    },
+    "31:10": {
+      "questID:3": 31,
+      "preRequisites:11": [
+        23
+      ],
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "Iron gears",
+          "desc:8": "Made of plates now. Pumps, engines, the mining well and the quarry all need them.",
+          "icon:10": {
+            "id:8": "buildcraftcore:gear_iron",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          },
+          "ismain:1": 1,
+          "visibility:8": "ALWAYS",
+          "autoclaim:1": 0,
+          "questlogic:8": "AND",
+          "tasklogic:8": "AND",
+          "lockedprogress:1": 0
+        }
+      },
+      "tasks:9": {
+        "0:10": {
+          "taskID:8": "bq_standard:retrieval",
+          "index:3": 0,
+          "partialMatch:1": 1,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 0,
+          "autoConsume:1": 0,
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "buildcraftcore:gear_iron",
+              "Count:3": 4,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {}
+    },
+    "32:10": {
+      "questID:3": 32,
+      "preRequisites:11": [
+        31
+      ],
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "The quarry",
+          "desc:8": "You know this one.",
+          "icon:10": {
+            "id:8": "buildcraftbuilders:quarry",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          },
+          "ismain:1": 0,
+          "visibility:8": "ALWAYS",
+          "autoclaim:1": 0,
+          "questlogic:8": "AND",
+          "tasklogic:8": "AND",
+          "lockedprogress:1": 0
+        }
+      },
+      "tasks:9": {
+        "0:10": {
+          "taskID:8": "bq_standard:retrieval",
+          "index:3": 0,
+          "partialMatch:1": 1,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 0,
+          "autoConsume:1": 0,
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "buildcraftbuilders:quarry",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {}
+    },
+    "33:10": {
+      "questID:3": 33,
+      "preRequisites:11": [
+        31,
+        30,
+        12
+      ],
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "Lasers",
+          "desc:8": "A diamond ingot behind a lens. The assembly table sits in its beam, set with khnumite from Atum. Lasers add up, so build a few.",
+          "icon:10": {
+            "id:8": "buildcraftsilicon:laser",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          },
+          "ismain:1": 1,
+          "visibility:8": "ALWAYS",
+          "autoclaim:1": 0,
+          "questlogic:8": "AND",
+          "tasklogic:8": "AND",
+          "lockedprogress:1": 0
+        }
+      },
+      "tasks:9": {
+        "0:10": {
+          "taskID:8": "bq_standard:retrieval",
+          "index:3": 0,
+          "partialMatch:1": 1,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 0,
+          "autoConsume:1": 0,
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "buildcraftsilicon:laser",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            },
+            "1:10": {
+              "id:8": "buildcraftsilicon:assembly_table",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {}
+    },
+    "34:10": {
+      "questID:3": 34,
+      "preRequisites:11": [
+        33
+      ],
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "Chipsets",
+          "desc:8": "The assembly table draws redstone chipsets with laser light. Each makes two electronic circuits for IndustrialCraft.",
+          "icon:10": {
+            "id:8": "buildcraftsilicon:redstone_chipset",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          },
+          "ismain:1": 1,
+          "visibility:8": "ALWAYS",
+          "autoclaim:1": 0,
+          "questlogic:8": "AND",
+          "tasklogic:8": "AND",
+          "lockedprogress:1": 0
+        }
+      },
+      "tasks:9": {
+        "0:10": {
+          "taskID:8": "bq_standard:retrieval",
+          "index:3": 0,
+          "partialMatch:1": 1,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 0,
+          "autoConsume:1": 0,
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "buildcraftsilicon:redstone_chipset",
+              "Count:3": 4,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {}
+    },
+    "35:10": {
+      "questID:3": 35,
+      "preRequisites:11": [
+        33,
+        13
+      ],
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "Blueprints",
+          "desc:8": "The architect table copies a building onto a blueprint, with a block matcher to compare it.",
+          "icon:10": {
+            "id:8": "buildcraftbuilders:architect",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          },
+          "ismain:1": 0,
+          "visibility:8": "ALWAYS",
+          "autoclaim:1": 0,
+          "questlogic:8": "AND",
+          "tasklogic:8": "AND",
+          "lockedprogress:1": 0
+        }
+      },
+      "tasks:9": {
+        "0:10": {
+          "taskID:8": "bq_standard:retrieval",
+          "index:3": 0,
+          "partialMatch:1": 1,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 0,
+          "autoConsume:1": 0,
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "buildcraftbuilders:architect",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {}
+    },
+    "36:10": {
+      "questID:3": 36,
+      "preRequisites:11": [
+        23
+      ],
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "Sturdy casing",
+          "desc:8": "Eight bronze plates. It is the body of every Forestry machine.",
+          "icon:10": {
+            "id:8": "forestry:sturdy_machine",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          },
+          "ismain:1": 1,
+          "visibility:8": "ALWAYS",
+          "autoclaim:1": 0,
+          "questlogic:8": "AND",
+          "tasklogic:8": "AND",
+          "lockedprogress:1": 0
+        }
+      },
+      "tasks:9": {
+        "0:10": {
+          "taskID:8": "bq_standard:retrieval",
+          "index:3": 0,
+          "partialMatch:1": 1,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 0,
+          "autoConsume:1": 0,
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "forestry:sturdy_machine",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {}
+    },
+    "37:10": {
+      "questID:3": 37,
+      "preRequisites:11": [
+        36
+      ],
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "Tubes and circuit boards",
+          "desc:8": "The thermionic fabricator makes electron tubes; solder them onto a circuit board to tell a farm what to grow.",
+          "icon:10": {
+            "id:8": "forestry:fabricator",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          },
+          "ismain:1": 0,
+          "visibility:8": "ALWAYS",
+          "autoclaim:1": 0,
+          "questlogic:8": "AND",
+          "tasklogic:8": "AND",
+          "lockedprogress:1": 0
+        }
+      },
+      "tasks:9": {
+        "0:10": {
+          "taskID:8": "bq_standard:retrieval",
+          "index:3": 0,
+          "partialMatch:1": 1,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 0,
+          "autoConsume:1": 0,
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "forestry:fabricator",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            },
+            "1:10": {
+              "id:8": "forestry:thermionic_tubes",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {}
+    },
+    "38:10": {
+      "questID:3": 38,
+      "preRequisites:11": [
+        37,
+        14
+      ],
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "The multi-farm",
+          "desc:8": "It farms almost anything in this pack: every mod's crops, fruit, saplings, cactus and more. Look up a circuit board to see which tube does what.\n\nGrowthcraft rice needs clay as its soil.",
+          "icon:10": {
+            "id:8": "forestry:ffarm",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          },
+          "ismain:1": 0,
+          "visibility:8": "ALWAYS",
+          "autoclaim:1": 0,
+          "questlogic:8": "AND",
+          "tasklogic:8": "AND",
+          "lockedprogress:1": 0
+        }
+      },
+      "tasks:9": {
+        "0:10": {
+          "taskID:8": "bq_standard:retrieval",
+          "index:3": 0,
+          "partialMatch:1": 1,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 0,
+          "autoConsume:1": 0,
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "forestry:ffarm",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {
+        "0:10": {
+          "rewardID:8": "bq_standard:item",
+          "index:3": 0,
+          "rewards:9": {
+            "0:10": {
+              "id:8": "forestry:fertilizer_compound",
+              "Count:3": 16,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      }
+    },
+    "39:10": {
+      "questID:3": 39,
+      "preRequisites:11": [
+        36
+      ],
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "Bees",
+          "desc:8": "Put a princess and a drone in a bee house. Extra Bees, Genetics and the rest take it a very long way from there.",
+          "icon:10": {
+            "id:8": "forestry:bee_house",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          },
+          "ismain:1": 0,
+          "visibility:8": "ALWAYS",
+          "autoclaim:1": 0,
+          "questlogic:8": "AND",
+          "tasklogic:8": "AND",
+          "lockedprogress:1": 0
+        }
+      },
+      "tasks:9": {
+        "0:10": {
+          "taskID:8": "bq_standard:retrieval",
+          "index:3": 0,
+          "partialMatch:1": 1,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 0,
+          "autoConsume:1": 0,
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "forestry:bee_house",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {}
+    },
+    "40:10": {
+      "questID:3": 40,
+      "preRequisites:11": [
+        34
+      ],
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "Logistics",
+          "desc:8": "Logistics pipes know what is in your chests and bring you what you ask for.",
+          "icon:10": {
+            "id:8": "logisticspipes:pipe_basic",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          },
+          "ismain:1": 0,
+          "visibility:8": "ALWAYS",
+          "autoclaim:1": 0,
+          "questlogic:8": "AND",
+          "tasklogic:8": "AND",
+          "lockedprogress:1": 0
+        }
+      },
+      "tasks:9": {
+        "0:10": {
+          "taskID:8": "bq_standard:retrieval",
+          "index:3": 0,
+          "partialMatch:1": 1,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 0,
+          "autoConsume:1": 0,
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "logisticspipes:pipe_basic",
+              "Count:3": 4,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {}
+    },
+    "41:10": {
+      "questID:3": 41,
+      "preRequisites:11": [
+        31
+      ],
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "The Aether",
+          "desc:8": "A portal of glowstone, opened with a bucket of water. Bring back zanite for advanced machines, and gravitite. An altar enchants the gravitite, and the first rocket needs one piece.",
+          "icon:10": {
+            "id:8": "aether_legacy:zanite_gemstone",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          },
+          "ismain:1": 1,
+          "visibility:8": "ALWAYS",
+          "autoclaim:1": 0,
+          "questlogic:8": "AND",
+          "tasklogic:8": "AND",
+          "lockedprogress:1": 0
+        }
+      },
+      "tasks:9": {
+        "0:10": {
+          "taskID:8": "bq_standard:retrieval",
+          "index:3": 0,
+          "partialMatch:1": 1,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 0,
+          "autoConsume:1": 0,
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "aether_legacy:zanite_gemstone",
+              "Count:3": 4,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            },
+            "1:10": {
+              "id:8": "aether_legacy:enchanted_gravitite",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {}
+    },
+    "42:10": {
+      "questID:3": 42,
+      "preRequisites:11": [
+        34
+      ],
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "Rubber",
+          "desc:8": "Tap rubber trees for resin and cook it. For a real plantation, use a multi-farm with a rubberised electron tube on a manual layout: it taps the trees for you.",
+          "icon:10": {
+            "id:8": "ic2:itemmisc",
+            "Count:3": 1,
+            "Damage:2": 450,
+            "OreDict:8": ""
+          },
+          "ismain:1": 1,
+          "visibility:8": "ALWAYS",
+          "autoclaim:1": 0,
+          "questlogic:8": "AND",
+          "tasklogic:8": "AND",
+          "lockedprogress:1": 0
+        }
+      },
+      "tasks:9": {
+        "0:10": {
+          "taskID:8": "bq_standard:retrieval",
+          "index:3": 0,
+          "partialMatch:1": 1,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 0,
+          "autoConsume:1": 0,
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "ic2:itemmisc",
+              "Count:3": 12,
+              "Damage:2": 450,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {}
+    },
+    "43:10": {
+      "questID:3": 43,
+      "preRequisites:11": [
+        42
+      ],
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "Electronic circuits",
+          "desc:8": "Insulated cable around a laser-made chipset.",
+          "icon:10": {
+            "id:8": "ic2:itemmisc",
+            "Count:3": 1,
+            "Damage:2": 451,
+            "OreDict:8": ""
+          },
+          "ismain:1": 1,
+          "visibility:8": "ALWAYS",
+          "autoclaim:1": 0,
+          "questlogic:8": "AND",
+          "tasklogic:8": "AND",
+          "lockedprogress:1": 0
+        }
+      },
+      "tasks:9": {
+        "0:10": {
+          "taskID:8": "bq_standard:retrieval",
+          "index:3": 0,
+          "partialMatch:1": 1,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 0,
+          "autoConsume:1": 0,
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "ic2:itemmisc",
+              "Count:3": 2,
+              "Damage:2": 451,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {}
+    },
+    "44:10": {
+      "questID:3": 44,
+      "preRequisites:11": [
+        42,
+        24
+      ],
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "Machine blocks",
+          "desc:8": "Refined iron with steel plates in the corners.",
+          "icon:10": {
+            "id:8": "ic2:blockmachinelv",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          },
+          "ismain:1": 1,
+          "visibility:8": "ALWAYS",
+          "autoclaim:1": 0,
+          "questlogic:8": "AND",
+          "tasklogic:8": "AND",
+          "lockedprogress:1": 0
+        }
+      },
+      "tasks:9": {
+        "0:10": {
+          "taskID:8": "bq_standard:retrieval",
+          "index:3": 0,
+          "partialMatch:1": 1,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 0,
+          "autoConsume:1": 0,
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "ic2:blockmachinelv",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {}
+    },
+    "45:10": {
+      "questID:3": 45,
+      "preRequisites:11": [
+        44,
+        19
+      ],
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "Generator and BatBox",
+          "desc:8": "Burn something, and store it. The BatBox is insulated with washi.",
+          "icon:10": {
+            "id:8": "ic2:blockgenerator",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          },
+          "ismain:1": 1,
+          "visibility:8": "ALWAYS",
+          "autoclaim:1": 0,
+          "questlogic:8": "AND",
+          "tasklogic:8": "AND",
+          "lockedprogress:1": 0
+        }
+      },
+      "tasks:9": {
+        "0:10": {
+          "taskID:8": "bq_standard:retrieval",
+          "index:3": 0,
+          "partialMatch:1": 1,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 0,
+          "autoConsume:1": 0,
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "ic2:blockgenerator",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            },
+            "1:10": {
+              "id:8": "ic2:blockelectric",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {}
+    },
+    "46:10": {
+      "questID:3": 46,
+      "preRequisites:11": [
+        43,
+        44
+      ],
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "Macerator",
+          "desc:8": "Two dusts from one ore.",
+          "icon:10": {
+            "id:8": "ic2:blockmachinelv",
+            "Count:3": 1,
+            "Damage:2": 3,
+            "OreDict:8": ""
+          },
+          "ismain:1": 0,
+          "visibility:8": "ALWAYS",
+          "autoclaim:1": 0,
+          "questlogic:8": "AND",
+          "tasklogic:8": "AND",
+          "lockedprogress:1": 0
+        }
+      },
+      "tasks:9": {
+        "0:10": {
+          "taskID:8": "bq_standard:retrieval",
+          "index:3": 0,
+          "partialMatch:1": 1,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 0,
+          "autoConsume:1": 0,
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "ic2:blockmachinelv",
+              "Count:3": 1,
+              "Damage:2": 3,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {}
+    },
+    "47:10": {
+      "questID:3": 47,
+      "preRequisites:11": [
+        44
+      ],
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "A drink at sunset",
+          "desc:8": "Pineapples, coconuts and bamboo grow in the Overworld. Make a pi\u00f1a colada and a beach chair, sit down at sunset, and drink.\n\nYou will wake up in the Tropics. Bring back azurite and zircon to make zirconium, and make a portal enchanter: it opens a portal home in a pool of water.",
+          "icon:10": {
+            "id:8": "tropicraft:zirconium",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          },
+          "ismain:1": 1,
+          "visibility:8": "ALWAYS",
+          "autoclaim:1": 0,
+          "questlogic:8": "AND",
+          "tasklogic:8": "AND",
+          "lockedprogress:1": 0
+        }
+      },
+      "tasks:9": {
+        "0:10": {
+          "taskID:8": "bq_standard:retrieval",
+          "index:3": 0,
+          "partialMatch:1": 1,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 0,
+          "autoConsume:1": 0,
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "tropicraft:zirconium",
+              "Count:3": 4,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {}
+    },
+    "48:10": {
+      "questID:3": 48,
+      "preRequisites:11": [
+        47,
+        45
+      ],
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "Nuclear power",
+          "desc:8": "Reactor chambers are clad in zirconium. Read up on cooling before you put uranium in.",
+          "icon:10": {
+            "id:8": "ic2:blockgenerator",
+            "Count:3": 1,
+            "Damage:2": 5,
+            "OreDict:8": ""
+          },
+          "ismain:1": 0,
+          "visibility:8": "ALWAYS",
+          "autoclaim:1": 0,
+          "questlogic:8": "AND",
+          "tasklogic:8": "AND",
+          "lockedprogress:1": 0
+        }
+      },
+      "tasks:9": {
+        "0:10": {
+          "taskID:8": "bq_standard:retrieval",
+          "index:3": 0,
+          "partialMatch:1": 1,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 0,
+          "autoConsume:1": 0,
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "ic2:blockgenerator",
+              "Count:3": 1,
+              "Damage:2": 5,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {}
+    },
+    "49:10": {
+      "questID:3": 49,
+      "preRequisites:11": [
+        46,
+        45,
+        41
+      ],
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "Advanced machines",
+          "desc:8": "Alloy, carbon plate and a zanite gem from the Aether. This is the casing of every space machine, too.",
+          "icon:10": {
+            "id:8": "ic2:blockmachinemv",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          },
+          "ismain:1": 1,
+          "visibility:8": "ALWAYS",
+          "autoclaim:1": 0,
+          "questlogic:8": "AND",
+          "tasklogic:8": "AND",
+          "lockedprogress:1": 0
+        }
+      },
+      "tasks:9": {
+        "0:10": {
+          "taskID:8": "bq_standard:retrieval",
+          "index:3": 0,
+          "partialMatch:1": 1,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 0,
+          "autoConsume:1": 0,
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "ic2:blockmachinemv",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            },
+            "1:10": {
+              "id:8": "ic2:itemmisc",
+              "Count:3": 1,
+              "Damage:2": 452,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {}
+    },
+    "50:10": {
+      "questID:3": 50,
+      "preRequisites:11": [
+        43,
+        39
+      ],
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "Genetics",
+          "desc:8": "A laboratory for your bees, trees and flowers.",
+          "icon:10": {
+            "id:8": "genetics:lab_machine",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          },
+          "ismain:1": 0,
+          "visibility:8": "ALWAYS",
+          "autoclaim:1": 0,
+          "questlogic:8": "AND",
+          "tasklogic:8": "AND",
+          "lockedprogress:1": 0
+        }
+      },
+      "tasks:9": {
+        "0:10": {
+          "taskID:8": "bq_standard:retrieval",
+          "index:3": 0,
+          "partialMatch:1": 1,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 0,
+          "autoConsume:1": 0,
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "genetics:lab_machine",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {}
+    },
+    "51:10": {
+      "questID:3": 51,
+      "preRequisites:11": [
+        0
+      ],
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "Friends in far places",
+          "desc:8": "Mill\u00e9naire's villages buy and sell, and grow when you help them. If you find one, its people will tell you what they need.",
+          "icon:10": {
+            "id:8": "millenaire:denier",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          },
+          "ismain:1": 0,
+          "visibility:8": "ALWAYS",
+          "autoclaim:1": 0,
+          "questlogic:8": "AND",
+          "tasklogic:8": "AND",
+          "lockedprogress:1": 0
+        }
+      },
+      "tasks:9": {
+        "0:10": {
+          "taskID:8": "bq_standard:checkbox",
+          "index:3": 0
+        }
+      },
+      "rewards:9": {}
+    },
+    "52:10": {
+      "questID:3": 52,
+      "preRequisites:11": [
+        0
+      ],
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "The occulus",
+          "desc:8": "Read the Arcane Compendium. The occulus is where you spend skill points on spell parts.",
+          "icon:10": {
+            "id:8": "arsmagica2:arcane_compendium",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          },
+          "ismain:1": 0,
+          "visibility:8": "ALWAYS",
+          "autoclaim:1": 0,
+          "questlogic:8": "AND",
+          "tasklogic:8": "AND",
+          "lockedprogress:1": 0
+        }
+      },
+      "tasks:9": {
+        "0:10": {
+          "taskID:8": "bq_standard:retrieval",
+          "index:3": 0,
+          "partialMatch:1": 1,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 0,
+          "autoConsume:1": 0,
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "arsmagica2:arcane_compendium",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            },
+            "1:10": {
+              "id:8": "arsmagica2:occulus",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {}
+    },
+    "53:10": {
+      "questID:3": 53,
+      "preRequisites:11": [
+        52,
+        49
+      ],
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "The crafting altar",
+          "desc:8": "An energy crystal wakes it. Now you can put spells together.",
+          "icon:10": {
+            "id:8": "arsmagica2:crafting_altar",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          },
+          "ismain:1": 1,
+          "visibility:8": "ALWAYS",
+          "autoclaim:1": 0,
+          "questlogic:8": "AND",
+          "tasklogic:8": "AND",
+          "lockedprogress:1": 0
+        }
+      },
+      "tasks:9": {
+        "0:10": {
+          "taskID:8": "bq_standard:retrieval",
+          "index:3": 0,
+          "partialMatch:1": 1,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 0,
+          "autoConsume:1": 0,
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "arsmagica2:crafting_altar",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {}
+    },
+    "54:10": {
+      "questID:3": 54,
+      "preRequisites:11": [
+        53
+      ],
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "A greater focus",
+          "desc:8": "Made with purified vinteum. One goes into the first rocket's computer.",
+          "icon:10": {
+            "id:8": "arsmagica2:greater_focus",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          },
+          "ismain:1": 1,
+          "visibility:8": "ALWAYS",
+          "autoclaim:1": 0,
+          "questlogic:8": "AND",
+          "tasklogic:8": "AND",
+          "lockedprogress:1": 0
+        }
+      },
+      "tasks:9": {
+        "0:10": {
+          "taskID:8": "bq_standard:retrieval",
+          "index:3": 0,
+          "partialMatch:1": 1,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 0,
+          "autoConsume:1": 0,
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "arsmagica2:greater_focus",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {}
+    },
+    "55:10": {
+      "questID:3": 55,
+      "preRequisites:11": [
+        49
+      ],
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "The Aurorian",
+          "desc:8": "Craft Aurorian stone from lapis, stone, clay and bones, make at least ten portal bricks of it, build a frame like a Nether portal and light it. Take a shield, and bring back moonstone.",
+          "icon:10": {
+            "id:8": "theaurorian:moonstoneingot",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          },
+          "ismain:1": 1,
+          "visibility:8": "ALWAYS",
+          "autoclaim:1": 0,
+          "questlogic:8": "AND",
+          "tasklogic:8": "AND",
+          "lockedprogress:1": 0
+        }
+      },
+      "tasks:9": {
+        "0:10": {
+          "taskID:8": "bq_standard:retrieval",
+          "index:3": 0,
+          "partialMatch:1": 1,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 0,
+          "autoConsume:1": 0,
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "theaurorian:moonstoneingot",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {}
+    },
+    "56:10": {
+      "questID:3": 56,
+      "preRequisites:11": [
+        55
+      ],
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "Moonlit solar panels",
+          "desc:8": "Advanced solar panels hold moonstone and also work at night.",
+          "icon:10": {
+            "id:8": "advancedsolars:advancedsolarpanel",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          },
+          "ismain:1": 0,
+          "visibility:8": "ALWAYS",
+          "autoclaim:1": 0,
+          "questlogic:8": "AND",
+          "tasklogic:8": "AND",
+          "lockedprogress:1": 0
+        }
+      },
+      "tasks:9": {
+        "0:10": {
+          "taskID:8": "bq_standard:retrieval",
+          "index:3": 0,
+          "partialMatch:1": 1,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 0,
+          "autoConsume:1": 0,
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "advancedsolars:advancedsolarpanel",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {}
+    },
+    "57:10": {
+      "questID:3": 57,
+      "preRequisites:11": [
+        56
+      ],
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "Gravitation chestplate",
+          "desc:8": "The best thing you can wear, and a project of its own.",
+          "icon:10": {
+            "id:8": "gravisuit:gravisuit",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          },
+          "ismain:1": 0,
+          "visibility:8": "ALWAYS",
+          "autoclaim:1": 0,
+          "questlogic:8": "AND",
+          "tasklogic:8": "AND",
+          "lockedprogress:1": 0
+        }
+      },
+      "tasks:9": {
+        "0:10": {
+          "taskID:8": "bq_standard:retrieval",
+          "index:3": 0,
+          "partialMatch:1": 1,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 0,
+          "autoConsume:1": 0,
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "gravisuit:gravisuit",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {}
+    },
+    "58:10": {
+      "questID:3": 58,
+      "preRequisites:11": [
+        49
+      ],
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "Machine structure",
+          "desc:8": "One advanced machine block makes sixteen.",
+          "icon:10": {
+            "id:8": "libvulpes:structuremachine",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          },
+          "ismain:1": 1,
+          "visibility:8": "ALWAYS",
+          "autoclaim:1": 0,
+          "questlogic:8": "AND",
+          "tasklogic:8": "AND",
+          "lockedprogress:1": 0
+        }
+      },
+      "tasks:9": {
+        "0:10": {
+          "taskID:8": "bq_standard:retrieval",
+          "index:3": 0,
+          "partialMatch:1": 1,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 0,
+          "autoConsume:1": 0,
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "libvulpes:structuremachine",
+              "Count:3": 16,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {}
+    },
+    "59:10": {
+      "questID:3": 59,
+      "preRequisites:11": [
+        58,
+        47,
+        21,
+        30,
+        34,
+        41,
+        54,
+        55
+      ],
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "The guidance computer",
+          "desc:8": "Zirconium from the Tropics. Tamahagane from the tatara. Khnumite from Atum. A diamond chipset, an advanced circuit, enchanted gravitite from the Aether, a greater focus, and moonstone from the Aurorian.\n\nYou have been everywhere. One way left to go.",
+          "icon:10": {
+            "id:8": "advancedrocketry:guidancecomputer",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          },
+          "ismain:1": 1,
+          "visibility:8": "ALWAYS",
+          "autoclaim:1": 0,
+          "questlogic:8": "AND",
+          "tasklogic:8": "AND",
+          "lockedprogress:1": 0
+        }
+      },
+      "tasks:9": {
+        "0:10": {
+          "taskID:8": "bq_standard:retrieval",
+          "index:3": 0,
+          "partialMatch:1": 1,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 0,
+          "autoConsume:1": 0,
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "advancedrocketry:guidancecomputer",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {}
+    },
+    "60:10": {
+      "questID:3": 60,
+      "preRequisites:11": [
+        59
+      ],
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "Launch pad",
+          "desc:8": "Lay a pad, build a structure tower beside it and put the rocket assembling machine next to it. It scans the rocket you build and tells you what is missing.",
+          "icon:10": {
+            "id:8": "advancedrocketry:rocketbuilder",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          },
+          "ismain:1": 1,
+          "visibility:8": "ALWAYS",
+          "autoclaim:1": 0,
+          "questlogic:8": "AND",
+          "tasklogic:8": "AND",
+          "lockedprogress:1": 0
+        }
+      },
+      "tasks:9": {
+        "0:10": {
+          "taskID:8": "bq_standard:retrieval",
+          "index:3": 0,
+          "partialMatch:1": 1,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 0,
+          "autoConsume:1": 0,
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "advancedrocketry:rocketbuilder",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            },
+            "1:10": {
+              "id:8": "advancedrocketry:launchpad",
+              "Count:3": 9,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {}
+    },
+    "61:10": {
+      "questID:3": 61,
+      "preRequisites:11": [
+        60
+      ],
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "Lift-off",
+          "desc:8": "Three, two, one.\n\nTick this off when you have left the ground.",
+          "icon:10": {
+            "id:8": "advancedrocketry:rocketmotor",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          },
+          "ismain:1": 1,
+          "visibility:8": "ALWAYS",
+          "autoclaim:1": 0,
+          "questlogic:8": "AND",
+          "tasklogic:8": "AND",
+          "lockedprogress:1": 0
+        }
+      },
+      "tasks:9": {
+        "0:10": {
+          "taskID:8": "bq_standard:checkbox",
+          "index:3": 0
+        }
+      },
+      "rewards:9": {
+        "0:10": {
+          "rewardID:8": "bq_standard:item",
+          "index:3": 0,
+          "rewards:9": {
+            "0:10": {
+              "id:8": "minecraft:cake",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      }
+    },
+    "62:10": {
+      "questID:3": 62,
+      "preRequisites:11": [
+        0
+      ],
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "Chisel",
+          "desc:8": "Hundreds of looks for the blocks you already have.",
+          "icon:10": {
+            "id:8": "chisel:chisel_iron",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          },
+          "ismain:1": 0,
+          "visibility:8": "ALWAYS",
+          "autoclaim:1": 0,
+          "questlogic:8": "AND",
+          "tasklogic:8": "AND",
+          "lockedprogress:1": 0
+        }
+      },
+      "tasks:9": {
+        "0:10": {
+          "taskID:8": "bq_standard:retrieval",
+          "index:3": 0,
+          "partialMatch:1": 1,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 0,
+          "autoConsume:1": 0,
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "chisel:chisel_iron",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {}
+    },
+    "63:10": {
+      "questID:3": 63,
+      "preRequisites:11": [
+        0
+      ],
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "A good dog",
+          "desc:8": "Tame a wolf and give it a training treat. Dogs level up and learn to guard, fetch and carry.",
+          "icon:10": {
+            "id:8": "doggytalents:training_treat",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          },
+          "ismain:1": 0,
+          "visibility:8": "ALWAYS",
+          "autoclaim:1": 0,
+          "questlogic:8": "AND",
+          "tasklogic:8": "AND",
+          "lockedprogress:1": 0
+        }
+      },
+      "tasks:9": {
+        "0:10": {
+          "taskID:8": "bq_standard:retrieval",
+          "index:3": 0,
+          "partialMatch:1": 1,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 0,
+          "autoConsume:1": 0,
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "doggytalents:training_treat",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {
+        "0:10": {
+          "rewardID:8": "bq_standard:item",
+          "index:3": 0,
+          "rewards:9": {
+            "0:10": {
+              "id:8": "minecraft:bone",
+              "Count:3": 8,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      }
+    },
+    "64:10": {
+      "questID:3": 64,
+      "preRequisites:11": [
+        0
+      ],
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "Hang glider",
+          "desc:8": "Jump off something high.",
+          "icon:10": {
+            "id:8": "openblocks:hang_glider",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          },
+          "ismain:1": 0,
+          "visibility:8": "ALWAYS",
+          "autoclaim:1": 0,
+          "questlogic:8": "AND",
+          "tasklogic:8": "AND",
+          "lockedprogress:1": 0
+        }
+      },
+      "tasks:9": {
+        "0:10": {
+          "taskID:8": "bq_standard:retrieval",
+          "index:3": 0,
+          "partialMatch:1": 1,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 0,
+          "autoConsume:1": 0,
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "openblocks:hang_glider",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {}
+    },
+    "65:10": {
+      "questID:3": 65,
+      "preRequisites:11": [
+        0
+      ],
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "Elevators",
+          "desc:8": "Two of the same colour above each other. Jump to go up, sneak to go down.",
+          "icon:10": {
+            "id:8": "openblocks:elevator",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          },
+          "ismain:1": 0,
+          "visibility:8": "ALWAYS",
+          "autoclaim:1": 0,
+          "questlogic:8": "AND",
+          "tasklogic:8": "AND",
+          "lockedprogress:1": 0
+        }
+      },
+      "tasks:9": {
+        "0:10": {
+          "taskID:8": "bq_standard:retrieval",
+          "index:3": 0,
+          "partialMatch:1": 1,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 0,
+          "autoConsume:1": 0,
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "openblocks:elevator",
+              "Count:3": 2,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {}
+    },
+    "66:10": {
+      "questID:3": 66,
+      "preRequisites:11": [
+        0
+      ],
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "Water strainer",
+          "desc:8": "Leave one in the water with some bait and come back later.",
+          "icon:10": {
+            "id:8": "waterstrainer:strainer_survivalist",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          },
+          "ismain:1": 0,
+          "visibility:8": "ALWAYS",
+          "autoclaim:1": 0,
+          "questlogic:8": "AND",
+          "tasklogic:8": "AND",
+          "lockedprogress:1": 0
+        }
+      },
+      "tasks:9": {
+        "0:10": {
+          "taskID:8": "bq_standard:retrieval",
+          "index:3": 0,
+          "partialMatch:1": 1,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 0,
+          "autoConsume:1": 0,
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "waterstrainer:strainer_survivalist",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {}
+    },
+    "67:10": {
+      "questID:3": 67,
+      "preRequisites:11": [
+        0
+      ],
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "Gone fishing",
+          "desc:8": "Aquaculture adds dozens of fish, and a few things that are not fish.",
+          "icon:10": {
+            "id:8": "aquaculture:iron_fishing_rod",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          },
+          "ismain:1": 0,
+          "visibility:8": "ALWAYS",
+          "autoclaim:1": 0,
+          "questlogic:8": "AND",
+          "tasklogic:8": "AND",
+          "lockedprogress:1": 0
+        }
+      },
+      "tasks:9": {
+        "0:10": {
+          "taskID:8": "bq_standard:retrieval",
+          "index:3": 0,
+          "partialMatch:1": 1,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 0,
+          "autoConsume:1": 0,
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "aquaculture:iron_fishing_rod",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {}
+    },
+    "68:10": {
+      "questID:3": 68,
+      "preRequisites:11": [
+        0
+      ],
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "BiblioCraft",
+          "desc:8": "Bookcases, shelves, desks and maps for the wall.",
+          "icon:10": {
+            "id:8": "bibliocraft:bookcase",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          },
+          "ismain:1": 0,
+          "visibility:8": "ALWAYS",
+          "autoclaim:1": 0,
+          "questlogic:8": "AND",
+          "tasklogic:8": "AND",
+          "lockedprogress:1": 0
+        }
+      },
+      "tasks:9": {
+        "0:10": {
+          "taskID:8": "bq_standard:retrieval",
+          "index:3": 0,
+          "partialMatch:1": 1,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 0,
+          "autoConsume:1": 0,
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "bibliocraft:bookcase",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {}
+    },
+    "69:10": {
+      "questID:3": 69,
+      "preRequisites:11": [
+        0
+      ],
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "Barrels",
+          "desc:8": "A barrel holds a great deal of one thing.",
+          "icon:10": {
+            "id:8": "yabba:upgrade_blank",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          },
+          "ismain:1": 0,
+          "visibility:8": "ALWAYS",
+          "autoclaim:1": 0,
+          "questlogic:8": "AND",
+          "tasklogic:8": "AND",
+          "lockedprogress:1": 0
+        }
+      },
+      "tasks:9": {
+        "0:10": {
+          "taskID:8": "bq_standard:retrieval",
+          "index:3": 0,
+          "partialMatch:1": 1,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 0,
+          "autoConsume:1": 0,
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "yabba:item_barrel",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {}
+    },
+    "70:10": {
+      "questID:3": 70,
+      "preRequisites:11": [
+        3
+      ],
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "The hungry tree",
+          "desc:8": "The alicio tree has a face, and it screams when it grows up. Feed the face rotten flesh or glowstone and animals come from all around.\n\nTry not to look at it at night.",
+          "icon:10": {
+            "id:8": "betterwithaddons:sapling_luretree",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          },
+          "ismain:1": 0,
+          "visibility:8": "ALWAYS",
+          "autoclaim:1": 0,
+          "questlogic:8": "AND",
+          "tasklogic:8": "AND",
+          "lockedprogress:1": 0
+        }
+      },
+      "tasks:9": {
+        "0:10": {
+          "taskID:8": "bq_standard:retrieval",
+          "index:3": 0,
+          "partialMatch:1": 1,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 0,
+          "autoConsume:1": 0,
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "betterwithaddons:sapling_luretree",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {
+        "0:10": {
+          "rewardID:8": "bq_standard:item",
+          "index:3": 0,
+          "rewards:9": {
+            "0:10": {
+              "id:8": "minecraft:rotten_flesh",
+              "Count:3": 8,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      }
+    },
+    "71:10": {
+      "questID:3": 71,
+      "preRequisites:11": [
+        3
+      ],
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "The leaf that never stops",
+          "desc:8": "An ecksie sapling grows no wood, only a flat carpet of leaves, for ever. There is a multi-farm circuit that does nothing but trim it.",
+          "icon:10": {
+            "id:8": "betterwithaddons:ecksie_sapling",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          },
+          "ismain:1": 0,
+          "visibility:8": "ALWAYS",
+          "autoclaim:1": 0,
+          "questlogic:8": "AND",
+          "tasklogic:8": "AND",
+          "lockedprogress:1": 0
+        }
+      },
+      "tasks:9": {
+        "0:10": {
+          "taskID:8": "bq_standard:retrieval",
+          "index:3": 0,
+          "partialMatch:1": 1,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 0,
+          "autoConsume:1": 0,
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "betterwithaddons:ecksie_sapling",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {}
+    },
+    "72:10": {
+      "questID:3": 72,
+      "preRequisites:11": [
+        3
+      ],
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "Sleeping beauty",
+          "desc:8": "Plant a thorny vine seed at the foot of a wall and it hugs the building until nobody wants to climb it any more. You included.",
+          "icon:10": {
+            "id:8": "betterwithaddons:thorn_rose",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          },
+          "ismain:1": 0,
+          "visibility:8": "ALWAYS",
+          "autoclaim:1": 0,
+          "questlogic:8": "AND",
+          "tasklogic:8": "AND",
+          "lockedprogress:1": 0
+        }
+      },
+      "tasks:9": {
+        "0:10": {
+          "taskID:8": "bq_standard:retrieval",
+          "index:3": 0,
+          "partialMatch:1": 1,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 0,
+          "autoConsume:1": 0,
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "betterwithaddons:thorn_rose",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {}
+    },
+    "73:10": {
+      "questID:3": 73,
+      "preRequisites:11": [
+        3
+      ],
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "Up and down again",
+          "desc:8": "Click a scaffold with another in your hand and it stacks upwards. Climb it like a ladder. Break the lowest one and the whole tower comes down. Tie rope to it for a rope bridge.",
+          "icon:10": {
+            "id:8": "betterwithaddons:scaffold",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          },
+          "ismain:1": 0,
+          "visibility:8": "ALWAYS",
+          "autoclaim:1": 0,
+          "questlogic:8": "AND",
+          "tasklogic:8": "AND",
+          "lockedprogress:1": 0
+        }
+      },
+      "tasks:9": {
+        "0:10": {
+          "taskID:8": "bq_standard:retrieval",
+          "index:3": 0,
+          "partialMatch:1": 1,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 0,
+          "autoConsume:1": 0,
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "betterwithaddons:scaffold",
+              "Count:3": 8,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {}
+    },
+    "74:10": {
+      "questID:3": 74,
+      "preRequisites:11": [
+        3
+      ],
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "The builder's tools",
+          "desc:8": "The carpenter saw cuts planks and furniture in no time, puts them in your pocket, and places them again with a right click. The mason pick does the same for bricks, and the match pick places your torches.",
+          "icon:10": {
+            "id:8": "betterwithaddons:steel_carpentersaw",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          },
+          "ismain:1": 0,
+          "visibility:8": "ALWAYS",
+          "autoclaim:1": 0,
+          "questlogic:8": "AND",
+          "tasklogic:8": "AND",
+          "lockedprogress:1": 0
+        }
+      },
+      "tasks:9": {
+        "0:10": {
+          "taskID:8": "bq_standard:retrieval",
+          "index:3": 0,
+          "partialMatch:1": 1,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 0,
+          "autoConsume:1": 0,
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "betterwithaddons:steel_carpentersaw",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {}
+    },
+    "75:10": {
+      "questID:3": 75,
+      "preRequisites:11": [
+        4
+      ],
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "Packing",
+          "desc:8": "Surround planks with ender pearls, eggs or meat and you get a crate. Surround hemp cloth with seeds or dust and you get a bag. The crate or cloth is lost when you unpack.",
+          "icon:10": {
+            "id:8": "betterwithaddons:bag",
+            "Count:3": 1,
+            "Damage:2": 15,
+            "OreDict:8": ""
+          },
+          "ismain:1": 0,
+          "visibility:8": "ALWAYS",
+          "autoclaim:1": 0,
+          "questlogic:8": "AND",
+          "tasklogic:8": "AND",
+          "lockedprogress:1": 0
+        }
+      },
+      "tasks:9": {
+        "0:10": {
+          "taskID:8": "bq_standard:checkbox",
+          "index:3": 0
+        }
+      },
+      "rewards:9": {}
+    },
+    "76:10": {
+      "questID:3": 76,
+      "preRequisites:11": [
+        10
+      ],
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "The chute",
+          "desc:8": "A hopper with several holes. What goes in at the top comes out below, completely at random, until you power it. Then it takes turns.",
+          "icon:10": {
+            "id:8": "betterwithaddons:chute",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          },
+          "ismain:1": 0,
+          "visibility:8": "ALWAYS",
+          "autoclaim:1": 0,
+          "questlogic:8": "AND",
+          "tasklogic:8": "AND",
+          "lockedprogress:1": 0
+        }
+      },
+      "tasks:9": {
+        "0:10": {
+          "taskID:8": "bq_standard:retrieval",
+          "index:3": 0,
+          "partialMatch:1": 1,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 0,
+          "autoConsume:1": 0,
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "betterwithaddons:chute",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {}
+    },
+    "77:10": {
+      "questID:3": 77,
+      "preRequisites:11": [
+        3
+      ],
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "It sees your flag",
+          "desc:8": "The banner detector notices one particular banner from far away, also when somebody wears it on their head. Make a door that knows your friends.",
+          "icon:10": {
+            "id:8": "betterwithaddons:banner_detector",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          },
+          "ismain:1": 0,
+          "visibility:8": "ALWAYS",
+          "autoclaim:1": 0,
+          "questlogic:8": "AND",
+          "tasklogic:8": "AND",
+          "lockedprogress:1": 0
+        }
+      },
+      "tasks:9": {
+        "0:10": {
+          "taskID:8": "bq_standard:retrieval",
+          "index:3": 0,
+          "partialMatch:1": 1,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 0,
+          "autoConsume:1": 0,
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "betterwithaddons:banner_detector",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {}
+    },
+    "78:10": {
+      "questID:3": 78,
+      "preRequisites:11": [
+        3
+      ],
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "The Hall of Legends",
+          "desc:8": "A named, enchanted sword that broke and is too expensive to mend deserves better than a chest. Hand it in here. After seven of them the first can be taken back and repaired like new.",
+          "icon:10": {
+            "id:8": "betterwithaddons:legendarium",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          },
+          "ismain:1": 0,
+          "visibility:8": "ALWAYS",
+          "autoclaim:1": 0,
+          "questlogic:8": "AND",
+          "tasklogic:8": "AND",
+          "lockedprogress:1": 0
+        }
+      },
+      "tasks:9": {
+        "0:10": {
+          "taskID:8": "bq_standard:retrieval",
+          "index:3": 0,
+          "partialMatch:1": 1,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 0,
+          "autoConsume:1": 0,
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "betterwithaddons:legendarium",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {}
+    }
+  },
+  "questLines:9": {
+    "0:10": {
+      "lineID:3": 0,
+      "order:3": 0,
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "1. Wood, Wind and Water",
+          "desc:8": "Better With Mods: everything runs on axles, belts and patience.",
+          "icon:10": {
+            "id:8": "betterwithmods:material",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          },
+          "visibility:8": "NORMAL"
+        }
+      },
+      "quests:9": {
+        "0:10": {
+          "id:3": 0,
+          "x:3": 0,
+          "y:3": 96,
+          "sizeX:3": 36,
+          "sizeY:3": 36
+        },
+        "1:10": {
+          "id:3": 1,
+          "x:3": 0,
+          "y:3": 154,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "2:10": {
+          "id:3": 2,
+          "x:3": 48,
+          "y:3": 96,
+          "sizeX:3": 36,
+          "sizeY:3": 36
+        },
+        "3:10": {
+          "id:3": 3,
+          "x:3": 96,
+          "y:3": 96,
+          "sizeX:3": 36,
+          "sizeY:3": 36
+        },
+        "4:10": {
+          "id:3": 4,
+          "x:3": 144,
+          "y:3": 48,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "5:10": {
+          "id:3": 5,
+          "x:3": 192,
+          "y:3": 0,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "6:10": {
+          "id:3": 6,
+          "x:3": 240,
+          "y:3": 0,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "7:10": {
+          "id:3": 7,
+          "x:3": 144,
+          "y:3": 96,
+          "sizeX:3": 36,
+          "sizeY:3": 36
+        },
+        "8:10": {
+          "id:3": 8,
+          "x:3": 144,
+          "y:3": 144,
+          "sizeX:3": 36,
+          "sizeY:3": 36
+        },
+        "9:10": {
+          "id:3": 9,
+          "x:3": 192,
+          "y:3": 163,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "10:10": {
+          "id:3": 10,
+          "x:3": 192,
+          "y:3": 202,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "11:10": {
+          "id:3": 11,
+          "x:3": 192,
+          "y:3": 125,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "12:10": {
+          "id:3": 12,
+          "x:3": 96,
+          "y:3": 163,
+          "sizeX:3": 36,
+          "sizeY:3": 36
+        },
+        "13:10": {
+          "id:3": 13,
+          "x:3": 96,
+          "y:3": 211,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "14:10": {
+          "id:3": 14,
+          "x:3": 48,
+          "y:3": 163,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        }
+      }
+    },
+    "1:10": {
+      "lineID:3": 1,
+      "order:3": 1,
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "2. The Spirit of Japan",
+          "desc:8": "A side trip through Better With Addons, with one thing on the way that the pack needs: washi.",
+          "icon:10": {
+            "id:8": "betterwithaddons:cherrybox",
+            "Count:3": 1,
+            "Damage:2": 1,
+            "OreDict:8": ""
+          },
+          "visibility:8": "NORMAL"
+        }
+      },
+      "quests:9": {
+        "0:10": {
+          "id:3": 15,
+          "x:3": 0,
+          "y:3": 48,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "1:10": {
+          "id:3": 16,
+          "x:3": 48,
+          "y:3": 48,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "2:10": {
+          "id:3": 17,
+          "x:3": 96,
+          "y:3": 19,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "3:10": {
+          "id:3": 18,
+          "x:3": 96,
+          "y:3": 77,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "4:10": {
+          "id:3": 19,
+          "x:3": 144,
+          "y:3": 48,
+          "sizeX:3": 36,
+          "sizeY:3": 36
+        },
+        "5:10": {
+          "id:3": 20,
+          "x:3": 96,
+          "y:3": 134,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "6:10": {
+          "id:3": 21,
+          "x:3": 144,
+          "y:3": 106,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        }
+      }
+    },
+    "2:10": {
+      "lineID:3": 2,
+      "order:3": 2,
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "3. Steam and Steel",
+          "desc:8": "Railcraft: the first plates, the first steel, and rails.",
+          "icon:10": {
+            "id:8": "railcraft:boiler_firebox_solid",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          },
+          "visibility:8": "NORMAL"
+        }
+      },
+      "quests:9": {
+        "0:10": {
+          "id:3": 22,
+          "x:3": 0,
+          "y:3": 48,
+          "sizeX:3": 36,
+          "sizeY:3": 36
+        },
+        "1:10": {
+          "id:3": 23,
+          "x:3": 48,
+          "y:3": 0,
+          "sizeX:3": 36,
+          "sizeY:3": 36
+        },
+        "2:10": {
+          "id:3": 24,
+          "x:3": 48,
+          "y:3": 96,
+          "sizeX:3": 36,
+          "sizeY:3": 36
+        },
+        "3:10": {
+          "id:3": 25,
+          "x:3": 96,
+          "y:3": 0,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "4:10": {
+          "id:3": 26,
+          "x:3": 144,
+          "y:3": 0,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "5:10": {
+          "id:3": 27,
+          "x:3": 192,
+          "y:3": 0,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "6:10": {
+          "id:3": 28,
+          "x:3": 96,
+          "y:3": 48,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "7:10": {
+          "id:3": 29,
+          "x:3": 96,
+          "y:3": 96,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "8:10": {
+          "id:3": 30,
+          "x:3": 144,
+          "y:3": 96,
+          "sizeX:3": 36,
+          "sizeY:3": 36
+        }
+      }
+    },
+    "3:10": {
+      "lineID:3": 3,
+      "order:3": 3,
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "4. Pipes and Farms",
+          "desc:8": "BuildCraft and Forestry: let machines do it.",
+          "icon:10": {
+            "id:8": "buildcraftcore:gear_iron",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          },
+          "visibility:8": "NORMAL"
+        }
+      },
+      "quests:9": {
+        "0:10": {
+          "id:3": 31,
+          "x:3": 0,
+          "y:3": 48,
+          "sizeX:3": 36,
+          "sizeY:3": 36
+        },
+        "1:10": {
+          "id:3": 32,
+          "x:3": 48,
+          "y:3": 0,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "2:10": {
+          "id:3": 33,
+          "x:3": 48,
+          "y:3": 48,
+          "sizeX:3": 36,
+          "sizeY:3": 36
+        },
+        "3:10": {
+          "id:3": 34,
+          "x:3": 96,
+          "y:3": 48,
+          "sizeX:3": 36,
+          "sizeY:3": 36
+        },
+        "4:10": {
+          "id:3": 35,
+          "x:3": 96,
+          "y:3": 0,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "5:10": {
+          "id:3": 36,
+          "x:3": 48,
+          "y:3": 96,
+          "sizeX:3": 36,
+          "sizeY:3": 36
+        },
+        "6:10": {
+          "id:3": 37,
+          "x:3": 96,
+          "y:3": 96,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "7:10": {
+          "id:3": 38,
+          "x:3": 144,
+          "y:3": 96,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "8:10": {
+          "id:3": 39,
+          "x:3": 96,
+          "y:3": 144,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "9:10": {
+          "id:3": 40,
+          "x:3": 144,
+          "y:3": 48,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "10:10": {
+          "id:3": 41,
+          "x:3": 144,
+          "y:3": 0,
+          "sizeX:3": 36,
+          "sizeY:3": 36
+        }
+      }
+    },
+    "4:10": {
+      "lineID:3": 4,
+      "order:3": 4,
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "5. Lightning in a Bottle",
+          "desc:8": "IndustrialCraft: electricity, and rubber to keep it in.",
+          "icon:10": {
+            "id:8": "ic2:blockmachinelv",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          },
+          "visibility:8": "NORMAL"
+        }
+      },
+      "quests:9": {
+        "0:10": {
+          "id:3": 42,
+          "x:3": 0,
+          "y:3": 48,
+          "sizeX:3": 36,
+          "sizeY:3": 36
+        },
+        "1:10": {
+          "id:3": 43,
+          "x:3": 48,
+          "y:3": 0,
+          "sizeX:3": 36,
+          "sizeY:3": 36
+        },
+        "2:10": {
+          "id:3": 44,
+          "x:3": 48,
+          "y:3": 96,
+          "sizeX:3": 36,
+          "sizeY:3": 36
+        },
+        "3:10": {
+          "id:3": 45,
+          "x:3": 96,
+          "y:3": 96,
+          "sizeX:3": 36,
+          "sizeY:3": 36
+        },
+        "4:10": {
+          "id:3": 46,
+          "x:3": 96,
+          "y:3": 48,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "5:10": {
+          "id:3": 47,
+          "x:3": 144,
+          "y:3": 144,
+          "sizeX:3": 36,
+          "sizeY:3": 36
+        },
+        "6:10": {
+          "id:3": 48,
+          "x:3": 192,
+          "y:3": 144,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "7:10": {
+          "id:3": 49,
+          "x:3": 144,
+          "y:3": 72,
+          "sizeX:3": 36,
+          "sizeY:3": 36
+        },
+        "8:10": {
+          "id:3": 50,
+          "x:3": 144,
+          "y:3": 19,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "9:10": {
+          "id:3": 51,
+          "x:3": 0,
+          "y:3": 144,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        }
+      }
+    },
+    "5:10": {
+      "lineID:3": 5,
+      "order:3": 5,
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "6. Arcane and Beyond",
+          "desc:8": "Ars Magica, better sunlight, and a night that never ends.",
+          "icon:10": {
+            "id:8": "arsmagica2:crafting_altar",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          },
+          "visibility:8": "NORMAL"
+        }
+      },
+      "quests:9": {
+        "0:10": {
+          "id:3": 52,
+          "x:3": 0,
+          "y:3": 48,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "1:10": {
+          "id:3": 53,
+          "x:3": 48,
+          "y:3": 48,
+          "sizeX:3": 36,
+          "sizeY:3": 36
+        },
+        "2:10": {
+          "id:3": 54,
+          "x:3": 96,
+          "y:3": 48,
+          "sizeX:3": 36,
+          "sizeY:3": 36
+        },
+        "3:10": {
+          "id:3": 55,
+          "x:3": 48,
+          "y:3": 96,
+          "sizeX:3": 36,
+          "sizeY:3": 36
+        },
+        "4:10": {
+          "id:3": 56,
+          "x:3": 96,
+          "y:3": 96,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "5:10": {
+          "id:3": 57,
+          "x:3": 144,
+          "y:3": 96,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        }
+      }
+    },
+    "6:10": {
+      "lineID:3": 6,
+      "order:3": 6,
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "7. Leaving Home",
+          "desc:8": "Advanced Rocketry: a computer made of everywhere you have been.",
+          "icon:10": {
+            "id:8": "advancedrocketry:guidancecomputer",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          },
+          "visibility:8": "NORMAL"
+        }
+      },
+      "quests:9": {
+        "0:10": {
+          "id:3": 58,
+          "x:3": 0,
+          "y:3": 48,
+          "sizeX:3": 36,
+          "sizeY:3": 36
+        },
+        "1:10": {
+          "id:3": 59,
+          "x:3": 48,
+          "y:3": 48,
+          "sizeX:3": 36,
+          "sizeY:3": 36
+        },
+        "2:10": {
+          "id:3": 60,
+          "x:3": 96,
+          "y:3": 48,
+          "sizeX:3": 36,
+          "sizeY:3": 36
+        },
+        "3:10": {
+          "id:3": 61,
+          "x:3": 144,
+          "y:3": 48,
+          "sizeX:3": 36,
+          "sizeY:3": 36
+        }
+      }
+    },
+    "7:10": {
+      "lineID:3": 7,
+      "order:3": 7,
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "Side Trips",
+          "desc:8": "Things worth a look, whenever you like.",
+          "icon:10": {
+            "id:8": "openblocks:hang_glider",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          },
+          "visibility:8": "NORMAL"
+        }
+      },
+      "quests:9": {
+        "0:10": {
+          "id:3": 62,
+          "x:3": 0,
+          "y:3": 0,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "1:10": {
+          "id:3": 63,
+          "x:3": 62,
+          "y:3": 0,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "2:10": {
+          "id:3": 64,
+          "x:3": 125,
+          "y:3": 0,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "3:10": {
+          "id:3": 65,
+          "x:3": 187,
+          "y:3": 0,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "4:10": {
+          "id:3": 66,
+          "x:3": 0,
+          "y:3": 62,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "5:10": {
+          "id:3": 67,
+          "x:3": 62,
+          "y:3": 62,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "6:10": {
+          "id:3": 68,
+          "x:3": 125,
+          "y:3": 62,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "7:10": {
+          "id:3": 69,
+          "x:3": 187,
+          "y:3": 62,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        }
+      }
+    },
+    "8:10": {
+      "lineID:3": 8,
+      "order:3": 8,
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "Oddities",
+          "desc:8": "The strangest things in the workshop. None of them is needed. All of them are wonderful.",
+          "icon:10": {
+            "id:8": "betterwithaddons:sapling_luretree",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          },
+          "visibility:8": "NORMAL"
+        }
+      },
+      "quests:9": {
+        "0:10": {
+          "id:3": 70,
+          "x:3": 0,
+          "y:3": 0,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "1:10": {
+          "id:3": 71,
+          "x:3": 62,
+          "y:3": 0,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "2:10": {
+          "id:3": 72,
+          "x:3": 125,
+          "y:3": 0,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "3:10": {
+          "id:3": 73,
+          "x:3": 0,
+          "y:3": 62,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "4:10": {
+          "id:3": 74,
+          "x:3": 62,
+          "y:3": 62,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "5:10": {
+          "id:3": 75,
+          "x:3": 125,
+          "y:3": 62,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "6:10": {
+          "id:3": 76,
+          "x:3": 0,
+          "y:3": 125,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "7:10": {
+          "id:3": 77,
+          "x:3": 62,
+          "y:3": 125,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "8:10": {
+          "id:3": 78,
+          "x:3": 125,
+          "y:3": 125,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "formatVersion": 1,
+  "components": [
+    {
+      "uid": "net.minecraft",
+      "version": "1.12.2",
+      "important": true
+    },
+    {
+      "uid": "org.lwjgl",
+      "version": "3.4.3"
+    },
+    {
+      "uid": "net.minecraftforge",
+      "version": "0.7.21-alpha"
+    }
+  ]
+}

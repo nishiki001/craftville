@@ -1,0 +1,24 @@
+item.craftvillecore.electron_tube.name=Electron Tube
+item.craftvillecore.electron_tube.arcane.name=Arcane Electron Tube
+item.craftvillecore.electron_tube.alien.name=Alien Electron Tube
+item.craftvillecore.electron_tube.spirit.name=Spirit Electron Tube
+
+craftvillecore.farm.arcane=Witchwood Grove
+craftvillecore.farm.arcane.description.1=Grows witchwood on coarse dirt
+craftvillecore.farm.arcane.description.2=Uses Vinteum Dust in place of essence pools
+craftvillecore.farm.alien=Alien Grove
+craftvillecore.farm.alien.description.1=Grows lightwood trees on coarse dirt
+craftvillecore.farm.alien.description.2=Needs Bone Meal
+craftvillecore.farm.spirit=Ecksie Garden
+craftvillecore.farm.spirit.description.1=Grows ecksie saplings on coarse dirt
+craftvillecore.farm.spirit.description.2=Trims their leaves without end
+
+craftvillecore.recipe.time=Time: %s
+craftvillecore.recipe.heat=Heat below
+craftvillecore.recipe.heat_lid=Heat below, lid on
+craftvillecore.recipe.heat_no_lid=Heat below, no lid
+craftvillecore.recipe.heat_sword=Heat below, use a sword
+craftvillecore.recipe.residue=By-product every %s rounds
+craftvillecore.recipe.churns=Work the churn %s times
+craftvillecore.recipe.dried=Hang the curds to dry first
+craftvillecore.recipe.whole_barrel=One item per barrel

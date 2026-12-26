@@ -1,0 +1,24 @@
+# Craftville
+
+A Minecraft 1.12.2 modpack on [Cleanroom](https://cleanroommc.com): from a hand crank to a rocket, by way of the lesser-known corners of good old mods. A journey, not an expert pack.
+
+By nishiki001 and Claude. Work in progress.
+
+| Folder | What it is |
+| --- | --- |
+| `companion/` | Craftville Core, the pack's own mod, with its in-game tests |
+| `instance/` | The pack: configs, recipe scripts and the list of mods. The mods themselves are not in here |
+| `quests/` | The quest book. Edit `quests.py`, then run `python3 quests/build.py` |
+
+## The road
+
+1. Better With Mods: wood, wind and water
+2. Railcraft: steam and steel
+3. BuildCraft and Forestry: pipes and farms
+4. IndustrialCraft 2 Classic: electricity
+5. Ars Magica 2 and Advanced Solars
+6. Advanced Rocketry: lift-off
+
+Each stage opens with one part from the stage before, and every dimension gives one thing the road needs. `instance/.minecraft/scripts/progression.zs` has all of it, stage by stage.
+
+Runs on Cleanroom 0.7.21-alpha with Java 25; the mods are listed in `instance/mods.txt`.

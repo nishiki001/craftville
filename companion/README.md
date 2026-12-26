@@ -1,0 +1,43 @@
+# Craftville Core
+
+Ties the mods of the Craftville modpack together. By nishiki001 and Claude. For Minecraft 1.12.2; needs Forestry 5.8.2 or newer.
+
+## Farming
+
+Lets Forestry's multi-farms grow the crops, fruit and trees of other mods. All other mods are optional: only plants of installed mods are added.
+
+| Farm | Soil to supply | Plants |
+| --- | --- | --- |
+| Crops | Dirt | Atum emmer and flax; Aurorian lavender and silkberry; Better With Addons rice, rush and tea; Millénaire rice, turmeric, maize, cotton and grapes; Extra Trees hops; Tropicraft pineapple |
+| Crops | Clay (becomes rice paddies) | Growthcraft rice |
+| Orchard | planted by hand | Growthcraft hops, grapes and apples; Atum dates; Aether blue berries; the apples, olives, pistachios, cherries and blossoms of Millénaire's trees |
+| Arboretum | Coarse dirt (most also take dirt) | Trees of Growthcraft, Better With Addons and Millénaire, Aurorian silentwood; Growthcraft bamboo; Atum palm and Tropicraft mahogany and fruit trees need coarse dirt |
+| Arboretum | Sand | Tropicraft palm |
+| Arboretum | Aether dirt | Skyroot and golden oak |
+| Arboretum | Light Aurorian grass | Weeping willow |
+| Arboretum | Soul sand | Bloodwood, only in the Nether |
+| Witchwood Grove (Arcane Electron Tube) | Coarse dirt | Witchwood, fed with Vinteum Dust in place of essence pools |
+| Alien Grove (Alien Electron Tube) | Coarse dirt | Advanced Rocketry's lightwood, fed with Bone Meal |
+| Ecksie Garden (Spirit Electron Tube) | Coarse dirt | All ecksie saplings, whose leaves are trimmed again and again |
+
+The three new tubes are made in the Thermionic Fabricator like Forestry's own and soldered onto a circuit board.
+
+A farm plants in its owner's name. Millénaire crops and saplings are only planted once a village has taught the owner to grow them.
+
+Forestry plants in the wrong dimension when one player owns farms in several; this mod fixes that.
+
+## Recipe pages
+
+Growthcraft has no pages in Just Enough Items or Had Enough Items. This mod adds one for each of its machines: fruit press, brew kettle, culture jar, fermentation barrel, pancheon, churn, cheese vat and cheese press. They are read from Growthcraft's own recipe lists, so changes made with CraftTweaker show up too.
+
+## Building and testing
+
+`./gradlew build` with Java 25; the mod is `build/libs/craftvillecore-<version>.jar`.
+
+The tests run in the game. `./gradlew reobfGametestJar` builds a second mod, `craftvillecore-<version>-gametest.jar`. Put both jars and the mods above on a server with a new world and start it: every plant gets a real multi-farm, the results are logged and the server stops.
+
+When the pack's CraftTweaker scripts are on that server too, the tests also walk every recipe: each stage of the pack must be reachable, and not reachable around its gate, and whatever the quest book asks for must be obtainable. After changing a gate in `progression.zs`, change `ProgressionTests` with it.
+
+## Licence
+
+MIT, see [LICENSE](LICENSE). The build scripts come from [CleanroomMC's template](https://github.com/CleanroomMC/TemplateDevEnv).
