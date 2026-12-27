@@ -14212,7 +14212,7 @@
       "properties:10": {
         "betterquesting:10": {
           "name:8": "Whirr",
-          "desc:8": "A shaft with a turbine on one end and a generator on the other. The gas turbine burns wood gas, light fuel and ethanol.\n\nIt does not start by itself. Put power into the generator, and it turns the shaft until the turbine catches.",
+          "desc:8": "A shaft with a turbine on one end and a generator on the other. The gas turbine burns wood gas, light fuel and ethanol.\n\nIt does not start by itself: it burns only above 159 rad/s. Lay a cable from a running 200V Fuel Generator to the 200V Generator on the shaft. That one then works as a motor, and after about 8 seconds the turbine catches. Take the Fuel Generator off the line again, and you get power.\n\nClick a part with an empty hand to see how fast it turns. The guide book has a page on which you can try it first.",
           "icon:10": {
             "id:8": "eln:transparentnode",
             "Count:3": 1,
@@ -14265,7 +14265,7 @@
       "properties:10": {
         "betterquesting:10": {
           "name:8": "Steam, Once More",
-          "desc:8": "It drinks more steam than you would think, and it can just about start on its own. Railcraft's boilers feed it.",
+          "desc:8": "It drinks up to 7200 mB of steam a second, as much as Railcraft's largest boiler makes. With less, it hardly gets going on its own.\n\nSo help it like the gas turbine, with power into its generator. Once it turns, a sixth of the steam feeds a 200V Generator. Give it a load, or it gets too fast and breaks.",
           "icon:10": {
             "id:8": "eln:transparentnode",
             "Count:3": 1,
@@ -14793,7 +14793,7 @@
       "properties:10": {
         "betterquesting:10": {
           "name:8": "Motors on a Shaft",
-          "desc:8": "One turns volts into motion, one burns gas or gasoline, and one has a crank for you. The radial one hangs below its shaft, so put it one block above the ground, and bring its fuel to the lower half of the red box, or use a bucket. The rolling shaft machine presses plates with nothing but the turning of the shaft.",
+          "desc:8": "One turns volts into motion, one burns gas or gasoline, and one has a crank for you. The radial one hangs below its shaft, so put it one block above the ground, and bring its fuel to the lower half of the red box, or use a bucket.\n\nWithout a load it gets faster and faster, and after about ten seconds it breaks. That is not a fault: it wants a governor, and building one is your job. The lesson Build a Governor in the guide book shows how.\n\nThe rolling shaft machine presses plates with nothing but the turning of the shaft.",
           "icon:10": {
             "id:8": "eln:transparentnode",
             "Count:3": 1,
@@ -14997,7 +14997,7 @@
       "properties:10": {
         "betterquesting:10": {
           "name:8": "The Regulator",
-          "desc:8": "Give it the value you have and the value you want, and it turns the knob until they are the same. It can hold a furnace at one temperature or a turbine at one speed. Engineers study this for years. You have three trimmers.",
+          "desc:8": "Give it the value you want at its back and the value you have at its right side, and it turns the knob at its front until they are the same.\n\nWith a tachometer and a trimmer it is a governor: it holds a radial motor or a gas turbine at one speed. The lesson Build a Governor in the guide book shows where each part goes. Engineers study this for years. You have three trimmers.",
           "icon:10": {
             "id:8": "eln:sixnode",
             "Count:3": 1,
