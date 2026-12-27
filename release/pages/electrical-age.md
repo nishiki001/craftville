@@ -12,7 +12,7 @@
 
 Electricity as it is: voltage, current, cables that heat up and burn, transformers, turbines and generators on shafts, wireless signals and logic chips.
 
-This is an unofficial fork. The original [Electrical Age](https://github.com/Electrical-Age/ElectricalAge) is for 1.7.10. Its team began a 1.12.2 version and left it in 2019, [Re-Wired](https://github.com/brambora69123/electrical-age-rewired) carried it on, and this fork carries on Re-Wired. Please report problems with it to us, not to them.
+This is an unofficial fork. The original [Electrical Age](https://github.com/Electrical-Age/ElectricalAge) is for 1.7.10. Its team began a 1.12.2 version and left it in 2019, [Re-Wired](https://github.com/brambora69123/electrical-age-rewired) carried it on, and this fork carries on Re-Wired.
 
 ## What is new
 
@@ -29,7 +29,19 @@ It was made for and tested on Cleanroom. It has not been tested on plain Forge.
 
 ## Please adopt it
 
-This fork lays the groundwork, but we will probably not have the time to keep it in step with the 1.7.10 mod. If you would like to take it over, alone or as a group, please do. Nobody has to ask first.
+The original team has an [alpha for Minecraft 26.3](https://github.com/Electrical-Age/ElectricalAge). If you would still like to see Electrical Age maintained on 1.12.2, we would greatly appreciate your help: fork this mod and work on it, alone or as a group. Nobody has to ask first.
+
+We will probably not have the time to keep it in step with the 1.7.10 mod ourselves. Our first concern is that it works in Craftville.
+
+## Problems and pull requests
+
+- A problem with this fork: [tell us](https://github.com/nishiki001/electrical-age-craftville/issues), also when you play without Craftville.
+- A problem with Re-Wired itself: [tell Re-Wired](https://github.com/brambora69123/electrical-age-rewired/issues).
+- Pull requests are welcome, and we will do our best to review them.
+
+## No money from this mod
+
+The models and most of the art belong to the Electrical Age team, and their licence does not allow earning money with them. So we earn nothing from this mod.
 
 ## Credits
 

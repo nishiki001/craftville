@@ -36,8 +36,33 @@ for i, name in enumerate(('eye_of_ra', 'gyroscope', 'tidal_pearl', 'moon_core'))
 core.save(os.path.join(HERE, 'pages', 'craftville-core.png'))
 core.resize((128, 128), Image.LANCZOS).save(os.path.join(CORE, 'logo.png'))
 
-fork = Image.new('RGBA', (SIZE, SIZE), (30, 34, 40, 255))
-logo = Image.open(os.path.join(FORK, 'logo.png')).convert('RGBA')
-logo = logo.resize((464, 464 * logo.height // logo.width), Image.LANCZOS)
-put(fork, logo, 24, (SIZE - logo.height) // 2)
+# a light bulb with a bolt for a filament, drawn here so that the fork has a picture of its own
+BULB = """
+.....KKKKKK.....
+...KKYYYYYYKK...
+..KYYYYYYYYYYK..
+..KYWWYYYBBYYK..
+.KYWWYYYBBYYYYK.
+.KYWYYYBBYYYYOK.
+.KYYYYBBBBBYYOK.
+.KYYYYYYBBYYYOK.
+..KYYYYBBYYYOK..
+..KYYYBBYYYOOK..
+...KOYBYYOOOK...
+....KKOOOOKK....
+....KGGGGggK....
+....KCCCCccK....
+....KGGGGggK....
+.....KKKKKK.....
+""".split()
+COLOURS = {'K': (58, 34, 14), 'Y': (255, 217, 92), 'W': (255, 250, 222), 'O': (240, 160, 48), 'B': (52, 98, 200),
+           'G': (196, 204, 214), 'g': (132, 142, 158), 'C': (214, 122, 66), 'c': (158, 80, 44)}
+bulb = Image.new('RGBA', (16, 16))
+for y, row in enumerate(BULB):
+    for x, letter in enumerate(row):
+        if letter != '.':
+            bulb.putpixel((x, y), COLOURS[letter] + (255,))
+fork = sky((16, 26, 54), (34, 74, 120), 0)
+put(fork, bulb.resize((384, 384), Image.NEAREST), 64, 64)
 fork.save(os.path.join(HERE, 'pages', 'electrical-age.png'))
+fork.resize((128, 128), Image.LANCZOS).save(os.path.join(FORK, 'logo.png'))
