@@ -13378,7 +13378,7 @@
       "properties:10": {
         "betterquesting:10": {
           "name:8": "Volts and Amperes",
-          "desc:8": "A new kind of electricity. It has a voltage, cables that lose some of it on the way, and machines that want exactly what is written on them: 50 volts here, 200 later.\n\nGive a machine too much and it is gone.\n\nEvery part of this has a page in the recipe viewer that tells you how to use it: look it up and open the information tab.",
+          "desc:8": "A new kind of electricity. It has a voltage, cables that lose some of it on the way, and machines that want exactly what is written on them: 50 volts here, 200 later.\n\nGive a machine too much and it is gone.\n\nYou get a book with this one. It explains everything step by step, and the circuits on its pages run while you look at them. If you lose it, a book and a copper cable make another.",
           "icon:10": {
             "id:8": "eln:shared_item",
             "Count:3": 1,
@@ -13418,7 +13418,23 @@
           }
         }
       },
-      "rewards:9": {}
+      "rewards:9": {
+        "0:10": {
+          "rewardID:8": "bq_standard:item",
+          "index:3": 0,
+          "rewards:9": {
+            "0:10": {
+              "id:8": "patchouli:guide_book",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": "",
+              "tag:10": {
+                "patchouli:book:8": "eln:guide"
+              }
+            }
+          }
+        }
+      }
     },
     "266:10": {
       "questID:3": 344,
@@ -14398,7 +14414,7 @@
       "properties:10": {
         "betterquesting:10": {
           "name:8": "The Data Logger",
-          "desc:8": "Put a probe on a cable and a data logger behind it, and it draws you a curve. Now you can see when the wind blows.",
+          "desc:8": "Put the back of a voltage probe on a cable, and lead signal cable from its front to the back of a data logger. The probe needs a cable in its window too. Then it draws you a curve. Now you can see when the wind blows.",
           "icon:10": {
             "id:8": "eln:sixnode",
             "Count:3": 1,
@@ -14451,7 +14467,7 @@
       "properties:10": {
         "betterquesting:10": {
           "name:8": "Build It Yourself",
-          "desc:8": "A coil, a switch, a diode and a capacitor: that is a boost converter, and it makes a hundred volts out of fifty. Put the same parts in another order, and it makes twenty-five.\n\nAn oscillator chip works the relay. The page of the power inductor in the recipe viewer tells you where each part goes. Four diodes make a rectifier, and four relays an inverter. Hang the data logger on it and watch.",
+          "desc:8": "A coil, a switch, a diode and a capacitor: that is a boost converter, and it makes a hundred volts out of fifty. Put the same parts in another order, and it makes twenty-five.\n\nAn oscillator chip works the relay. The guide book shows you where each part goes. Four diodes make a rectifier, and four relays an inverter. Hang the data logger on it and watch.",
           "icon:10": {
             "id:8": "eln:sixnode",
             "Count:3": 1,
@@ -14777,7 +14793,7 @@
       "properties:10": {
         "betterquesting:10": {
           "name:8": "Motors on a Shaft",
-          "desc:8": "One turns volts into motion, one burns gas or gasoline, and one has a crank for you. The radial one hangs below its shaft, so put it one block above the ground, and give it fuel through a pipe or from a bucket. The rolling shaft machine presses plates with nothing but the turning of the shaft.",
+          "desc:8": "One turns volts into motion, one burns gas or gasoline, and one has a crank for you. The radial one hangs below its shaft, so put it one block above the ground, and bring its fuel to the lower half of the red box, or use a bucket. The rolling shaft machine presses plates with nothing but the turning of the shaft.",
           "icon:10": {
             "id:8": "eln:transparentnode",
             "Count:3": 1,
@@ -14887,7 +14903,7 @@
       "properties:10": {
         "betterquesting:10": {
           "name:8": "The Fuel Generator",
-          "desc:8": "It burns light fuel or ethanol straight into power. Fill it with a bucket or a pipe and click it to start.",
+          "desc:8": "It burns light fuel or ethanol straight into power. Fill it with a bucket or a pipe and click it to start.\n\nIts front and its back are both the plus. The minus is the ground, so end your circuit in a ground cable.",
           "icon:10": {
             "id:8": "eln:transparentnode",
             "Count:3": 1,

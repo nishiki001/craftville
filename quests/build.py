@@ -11,9 +11,12 @@ IDS = os.path.join(HERE, 'ids.json')
 ids = json.load(open(IDS))
 lines, quests = [], {}
 
-def stack(item, count=1):
+def stack(item, count=1, tag=None):
     mod, name, meta = (item.split(':') + ['0'])[:3]
-    return {"id:8": mod + ':' + name, "Count:3": count, "Damage:2": int(meta), "OreDict:8": ""}
+    out = {"id:8": mod + ':' + name, "Count:3": count, "Damage:2": int(meta), "OreDict:8": ""}
+    if tag:
+        out["tag:10"] = {k + ':8': v for k, v in tag.items()}
+    return out
 
 def stacks(items):
     return {f"{n}:10": stack(*(i if isinstance(i, tuple) else (i,))) for n, i in enumerate(items)}
@@ -22,7 +25,7 @@ def line(name, desc, icon):
     lines.append(dict(name=name, desc=desc, icon=icon, quests=[]))
 
 def q(key, name, desc, items=None, after=(), reward=None, main=False, icon=None):
-    """items and reward: a list of 'mod:name:meta' or ('mod:name:meta', count). Without items the player ticks it off."""
+    """items and reward: a list of 'mod:name:meta' or ('mod:name:meta', count) or with a tag of texts after that. Without items the player ticks it off."""
     assert key not in quests, key
     first = icon or (items[0] if isinstance(items[0], str) else items[0][0])
     quests[key] = dict(name=name, desc=desc, items=items, after=after, reward=reward, main=main, icon=first)
