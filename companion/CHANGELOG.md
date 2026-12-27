@@ -13,7 +13,8 @@
 ### Changed
 - IC2 Classic's stone macerator has its own recipes, with a page: a second dust every other time, and clay dust, which no other machine makes.
 - Railcraft's rock crusher turns ores into IC2 Classic's dusts and nuggets.
-- Rocket fuel is made of BuildCraft's light fuel and oxygen.
+- Railcraft's battery blocks hold ten times as much and give it out five times as fast.
+- Rocket fuel is made of oxygen and BuildCraft's light fuel or Extra Trees' neutral spirit.
 
 ### Fixed
 - Forestry farms and planters planting into another dimension when their owner has farms in several.

@@ -32,3 +32,6 @@ craftvillecore.recipe.whole_barrel=One item per barrel
 craftvillecore.recipe.maybe_second=Every other time a second one
 craftvillecore.recipe.hot_water=Needs hot spring water, brought
 craftvillecore.recipe.hot_aqueduct=to the unit by an aqueduct
+
+# Better With Addons has no title for its pot in the recipe viewer.
+inv.nabe.name=Nabe

@@ -17,7 +17,9 @@ import net.minecraft.item.ItemFood;
 import net.minecraftforge.event.RegistryEvent;
 import net.minecraftforge.fml.common.Loader;
 import net.minecraftforge.fml.common.Mod;
+import net.minecraftforge.fml.common.ModContainer;
 import net.minecraftforge.fml.common.event.FMLInitializationEvent;
+import net.minecraftforge.fml.common.event.FMLPreInitializationEvent;
 import net.minecraftforge.fml.common.event.FMLPostInitializationEvent;
 import net.minecraftforge.fml.common.eventhandler.SubscribeEvent;
 import net.minecraftforge.fml.common.registry.GameRegistry;
@@ -26,7 +28,7 @@ import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
 
 @Mod(modid = Tags.MOD_ID, name = Tags.MOD_NAME, version = Tags.VERSION, 
-        dependencies = "required-after:forestry@[5.8.2.387,);after:ic2;after:railcraft;after:betterwithaddons;after:advancedrocketry")
+        dependencies = "required-after:forestry@[5.8.2.387,);after:ic2;after:railcraft;after:betterwithaddons;after:advancedrocketry;after:extratrees")
 @Mod.EventBusSubscriber(modid = Tags.MOD_ID)
 public class CraftvilleCore {
 
@@ -51,6 +53,15 @@ public class CraftvilleCore {
         event.getRegistry().registerAll(TUBE, SPRING_SALT, SPRING_EGG);
         // What a spring leaves behind is mostly saltpeter.
         OreDictionary.registerOre("dustSaltpeter", SPRING_SALT);
+    }
+
+    /** Its sister is called Better With Mods, and lists of mods sort by the letter. */
+    @Mod.EventHandler
+    public void preInit(FMLPreInitializationEvent event) {
+        ModContainer addons = Loader.instance().getIndexedModList().get("betterwithaddons");
+        if (addons != null) {
+            addons.getMetadata().name = "Better With Addons";
+        }
     }
 
     @Mod.EventHandler

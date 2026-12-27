@@ -7,6 +7,7 @@ import craftville.core.water.SpringGenerator;
 import ic2.api.classic.recipe.ClassicRecipes;
 import ic2.api.classic.recipe.machine.IMachineRecipeList;
 import ic2.core.block.machine.low.TileEntityStoneMacerator;
+import mods.railcraft.api.charge.Charge;
 import mods.railcraft.api.crafting.Crafters;
 import mods.railcraft.common.blocks.structures.TileTankWater;
 import net.minecraft.block.Block;
@@ -50,6 +51,7 @@ import java.util.Random;
 public class WaterTests {
 
     private static final int CHANNEL = 4, WATER_ARRIVES = 175, LAST_TICK = 185, BATH_TIME = 700, GRINDING_TIME = 400, ORES = 40, TANK_TIME = 40;
+    private static final double CRUSHER_DRAW = 160, CRUSHER_TIME = 100;
 
     private WorldServer world;
     private int tick, failed;
@@ -58,7 +60,7 @@ public class WaterTests {
     @Mod.EventHandler
     public void started(FMLServerStartedEvent event) {
         if (Loader.isModLoaded("betterwithaddons") && Loader.isModLoaded("railcraft") && Loader.isModLoaded("ic2")
-                && Loader.isModLoaded("advancedrocketry") && Loader.isModLoaded("buildcraftenergy")) {
+                && Loader.isModLoaded("advancedrocketry") && Loader.isModLoaded("buildcraftenergy") && Loader.isModLoaded("extratrees")) {
             MinecraftForge.EVENT_BUS.register(this);
         }
     }
@@ -80,6 +82,7 @@ public class WaterTests {
             stoneMacerator();
             rockCrusher();
             rocketFuel();
+            batteries();
             generator();
         } else if (tick == WATER_ARRIVES) {
             baths();
@@ -230,7 +233,23 @@ public class WaterTests {
         }
     }
 
-    /** Oil and oxygen make rocket fuel, and hydrogen does not. */
+    /** One of them alone keeps a rock crusher at full pace for a stack of ores, and an empty one gives nothing. */
+    private void batteries() {
+        BlockPos pos = world.getSpawnPoint().up(130);
+        for (String name : new String[]{"battery_nickel_iron", "battery_zinc_silver"}) {
+            pos = pos.up(2);
+            world.setBlockState(pos, FarmTests.state("railcraft:" + name));
+            Charge.IAccess battery = Charge.distribution.network(world).access(pos);
+            battery.getBattery().ifPresent(store -> store.setCharge(store.getCapacity()));
+            double drawn = battery.removeCharge(CRUSHER_DRAW);
+            check(drawn == CRUSHER_DRAW, name + " gives a crusher only " + drawn);
+            check(battery.getBattery().map(store -> store.getCapacity() / CRUSHER_DRAW / CRUSHER_TIME).orElse(0D) > 60, name + " does not last for 60 ores");
+            battery.getBattery().ifPresent(store -> store.setCharge(0));
+            check(battery.removeCharge(CRUSHER_DRAW) == 0, name + " gives power when it is empty");
+        }
+    }
+
+    /** Oil or alcohol and oxygen make rocket fuel, and hydrogen does not. */
     private void rocketFuel() {
         List<IRecipe> recipes = RecipesMachine.getInstance().getRecipes(TileChemicalReactor.class);
         List<String> ways = new ArrayList<>();
@@ -239,7 +258,7 @@ public class WaterTests {
                 recipe.getFluidIngredients().forEach(fluid -> ways.add(fluid.getFluid().getName()));
             }
         }
-        check(ways.equals(Arrays.asList("oxygen", "fuel_light")), "rocket fuel is made of " + ways);
+        check(ways.equals(Arrays.asList("oxygen", "fuel_light", "oxygen", "binnie.spirit.neutral")), "rocket fuel is made of " + ways);
         check(recipes.size() > 100, "the chemical reactor lost its other recipes: " + recipes.size());
     }
 

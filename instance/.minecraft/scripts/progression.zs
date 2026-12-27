@@ -187,6 +187,11 @@ recipes.addShaped("filler", <buildcraftbuilders:filler>,
      [<ore:dyeYellow>, <ore:workbench>, <ore:dyeYellow>],
      [<ore:gearGold>, <ore:chestWood>, <ore:gearGold>]]);
 
+// The lumbermill of Extra Trees leaves bark that nothing asked for. It tans leather as other bark does.
+val bark = <extratrees:misc:1> * 4;
+mods.betterwithmods.Cauldron.addUnstoked([<betterwithmods:material:7>, bark], [<betterwithmods:material:6>]);
+mods.betterwithmods.Cauldron.addUnstoked([<betterwithmods:material:33> * 2, bark], [<betterwithmods:material:32> * 2]);
+
 // ---------------------------------------------------------------- Stage 4: IndustrialCraft
 
 // GATE: machine blocks need steel plates and circuits need a laser-made chipset.

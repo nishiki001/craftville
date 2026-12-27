@@ -3,7 +3,7 @@
   "questSettings:10": {
     "betterquesting:10": {
       "pack_name:8": "",
-      "pack_version:3": 3,
+      "pack_version:3": 4,
       "editmode:1": 0,
       "hardcore:1": 0,
       "party_enable:1": 1
@@ -63,7 +63,7 @@
       ],
       "properties:10": {
         "betterquesting:10": {
-          "name:8": "What have I been eating?",
+          "name:8": "What Have I Been Eating?",
           "desc:8": "The same food again and again fills you less and less. Your food journal lists what you have eaten lately. Hold food in your hand and the hunger bar shows how much hunger and saturation it gives.\n\nNew players start with a journal. If you lost yours, make another.",
           "icon:10": {
             "id:8": "spiceoflife:bookfoodjournal",
@@ -170,7 +170,7 @@
       ],
       "properties:10": {
         "betterquesting:10": {
-          "name:8": "The mill stone",
+          "name:8": "The Mill Stone",
           "desc:8": "Turn it with a hand crank for now. It grinds hemp into fibres, among other things. Windmills and water wheels take over later.",
           "icon:10": {
             "id:8": "betterwithmods:single_machine",
@@ -236,7 +236,7 @@
       ],
       "properties:10": {
         "betterquesting:10": {
-          "name:8": "Hemp cloth",
+          "name:8": "Hemp Cloth",
           "desc:8": "Grind hemp to fibres and weave them. You need cloth for the sails of a windmill.",
           "icon:10": {
             "id:8": "betterwithmods:material",
@@ -283,7 +283,7 @@
       ],
       "properties:10": {
         "betterquesting:10": {
-          "name:8": "The spinning wheel",
+          "name:8": "The Spinning Wheel",
           "desc:8": "Put a spindle on it, give it power and it winds fibres, cloth and rope into bolts. A bolt of hemp cloth is the strainer in the fruit press.",
           "icon:10": {
             "id:8": "betterwithaddons:loom",
@@ -336,7 +336,7 @@
       ],
       "properties:10": {
         "betterquesting:10": {
-          "name:8": "First brew",
+          "name:8": "First Brew",
           "desc:8": "The fruit press takes a bolt of hemp cloth. Growthcraft turns grapes, apples, rice and hops into drinks in the kettle and the fermentation barrel.",
           "icon:10": {
             "id:8": "growthcraft_cellar:fruit_press",
@@ -402,7 +402,7 @@
       ],
       "properties:10": {
         "betterquesting:10": {
-          "name:8": "Leather belts",
+          "name:8": "Leather Belts",
           "desc:8": "Scour and tan leather, cut it into straps and sew them into belts. The first big Railcraft machine runs on two of them.",
           "icon:10": {
             "id:8": "betterwithmods:material",
@@ -449,7 +449,7 @@
       ],
       "properties:10": {
         "betterquesting:10": {
-          "name:8": "The aqueduct",
+          "name:8": "The Aqueduct",
           "desc:8": "A channel that carries water up to 256 blocks. Lay the blocks as a floor, put a rim of any block along both sides, and let a water source flow onto the first one. It may step down on the way, but never up.\n\nWhere it ends against the wall of a steam boiler's water tank, it fills the tank. And it is the only thing that brings hot spring water home still hot.",
           "icon:10": {
             "id:8": "betterwithaddons:aqueduct",
@@ -509,7 +509,7 @@
       ],
       "properties:10": {
         "betterquesting:10": {
-          "name:8": "Diamond ingots",
+          "name:8": "Diamond Ingots",
           "desc:8": "Shear a creeper and you get an oyster. With an iron ingot and a diamond it makes a diamond ingot, the heart of every laser later on.",
           "icon:10": {
             "id:8": "betterwithmods:material",
@@ -556,7 +556,7 @@
       ],
       "properties:10": {
         "betterquesting:10": {
-          "name:8": "Odd sensors",
+          "name:8": "Odd Sensors",
           "desc:8": "The block matcher tells you whether two blocks are the same. The weight sensor feels what sits on it. BuildCraft's architect table and Railcraft's item loaders are built from them.",
           "icon:10": {
             "id:8": "betterwithaddons:block_matcher",
@@ -669,7 +669,7 @@
       ],
       "properties:10": {
         "betterquesting:10": {
-          "name:8": "Axles and gearboxes",
+          "name:8": "Axles and Gearboxes",
           "desc:8": "An axle carries turning force in a straight line, three blocks at most. A gearbox takes it round corners and splits it. Give one axle two sources of force and it breaks.",
           "icon:10": {
             "id:8": "betterwithmods:wooden_axle",
@@ -724,7 +724,7 @@
       ],
       "properties:10": {
         "betterquesting:10": {
-          "name:8": "The windmill",
+          "name:8": "The Windmill",
           "desc:8": "Sails of hemp cloth on a wooden axle, high up and out in the open. It turns whatever the weather, and it never asks for fuel.",
           "icon:10": {
             "id:8": "betterwithmods:axle_generator",
@@ -786,7 +786,7 @@
       ],
       "properties:10": {
         "betterquesting:10": {
-          "name:8": "The water wheel",
+          "name:8": "The Water Wheel",
           "desc:8": "Slower than a windmill, but water does not have calm days. Glue holds its blades together.",
           "icon:10": {
             "id:8": "betterwithmods:axle_generator",
@@ -833,7 +833,7 @@
       ],
       "properties:10": {
         "betterquesting:10": {
-          "name:8": "Vertical windmill",
+          "name:8": "Vertical Windmill",
           "desc:8": "A post mill as tall as a house. It takes eight sails and drives a whole workshop.",
           "icon:10": {
             "id:8": "betterwithmods:axle_generator",
@@ -882,7 +882,7 @@
       ],
       "properties:10": {
         "betterquesting:10": {
-          "name:8": "The saw",
+          "name:8": "The Saw",
           "desc:8": "Turn it with an axle and it cuts whatever is in front of it. Logs give more planks and leave sawdust; planks become siding, mouldings and corners.",
           "icon:10": {
             "id:8": "betterwithmods:saw",
@@ -929,7 +929,7 @@
       ],
       "properties:10": {
         "betterquesting:10": {
-          "name:8": "The pulley",
+          "name:8": "The Pulley",
           "desc:8": "Rope, an anchor and a platform make a lift. It goes down as far as you have rope, and up again when you turn the axle on.",
           "icon:10": {
             "id:8": "betterwithmods:single_machine",
@@ -990,7 +990,7 @@
       ],
       "properties:10": {
         "betterquesting:10": {
-          "name:8": "Concentrated hellfire",
+          "name:8": "Concentrated Hellfire",
           "desc:8": "Grind netherrack, sift it through soul sand in a filtered hopper and boil the hellfire dust down in a cauldron. The blast furnace is built with it.",
           "icon:10": {
             "id:8": "betterwithmods:material",
@@ -1037,7 +1037,7 @@
       ],
       "properties:10": {
         "betterquesting:10": {
-          "name:8": "Turntable and kiln",
+          "name:8": "Turntable and Kiln",
           "desc:8": "The turntable shapes wet clay into pots, urns and vases, which are then fired in a kiln: a small brick chamber over a stoked fire.",
           "icon:10": {
             "id:8": "betterwithmods:single_machine",
@@ -1090,7 +1090,7 @@
       ],
       "properties:10": {
         "betterquesting:10": {
-          "name:8": "The filtered hopper",
+          "name:8": "The Filtered Hopper",
           "desc:8": "A hopper with a filter sorts, sifts and packs. With soul sand as its filter it also catches souls.",
           "icon:10": {
             "id:8": "betterwithmods:single_machine",
@@ -1184,7 +1184,7 @@
       ],
       "properties:10": {
         "betterquesting:10": {
-          "name:8": "The cauldron",
+          "name:8": "The Cauldron",
           "desc:8": "Not the vanilla one: this one cooks. Stand it over a fire and it makes stew, glue, tallow, fertilizer and hellfire. Tip it with a turn of the crank to pour it out.",
           "icon:10": {
             "id:8": "betterwithmods:cooking_pot",
@@ -1231,7 +1231,7 @@
       ],
       "properties:10": {
         "betterquesting:10": {
-          "name:8": "The hibachi",
+          "name:8": "The Hibachi",
           "desc:8": "Three pieces of concentrated hellfire in stone: a fire you can switch on and off with redstone.",
           "icon:10": {
             "id:8": "betterwithmods:hibachi",
@@ -1280,7 +1280,7 @@
       ],
       "properties:10": {
         "betterquesting:10": {
-          "name:8": "Stoked fire",
+          "name:8": "Stoked Fire",
           "desc:8": "Bellows beside a hibachi blow the fire up to stoked heat. Set them moving with an axle, and let something switch it on and off. Many recipes only work on a stoked fire.",
           "icon:10": {
             "id:8": "betterwithmods:bellows",
@@ -1421,7 +1421,7 @@
       ],
       "properties:10": {
         "betterquesting:10": {
-          "name:8": "Tallow and soap",
+          "name:8": "Tallow and Soap",
           "desc:8": "Tallow comes from meat over a stoked fire, and rotten flesh will do. With potash it makes soap.",
           "icon:10": {
             "id:8": "betterwithmods:material",
@@ -1474,7 +1474,7 @@
       ],
       "properties:10": {
         "betterquesting:10": {
-          "name:8": "The crucible",
+          "name:8": "The Crucible",
           "desc:8": "Shape it on the turntable and fire it in the kiln. Over a stoked fire it melts metal, and gives you your old tools back as ingots.",
           "icon:10": {
             "id:8": "betterwithmods:cooking_pot",
@@ -1568,7 +1568,7 @@
       ],
       "properties:10": {
         "betterquesting:10": {
-          "name:8": "Souls in a jar",
+          "name:8": "Souls in a Jar",
           "desc:8": "A filtered hopper with soul sand as its filter, an urn below it, and ground netherrack going through: the souls stay behind and fill the urn.",
           "icon:10": {
             "id:8": "betterwithmods:urn",
@@ -1617,7 +1617,7 @@
       ],
       "properties:10": {
         "betterquesting:10": {
-          "name:8": "Soulforged steel",
+          "name:8": "Soulforged Steel",
           "desc:8": "Iron, coal dust, a soul urn and soul flux in a stoked crucible. The strongest metal a workshop without plates can make.",
           "icon:10": {
             "id:8": "betterwithmods:material",
@@ -1677,7 +1677,7 @@
       ],
       "properties:10": {
         "betterquesting:10": {
-          "name:8": "The soulforged steel anvil",
+          "name:8": "The Soulforged Steel Anvil",
           "desc:8": "A crafting table of four by four, for the things that want more room. Look it up to see them all.",
           "icon:10": {
             "id:8": "betterwithmods:steel_anvil",
@@ -1724,7 +1724,7 @@
       ],
       "properties:10": {
         "betterquesting:10": {
-          "name:8": "The refined pickaxe",
+          "name:8": "The Refined Pickaxe",
           "desc:8": "Hard as diamond and easy to enchant. The quarry carries one of these in front, so make two.",
           "icon:10": {
             "id:8": "betterwithmods:steel_pickaxe",
@@ -1771,7 +1771,7 @@
       ],
       "properties:10": {
         "betterquesting:10": {
-          "name:8": "Plate armor",
+          "name:8": "Plate Armor",
           "desc:8": "Soulforged steel from head to toe. It is worth more than diamond, and the padding keeps it bearable.",
           "icon:10": {
             "id:8": "betterwithmods:steel_chest",
@@ -1818,7 +1818,7 @@
       ],
       "properties:10": {
         "betterquesting:10": {
-          "name:8": "The composite bow",
+          "name:8": "The Composite Bow",
           "desc:8": "Wood, bone and glue. It shoots broadhead arrows, and it shoots them hard.",
           "icon:10": {
             "id:8": "betterwithmods:composite_bow",
@@ -1912,7 +1912,7 @@
       ],
       "properties:10": {
         "betterquesting:10": {
-          "name:8": "The infernal enchanter",
+          "name:8": "The Infernal Enchanter",
           "desc:8": "It puts exactly the enchantment on your sword that is written on the arcane scroll. No more guessing.",
           "icon:10": {
             "id:8": "betterwithmods:infernal_enchanter",
@@ -1959,7 +1959,7 @@
       ],
       "properties:10": {
         "betterquesting:10": {
-          "name:8": "The block dispenser",
+          "name:8": "The Block Dispenser",
           "desc:8": "It places blocks instead of throwing them, and picks them up again when the power goes. It can also pick up an animal, politely.",
           "icon:10": {
             "id:8": "betterwithmods:block_dispenser",
@@ -2006,7 +2006,7 @@
       ],
       "properties:10": {
         "betterquesting:10": {
-          "name:8": "Buddies and detectors",
+          "name:8": "Buddies and Detectors",
           "desc:8": "A buddy block notices when anything next to it changes. A detector block sees what stands in front of it.",
           "icon:10": {
             "id:8": "betterwithmods:buddy_block",
@@ -2059,7 +2059,7 @@
       ],
       "properties:10": {
         "betterquesting:10": {
-          "name:8": "Bottled ancestry",
+          "name:8": "Bottled Ancestry",
           "desc:8": "Some zombies know karate. Beat them and their spirits come loose. Soul sand that has been given a bottle of ancestry pulls in the spirits around it.",
           "icon:10": {
             "id:8": "betterwithaddons:ancestry_bottle",
@@ -2106,7 +2106,7 @@
       ],
       "properties:10": {
         "betterquesting:10": {
-          "name:8": "The ancestral infuser",
+          "name:8": "The Ancestral Infuser",
           "desc:8": "Place it on infused soul sand, somewhere dark, with a gap of one block all around. It turns red when there are spirits to work with. It makes rice and rush seeds, mulberry and sakura saplings, and the soaking and drying units.",
           "icon:10": {
             "id:8": "betterwithaddons:ancestry_infuser",
@@ -2153,8 +2153,8 @@
       ],
       "properties:10": {
         "betterquesting:10": {
-          "name:8": "The soaking unit",
-          "desc:8": "It soaks bamboo, rice and mulberry bark in cold water. It has to stand in water with a block of ice on top.",
+          "name:8": "The Soaking Unit",
+          "desc:8": "It soaks bamboo, rice and mulberry bark. Right-click it to open it: one slot for what goes in, one for what comes out. It takes 25 seconds for each and needs no power, only the right place.\n\nPut water on all eight blocks around it, water under it and a block of ice on top. The easiest way is to dig a pit three wide and two deep, fill it, and set the unit in the middle of the upper layer.",
           "icon:10": {
             "id:8": "betterwithaddons:cherrybox",
             "Count:3": 1,
@@ -2200,7 +2200,7 @@
       ],
       "properties:10": {
         "betterquesting:10": {
-          "name:8": "The drying unit",
+          "name:8": "The Drying Unit",
           "desc:8": "It dries soaked bark, bamboo and rice stalks in the sun. It sits on sandstone with sand around it and a dead bush beside it, under an open sky, and it is twice as fast in a hot place.",
           "icon:10": {
             "id:8": "betterwithaddons:cherrybox",
@@ -2247,7 +2247,7 @@
       ],
       "properties:10": {
         "betterquesting:10": {
-          "name:8": "The hot spring",
+          "name:8": "The Hot Spring",
           "desc:8": "Somewhere out there, on open and level ground, white steam rises from a pool in yellow rock. There is usually one within two hundred steps, unless you live by the sea or in the mountains. Sit in it for a while, it heals.\n\nNo bucket or pump can carry this water. It is cold before you are home. An aqueduct can: open the rim, lay the first aqueduct block one lower than the water, and let it run home.\n\nTick this off when you have found one.",
           "icon:10": {
             "id:8": "craftvillecore:spring_salt",
@@ -2283,8 +2283,8 @@
       ],
       "properties:10": {
         "betterquesting:10": {
-          "name:8": "Spring salt",
-          "desc:8": "Clay in a soaking unit grows crystals when the water around it is hot. That is spring salt. It works as saltpeter, and every rechargeable battery of IndustrialCraft has some in it, so you will want plenty before you turn to electricity.\n\nThe easiest place is a river or a pond. Set eight aqueduct blocks into its surface around one block of water. The unit goes above that water, with ice on top, and the hot aqueduct runs into the ring around it. Any channel that touches the unit will do, if it runs all the way from a spring.",
+          "name:8": "Spring Salt",
+          "desc:8": "Clay in a soaking unit grows crystals when the water around it is hot. That is spring salt. It works as saltpeter, and every rechargeable battery of IndustrialCraft has some in it, so you will want plenty before you turn to electricity.\n\n1. Run an aqueduct from a hot spring to your base. It may be 256 blocks long, and it can step down but not up.\n2. Take a soaking unit that works: water around it and under it, ice on top.\n3. Replace one of the eight water blocks around it with the end of the aqueduct. One is enough.\n4. Put clay balls in.\n\nIf nothing happens, follow the channel back: it has to touch the spring at one end and the unit at the other, with no gap.",
           "icon:10": {
             "id:8": "craftvillecore:spring_salt",
             "Count:3": 1,
@@ -2330,7 +2330,7 @@
       ],
       "properties:10": {
         "betterquesting:10": {
-          "name:8": "The hot spring egg",
+          "name:8": "The Hot Spring Egg",
           "desc:8": "Put an egg in there as well. Every bath house in Japan sells these.",
           "icon:10": {
             "id:8": "craftvillecore:spring_egg",
@@ -2439,7 +2439,7 @@
       ],
       "properties:10": {
         "betterquesting:10": {
-          "name:8": "The nabe",
+          "name:8": "The Nabe",
           "desc:8": "A pot for tea, and for less friendly things. Mix tea leaves with milk and sugar for different effects.",
           "icon:10": {
             "id:8": "betterwithaddons:nabe",
@@ -2539,7 +2539,7 @@
       ],
       "properties:10": {
         "betterquesting:10": {
-          "name:8": "Rice and rushes",
+          "name:8": "Rice and Rushes",
           "desc:8": "The infuser turns seeds into rice and rush. Both grow in shallow water. Rushes make tatami mats, and rice stalks have work to do in the drying unit.",
           "icon:10": {
             "id:8": "betterwithaddons:crop_rice",
@@ -2592,7 +2592,7 @@
       ],
       "properties:10": {
         "betterquesting:10": {
-          "name:8": "Mulberry and sakura",
+          "name:8": "Mulberry and Sakura",
           "desc:8": "One tree for paper and one to sit under. Cut mulberry wood with a machete to strip the bark.",
           "icon:10": {
             "id:8": "betterwithaddons:sapling_mulberry",
@@ -2645,7 +2645,7 @@
       ],
       "properties:10": {
         "betterquesting:10": {
-          "name:8": "The netted screen",
+          "name:8": "The Netted Screen",
           "desc:8": "A net that changes what falls on it. Put it in the middle of a ring of eight bamboo slat blocks. What lies one block lower decides what it does:\n\n- Sakura planks all around and water under the screen: a water net. Pulp becomes sheets of paper, fish become sashimi.\n- Water all around and a slat block under the screen: a sand net.\n- Stone bricks all around and lava or fire under the screen: a fire net.\n\nThen drop things on the screen.",
           "icon:10": {
             "id:8": "betterwithaddons:netted_screen",
@@ -2692,7 +2692,7 @@
       ],
       "properties:10": {
         "betterquesting:10": {
-          "name:8": "Iron sand",
+          "name:8": "Iron Sand",
           "desc:8": "Drop eight sand and three iron ingots on a sand net. Tamahagane starts with it.",
           "icon:10": {
             "id:8": "betterwithaddons:iron_sand",
@@ -2786,7 +2786,7 @@
       ],
       "properties:10": {
         "betterquesting:10": {
-          "name:8": "Two kinds of steel",
+          "name:8": "Two Kinds of Steel",
           "desc:8": "The tatara gives tamahagane, which is hard, and hocho-tetsu, which is tough. A good blade has a core of one and an edge of the other.",
           "icon:10": {
             "id:8": "betterwithaddons:japanmat",
@@ -2839,7 +2839,7 @@
       ],
       "properties:10": {
         "betterquesting:10": {
-          "name:8": "The katana",
+          "name:8": "The Katana",
           "desc:8": "Folded, heated, quenched and folded again. Few swords in this pack are better, and none take longer.",
           "icon:10": {
             "id:8": "betterwithaddons:katana",
@@ -2899,7 +2899,7 @@
       ],
       "properties:10": {
         "betterquesting:10": {
-          "name:8": "The yumi",
+          "name:8": "The Yumi",
           "desc:8": "A bow taller than you, and its arrows. The poisoned ones are not for sport.",
           "icon:10": {
             "id:8": "betterwithaddons:yumi",
@@ -2954,7 +2954,7 @@
       ],
       "properties:10": {
         "betterquesting:10": {
-          "name:8": "A house to come home to",
+          "name:8": "A House to Come Home to",
           "desc:8": "Paper doors that slide, mats on the floor and a wooden lantern. Rake the sand in the garden with a hoe.",
           "icon:10": {
             "id:8": "betterwithaddons:shoji",
@@ -3060,7 +3060,7 @@
       ],
       "properties:10": {
         "betterquesting:10": {
-          "name:8": "Coke oven",
+          "name:8": "Coke Oven",
           "desc:8": "Twenty-six coke oven bricks, three wide, three deep, three high and hollow. The bricks are bound with potash. The oven turns coal into coke and gives creosote oil.",
           "icon:10": {
             "id:8": "railcraft:coke_oven",
@@ -3217,7 +3217,7 @@
       ],
       "properties:10": {
         "betterquesting:10": {
-          "name:8": "Water for the boiler",
+          "name:8": "Water for the Boiler",
           "desc:8": "The tank collects a little when it rains, and in dry country nothing at all. That will not feed a boiler for long.\n\nSo build an aqueduct from the nearest river and let its water end right at the wall of the tank. Every channel that touches the wall fills it, day and night.",
           "icon:10": {
             "id:8": "railcraft:tank_water",
@@ -3264,7 +3264,7 @@
       ],
       "properties:10": {
         "betterquesting:10": {
-          "name:8": "A head of steam",
+          "name:8": "A Head of Steam",
           "desc:8": "A firebox with boiler tanks on top makes steam. A bigger boiler makes more of it from the same fuel, but takes a long time to heat up.\n\nNever let water into a hot, dry boiler: it explodes.",
           "icon:10": {
             "id:8": "railcraft:boiler_firebox_solid",
@@ -3317,7 +3317,7 @@
       ],
       "properties:10": {
         "betterquesting:10": {
-          "name:8": "The hobbyist's engine",
+          "name:8": "The Hobbyist's Engine",
           "desc:8": "The first engine of all, and no boiler needed: it burns coal, boils its own bucket of water and turns the steam into motion. Twice as strong as the Stirling engine that comes after it, as long as somebody brings it water.",
           "icon:10": {
             "id:8": "railcraft:engine_steam_hobby",
@@ -3432,7 +3432,7 @@
       ],
       "properties:10": {
         "betterquesting:10": {
-          "name:8": "Iron tanks",
+          "name:8": "Iron Tanks",
           "desc:8": "Better tanks, one upgrade at a time. An upgrade keeps what is in the tank.",
           "icon:10": {
             "id:8": "irontanks:iron_tank",
@@ -3479,7 +3479,7 @@
       ],
       "properties:10": {
         "betterquesting:10": {
-          "name:8": "The sands of Atum",
+          "name:8": "The Sands of Atum",
           "desc:8": "The scarab has a shell of gold plate. Build a pool of water, at least three by three, with a sandstone floor and rim, and throw the scarab in. Bring back khnumite: BuildCraft's assembly table is set with it.",
           "icon:10": {
             "id:8": "atum:scarab",
@@ -3532,7 +3532,7 @@
       ],
       "properties:10": {
         "betterquesting:10": {
-          "name:8": "More metals",
+          "name:8": "More Metals",
           "desc:8": "Copper, tin, lead, silver, nickel and zinc all lie in the ground here, and there is only one kind of each ingot, whichever mod's ore you dig. Railcraft also hides poor ores around rich veins.",
           "icon:10": {
             "id:8": "railcraft:ingot",
@@ -3585,7 +3585,7 @@
       ],
       "properties:10": {
         "betterquesting:10": {
-          "name:8": "Bronze gears",
+          "name:8": "Bronze Gears",
           "desc:8": "Three copper and one tin make bronze. The rolling machine turns on four gears of it.",
           "icon:10": {
             "id:8": "railcraft:ingot",
@@ -3685,7 +3685,7 @@
       ],
       "properties:10": {
         "betterquesting:10": {
-          "name:8": "The crowbar",
+          "name:8": "The Crowbar",
           "desc:8": "Links carts and turns tracks. Sneak and click one cart, then the next, and you have a train.",
           "icon:10": {
             "id:8": "railcraft:tool_crowbar_iron",
@@ -3734,7 +3734,7 @@
       ],
       "properties:10": {
         "betterquesting:10": {
-          "name:8": "A real railway",
+          "name:8": "A Real Railway",
           "desc:8": "Rails from the rolling machine, ties soaked in creosote, and a railbed under it all. It is a lot cheaper than vanilla's gold and iron.",
           "icon:10": {
             "id:8": "railcraft:rail",
@@ -3789,7 +3789,7 @@
       ],
       "properties:10": {
         "betterquesting:10": {
-          "name:8": "The stone macerator",
+          "name:8": "The Stone Macerator",
           "desc:8": "A mill stone with teeth of diamond and a coal fire. It is slow and rough: an ore gives one dust, and every other time a second.\n\nWhat you need it for is clay. No other machine grinds clay into the fine dust that holds blast furnace bricks together, and the electric macerator cannot do it either. So keep this one, even in space.",
           "icon:10": {
             "id:8": "ic2:blockmachinelv",
@@ -3844,7 +3844,7 @@
       ],
       "properties:10": {
         "betterquesting:10": {
-          "name:8": "The commercial engine",
+          "name:8": "The Commercial Engine",
           "desc:8": "Now the boiler has something to do. This engine takes steam from a pipe and gives twice the power of the hobbyist's.",
           "icon:10": {
             "id:8": "railcraft:engine_steam_low",
@@ -3893,7 +3893,7 @@
       ],
       "properties:10": {
         "betterquesting:10": {
-          "name:8": "The industrial engine",
+          "name:8": "The Industrial Engine",
           "desc:8": "Steel all over, and four times as strong as the hobbyist's engine. A big boiler feeds a row of these.",
           "icon:10": {
             "id:8": "railcraft:engine_steam_high",
@@ -3942,7 +3942,7 @@
       ],
       "properties:10": {
         "betterquesting:10": {
-          "name:8": "High pressure",
+          "name:8": "High Pressure",
           "desc:8": "High pressure tanks make more steam from the same firebox, but it takes them very much longer to get there. Keep the fire going.",
           "icon:10": {
             "id:8": "railcraft:boiler_tank_pressure_high",
@@ -4042,8 +4042,8 @@
       ],
       "properties:10": {
         "betterquesting:10": {
-          "name:8": "Batteries by the block",
-          "desc:8": "A battery block stores what the turbine makes while nobody needs it. Nickel and iron gives it back quickly, nickel and zinc holds half as much again but gives it back at half the pace. Put a few in the same network, and locomotives and crusher can work at once.\n\nThe zinc and carbon one cannot be charged again. It is good for a first try of a machine before the turbine runs. Zinc and silver is the same with much more in it, and it goes into the space suit.",
+          "name:8": "Batteries by the Block",
+          "desc:8": "The turbine makes 225 charge a tick at best, and less with a small boiler. A battery block saves it up while nothing runs, so that crusher, rolling machine and locomotives get all they want when you need them.\n\nJust set it on the wire. Nickel and iron holds enough for 62 ores in the crusher and is quick enough to run it alone. Nickel and zinc holds half as much again but gives it out at half the pace, so it takes two of them.\n\nBreaking one empties it. A charge meter shows how full they are.",
           "icon:10": {
             "id:8": "railcraft:battery_nickel_iron",
             "Count:3": 1,
@@ -4080,6 +4080,55 @@
       "rewards:9": {}
     },
     "80:10": {
+      "questID:3": 283,
+      "preRequisites:11": [
+        124,
+        125
+      ],
+      "preRequisiteTypes:7": [
+        0,
+        0
+      ],
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "A Battery to Take Along",
+          "desc:8": "Zinc and silver cannot be charged again, but it comes full and holds enough for 125 ores. One block of it runs a rock crusher anywhere: beside a far mine, in another dimension, without a boiler or a wire back home.\\n\\nZinc and carbon is the cheap one. It holds less than half and is slow: it takes four of them to run a crusher. Throw the empty ones into the crusher, it gives some of the metal back.",
+          "icon:10": {
+            "id:8": "railcraft:battery_zinc_silver",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          },
+          "ismain:1": 0,
+          "visibility:8": "ALWAYS",
+          "autoclaim:1": 0,
+          "questlogic:8": "AND",
+          "tasklogic:8": "AND",
+          "lockedprogress:1": 0
+        }
+      },
+      "tasks:9": {
+        "0:10": {
+          "taskID:8": "bq_standard:retrieval",
+          "index:3": 0,
+          "partialMatch:1": 1,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 0,
+          "autoConsume:1": 0,
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "railcraft:battery_zinc_silver",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {}
+    },
+    "81:10": {
       "questID:3": 125,
       "preRequisites:11": [
         127
@@ -4089,8 +4138,8 @@
       ],
       "properties:10": {
         "betterquesting:10": {
-          "name:8": "The rock crusher",
-          "desc:8": "Three wide, two deep and two high. It crushes ores, stones and machines you regret.\n\nA macerator gives two clean dusts. The crusher gives one or two, and besides them what else was in the stone: nickel from iron ore, zinc from copper and tin, silver from gold. It is also the only machine that gets more than one ingot out of lead, nickel and zinc ore.\n\nIt eats 160 charge a tick, so it wants the steam turbine. Crush some obsidian while you are here: the launch pad is made of it.",
+          "name:8": "The Rock Crusher",
+          "desc:8": "Three wide, two deep and two high. It crushes ores, stones and machines you regret.\n\nA macerator gives two clean dusts. The crusher gives one or two, and besides them what else was in the stone: nickel from iron ore, zinc from copper and tin, silver from gold. It is also the only machine that gets more than one ingot out of lead, nickel and zinc ore.\n\nIt eats 160 charge a tick and nothing else: no engine can drive it. Give it a steam turbine, and a battery if the turbine has a small boiler. Crush some obsidian while you are here: the launch pad is made of it.",
           "icon:10": {
             "id:8": "railcraft:rock_crusher",
             "Count:3": 1,
@@ -4145,7 +4194,7 @@
         }
       }
     },
-    "81:10": {
+    "82:10": {
       "questID:3": 126,
       "preRequisites:11": [
         123
@@ -4155,7 +4204,7 @@
       ],
       "properties:10": {
         "betterquesting:10": {
-          "name:8": "The powered rolling machine",
+          "name:8": "The Powered Rolling Machine",
           "desc:8": "The same plates without the cranking.",
           "icon:10": {
             "id:8": "railcraft:equipment",
@@ -4192,7 +4241,7 @@
       },
       "rewards:9": {}
     },
-    "82:10": {
+    "83:10": {
       "questID:3": 127,
       "preRequisites:11": [
         122,
@@ -4204,7 +4253,7 @@
       ],
       "properties:10": {
         "betterquesting:10": {
-          "name:8": "The steam turbine",
+          "name:8": "The Steam Turbine",
           "desc:8": "A rotor in a steel housing, three long, two wide and two high, and a boiler that never sleeps. It drinks 360 steam a tick and makes 225 charge, enough for a rock crusher with some to spare for the batteries.\n\nWhen you have cables, it gives IndustrialCraft 225 EU a tick just as well: more than twenty coal generators. Mind the voltage.",
           "icon:10": {
             "id:8": "railcraft:steam_turbine",
@@ -4247,7 +4296,7 @@
       },
       "rewards:9": {}
     },
-    "83:10": {
+    "84:10": {
       "questID:3": 128,
       "preRequisites:11": [
         26,
@@ -4259,7 +4308,7 @@
       ],
       "properties:10": {
         "betterquesting:10": {
-          "name:8": "The steam oven",
+          "name:8": "The Steam Oven",
           "desc:8": "Nine items at a time, and all it wants is steam.",
           "icon:10": {
             "id:8": "railcraft:steam_oven",
@@ -4296,7 +4345,7 @@
       },
       "rewards:9": {}
     },
-    "84:10": {
+    "85:10": {
       "questID:3": 129,
       "preRequisites:11": [
         118,
@@ -4308,7 +4357,7 @@
       ],
       "properties:10": {
         "betterquesting:10": {
-          "name:8": "The steam locomotive",
+          "name:8": "The Steam Locomotive",
           "desc:8": "Coal and water in, smoke out. Set it going with a whistle, and get out of its way.",
           "icon:10": {
             "id:8": "railcraft:locomotive_steam_solid",
@@ -4358,7 +4407,7 @@
         }
       }
     },
-    "85:10": {
+    "86:10": {
       "questID:3": 130,
       "preRequisites:11": [
         129,
@@ -4370,7 +4419,7 @@
       ],
       "properties:10": {
         "betterquesting:10": {
-          "name:8": "The electric locomotive",
+          "name:8": "The Electric Locomotive",
           "desc:8": "No water, no smoke, and quick off the mark. It runs on electric track.",
           "icon:10": {
             "id:8": "railcraft:locomotive_electric",
@@ -4407,7 +4456,7 @@
       },
       "rewards:9": {}
     },
-    "86:10": {
+    "87:10": {
       "questID:3": 131,
       "preRequisites:11": [
         118,
@@ -4419,7 +4468,7 @@
       ],
       "properties:10": {
         "betterquesting:10": {
-          "name:8": "The tunnel bore",
+          "name:8": "The Tunnel Bore",
           "desc:8": "It eats a tunnel three by three through a mountain and lays its own track behind it. Feed it ballast, rails and coal.",
           "icon:10": {
             "id:8": "railcraft:bore",
@@ -4462,7 +4511,7 @@
       },
       "rewards:9": {}
     },
-    "87:10": {
+    "88:10": {
       "questID:3": 132,
       "preRequisites:11": [
         129
@@ -4515,7 +4564,7 @@
       },
       "rewards:9": {}
     },
-    "88:10": {
+    "89:10": {
       "questID:3": 133,
       "preRequisites:11": [
         24
@@ -4525,7 +4574,7 @@
       ],
       "properties:10": {
         "betterquesting:10": {
-          "name:8": "Steel for work",
+          "name:8": "Steel for Work",
           "desc:8": "The steel pickaxe and its friends. Better than iron, and you will not mind losing one.",
           "icon:10": {
             "id:8": "railcraft:tool_pickaxe_steel",
@@ -4568,7 +4617,7 @@
       },
       "rewards:9": {}
     },
-    "89:10": {
+    "90:10": {
       "questID:3": 134,
       "preRequisites:11": [
         24
@@ -4578,7 +4627,7 @@
       ],
       "properties:10": {
         "betterquesting:10": {
-          "name:8": "The big tank",
+          "name:8": "The Big Tank",
           "desc:8": "Steel walls and valves make one large tank, as big as nine by nine. Boilers are thirsty.",
           "icon:10": {
             "id:8": "railcraft:tank_steel_wall",
@@ -4621,7 +4670,7 @@
       },
       "rewards:9": {}
     },
-    "90:10": {
+    "91:10": {
       "questID:3": 135,
       "preRequisites:11": [
         23
@@ -4631,7 +4680,7 @@
       ],
       "properties:10": {
         "betterquesting:10": {
-          "name:8": "The worldspike",
+          "name:8": "The Worldspike",
           "desc:8": "It keeps the land around it awake while you are away. Personal ones only work while you are playing.",
           "icon:10": {
             "id:8": "railcraft:worldspike",
@@ -4668,7 +4717,7 @@
       },
       "rewards:9": {}
     },
-    "91:10": {
+    "92:10": {
       "questID:3": 136,
       "preRequisites:11": [
         24
@@ -4678,7 +4727,7 @@
       ],
       "properties:10": {
         "betterquesting:10": {
-          "name:8": "The firestone",
+          "name:8": "The Firestone",
           "desc:8": "A stone from the bottom of the lava seas, cut and refined. It burns for a very long time, sometimes more than you like. Do not carry a cracked one near anything you love.",
           "icon:10": {
             "id:8": "railcraft:firestone_refined",
@@ -4715,7 +4764,7 @@
       },
       "rewards:9": {}
     },
-    "92:10": {
+    "93:10": {
       "questID:3": 137,
       "preRequisites:11": [
         24
@@ -4725,7 +4774,7 @@
       ],
       "properties:10": {
         "betterquesting:10": {
-          "name:8": "The feed station",
+          "name:8": "The Feed Station",
           "desc:8": "Built from golden carrots. Put food in it, and it feeds and breeds the animals around it.",
           "icon:10": {
             "id:8": "railcraft:equipment",
@@ -4762,7 +4811,7 @@
       },
       "rewards:9": {}
     },
-    "93:10": {
+    "94:10": {
       "questID:3": 31,
       "preRequisites:11": [
         23
@@ -4772,7 +4821,7 @@
       ],
       "properties:10": {
         "betterquesting:10": {
-          "name:8": "Iron gears",
+          "name:8": "Iron Gears",
           "desc:8": "Made of plates now. Pumps, engines, the mining well and the quarry all need them.",
           "icon:10": {
             "id:8": "buildcraftcore:gear_iron",
@@ -4809,7 +4858,7 @@
       },
       "rewards:9": {}
     },
-    "94:10": {
+    "95:10": {
       "questID:3": 32,
       "preRequisites:11": [
         149,
@@ -4823,7 +4872,7 @@
       ],
       "properties:10": {
         "betterquesting:10": {
-          "name:8": "The quarry",
+          "name:8": "The Quarry",
           "desc:8": "You know this one. Here it takes a pickaxe forged on the soulforged steel anvil, a sturdy casing and an iron chipset. It is worth it.",
           "icon:10": {
             "id:8": "buildcraftbuilders:quarry",
@@ -4873,7 +4922,7 @@
         }
       }
     },
-    "95:10": {
+    "96:10": {
       "questID:3": 33,
       "preRequisites:11": [
         143,
@@ -4930,7 +4979,7 @@
       },
       "rewards:9": {}
     },
-    "96:10": {
+    "97:10": {
       "questID:3": 34,
       "preRequisites:11": [
         33
@@ -4977,7 +5026,7 @@
       },
       "rewards:9": {}
     },
-    "97:10": {
+    "98:10": {
       "questID:3": 35,
       "preRequisites:11": [
         33,
@@ -5026,7 +5075,7 @@
       },
       "rewards:9": {}
     },
-    "98:10": {
+    "99:10": {
       "questID:3": 40,
       "preRequisites:11": [
         34
@@ -5073,7 +5122,7 @@
       },
       "rewards:9": {}
     },
-    "99:10": {
+    "100:10": {
       "questID:3": 41,
       "preRequisites:11": [
         31
@@ -5126,7 +5175,7 @@
       },
       "rewards:9": {}
     },
-    "100:10": {
+    "101:10": {
       "questID:3": 138,
       "preRequisites:11": [
         2
@@ -5136,7 +5185,7 @@
       ],
       "properties:10": {
         "betterquesting:10": {
-          "name:8": "Stone gears",
+          "name:8": "Stone Gears",
           "desc:8": "A wooden gear in cobblestone. Not much of a gear, but every bigger one starts with it.",
           "icon:10": {
             "id:8": "buildcraftcore:gear_stone",
@@ -5173,7 +5222,7 @@
       },
       "rewards:9": {}
     },
-    "101:10": {
+    "102:10": {
       "questID:3": 139,
       "preRequisites:11": [
         138
@@ -5239,7 +5288,7 @@
         }
       }
     },
-    "102:10": {
+    "103:10": {
       "questID:3": 140,
       "preRequisites:11": [
         31,
@@ -5251,7 +5300,7 @@
       ],
       "properties:10": {
         "betterquesting:10": {
-          "name:8": "The Stirling engine",
+          "name:8": "The Stirling Engine",
           "desc:8": "Half as strong as the hobbyist's engine, but it burns anything a furnace burns and never needs a drop of water. That makes it the engine for a pump in the desert. It gets hot when it has nothing to do, and an engine that stays too hot does not stay an engine.",
           "icon:10": {
             "id:8": "buildcraftcore:engine",
@@ -5288,7 +5337,7 @@
       },
       "rewards:9": {}
     },
-    "103:10": {
+    "104:10": {
       "questID:3": 141,
       "preRequisites:11": [
         139
@@ -5298,7 +5347,7 @@
       ],
       "properties:10": {
         "betterquesting:10": {
-          "name:8": "Diamond pipes",
+          "name:8": "Diamond Pipes",
           "desc:8": "Tell each side what may come out of it. Your first sorting system, and for many people the last one they ever need.",
           "icon:10": {
             "id:8": "buildcrafttransport:pipe_diamond_item",
@@ -5335,7 +5384,7 @@
       },
       "rewards:9": {}
     },
-    "104:10": {
+    "105:10": {
       "questID:3": 142,
       "preRequisites:11": [
         138
@@ -5345,7 +5394,7 @@
       ],
       "properties:10": {
         "betterquesting:10": {
-          "name:8": "The autoworkbench",
+          "name:8": "The Autoworkbench",
           "desc:8": "Show it a recipe once and keep it stocked. It crafts for ever.",
           "icon:10": {
             "id:8": "buildcraftfactory:autoworkbench_item",
@@ -5382,7 +5431,7 @@
       },
       "rewards:9": {}
     },
-    "105:10": {
+    "106:10": {
       "questID:3": 143,
       "preRequisites:11": [
         31
@@ -5392,7 +5441,7 @@
       ],
       "properties:10": {
         "betterquesting:10": {
-          "name:8": "Gold and diamond",
+          "name:8": "Gold and Diamond",
           "desc:8": "The gears that hold the big machines together.",
           "icon:10": {
             "id:8": "buildcraftcore:gear_gold",
@@ -5435,7 +5484,7 @@
       },
       "rewards:9": {}
     },
-    "106:10": {
+    "107:10": {
       "questID:3": 144,
       "preRequisites:11": [
         31,
@@ -5447,7 +5496,7 @@
       ],
       "properties:10": {
         "betterquesting:10": {
-          "name:8": "The mining well",
+          "name:8": "The Mining Well",
           "desc:8": "It digs one hole straight down and brings up what was in it. Its body is steel plate.",
           "icon:10": {
             "id:8": "buildcraftfactory:mining_well",
@@ -5484,7 +5533,7 @@
       },
       "rewards:9": {}
     },
-    "107:10": {
+    "108:10": {
       "questID:3": 145,
       "preRequisites:11": [
         31
@@ -5494,7 +5543,7 @@
       ],
       "properties:10": {
         "betterquesting:10": {
-          "name:8": "The pump",
+          "name:8": "The Pump",
           "desc:8": "It drinks a lake through a hose. Water, lava or oil, whatever is below.",
           "icon:10": {
             "id:8": "buildcraftfactory:pump",
@@ -5531,7 +5580,7 @@
       },
       "rewards:9": {}
     },
-    "108:10": {
+    "109:10": {
       "questID:3": 146,
       "preRequisites:11": [
         145
@@ -5541,7 +5590,7 @@
       ],
       "properties:10": {
         "betterquesting:10": {
-          "name:8": "Black gold",
+          "name:8": "Black Gold",
           "desc:8": "Look for black spots in the desert and at sea. A pump on top and a tank beside it, and you have fuel for years.",
           "icon:10": {
             "id:8": "buildcraftfactory:tank",
@@ -5578,7 +5627,7 @@
       },
       "rewards:9": {}
     },
-    "109:10": {
+    "110:10": {
       "questID:3": 147,
       "preRequisites:11": [
         146
@@ -5631,7 +5680,7 @@
       },
       "rewards:9": {}
     },
-    "110:10": {
+    "111:10": {
       "questID:3": 148,
       "preRequisites:11": [
         147,
@@ -5643,7 +5692,7 @@
       ],
       "properties:10": {
         "betterquesting:10": {
-          "name:8": "The combustion engine",
+          "name:8": "The Combustion Engine",
           "desc:8": "Steel cylinders and burning oil. It wants water as well, or it will leave a hole where your workshop was.",
           "icon:10": {
             "id:8": "buildcraftcore:engine",
@@ -5680,7 +5729,7 @@
       },
       "rewards:9": {}
     },
-    "111:10": {
+    "112:10": {
       "questID:3": 149,
       "preRequisites:11": [
         34
@@ -5690,7 +5739,7 @@
       ],
       "properties:10": {
         "betterquesting:10": {
-          "name:8": "Iron chipsets",
+          "name:8": "Iron Chipsets",
           "desc:8": "Iron and redstone under the laser. One of them tells the quarry where to dig.",
           "icon:10": {
             "id:8": "buildcraftsilicon:redstone_chipset",
@@ -5727,7 +5776,7 @@
       },
       "rewards:9": {}
     },
-    "112:10": {
+    "113:10": {
       "questID:3": 150,
       "preRequisites:11": [
         34
@@ -5737,7 +5786,7 @@
       ],
       "properties:10": {
         "betterquesting:10": {
-          "name:8": "Gold chipsets",
+          "name:8": "Gold Chipsets",
           "desc:8": "Gold and redstone, and more light. Advanced circuits and logistics chips are made with these.",
           "icon:10": {
             "id:8": "buildcraftsilicon:redstone_chipset",
@@ -5774,7 +5823,7 @@
       },
       "rewards:9": {}
     },
-    "113:10": {
+    "114:10": {
       "questID:3": 151,
       "preRequisites:11": [
         150
@@ -5784,7 +5833,7 @@
       ],
       "properties:10": {
         "betterquesting:10": {
-          "name:8": "Diamond chipsets",
+          "name:8": "Diamond Chipsets",
           "desc:8": "The best chip a laser can draw. Two of them fly the rocket.",
           "icon:10": {
             "id:8": "buildcraftsilicon:redstone_chipset",
@@ -5821,7 +5870,7 @@
       },
       "rewards:9": {}
     },
-    "114:10": {
+    "115:10": {
       "questID:3": 152,
       "preRequisites:11": [
         149
@@ -5868,7 +5917,7 @@
       },
       "rewards:9": {}
     },
-    "115:10": {
+    "116:10": {
       "questID:3": 153,
       "preRequisites:11": [
         35
@@ -5878,7 +5927,7 @@
       ],
       "properties:10": {
         "betterquesting:10": {
-          "name:8": "The builder",
+          "name:8": "The Builder",
           "desc:8": "It reads the blueprint and builds the house. Bring the bricks.",
           "icon:10": {
             "id:8": "buildcraftbuilders:builder",
@@ -5915,7 +5964,7 @@
       },
       "rewards:9": {}
     },
-    "116:10": {
+    "117:10": {
       "questID:3": 154,
       "preRequisites:11": [
         143
@@ -5925,7 +5974,7 @@
       ],
       "properties:10": {
         "betterquesting:10": {
-          "name:8": "The filler",
+          "name:8": "The Filler",
           "desc:8": "Mark a box. It fills it, empties it, flattens it or builds a pyramid. Say goodbye to your hill.",
           "icon:10": {
             "id:8": "buildcraftbuilders:filler",
@@ -5962,7 +6011,7 @@
       },
       "rewards:9": {}
     },
-    "117:10": {
+    "118:10": {
       "questID:3": 173,
       "preRequisites:11": [
         150
@@ -6009,7 +6058,7 @@
       },
       "rewards:9": {}
     },
-    "118:10": {
+    "119:10": {
       "questID:3": 174,
       "preRequisites:11": [
         40
@@ -6019,7 +6068,7 @@
       ],
       "properties:10": {
         "betterquesting:10": {
-          "name:8": "Give and take",
+          "name:8": "Give and Take",
           "desc:8": "A provider pipe offers what is in its chest, a request pipe asks for it. Give the network power with a junction.",
           "icon:10": {
             "id:8": "logisticspipes:pipe_provider",
@@ -6068,7 +6117,7 @@
       },
       "rewards:9": {}
     },
-    "119:10": {
+    "120:10": {
       "questID:3": 175,
       "preRequisites:11": [
         174
@@ -6078,7 +6127,7 @@
       ],
       "properties:10": {
         "betterquesting:10": {
-          "name:8": "Crafting on request",
+          "name:8": "Crafting on Request",
           "desc:8": "A crafting pipe next to a table or a machine knows how to make one thing. Ask for that thing, and the whole network gets to work.",
           "icon:10": {
             "id:8": "logisticspipes:pipe_crafting",
@@ -6115,7 +6164,7 @@
       },
       "rewards:9": {}
     },
-    "120:10": {
+    "121:10": {
       "questID:3": 176,
       "preRequisites:11": [
         174
@@ -6125,7 +6174,7 @@
       ],
       "properties:10": {
         "betterquesting:10": {
-          "name:8": "Chassis pipes",
+          "name:8": "Chassis Pipes",
           "desc:8": "One pipe that does the work of several: slide in modules for sorting, providing, supplying and extracting.",
           "icon:10": {
             "id:8": "logisticspipes:pipe_chassis_mk2",
@@ -6168,7 +6217,7 @@
       },
       "rewards:9": {}
     },
-    "121:10": {
+    "122:10": {
       "questID:3": 177,
       "preRequisites:11": [
         175,
@@ -6180,7 +6229,7 @@
       ],
       "properties:10": {
         "betterquesting:10": {
-          "name:8": "The request table",
+          "name:8": "The Request Table",
           "desc:8": "Your whole storage on one screen, with a crafting grid. You have earned it.",
           "icon:10": {
             "id:8": "logisticspipes:pipe_request_table",
@@ -6217,7 +6266,7 @@
       },
       "rewards:9": {}
     },
-    "122:10": {
+    "123:10": {
       "questID:3": 178,
       "preRequisites:11": [
         41
@@ -6227,7 +6276,7 @@
       ],
       "properties:10": {
         "betterquesting:10": {
-          "name:8": "The Aether's altar",
+          "name:8": "The Aether's Altar",
           "desc:8": "Holystone around a zanite gem. Fed with ambrosium it mends tools, and it enchants gravitite so that it falls upwards.",
           "icon:10": {
             "id:8": "aether_legacy:enchanter",
@@ -6270,7 +6319,7 @@
       },
       "rewards:9": {}
     },
-    "123:10": {
+    "124:10": {
       "questID:3": 179,
       "preRequisites:11": [
         178
@@ -6280,7 +6329,7 @@
       ],
       "properties:10": {
         "betterquesting:10": {
-          "name:8": "Bronze, silver and gold",
+          "name:8": "Bronze, Silver and Gold",
           "desc:8": "The Aether has three kinds of dungeon, each harder than the last, and the slider in the first one is not a door. Take a pickaxe to that fight.",
           "icon:10": {
             "id:8": "aether_legacy:zanite_pickaxe",
@@ -6317,7 +6366,7 @@
       },
       "rewards:9": {}
     },
-    "124:10": {
+    "125:10": {
       "questID:3": 36,
       "preRequisites:11": [
         23
@@ -6327,7 +6376,7 @@
       ],
       "properties:10": {
         "betterquesting:10": {
-          "name:8": "Sturdy casing",
+          "name:8": "Sturdy Casing",
           "desc:8": "Eight bronze plates. It is the body of every Forestry machine.",
           "icon:10": {
             "id:8": "forestry:sturdy_machine",
@@ -6364,7 +6413,7 @@
       },
       "rewards:9": {}
     },
-    "125:10": {
+    "126:10": {
       "questID:3": 37,
       "preRequisites:11": [
         36
@@ -6374,7 +6423,7 @@
       ],
       "properties:10": {
         "betterquesting:10": {
-          "name:8": "Tubes and circuit boards",
+          "name:8": "Tubes and Circuit Boards",
           "desc:8": "The thermionic fabricator makes electron tubes; solder them onto a circuit board to tell a farm what to grow.",
           "icon:10": {
             "id:8": "forestry:fabricator",
@@ -6417,7 +6466,7 @@
       },
       "rewards:9": {}
     },
-    "126:10": {
+    "127:10": {
       "questID:3": 38,
       "preRequisites:11": [
         37,
@@ -6429,7 +6478,7 @@
       ],
       "properties:10": {
         "betterquesting:10": {
-          "name:8": "The multi-farm",
+          "name:8": "The Multi-Farm",
           "desc:8": "It farms almost anything in this pack: every mod's crops, fruit, saplings, cactus and more. Look up a circuit board to see which tube does what.\n\nGrowthcraft rice needs clay as its soil.",
           "icon:10": {
             "id:8": "forestry:ffarm",
@@ -6479,7 +6528,7 @@
         }
       }
     },
-    "127:10": {
+    "128:10": {
       "questID:3": 39,
       "preRequisites:11": [
         36
@@ -6526,7 +6575,7 @@
       },
       "rewards:9": {}
     },
-    "128:10": {
+    "129:10": {
       "questID:3": 155,
       "preRequisites:11": [
         36
@@ -6573,7 +6622,7 @@
       },
       "rewards:9": {}
     },
-    "129:10": {
+    "130:10": {
       "questID:3": 156,
       "preRequisites:11": [
         36
@@ -6583,7 +6632,7 @@
       ],
       "properties:10": {
         "betterquesting:10": {
-          "name:8": "The carpenter",
+          "name:8": "The Carpenter",
           "desc:8": "A crafting table that likes water, seed oil or both. Impregnated casings, crates and circuit boards come out of it.",
           "icon:10": {
             "id:8": "forestry:carpenter",
@@ -6620,7 +6669,7 @@
       },
       "rewards:9": {}
     },
-    "130:10": {
+    "131:10": {
       "questID:3": 157,
       "preRequisites:11": [
         36
@@ -6630,7 +6679,7 @@
       ],
       "properties:10": {
         "betterquesting:10": {
-          "name:8": "Squeezing seeds",
+          "name:8": "Squeezing Seeds",
           "desc:8": "Seeds give seed oil, apples give juice, and many other mods' fruit does as well.",
           "icon:10": {
             "id:8": "forestry:squeezer",
@@ -6667,7 +6716,7 @@
       },
       "rewards:9": {}
     },
-    "131:10": {
+    "132:10": {
       "questID:3": 158,
       "preRequisites:11": [
         159
@@ -6714,7 +6763,7 @@
       },
       "rewards:9": {}
     },
-    "132:10": {
+    "133:10": {
       "questID:3": 159,
       "preRequisites:11": [
         155
@@ -6724,7 +6773,7 @@
       ],
       "properties:10": {
         "betterquesting:10": {
-          "name:8": "Fertilizer by the sack",
+          "name:8": "Fertilizer by the Sack",
           "desc:8": "Apatite and sand. Farms and fermenters eat it all day long.",
           "icon:10": {
             "id:8": "forestry:fertilizer_compound",
@@ -6761,7 +6810,7 @@
       },
       "rewards:9": {}
     },
-    "133:10": {
+    "134:10": {
       "questID:3": 160,
       "preRequisites:11": [
         158
@@ -6808,7 +6857,7 @@
       },
       "rewards:9": {}
     },
-    "134:10": {
+    "135:10": {
       "questID:3": 161,
       "preRequisites:11": [
         158
@@ -6818,7 +6867,7 @@
       ],
       "properties:10": {
         "betterquesting:10": {
-          "name:8": "The biogas engine",
+          "name:8": "The Biogas Engine",
           "desc:8": "It runs on biomass, honey, milk or seed oil. Start it with a drop of lava to warm it up.",
           "icon:10": {
             "id:8": "forestry:engine_biogas",
@@ -6855,7 +6904,7 @@
       },
       "rewards:9": {}
     },
-    "135:10": {
+    "136:10": {
       "questID:3": 162,
       "preRequisites:11": [
         36
@@ -6908,7 +6957,7 @@
       },
       "rewards:9": {}
     },
-    "136:10": {
+    "137:10": {
       "questID:3": 163,
       "preRequisites:11": [
         37,
@@ -6920,7 +6969,7 @@
       ],
       "properties:10": {
         "betterquesting:10": {
-          "name:8": "Circuit boards",
+          "name:8": "Circuit Boards",
           "desc:8": "Solder tubes to a board with the soldering iron, and put the board into a farm. The tube decides what the farm grows on that side.",
           "icon:10": {
             "id:8": "forestry:chipsets",
@@ -6963,7 +7012,7 @@
       },
       "rewards:9": {}
     },
-    "137:10": {
+    "138:10": {
       "questID:3": 164,
       "preRequisites:11": [
         38
@@ -6973,7 +7022,7 @@
       ],
       "properties:10": {
         "betterquesting:10": {
-          "name:8": "A farm for every crop",
+          "name:8": "A Farm for Every Crop",
           "desc:8": "Build a second one. Rice paddies, cocoa, mushrooms, nether wart, rubber, crystals from the Aurorian: if it grows in this pack, there is a tube for it.",
           "icon:10": {
             "id:8": "forestry:ffarm",
@@ -7022,7 +7071,7 @@
       },
       "rewards:9": {}
     },
-    "138:10": {
+    "139:10": {
       "questID:3": 165,
       "preRequisites:11": [
         39
@@ -7032,7 +7081,7 @@
       ],
       "properties:10": {
         "betterquesting:10": {
-          "name:8": "The centrifuge",
+          "name:8": "The Centrifuge",
           "desc:8": "Combs go in; wax, honey and stranger things come out. Some combs hold metal.",
           "icon:10": {
             "id:8": "forestry:centrifuge",
@@ -7069,7 +7118,7 @@
       },
       "rewards:9": {}
     },
-    "139:10": {
+    "140:10": {
       "questID:3": 166,
       "preRequisites:11": [
         39,
@@ -7081,7 +7130,7 @@
       ],
       "properties:10": {
         "betterquesting:10": {
-          "name:8": "The apiary",
+          "name:8": "The Apiary",
           "desc:8": "A bee house that lets your bees change. Frames in it make them work harder, or live longer, or both.",
           "icon:10": {
             "id:8": "forestry:apiary",
@@ -7118,7 +7167,7 @@
       },
       "rewards:9": {}
     },
-    "140:10": {
+    "141:10": {
       "questID:3": 167,
       "preRequisites:11": [
         166
@@ -7128,7 +7177,7 @@
       ],
       "properties:10": {
         "betterquesting:10": {
-          "name:8": "Cross-breeding",
+          "name:8": "Cross-Breeding",
           "desc:8": "Put two different species together, and with some luck the young are neither. The analyzer shows you what you have. The item list knows every match.",
           "icon:10": {
             "id:8": "forestry:portable_alyzer",
@@ -7165,7 +7214,7 @@
       },
       "rewards:9": {}
     },
-    "141:10": {
+    "142:10": {
       "questID:3": 168,
       "preRequisites:11": [
         167
@@ -7175,7 +7224,7 @@
       ],
       "properties:10": {
         "betterquesting:10": {
-          "name:8": "The alveary",
+          "name:8": "The Alveary",
           "desc:8": "Three by three by three of scented wood, and the most productive home a bee can have. Extra Bees adds blocks for it.",
           "icon:10": {
             "id:8": "forestry:alveary.plain",
@@ -7212,7 +7261,7 @@
       },
       "rewards:9": {}
     },
-    "142:10": {
+    "143:10": {
       "questID:3": 169,
       "preRequisites:11": [
         36
@@ -7222,7 +7271,7 @@
       ],
       "properties:10": {
         "betterquesting:10": {
-          "name:8": "The moistener",
+          "name:8": "The Moistener",
           "desc:8": "It lets things go mouldy, on purpose. Mulch and mycelium are made in the dark.",
           "icon:10": {
             "id:8": "forestry:moistener",
@@ -7259,7 +7308,7 @@
       },
       "rewards:9": {}
     },
-    "143:10": {
+    "144:10": {
       "questID:3": 170,
       "preRequisites:11": [
         0
@@ -7269,7 +7318,7 @@
       ],
       "properties:10": {
         "betterquesting:10": {
-          "name:8": "The worktable",
+          "name:8": "The Worktable",
           "desc:8": "A crafting table that remembers what you made last. Get one early.",
           "icon:10": {
             "id:8": "forestry:worktable",
@@ -7306,7 +7355,7 @@
       },
       "rewards:9": {}
     },
-    "144:10": {
+    "145:10": {
       "questID:3": 171,
       "preRequisites:11": [
         36
@@ -7316,8 +7365,8 @@
       ],
       "properties:10": {
         "betterquesting:10": {
-          "name:8": "Trees, bred",
-          "desc:8": "Extra Trees grows about a hundred kinds. Cross two flowering trees with a bee between them. The lumbermill gives you more planks from every log.",
+          "name:8": "Trees, Bred",
+          "desc:8": "Extra Trees grows about a hundred kinds. Cross two flowering trees with a bee between them.\n\nThe lumbermill cuts six planks from a log instead of four. IndustrialCraft's sawmill does that too, but it throws the rest away. The lumbermill wants water and keeps everything: wood pulp, which the carpenter makes into paper, and bark, which tans leather in a cauldron.",
           "icon:10": {
             "id:8": "extratrees:machine",
             "Count:3": 1,
@@ -7353,7 +7402,7 @@
       },
       "rewards:9": {}
     },
-    "145:10": {
+    "146:10": {
       "questID:3": 172,
       "preRequisites:11": [
         171
@@ -7363,8 +7412,8 @@
       ],
       "properties:10": {
         "betterquesting:10": {
-          "name:8": "The orchard",
-          "desc:8": "Fruit trees keep giving fruit without being cut. A multi-farm with an orchard circuit picks it for you, also from other mods' trees. The fruit press makes juice of it, and the brewery and distillery take it from there.",
+          "name:8": "The Orchard",
+          "desc:8": "Fruit trees keep giving fruit without being cut. A multi-farm with an orchard circuit picks it for you, also from other mods' trees. The fruit press makes juice of it, each fruit its own. The squeezer's juice is all the same and only good for biomass.",
           "icon:10": {
             "id:8": "extratrees:machine",
             "Count:3": 1,
@@ -7400,7 +7449,101 @@
       },
       "rewards:9": {}
     },
-    "146:10": {
+    "147:10": {
+      "questID:3": 284,
+      "preRequisites:11": [
+        172
+      ],
+      "preRequisiteTypes:7": [
+        1
+      ],
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "Cider and Wine",
+          "desc:8": "Juice and yeast make cider and wine, hops and grain make beer. Yeast is bread and brown mushrooms. All of it can be drunk, and none of it makes you a better builder.",
+          "icon:10": {
+            "id:8": "extratrees:machine",
+            "Count:3": 1,
+            "Damage:2": 5,
+            "OreDict:8": ""
+          },
+          "ismain:1": 0,
+          "visibility:8": "ALWAYS",
+          "autoclaim:1": 0,
+          "questlogic:8": "AND",
+          "tasklogic:8": "AND",
+          "lockedprogress:1": 0
+        }
+      },
+      "tasks:9": {
+        "0:10": {
+          "taskID:8": "bq_standard:retrieval",
+          "index:3": 0,
+          "partialMatch:1": 1,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 0,
+          "autoConsume:1": 0,
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "extratrees:machine",
+              "Count:3": 1,
+              "Damage:2": 5,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {}
+    },
+    "148:10": {
+      "questID:3": 285,
+      "preRequisites:11": [
+        284
+      ],
+      "preRequisiteTypes:7": [
+        0
+      ],
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "Neutral Spirit",
+          "desc:8": "The distillery makes brandy of wine. Set it to its strongest step and all the taste is gone: neutral spirit, almost pure alcohol.\\n\\nKeep some. The first rockets burned nothing else, and unlike oil, fruit grows again.",
+          "icon:10": {
+            "id:8": "extratrees:machine",
+            "Count:3": 1,
+            "Damage:2": 6,
+            "OreDict:8": ""
+          },
+          "ismain:1": 0,
+          "visibility:8": "ALWAYS",
+          "autoclaim:1": 0,
+          "questlogic:8": "AND",
+          "tasklogic:8": "AND",
+          "lockedprogress:1": 0
+        }
+      },
+      "tasks:9": {
+        "0:10": {
+          "taskID:8": "bq_standard:retrieval",
+          "index:3": 0,
+          "partialMatch:1": 1,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 0,
+          "autoConsume:1": 0,
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "extratrees:machine",
+              "Count:3": 1,
+              "Damage:2": 6,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {}
+    },
+    "149:10": {
       "questID:3": 42,
       "preRequisites:11": [
         34
@@ -7447,7 +7590,7 @@
       },
       "rewards:9": {}
     },
-    "147:10": {
+    "150:10": {
       "questID:3": 43,
       "preRequisites:11": [
         42
@@ -7457,7 +7600,7 @@
       ],
       "properties:10": {
         "betterquesting:10": {
-          "name:8": "Electronic circuits",
+          "name:8": "Electronic Circuits",
           "desc:8": "Insulated cable around a laser-made chipset.",
           "icon:10": {
             "id:8": "ic2:itemmisc",
@@ -7494,7 +7637,7 @@
       },
       "rewards:9": {}
     },
-    "148:10": {
+    "151:10": {
       "questID:3": 44,
       "preRequisites:11": [
         42,
@@ -7506,7 +7649,7 @@
       ],
       "properties:10": {
         "betterquesting:10": {
-          "name:8": "Machine blocks",
+          "name:8": "Machine Blocks",
           "desc:8": "Refined iron with steel plates in the corners.",
           "icon:10": {
             "id:8": "ic2:blockmachinelv",
@@ -7543,7 +7686,7 @@
       },
       "rewards:9": {}
     },
-    "149:10": {
+    "152:10": {
       "questID:3": 45,
       "preRequisites:11": [
         44,
@@ -7602,7 +7745,7 @@
       },
       "rewards:9": {}
     },
-    "150:10": {
+    "153:10": {
       "questID:3": 46,
       "preRequisites:11": [
         43,
@@ -7651,7 +7794,7 @@
       },
       "rewards:9": {}
     },
-    "151:10": {
+    "154:10": {
       "questID:3": 47,
       "preRequisites:11": [
         44
@@ -7661,7 +7804,7 @@
       ],
       "properties:10": {
         "betterquesting:10": {
-          "name:8": "A drink at sunset",
+          "name:8": "A Drink at Sunset",
           "desc:8": "Pineapples, coconuts and bamboo grow in the Overworld. Make a pi\u00f1a colada and a beach chair, sit down at sunset, and drink.\n\nYou will wake up in the Tropics. Bring back azurite and zircon to make zirconium, and make a portal enchanter: it opens a portal home in a pool of water.",
           "icon:10": {
             "id:8": "tropicraft:zirconium",
@@ -7698,7 +7841,7 @@
       },
       "rewards:9": {}
     },
-    "152:10": {
+    "155:10": {
       "questID:3": 48,
       "preRequisites:11": [
         47,
@@ -7712,7 +7855,7 @@
       ],
       "properties:10": {
         "betterquesting:10": {
-          "name:8": "Nuclear power",
+          "name:8": "Nuclear Power",
           "desc:8": "Reactor chambers are clad in zirconium, one crystal in every corner, and the reactor takes three to start with. Read up on cooling before you put uranium in.",
           "icon:10": {
             "id:8": "ic2:blockgenerator",
@@ -7749,7 +7892,7 @@
       },
       "rewards:9": {}
     },
-    "153:10": {
+    "156:10": {
       "questID:3": 49,
       "preRequisites:11": [
         185,
@@ -7765,7 +7908,7 @@
       ],
       "properties:10": {
         "betterquesting:10": {
-          "name:8": "Advanced machines",
+          "name:8": "Advanced Machines",
           "desc:8": "Two alloy plates, two carbon plates and a zanite gem from the Aether in every corner. This is the heart of every space machine, and of a good deal of magic.",
           "icon:10": {
             "id:8": "ic2:blockmachinemv",
@@ -7802,7 +7945,7 @@
       },
       "rewards:9": {}
     },
-    "154:10": {
+    "157:10": {
       "questID:3": 50,
       "preRequisites:11": [
         43,
@@ -7851,7 +7994,7 @@
       },
       "rewards:9": {}
     },
-    "155:10": {
+    "158:10": {
       "questID:3": 51,
       "preRequisites:11": [
         0
@@ -7861,7 +8004,7 @@
       ],
       "properties:10": {
         "betterquesting:10": {
-          "name:8": "Friends in far places",
+          "name:8": "Friends in Far Places",
           "desc:8": "Mill\u00e9naire's villages buy and sell, and grow when you help them. If you find one, its people will tell you what they need.",
           "icon:10": {
             "id:8": "millenaire:denier",
@@ -7885,7 +8028,7 @@
       },
       "rewards:9": {}
     },
-    "156:10": {
+    "159:10": {
       "questID:3": 180,
       "preRequisites:11": [
         42
@@ -7895,7 +8038,7 @@
       ],
       "properties:10": {
         "betterquesting:10": {
-          "name:8": "Refined iron",
+          "name:8": "Refined Iron",
           "desc:8": "Smelt an iron ingot once more. Every machine casing has four.",
           "icon:10": {
             "id:8": "ic2:itemmisc",
@@ -7932,7 +8075,7 @@
       },
       "rewards:9": {}
     },
-    "157:10": {
+    "160:10": {
       "questID:3": 181,
       "preRequisites:11": [
         42
@@ -7979,7 +8122,7 @@
       },
       "rewards:9": {}
     },
-    "158:10": {
+    "161:10": {
       "questID:3": 182,
       "preRequisites:11": [
         43,
@@ -7987,11 +8130,11 @@
       ],
       "preRequisiteTypes:7": [
         0,
-        1
+        0
       ],
       "properties:10": {
         "betterquesting:10": {
-          "name:8": "The electric furnace",
+          "name:8": "The Electric Furnace",
           "desc:8": "The iron furnace on a machine block. Quicker than coal, and it takes upgrades.",
           "icon:10": {
             "id:8": "ic2:blockmachinelv",
@@ -8028,7 +8171,7 @@
       },
       "rewards:9": {}
     },
-    "159:10": {
+    "162:10": {
       "questID:3": 183,
       "preRequisites:11": [
         43,
@@ -8036,11 +8179,11 @@
       ],
       "preRequisiteTypes:7": [
         0,
-        0
+        1
       ],
       "properties:10": {
         "betterquesting:10": {
-          "name:8": "The extractor",
+          "name:8": "The Extractor",
           "desc:8": "Three rubber from one piece of resin instead of one. Build it early.",
           "icon:10": {
             "id:8": "ic2:blockmachinelv",
@@ -8077,7 +8220,7 @@
       },
       "rewards:9": {}
     },
-    "160:10": {
+    "163:10": {
       "questID:3": 184,
       "preRequisites:11": [
         43,
@@ -8089,7 +8232,7 @@
       ],
       "properties:10": {
         "betterquesting:10": {
-          "name:8": "The compressor",
+          "name:8": "The Compressor",
           "desc:8": "It presses mixed metal into alloy, carbon mesh into plate, uranium into ingots and snowballs into ice.",
           "icon:10": {
             "id:8": "ic2:blockmachinelv",
@@ -8126,7 +8269,7 @@
       },
       "rewards:9": {}
     },
-    "161:10": {
+    "164:10": {
       "questID:3": 185,
       "preRequisites:11": [
         184
@@ -8136,7 +8279,7 @@
       ],
       "properties:10": {
         "betterquesting:10": {
-          "name:8": "Advanced alloy",
+          "name:8": "Advanced Alloy",
           "desc:8": "Refined iron, bronze and tin in three layers, pressed into one.",
           "icon:10": {
             "id:8": "ic2:itemmisc",
@@ -8173,7 +8316,7 @@
       },
       "rewards:9": {}
     },
-    "162:10": {
+    "165:10": {
       "questID:3": 186,
       "preRequisites:11": [
         184,
@@ -8185,7 +8328,7 @@
       ],
       "properties:10": {
         "betterquesting:10": {
-          "name:8": "Carbon plate",
+          "name:8": "Carbon Plate",
           "desc:8": "Coal dust, twisted into fibre, woven into mesh and pressed.",
           "icon:10": {
             "id:8": "ic2:itemmisc",
@@ -8222,7 +8365,7 @@
       },
       "rewards:9": {}
     },
-    "163:10": {
+    "166:10": {
       "questID:3": 187,
       "preRequisites:11": [
         43,
@@ -8234,7 +8377,7 @@
       ],
       "properties:10": {
         "betterquesting:10": {
-          "name:8": "The canning machine",
+          "name:8": "The Canning Machine",
           "desc:8": "It fills tin cans with food you can eat in a hurry, fills cells, and refuels a jetpack.",
           "icon:10": {
             "id:8": "ic2:blockmachinelv",
@@ -8271,7 +8414,7 @@
       },
       "rewards:9": {}
     },
-    "164:10": {
+    "167:10": {
       "questID:3": 188,
       "preRequisites:11": [
         184
@@ -8281,7 +8424,7 @@
       ],
       "properties:10": {
         "betterquesting:10": {
-          "name:8": "The recycler",
+          "name:8": "The Recycler",
           "desc:8": "Cobblestone in, now and then a piece of scrap out. Nine scrap make a box, and a box could hold anything. Mass fabricators love scrap.",
           "icon:10": {
             "id:8": "ic2:blockmachinelv",
@@ -8318,7 +8461,7 @@
       },
       "rewards:9": {}
     },
-    "165:10": {
+    "168:10": {
       "questID:3": 189,
       "preRequisites:11": [
         43,
@@ -8330,7 +8473,7 @@
       ],
       "properties:10": {
         "betterquesting:10": {
-          "name:8": "The miner",
+          "name:8": "The Miner",
           "desc:8": "It drills down a pipe and, with a scanner, takes only the ores around it. A pump beside it handles the lava.",
           "icon:10": {
             "id:8": "ic2:blockmachinelv",
@@ -8367,7 +8510,7 @@
       },
       "rewards:9": {}
     },
-    "166:10": {
+    "169:10": {
       "questID:3": 190,
       "preRequisites:11": [
         45
@@ -8377,7 +8520,7 @@
       ],
       "properties:10": {
         "betterquesting:10": {
-          "name:8": "Sun, wind and water",
+          "name:8": "Sun, Wind and Water",
           "desc:8": "Solar panels work when they see the sky, wind mills want height, water mills want water. Small, but free.",
           "icon:10": {
             "id:8": "ic2:blockgenerator",
@@ -8426,7 +8569,7 @@
       },
       "rewards:9": {}
     },
-    "167:10": {
+    "170:10": {
       "questID:3": 191,
       "preRequisites:11": [
         45
@@ -8436,7 +8579,7 @@
       ],
       "properties:10": {
         "betterquesting:10": {
-          "name:8": "Heat from below",
+          "name:8": "Heat from Below",
           "desc:8": "The geothermal generator drinks lava. The Nether has more of it than you can use.",
           "icon:10": {
             "id:8": "ic2:blockgenerator",
@@ -8473,7 +8616,7 @@
       },
       "rewards:9": {}
     },
-    "168:10": {
+    "171:10": {
       "questID:3": 192,
       "preRequisites:11": [
         43
@@ -8483,7 +8626,7 @@
       ],
       "properties:10": {
         "betterquesting:10": {
-          "name:8": "Energy crystals",
+          "name:8": "Energy Crystals",
           "desc:8": "A diamond in redstone, and here a circuit as well to let the power out again.",
           "icon:10": {
             "id:8": "ic2:itembatcrystal",
@@ -8520,7 +8663,7 @@
       },
       "rewards:9": {}
     },
-    "169:10": {
+    "172:10": {
       "questID:3": 193,
       "preRequisites:11": [
         192,
@@ -8575,7 +8718,7 @@
       },
       "rewards:9": {}
     },
-    "170:10": {
+    "173:10": {
       "questID:3": 194,
       "preRequisites:11": [
         43,
@@ -8587,7 +8730,7 @@
       ],
       "properties:10": {
         "betterquesting:10": {
-          "name:8": "Advanced circuits",
+          "name:8": "Advanced Circuits",
           "desc:8": "The gold chipset pays off. Glowstone on the sides, lapis below.",
           "icon:10": {
             "id:8": "ic2:itemmisc",
@@ -8624,7 +8767,7 @@
       },
       "rewards:9": {}
     },
-    "171:10": {
+    "174:10": {
       "questID:3": 195,
       "preRequisites:11": [
         45
@@ -8634,7 +8777,7 @@
       ],
       "properties:10": {
         "betterquesting:10": {
-          "name:8": "Tools with a plug",
+          "name:8": "Tools with a Plug",
           "desc:8": "A chainsaw, a drill and an electric treetap. Charge them in the slot of any generator or BatBox.",
           "icon:10": {
             "id:8": "ic2:itemtoolchainsaw",
@@ -8677,7 +8820,7 @@
       },
       "rewards:9": {}
     },
-    "172:10": {
+    "175:10": {
       "questID:3": 196,
       "preRequisites:11": [
         194,
@@ -8689,7 +8832,7 @@
       ],
       "properties:10": {
         "betterquesting:10": {
-          "name:8": "The jetpack",
+          "name:8": "The Jetpack",
           "desc:8": "The electric one runs on what is in your BatBox. Mind the ceiling.",
           "icon:10": {
             "id:8": "ic2:itemarmorjetpackelectric",
@@ -8726,7 +8869,7 @@
       },
       "rewards:9": {}
     },
-    "173:10": {
+    "176:10": {
       "questID:3": 197,
       "preRequisites:11": [
         186,
@@ -8738,7 +8881,7 @@
       ],
       "properties:10": {
         "betterquesting:10": {
-          "name:8": "Nano suit",
+          "name:8": "Nano Suit",
           "desc:8": "Carbon plate and energy crystals. As long as it has power, it takes the blow for you.",
           "icon:10": {
             "id:8": "ic2:itemarmornanochestplate",
@@ -8775,7 +8918,7 @@
       },
       "rewards:9": {}
     },
-    "174:10": {
+    "177:10": {
       "questID:3": 198,
       "preRequisites:11": [
         42
@@ -8785,7 +8928,7 @@
       ],
       "properties:10": {
         "betterquesting:10": {
-          "name:8": "Crossing crops",
+          "name:8": "Crossing Crops",
           "desc:8": "Crop sticks let you cross plants until something new grows. Red wheat, terra wart, and plants with metal in their leaves.",
           "icon:10": {
             "id:8": "ic2:itemcrop",
@@ -8822,7 +8965,7 @@
       },
       "rewards:9": {}
     },
-    "175:10": {
+    "178:10": {
       "questID:3": 199,
       "preRequisites:11": [
         194
@@ -8869,7 +9012,7 @@
       },
       "rewards:9": {}
     },
-    "176:10": {
+    "179:10": {
       "questID:3": 200,
       "preRequisites:11": [
         49,
@@ -8881,7 +9024,7 @@
       ],
       "properties:10": {
         "betterquesting:10": {
-          "name:8": "The induction furnace",
+          "name:8": "The Induction Furnace",
           "desc:8": "It starts cold and gets faster as it warms up, two things at a time. Keep it warm with a redstone signal.",
           "icon:10": {
             "id:8": "ic2:blockmachinemv",
@@ -8918,7 +9061,7 @@
       },
       "rewards:9": {}
     },
-    "177:10": {
+    "180:10": {
       "questID:3": 201,
       "preRequisites:11": [
         49,
@@ -8930,7 +9073,7 @@
       ],
       "properties:10": {
         "betterquesting:10": {
-          "name:8": "Rotary, centrifugal, singular",
+          "name:8": "Rotary, Centrifugal, Singular",
           "desc:8": "The macerator, extractor and compressor with an advanced block. They speed up the longer they run.",
           "icon:10": {
             "id:8": "ic2:blockmachinemv",
@@ -8979,7 +9122,7 @@
       },
       "rewards:9": {}
     },
-    "178:10": {
+    "181:10": {
       "questID:3": 202,
       "preRequisites:11": [
         184
@@ -9032,7 +9175,7 @@
       },
       "rewards:9": {}
     },
-    "179:10": {
+    "182:10": {
       "questID:3": 203,
       "preRequisites:11": [
         193,
@@ -9083,7 +9226,7 @@
       },
       "rewards:9": {}
     },
-    "180:10": {
+    "183:10": {
       "questID:3": 204,
       "preRequisites:11": [
         203,
@@ -9095,7 +9238,7 @@
       ],
       "properties:10": {
         "betterquesting:10": {
-          "name:8": "UU-matter",
+          "name:8": "UU-Matter",
           "desc:8": "The mass fabricator makes matter out of nothing but power, and much faster if you feed it scrap. Draw a thing on the crafting grid with it and you have the thing.",
           "icon:10": {
             "id:8": "ic2:blockmachinehv",
@@ -9138,7 +9281,7 @@
       },
       "rewards:9": {}
     },
-    "181:10": {
+    "184:10": {
       "questID:3": 205,
       "preRequisites:11": [
         204
@@ -9185,7 +9328,7 @@
       },
       "rewards:9": {}
     },
-    "182:10": {
+    "185:10": {
       "questID:3": 206,
       "preRequisites:11": [
         205,
@@ -9197,7 +9340,7 @@
       ],
       "properties:10": {
         "betterquesting:10": {
-          "name:8": "The quantum suit",
+          "name:8": "The Quantum Suit",
           "desc:8": "Run faster than a horse, breathe under water, never go hungry. Hard to top, but the Gravitation chestplate tries.",
           "icon:10": {
             "id:8": "ic2:itemarmorquantumchestplate",
@@ -9234,7 +9377,7 @@
       },
       "rewards:9": {}
     },
-    "183:10": {
+    "186:10": {
       "questID:3": 207,
       "preRequisites:11": [
         45
@@ -9244,7 +9387,7 @@
       ],
       "properties:10": {
         "betterquesting:10": {
-          "name:8": "Power for other mods",
+          "name:8": "Power for Other Mods",
           "desc:8": "The electric flux generator turns EU into the power that Advanced Rocketry's machines run on. You will want one before you go to space.",
           "icon:10": {
             "id:8": "ic2:blockcompactedgenerator",
@@ -9281,7 +9424,7 @@
       },
       "rewards:9": {}
     },
-    "184:10": {
+    "187:10": {
       "questID:3": 208,
       "preRequisites:11": [
         50
@@ -9291,7 +9434,7 @@
       ],
       "properties:10": {
         "betterquesting:10": {
-          "name:8": "Reading genes",
+          "name:8": "Reading Genes",
           "desc:8": "The analyzer reads, the isolator cuts out, the sequencer spells and the inoculator puts it back in. The perfect bee is a matter of work, not luck.",
           "icon:10": {
             "id:8": "genetics:machine",
@@ -9340,7 +9483,7 @@
       },
       "rewards:9": {}
     },
-    "185:10": {
+    "188:10": {
       "questID:3": 52,
       "preRequisites:11": [
         0
@@ -9350,7 +9493,7 @@
       ],
       "properties:10": {
         "betterquesting:10": {
-          "name:8": "The occulus",
+          "name:8": "The Occulus",
           "desc:8": "Read the Arcane Compendium. The occulus is where you spend skill points on spell parts.",
           "icon:10": {
             "id:8": "arsmagica2:arcane_compendium",
@@ -9393,7 +9536,7 @@
       },
       "rewards:9": {}
     },
-    "186:10": {
+    "189:10": {
       "questID:3": 53,
       "preRequisites:11": [
         52,
@@ -9407,7 +9550,7 @@
       ],
       "properties:10": {
         "betterquesting:10": {
-          "name:8": "The crafting altar",
+          "name:8": "The Crafting Altar",
           "desc:8": "Two energy crystals and an advanced machine block wake it. Now you can put spells together.",
           "icon:10": {
             "id:8": "arsmagica2:crafting_altar",
@@ -9444,7 +9587,7 @@
       },
       "rewards:9": {}
     },
-    "187:10": {
+    "190:10": {
       "questID:3": 54,
       "preRequisites:11": [
         214
@@ -9454,7 +9597,7 @@
       ],
       "properties:10": {
         "betterquesting:10": {
-          "name:8": "A greater focus",
+          "name:8": "A Greater Focus",
           "desc:8": "Purified vinteum around a standard focus, bound with arcane essence. One goes into the first rocket's computer.",
           "icon:10": {
             "id:8": "arsmagica2:greater_focus",
@@ -9491,7 +9634,7 @@
       },
       "rewards:9": {}
     },
-    "188:10": {
+    "191:10": {
       "questID:3": 55,
       "preRequisites:11": [
         214
@@ -9538,7 +9681,7 @@
       },
       "rewards:9": {}
     },
-    "189:10": {
+    "192:10": {
       "questID:3": 56,
       "preRequisites:11": [
         55,
@@ -9550,7 +9693,7 @@
       ],
       "properties:10": {
         "betterquesting:10": {
-          "name:8": "Moonlit solar panels",
+          "name:8": "Moonlit Solar Panels",
           "desc:8": "Advanced solar panels hold moonstone and also work at night. The plate under them has seen uranium and UU-matter, so this one takes a while.",
           "icon:10": {
             "id:8": "advancedsolars:advancedsolarpanel",
@@ -9587,7 +9730,7 @@
       },
       "rewards:9": {}
     },
-    "190:10": {
+    "193:10": {
       "questID:3": 57,
       "preRequisites:11": [
         56
@@ -9597,7 +9740,7 @@
       ],
       "properties:10": {
         "betterquesting:10": {
-          "name:8": "Gravitation chestplate",
+          "name:8": "Gravitation Chestplate",
           "desc:8": "The best thing you can wear, and a project of its own.",
           "icon:10": {
             "id:8": "gravisuit:gravisuit",
@@ -9634,7 +9777,7 @@
       },
       "rewards:9": {}
     },
-    "191:10": {
+    "194:10": {
       "questID:3": 209,
       "preRequisites:11": [
         0
@@ -9693,7 +9836,7 @@
       },
       "rewards:9": {}
     },
-    "192:10": {
+    "195:10": {
       "questID:3": 210,
       "preRequisites:11": [
         209
@@ -9703,7 +9846,7 @@
       ],
       "properties:10": {
         "betterquesting:10": {
-          "name:8": "Arcane ash",
+          "name:8": "Arcane Ash",
           "desc:8": "Burn arcane compound. It ends up in focuses, batteries and refiners.",
           "icon:10": {
             "id:8": "arsmagica2:arcane_ash",
@@ -9740,7 +9883,7 @@
       },
       "rewards:9": {}
     },
-    "193:10": {
+    "196:10": {
       "questID:3": 211,
       "preRequisites:11": [
         52
@@ -9750,7 +9893,7 @@
       ],
       "properties:10": {
         "betterquesting:10": {
-          "name:8": "The inscription table",
+          "name:8": "The Inscription Table",
           "desc:8": "Here you write a spell: a shape, what it does, and what makes it better. It tells you what the altar will want to see.",
           "icon:10": {
             "id:8": "arsmagica2:inscription_table",
@@ -9793,7 +9936,7 @@
       },
       "rewards:9": {}
     },
-    "194:10": {
+    "197:10": {
       "questID:3": 212,
       "preRequisites:11": [
         53,
@@ -9805,7 +9948,7 @@
       ],
       "properties:10": {
         "betterquesting:10": {
-          "name:8": "The spell book",
+          "name:8": "The Spell Book",
           "desc:8": "Carry your spells in one place. Hold the key and scroll.",
           "icon:10": {
             "id:8": "arsmagica2:spellbook",
@@ -9842,7 +9985,7 @@
       },
       "rewards:9": {}
     },
-    "195:10": {
+    "198:10": {
       "questID:3": 213,
       "preRequisites:11": [
         210
@@ -9852,7 +9995,7 @@
       ],
       "properties:10": {
         "betterquesting:10": {
-          "name:8": "Purified vinteum",
+          "name:8": "Purified Vinteum",
           "desc:8": "A cerublossom and a desert nova, with vinteum and arcane ash. One grows in the green, the other in the sand.",
           "icon:10": {
             "id:8": "arsmagica2:purified_vinteum_dust",
@@ -9889,7 +10032,7 @@
       },
       "rewards:9": {}
     },
-    "196:10": {
+    "199:10": {
       "questID:3": 214,
       "preRequisites:11": [
         49,
@@ -9903,7 +10046,7 @@
       ],
       "properties:10": {
         "betterquesting:10": {
-          "name:8": "The essence refiner",
+          "name:8": "The Essence Refiner",
           "desc:8": "An advanced machine block, a crystal and a lot of ash. It draws essences out of simple things. Arcane essence is just ash, five times over.",
           "icon:10": {
             "id:8": "arsmagica2:essence_refiner",
@@ -9946,7 +10089,7 @@
       },
       "rewards:9": {}
     },
-    "197:10": {
+    "200:10": {
       "questID:3": 215,
       "preRequisites:11": [
         209
@@ -9993,7 +10136,7 @@
       },
       "rewards:9": {}
     },
-    "198:10": {
+    "201:10": {
       "questID:3": 216,
       "preRequisites:11": [
         214
@@ -10003,7 +10146,7 @@
       ],
       "properties:10": {
         "betterquesting:10": {
-          "name:8": "All ten essences",
+          "name:8": "All Ten Essences",
           "desc:8": "Fire, water, earth, air, ice, lightning, nature, life, arcane and ender. Collect a few for the bigger spells.",
           "icon:10": {
             "id:8": "arsmagica2:essence_fire",
@@ -10058,7 +10201,7 @@
       },
       "rewards:9": {}
     },
-    "199:10": {
+    "202:10": {
       "questID:3": 217,
       "preRequisites:11": [
         214
@@ -10111,7 +10254,7 @@
       },
       "rewards:9": {}
     },
-    "200:10": {
+    "203:10": {
       "questID:3": 218,
       "preRequisites:11": [
         215
@@ -10121,7 +10264,7 @@
       ],
       "properties:10": {
         "betterquesting:10": {
-          "name:8": "The calefactor",
+          "name:8": "The Calefactor",
           "desc:8": "A furnace that runs on etherium and sometimes gives you more than you put in.",
           "icon:10": {
             "id:8": "arsmagica2:calefactor",
@@ -10158,7 +10301,7 @@
       },
       "rewards:9": {}
     },
-    "201:10": {
+    "204:10": {
       "questID:3": 219,
       "preRequisites:11": [
         209
@@ -10211,7 +10354,7 @@
       },
       "rewards:9": {}
     },
-    "202:10": {
+    "205:10": {
       "questID:3": 220,
       "preRequisites:11": [
         210
@@ -10221,7 +10364,7 @@
       ],
       "properties:10": {
         "betterquesting:10": {
-          "name:8": "The mana battery",
+          "name:8": "The Mana Battery",
           "desc:8": "It keeps etherium for a rainy day, and you can carry it off full.",
           "icon:10": {
             "id:8": "arsmagica2:mana_battery",
@@ -10258,7 +10401,7 @@
       },
       "rewards:9": {}
     },
-    "203:10": {
+    "206:10": {
       "questID:3": 221,
       "preRequisites:11": [
         210
@@ -10268,7 +10411,7 @@
       ],
       "properties:10": {
         "betterquesting:10": {
-          "name:8": "The magic broom",
+          "name:8": "The Magic Broom",
           "desc:8": "It sweeps up what lies on the floor and puts it in a chest. You have seen the film.",
           "icon:10": {
             "id:8": "arsmagica2:magic_broom",
@@ -10305,7 +10448,7 @@
       },
       "rewards:9": {}
     },
-    "204:10": {
+    "207:10": {
       "questID:3": 222,
       "preRequisites:11": [
         53
@@ -10315,7 +10458,7 @@
       ],
       "properties:10": {
         "betterquesting:10": {
-          "name:8": "Armor imbuement",
+          "name:8": "Armor Imbuement",
           "desc:8": "Two altars and an enchanting table make one of these. It puts powers on mage armour for skill you have earned by wearing it.",
           "icon:10": {
             "id:8": "arsmagica2:armor_imbuer",
@@ -10352,7 +10495,7 @@
       },
       "rewards:9": {}
     },
-    "205:10": {
+    "208:10": {
       "questID:3": 223,
       "preRequisites:11": [
         55
@@ -10405,7 +10548,7 @@
       },
       "rewards:9": {}
     },
-    "206:10": {
+    "209:10": {
       "questID:3": 224,
       "preRequisites:11": [
         223
@@ -10452,7 +10595,7 @@
       },
       "rewards:9": {}
     },
-    "207:10": {
+    "210:10": {
       "questID:3": 279,
       "preRequisites:11": [
         224
@@ -10499,7 +10642,7 @@
       },
       "rewards:9": {}
     },
-    "208:10": {
+    "211:10": {
       "questID:3": 225,
       "preRequisites:11": [
         279
@@ -10546,7 +10689,7 @@
       },
       "rewards:9": {}
     },
-    "209:10": {
+    "212:10": {
       "questID:3": 226,
       "preRequisites:11": [
         225
@@ -10556,7 +10699,7 @@
       ],
       "properties:10": {
         "betterquesting:10": {
-          "name:8": "The moonlight forge",
+          "name:8": "The Moonlight Forge",
           "desc:8": "It works by moonlight, and there is always moonlight here. A moonstone tool and an ingot of aurorianite, umbra or crystalline make the finest tools of the Aurorian.",
           "icon:10": {
             "id:8": "theaurorian:moonlightforge",
@@ -10593,7 +10736,7 @@
       },
       "rewards:9": {}
     },
-    "210:10": {
+    "213:10": {
       "questID:3": 227,
       "preRequisites:11": [
         223
@@ -10603,7 +10746,7 @@
       ],
       "properties:10": {
         "betterquesting:10": {
-          "name:8": "The scrapper",
+          "name:8": "The Scrapper",
           "desc:8": "Put loot you do not want into it and get the metal back.",
           "icon:10": {
             "id:8": "theaurorian:scrapper",
@@ -10640,7 +10783,7 @@
       },
       "rewards:9": {}
     },
-    "211:10": {
+    "214:10": {
       "questID:3": 228,
       "preRequisites:11": [
         56
@@ -10650,7 +10793,7 @@
       ],
       "properties:10": {
         "betterquesting:10": {
-          "name:8": "Hybrid panels",
+          "name:8": "Hybrid Panels",
           "desc:8": "Iridium and enriched sunnarium around an advanced panel. The last one, the ultimate panel, is a hobby.",
           "icon:10": {
             "id:8": "advancedsolars:hybridsolarpanel",
@@ -10687,7 +10830,7 @@
       },
       "rewards:9": {}
     },
-    "212:10": {
+    "215:10": {
       "questID:3": 229,
       "preRequisites:11": [
         49
@@ -10697,7 +10840,7 @@
       ],
       "properties:10": {
         "betterquesting:10": {
-          "name:8": "The advanced lappack",
+          "name:8": "The Advanced Lappack",
           "desc:8": "More power on your back than most villages use.",
           "icon:10": {
             "id:8": "gravisuit:advancedlappack",
@@ -10734,7 +10877,7 @@
       },
       "rewards:9": {}
     },
-    "213:10": {
+    "216:10": {
       "questID:3": 230,
       "preRequisites:11": [
         229
@@ -10781,7 +10924,7 @@
       },
       "rewards:9": {}
     },
-    "214:10": {
+    "217:10": {
       "questID:3": 231,
       "preRequisites:11": [
         230
@@ -10791,7 +10934,7 @@
       ],
       "properties:10": {
         "betterquesting:10": {
-          "name:8": "The vajra",
+          "name:8": "The Vajra",
           "desc:8": "It takes one block at a time, and it takes it at once.",
           "icon:10": {
             "id:8": "gravisuit:vajra",
@@ -10828,7 +10971,7 @@
       },
       "rewards:9": {}
     },
-    "215:10": {
+    "218:10": {
       "questID:3": 58,
       "preRequisites:11": [
         49
@@ -10838,7 +10981,7 @@
       ],
       "properties:10": {
         "betterquesting:10": {
-          "name:8": "Machine structure",
+          "name:8": "Machine Structure",
           "desc:8": "One advanced machine block makes sixteen.",
           "icon:10": {
             "id:8": "libvulpes:structuremachine",
@@ -10875,7 +11018,7 @@
       },
       "rewards:9": {}
     },
-    "216:10": {
+    "219:10": {
       "questID:3": 59,
       "preRequisites:11": [
         58,
@@ -10893,7 +11036,7 @@
       ],
       "properties:10": {
         "betterquesting:10": {
-          "name:8": "The guidance computer",
+          "name:8": "The Guidance Computer",
           "desc:8": "A greater focus between two moonstones, two diamond chipsets, and a finished piece of tamahagane between two enchanted gravitites.\n\nMagic, light, steam and steel. You have been everywhere. One way left to go.",
           "icon:10": {
             "id:8": "advancedrocketry:guidancecomputer",
@@ -10930,7 +11073,7 @@
       },
       "rewards:9": {}
     },
-    "217:10": {
+    "220:10": {
       "questID:3": 60,
       "preRequisites:11": [
         242,
@@ -10942,7 +11085,7 @@
       ],
       "properties:10": {
         "betterquesting:10": {
-          "name:8": "The assembling machine",
+          "name:8": "The Assembling Machine",
           "desc:8": "Khnumite guides it, as it did the lasers. Lay a launch pad, build a structure tower beside it and put this machine next to them. It scans the rocket you build and tells you what is missing.",
           "icon:10": {
             "id:8": "advancedrocketry:rocketbuilder",
@@ -10991,7 +11134,7 @@
       },
       "rewards:9": {}
     },
-    "218:10": {
+    "221:10": {
       "questID:3": 61,
       "preRequisites:11": [
         59,
@@ -11007,7 +11150,7 @@
       ],
       "properties:10": {
         "betterquesting:10": {
-          "name:8": "Lift-off",
+          "name:8": "Lift-Off",
           "desc:8": "A guidance computer, a seat, engines at the bottom and tanks above them. Fill it up, scan it once more, climb in.\n\nThree, two, one. Tick this off when you have left the ground.",
           "icon:10": {
             "id:8": "advancedrocketry:rocketmotor",
@@ -11044,7 +11187,7 @@
         }
       }
     },
-    "219:10": {
+    "222:10": {
       "questID:3": 232,
       "preRequisites:11": [
         125
@@ -11091,7 +11234,7 @@
       },
       "rewards:9": {}
     },
-    "220:10": {
+    "223:10": {
       "questID:3": 233,
       "preRequisites:11": [
         58
@@ -11101,7 +11244,7 @@
       ],
       "properties:10": {
         "betterquesting:10": {
-          "name:8": "Control circuits",
+          "name:8": "Control Circuits",
           "desc:8": "Quartz and redstone on a wooden board, with copper, gold or lapis. Every space machine has two or three of these, so make a stack of each.",
           "icon:10": {
             "id:8": "advancedrocketry:ic",
@@ -11150,7 +11293,7 @@
       },
       "rewards:9": {}
     },
-    "221:10": {
+    "224:10": {
       "questID:3": 234,
       "preRequisites:11": [
         233,
@@ -11211,7 +11354,7 @@
       },
       "rewards:9": {}
     },
-    "222:10": {
+    "225:10": {
       "questID:3": 235,
       "preRequisites:11": [
         234
@@ -11221,7 +11364,7 @@
       ],
       "properties:10": {
         "betterquesting:10": {
-          "name:8": "The electric arc furnace",
+          "name:8": "The Electric Arc Furnace",
           "desc:8": "Built of heatproof brick, and hot enough to turn sand into silicon and rutile into titanium. Both take their time.",
           "icon:10": {
             "id:8": "advancedrocketry:arcfurnace",
@@ -11264,7 +11407,7 @@
       },
       "rewards:9": {}
     },
-    "223:10": {
+    "226:10": {
       "questID:3": 236,
       "preRequisites:11": [
         235
@@ -11311,7 +11454,7 @@
       },
       "rewards:9": {}
     },
-    "224:10": {
+    "227:10": {
       "questID:3": 237,
       "preRequisites:11": [
         236
@@ -11321,7 +11464,7 @@
       ],
       "properties:10": {
         "betterquesting:10": {
-          "name:8": "Plates without cranking",
+          "name:8": "Plates without Cranking",
           "desc:8": "The small plate press stamps four plates out of a block of metal that stands on obsidian below it. The rolling machine does it properly, and makes sheets too.",
           "icon:10": {
             "id:8": "advancedrocketry:platepress",
@@ -11364,7 +11507,7 @@
       },
       "rewards:9": {}
     },
-    "225:10": {
+    "228:10": {
       "questID:3": 238,
       "preRequisites:11": [
         237
@@ -11374,7 +11517,7 @@
       ],
       "properties:10": {
         "betterquesting:10": {
-          "name:8": "The lathe",
+          "name:8": "The Lathe",
           "desc:8": "Two rods from one ingot.",
           "icon:10": {
             "id:8": "advancedrocketry:lathe",
@@ -11411,7 +11554,7 @@
       },
       "rewards:9": {}
     },
-    "226:10": {
+    "229:10": {
       "questID:3": 239,
       "preRequisites:11": [
         235
@@ -11458,7 +11601,7 @@
       },
       "rewards:9": {}
     },
-    "227:10": {
+    "230:10": {
       "questID:3": 240,
       "preRequisites:11": [
         239
@@ -11468,7 +11611,7 @@
       ],
       "properties:10": {
         "betterquesting:10": {
-          "name:8": "The crystallizer",
+          "name:8": "The Crystallizer",
           "desc:8": "It grows one perfect crystal of silicon out of an ingot and a nugget.",
           "icon:10": {
             "id:8": "advancedrocketry:crystallizer",
@@ -11505,7 +11648,7 @@
       },
       "rewards:9": {}
     },
-    "228:10": {
+    "231:10": {
       "questID:3": 241,
       "preRequisites:11": [
         240
@@ -11515,7 +11658,7 @@
       ],
       "properties:10": {
         "betterquesting:10": {
-          "name:8": "The cutting machine",
+          "name:8": "The Cutting Machine",
           "desc:8": "It slices the crystal into wafers, and later the finished plate into circuits. Do not stand in it.",
           "icon:10": {
             "id:8": "advancedrocketry:cuttingmachine",
@@ -11558,7 +11701,7 @@
       },
       "rewards:9": {}
     },
-    "229:10": {
+    "232:10": {
       "questID:3": 242,
       "preRequisites:11": [
         241
@@ -11568,7 +11711,7 @@
       ],
       "properties:10": {
         "betterquesting:10": {
-          "name:8": "The precision assembler",
+          "name:8": "The Precision Assembler",
           "desc:8": "Two advanced circuits for hands. Gold, redstone and a wafer go in, a circuit plate comes out, and the cutting machine makes four basic circuits of it.",
           "icon:10": {
             "id:8": "advancedrocketry:precisionassemblingmachine",
@@ -11611,7 +11754,7 @@
       },
       "rewards:9": {}
     },
-    "230:10": {
+    "233:10": {
       "questID:3": 243,
       "preRequisites:11": [
         242
@@ -11621,7 +11764,7 @@
       ],
       "properties:10": {
         "betterquesting:10": {
-          "name:8": "Advanced space circuits",
+          "name:8": "Advanced Space Circuits",
           "desc:8": "The same again with a whole block of redstone. The laser etcher makes twice as many at a time.",
           "icon:10": {
             "id:8": "advancedrocketry:ic",
@@ -11658,7 +11801,7 @@
       },
       "rewards:9": {}
     },
-    "231:10": {
+    "234:10": {
       "questID:3": 244,
       "preRequisites:11": [
         237,
@@ -11670,7 +11813,7 @@
       ],
       "properties:10": {
         "betterquesting:10": {
-          "name:8": "Engines and tanks",
+          "name:8": "Engines and Tanks",
           "desc:8": "The engine is lined with zirconium, which does not melt. Put as many engines under the rocket as it is heavy, and enough fuel tanks above them. Do not forget the seat.",
           "icon:10": {
             "id:8": "advancedrocketry:rocketmotor",
@@ -11719,7 +11862,7 @@
       },
       "rewards:9": {}
     },
-    "232:10": {
+    "235:10": {
       "questID:3": 245,
       "preRequisites:11": [
         242
@@ -11729,7 +11872,7 @@
       ],
       "properties:10": {
         "betterquesting:10": {
-          "name:8": "Hydrogen and oxygen",
+          "name:8": "Hydrogen and Oxygen",
           "desc:8": "The electrolyser takes water apart. The oxygen goes into the rocket fuel and into your suit.",
           "icon:10": {
             "id:8": "advancedrocketry:electrolyser",
@@ -11766,7 +11909,7 @@
       },
       "rewards:9": {}
     },
-    "233:10": {
+    "236:10": {
       "questID:3": 246,
       "preRequisites:11": [
         245,
@@ -11778,8 +11921,8 @@
       ],
       "properties:10": {
         "betterquesting:10": {
-          "name:8": "Rocket fuel",
-          "desc:8": "Kerosene and oxygen, like the big rockets. BuildCraft's distiller makes light fuel out of oil, the electrolyser makes oxygen out of water, and the chemical reactor puts them together, carefully. The fueling station fills the rocket on the pad; link the two with a linker.",
+          "name:8": "Rocket Fuel",
+          "desc:8": "Two ways lead to it, and both need oxygen from the electrolyser.\n\nThe quick one is kerosene, like the big rockets: BuildCraft's distiller makes light fuel out of oil. The one that never runs dry is alcohol, like the first rockets: neutral spirit from Extra Trees' distillery. It gives as much, but it takes its time.\n\nThe chemical reactor puts them together, carefully. The fueling station fills the rocket on the pad; link the two with a linker.",
           "icon:10": {
             "id:8": "advancedrocketry:chemicalreactor",
             "Count:3": 1,
@@ -11827,12 +11970,12 @@
       },
       "rewards:9": {}
     },
-    "234:10": {
+    "237:10": {
       "questID:3": 247,
       "preRequisites:11": [
         237,
         246,
-        124
+        283
       ],
       "preRequisiteTypes:7": [
         1,
@@ -11841,7 +11984,7 @@
       ],
       "properties:10": {
         "betterquesting:10": {
-          "name:8": "The space suit",
+          "name:8": "The Space Suit",
           "desc:8": "It keeps you warm and full of air, as long as there is oxygen in the tanks. Two of Railcraft's zinc and silver batteries keep it running, as they did on the real Moon. The suit workstation puts tanks in, and the gas charge pad fills them.",
           "icon:10": {
             "id:8": "advancedrocketry:spacehelmet",
@@ -11902,7 +12045,7 @@
       },
       "rewards:9": {}
     },
-    "235:10": {
+    "238:10": {
       "questID:3": 248,
       "preRequisites:11": [
         60
@@ -11912,7 +12055,7 @@
       ],
       "properties:10": {
         "betterquesting:10": {
-          "name:8": "Mission control",
+          "name:8": "Mission Control",
           "desc:8": "Link the monitoring station to the rocket and launch it from a safe distance.",
           "icon:10": {
             "id:8": "advancedrocketry:monitoringstation",
@@ -11949,7 +12092,7 @@
       },
       "rewards:9": {}
     },
-    "236:10": {
+    "239:10": {
       "questID:3": 249,
       "preRequisites:11": [
         61
@@ -11959,7 +12102,7 @@
       ],
       "properties:10": {
         "betterquesting:10": {
-          "name:8": "One small step",
+          "name:8": "One Small Step",
           "desc:8": "Program a planet chip, fly to the Moon and look back. Bring something home.\n\nTick this off when you have stood there.",
           "icon:10": {
             "id:8": "advancedrocketry:planetidchip",
@@ -11996,7 +12139,7 @@
         }
       }
     },
-    "237:10": {
+    "240:10": {
       "questID:3": 250,
       "preRequisites:11": [
         61
@@ -12049,7 +12192,7 @@
       },
       "rewards:9": {}
     },
-    "238:10": {
+    "241:10": {
       "questID:3": 251,
       "preRequisites:11": [
         61
@@ -12059,7 +12202,7 @@
       ],
       "properties:10": {
         "betterquesting:10": {
-          "name:8": "The observatory",
+          "name:8": "The Observatory",
           "desc:8": "Look for asteroids, and feed what you learn to the data processor to discover new planets.",
           "icon:10": {
             "id:8": "advancedrocketry:observatory",
@@ -12096,7 +12239,7 @@
       },
       "rewards:9": {}
     },
-    "239:10": {
+    "242:10": {
       "questID:3": 252,
       "preRequisites:11": [
         249,
@@ -12108,7 +12251,7 @@
       ],
       "properties:10": {
         "betterquesting:10": {
-          "name:8": "A place of your own",
+          "name:8": "A Place of Your Own",
           "desc:8": "The station assembler packs whatever you build into one box. Fly it up and it unfolds. Bring air.",
           "icon:10": {
             "id:8": "advancedrocketry:stationbuilder",
@@ -12145,7 +12288,7 @@
       },
       "rewards:9": {}
     },
-    "240:10": {
+    "243:10": {
       "questID:3": 253,
       "preRequisites:11": [
         252
@@ -12155,7 +12298,7 @@
       ],
       "properties:10": {
         "betterquesting:10": {
-          "name:8": "Something to breathe",
+          "name:8": "Something to Breathe",
           "desc:8": "An oxygen vent fills a sealed room, and the seal detector finds the hole you left. The scrubber takes the stale air out.",
           "icon:10": {
             "id:8": "advancedrocketry:oxygenvent",
@@ -12204,7 +12347,7 @@
       },
       "rewards:9": {}
     },
-    "241:10": {
+    "244:10": {
       "questID:3": 254,
       "preRequisites:11": [
         61
@@ -12251,7 +12394,7 @@
       },
       "rewards:9": {}
     },
-    "242:10": {
+    "245:10": {
       "questID:3": 255,
       "preRequisites:11": [
         252
@@ -12261,7 +12404,7 @@
       ],
       "properties:10": {
         "betterquesting:10": {
-          "name:8": "The warp core",
+          "name:8": "The Warp Core",
           "desc:8": "Your station does not have to stay where it is. Other suns have planets too.",
           "icon:10": {
             "id:8": "advancedrocketry:warpcore",
@@ -12304,7 +12447,7 @@
       },
       "rewards:9": {}
     },
-    "243:10": {
+    "246:10": {
       "questID:3": 256,
       "preRequisites:11": [
         255
@@ -12314,7 +12457,7 @@
       ],
       "properties:10": {
         "betterquesting:10": {
-          "name:8": "A new sky",
+          "name:8": "A New Sky",
           "desc:8": "The terraformer changes the air of a whole world, slowly. Some day you will take your helmet off there.",
           "icon:10": {
             "id:8": "advancedrocketry:terraformer",
@@ -12351,7 +12494,7 @@
       },
       "rewards:9": {}
     },
-    "244:10": {
+    "247:10": {
       "questID:3": 257,
       "preRequisites:11": [
         254
@@ -12361,7 +12504,7 @@
       ],
       "properties:10": {
         "betterquesting:10": {
-          "name:8": "The hovercraft",
+          "name:8": "The Hovercraft",
           "desc:8": "Because why would you walk?",
           "icon:10": {
             "id:8": "advancedrocketry:hovercraft",
@@ -12398,7 +12541,7 @@
       },
       "rewards:9": {}
     },
-    "245:10": {
+    "248:10": {
       "questID:3": 258,
       "preRequisites:11": [
         252
@@ -12408,7 +12551,7 @@
       ],
       "properties:10": {
         "betterquesting:10": {
-          "name:8": "The orbital laser drill",
+          "name:8": "The Orbital Laser Drill",
           "desc:8": "The quarry's big brother. It sits on a station and shines down.",
           "icon:10": {
             "id:8": "advancedrocketry:spacelaser",
@@ -12445,7 +12588,7 @@
       },
       "rewards:9": {}
     },
-    "246:10": {
+    "249:10": {
       "questID:3": 259,
       "preRequisites:11": [
         255
@@ -12492,7 +12635,7 @@
         }
       }
     },
-    "247:10": {
+    "250:10": {
       "questID:3": 260,
       "preRequisites:11": [
         0
@@ -12502,7 +12645,7 @@
       ],
       "properties:10": {
         "betterquesting:10": {
-          "name:8": "The vineyard",
+          "name:8": "The Vineyard",
           "desc:8": "Red, green and purple. Seeds go into farmland, and the vines climb along rope between fence posts.",
           "icon:10": {
             "id:8": "growthcraft_grapes:grape",
@@ -12539,7 +12682,7 @@
       },
       "rewards:9": {}
     },
-    "248:10": {
+    "251:10": {
       "questID:3": 261,
       "preRequisites:11": [
         260
@@ -12549,7 +12692,7 @@
       ],
       "properties:10": {
         "betterquesting:10": {
-          "name:8": "The brew kettle",
+          "name:8": "The Brew Kettle",
           "desc:8": "It stands over a fire and boils grain and hops into wort, or milk into something else.",
           "icon:10": {
             "id:8": "growthcraft_cellar:brew_kettle",
@@ -12586,7 +12729,7 @@
       },
       "rewards:9": {}
     },
-    "249:10": {
+    "252:10": {
       "questID:3": 262,
       "preRequisites:11": [
         260
@@ -12633,7 +12776,7 @@
       },
       "rewards:9": {}
     },
-    "250:10": {
+    "253:10": {
       "questID:3": 263,
       "preRequisites:11": [
         264
@@ -12680,7 +12823,7 @@
       },
       "rewards:9": {}
     },
-    "251:10": {
+    "254:10": {
       "questID:3": 264,
       "preRequisites:11": [
         261,
@@ -12692,7 +12835,7 @@
       ],
       "properties:10": {
         "betterquesting:10": {
-          "name:8": "The fermentation barrel",
+          "name:8": "The Fermentation Barrel",
           "desc:8": "Juice and yeast, a closed lid and time.",
           "icon:10": {
             "id:8": "growthcraft_cellar:ferment_barrel",
@@ -12735,7 +12878,7 @@
       },
       "rewards:9": {}
     },
-    "252:10": {
+    "255:10": {
       "questID:3": 265,
       "preRequisites:11": [
         0
@@ -12745,7 +12888,7 @@
       ],
       "properties:10": {
         "betterquesting:10": {
-          "name:8": "The bee box",
+          "name:8": "The Bee Box",
           "desc:8": "Growthcraft's bees live here and make honey. Flowers nearby help. They get on well with Forestry's, but do not marry.",
           "icon:10": {
             "id:8": "growthcraft_bees:beebox",
@@ -12782,7 +12925,7 @@
       },
       "rewards:9": {}
     },
-    "253:10": {
+    "256:10": {
       "questID:3": 266,
       "preRequisites:11": [
         265
@@ -12792,7 +12935,7 @@
       ],
       "properties:10": {
         "betterquesting:10": {
-          "name:8": "Honey and mead",
+          "name:8": "Honey and Mead",
           "desc:8": "A jar of honey, or a barrel of what the Vikings drank.",
           "icon:10": {
             "id:8": "growthcraft_bees:honey_jar",
@@ -12829,7 +12972,7 @@
       },
       "rewards:9": {}
     },
-    "254:10": {
+    "257:10": {
       "questID:3": 267,
       "preRequisites:11": [
         0
@@ -12876,7 +13019,7 @@
       },
       "rewards:9": {}
     },
-    "255:10": {
+    "258:10": {
       "questID:3": 268,
       "preRequisites:11": [
         267
@@ -12929,7 +13072,7 @@
       },
       "rewards:9": {}
     },
-    "256:10": {
+    "259:10": {
       "questID:3": 269,
       "preRequisites:11": [
         267
@@ -12939,7 +13082,7 @@
       ],
       "properties:10": {
         "betterquesting:10": {
-          "name:8": "The cheese vat",
+          "name:8": "The Cheese Vat",
           "desc:8": "Warm milk, rennet and a starter culture. It makes curds for ten kinds of cheese, and ricotta on the side.",
           "icon:10": {
             "id:8": "growthcraft_milk:cheese_vat",
@@ -12976,7 +13119,7 @@
       },
       "rewards:9": {}
     },
-    "257:10": {
+    "260:10": {
       "questID:3": 270,
       "preRequisites:11": [
         269
@@ -12986,7 +13129,7 @@
       ],
       "properties:10": {
         "betterquesting:10": {
-          "name:8": "The cheese press",
+          "name:8": "The Cheese Press",
           "desc:8": "Squeeze the curds, then wait. Some cheeses want wax, some want to age. All of them fill you up very well.",
           "icon:10": {
             "id:8": "growthcraft_milk:cheese_press",
@@ -13029,7 +13172,7 @@
       },
       "rewards:9": {}
     },
-    "258:10": {
+    "261:10": {
       "questID:3": 271,
       "preRequisites:11": [
         268
@@ -13039,7 +13182,7 @@
       ],
       "properties:10": {
         "betterquesting:10": {
-          "name:8": "Ice cream and yogurt",
+          "name:8": "Ice Cream and Yogurt",
           "desc:8": "Eight flavours each. The food journal likes that.",
           "icon:10": {
             "id:8": "growthcraft_milk:ice_cream",
@@ -13076,7 +13219,7 @@
       },
       "rewards:9": {}
     },
-    "259:10": {
+    "262:10": {
       "questID:3": 272,
       "preRequisites:11": [
         0
@@ -13086,7 +13229,7 @@
       ],
       "properties:10": {
         "betterquesting:10": {
-          "name:8": "Red alloy wire",
+          "name:8": "Red Alloy Wire",
           "desc:8": "It runs up walls and across ceilings, and carries a signal far further than dust.",
           "icon:10": {
             "id:8": "projectred-transmission:wire",
@@ -13123,7 +13266,7 @@
       },
       "rewards:9": {}
     },
-    "260:10": {
+    "263:10": {
       "questID:3": 273,
       "preRequisites:11": [
         272
@@ -13133,7 +13276,7 @@
       ],
       "properties:10": {
         "betterquesting:10": {
-          "name:8": "Insulated wire",
+          "name:8": "Insulated Wire",
           "desc:8": "Sixteen colours that do not touch each other. A bundled cable takes all of them at once.",
           "icon:10": {
             "id:8": "projectred-transmission:wire",
@@ -13176,7 +13319,7 @@
       },
       "rewards:9": {}
     },
-    "261:10": {
+    "264:10": {
       "questID:3": 274,
       "preRequisites:11": [
         272
@@ -13186,7 +13329,7 @@
       ],
       "properties:10": {
         "betterquesting:10": {
-          "name:8": "Logic gates",
+          "name:8": "Logic Gates",
           "desc:8": "OR, NOR, NOT, AND, timers, counters and more, one block each. Right click with the screwdriver to set them.",
           "icon:10": {
             "id:8": "projectred-integration:gate",
@@ -13242,7 +13385,7 @@
         }
       }
     },
-    "262:10": {
+    "265:10": {
       "questID:3": 275,
       "preRequisites:11": [
         274
@@ -13252,7 +13395,7 @@
       ],
       "properties:10": {
         "betterquesting:10": {
-          "name:8": "Your own chips",
+          "name:8": "Your Own Chips",
           "desc:8": "Draw a circuit on a blueprint at the IC workbench and print it. A whole room of redstone in one block.",
           "icon:10": {
             "id:8": "projectred-fabrication:ic_machine",
@@ -13295,7 +13438,7 @@
       },
       "rewards:9": {}
     },
-    "263:10": {
+    "266:10": {
       "questID:3": 276,
       "preRequisites:11": [
         275
@@ -13305,7 +13448,7 @@
       ],
       "properties:10": {
         "betterquesting:10": {
-          "name:8": "The IC printer",
+          "name:8": "The IC Printer",
           "desc:8": "It prints the blueprint onto a chip, with the parts you feed it.",
           "icon:10": {
             "id:8": "projectred-fabrication:ic_machine",
@@ -13342,7 +13485,7 @@
       },
       "rewards:9": {}
     },
-    "264:10": {
+    "267:10": {
       "questID:3": 277,
       "preRequisites:11": [
         272
@@ -13389,7 +13532,7 @@
       },
       "rewards:9": {}
     },
-    "265:10": {
+    "268:10": {
       "questID:3": 278,
       "preRequisites:11": [
         274
@@ -13436,7 +13579,7 @@
       },
       "rewards:9": {}
     },
-    "266:10": {
+    "269:10": {
       "questID:3": 62,
       "preRequisites:11": [
         0
@@ -13483,7 +13626,7 @@
       },
       "rewards:9": {}
     },
-    "267:10": {
+    "270:10": {
       "questID:3": 63,
       "preRequisites:11": [
         0
@@ -13543,7 +13686,7 @@
         }
       }
     },
-    "268:10": {
+    "271:10": {
       "questID:3": 64,
       "preRequisites:11": [
         0
@@ -13590,7 +13733,7 @@
       },
       "rewards:9": {}
     },
-    "269:10": {
+    "272:10": {
       "questID:3": 65,
       "preRequisites:11": [
         0
@@ -13637,7 +13780,7 @@
       },
       "rewards:9": {}
     },
-    "270:10": {
+    "273:10": {
       "questID:3": 66,
       "preRequisites:11": [
         0
@@ -13684,7 +13827,7 @@
       },
       "rewards:9": {}
     },
-    "271:10": {
+    "274:10": {
       "questID:3": 67,
       "preRequisites:11": [
         0
@@ -13731,7 +13874,7 @@
       },
       "rewards:9": {}
     },
-    "272:10": {
+    "275:10": {
       "questID:3": 68,
       "preRequisites:11": [
         0
@@ -13778,7 +13921,7 @@
       },
       "rewards:9": {}
     },
-    "273:10": {
+    "276:10": {
       "questID:3": 69,
       "preRequisites:11": [
         0
@@ -13825,7 +13968,7 @@
       },
       "rewards:9": {}
     },
-    "274:10": {
+    "277:10": {
       "questID:3": 70,
       "preRequisites:11": [
         3
@@ -13835,7 +13978,7 @@
       ],
       "properties:10": {
         "betterquesting:10": {
-          "name:8": "The hungry tree",
+          "name:8": "The Hungry Tree",
           "desc:8": "The alicio tree has a face, and it screams when it grows up. Feed the face rotten flesh or glowstone and animals come from all around.\n\nTry not to look at it at night.",
           "icon:10": {
             "id:8": "betterwithaddons:sapling_luretree",
@@ -13885,7 +14028,7 @@
         }
       }
     },
-    "275:10": {
+    "278:10": {
       "questID:3": 71,
       "preRequisites:11": [
         3
@@ -13895,7 +14038,7 @@
       ],
       "properties:10": {
         "betterquesting:10": {
-          "name:8": "The leaf that never stops",
+          "name:8": "The Leaf That Never Stops",
           "desc:8": "An ecksie sapling grows no wood, only a flat carpet of leaves, for ever. There is a multi-farm circuit that does nothing but trim it.",
           "icon:10": {
             "id:8": "betterwithaddons:ecksie_sapling",
@@ -13932,7 +14075,7 @@
       },
       "rewards:9": {}
     },
-    "276:10": {
+    "279:10": {
       "questID:3": 72,
       "preRequisites:11": [
         3
@@ -13942,7 +14085,7 @@
       ],
       "properties:10": {
         "betterquesting:10": {
-          "name:8": "Sleeping beauty",
+          "name:8": "Sleeping Beauty",
           "desc:8": "Plant a thorny vine seed at the foot of a wall and it hugs the building until nobody wants to climb it any more. You included.",
           "icon:10": {
             "id:8": "betterwithaddons:thorn_rose",
@@ -13979,7 +14122,7 @@
       },
       "rewards:9": {}
     },
-    "277:10": {
+    "280:10": {
       "questID:3": 73,
       "preRequisites:11": [
         3
@@ -13989,7 +14132,7 @@
       ],
       "properties:10": {
         "betterquesting:10": {
-          "name:8": "Up and down again",
+          "name:8": "Up and Down Again",
           "desc:8": "Click a scaffold with another in your hand and it stacks upwards. Climb it like a ladder. Break the lowest one and the whole tower comes down. Tie rope to it for a rope bridge.",
           "icon:10": {
             "id:8": "betterwithaddons:scaffold",
@@ -14026,7 +14169,7 @@
       },
       "rewards:9": {}
     },
-    "278:10": {
+    "281:10": {
       "questID:3": 74,
       "preRequisites:11": [
         3
@@ -14036,7 +14179,7 @@
       ],
       "properties:10": {
         "betterquesting:10": {
-          "name:8": "The builder's tools",
+          "name:8": "The Builder's Tools",
           "desc:8": "The carpenter saw cuts planks and furniture in no time, puts them in your pocket, and places them again with a right click. The mason pick does the same for bricks, and the match pick places your torches.",
           "icon:10": {
             "id:8": "betterwithaddons:steel_carpentersaw",
@@ -14073,7 +14216,7 @@
       },
       "rewards:9": {}
     },
-    "279:10": {
+    "282:10": {
       "questID:3": 75,
       "preRequisites:11": [
         4
@@ -14107,7 +14250,7 @@
       },
       "rewards:9": {}
     },
-    "280:10": {
+    "283:10": {
       "questID:3": 76,
       "preRequisites:11": [
         10
@@ -14117,7 +14260,7 @@
       ],
       "properties:10": {
         "betterquesting:10": {
-          "name:8": "The chute",
+          "name:8": "The Chute",
           "desc:8": "A hopper with several holes. What goes in at the top comes out below, completely at random, until you power it. Then it takes turns.",
           "icon:10": {
             "id:8": "betterwithaddons:chute",
@@ -14154,7 +14297,7 @@
       },
       "rewards:9": {}
     },
-    "281:10": {
+    "284:10": {
       "questID:3": 77,
       "preRequisites:11": [
         3
@@ -14164,7 +14307,7 @@
       ],
       "properties:10": {
         "betterquesting:10": {
-          "name:8": "It sees your flag",
+          "name:8": "It Sees Your Flag",
           "desc:8": "The banner detector notices one particular banner from far away, also when somebody wears it on their head. Make a door that knows your friends.",
           "icon:10": {
             "id:8": "betterwithaddons:banner_detector",
@@ -14201,7 +14344,7 @@
       },
       "rewards:9": {}
     },
-    "282:10": {
+    "285:10": {
       "questID:3": 78,
       "preRequisites:11": [
         3
@@ -14872,90 +15015,97 @@
           "sizeY:3": 24
         },
         "20:10": {
+          "id:3": 283,
+          "x:3": 348,
+          "y:3": 168,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "21:10": {
           "id:3": 125,
           "x:3": 288,
           "y:3": 208,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
-        "21:10": {
+        "22:10": {
           "id:3": 126,
           "x:3": 228,
           "y:3": 148,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
-        "22:10": {
+        "23:10": {
           "id:3": 127,
           "x:3": 228,
           "y:3": 188,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
-        "23:10": {
+        "24:10": {
           "id:3": 128,
           "x:3": 168,
           "y:3": 68,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
-        "24:10": {
+        "25:10": {
           "id:3": 129,
           "x:3": 168,
           "y:3": 28,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
-        "25:10": {
+        "26:10": {
           "id:3": 130,
           "x:3": 228,
           "y:3": 48,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
-        "26:10": {
+        "27:10": {
           "id:3": 131,
           "x:3": 168,
           "y:3": -12,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
-        "27:10": {
+        "28:10": {
           "id:3": 132,
           "x:3": 228,
           "y:3": 8,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
-        "28:10": {
+        "29:10": {
           "id:3": 133,
           "x:3": 168,
           "y:3": 268,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
-        "29:10": {
+        "30:10": {
           "id:3": 134,
           "x:3": 168,
           "y:3": 348,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
-        "30:10": {
+        "31:10": {
           "id:3": 135,
           "x:3": 48,
           "y:3": 48,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
-        "31:10": {
+        "32:10": {
           "id:3": 136,
           "x:3": 168,
           "y:3": 308,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
-        "32:10": {
+        "33:10": {
           "id:3": 137,
           "x:3": 168,
           "y:3": 228,
@@ -15391,272 +15541,286 @@
       "order:3": 6,
       "quests:9": {
         "0:10": {
+          "id:3": 284,
+          "x:3": -12,
+          "y:3": 338,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "1:10": {
+          "id:3": 285,
+          "x:3": 48,
+          "y:3": 338,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "2:10": {
           "id:3": 42,
           "x:3": -18,
           "y:3": 177,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
-        "1:10": {
+        "3:10": {
           "id:3": 43,
           "x:3": 42,
           "y:3": 292,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
-        "2:10": {
+        "4:10": {
           "id:3": 44,
           "x:3": 42,
           "y:3": 62,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
-        "3:10": {
+        "5:10": {
           "id:3": 45,
           "x:3": 102,
           "y:3": 42,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
-        "4:10": {
+        "6:10": {
           "id:3": 46,
           "x:3": 102,
-          "y:3": 282,
+          "y:3": 202,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
-        "5:10": {
+        "7:10": {
           "id:3": 47,
           "x:3": 102,
           "y:3": 82,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
-        "6:10": {
+        "8:10": {
           "id:3": 48,
           "x:3": 228,
-          "y:3": 168,
+          "y:3": 328,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
-        "7:10": {
+        "9:10": {
           "id:3": 49,
           "x:3": 222,
-          "y:3": 202,
+          "y:3": 242,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
-        "8:10": {
+        "10:10": {
           "id:3": 50,
           "x:3": 108,
           "y:3": 468,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
-        "9:10": {
+        "11:10": {
           "id:3": 51,
           "x:3": -12,
           "y:3": 528,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
-        "10:10": {
+        "12:10": {
           "id:3": 180,
           "x:3": 42,
           "y:3": 182,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
-        "11:10": {
+        "13:10": {
           "id:3": 181,
           "x:3": 42,
           "y:3": 102,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
-        "12:10": {
+        "14:10": {
           "id:3": 182,
           "x:3": 108,
-          "y:3": 168,
+          "y:3": 128,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
-        "13:10": {
+        "15:10": {
           "id:3": 183,
           "x:3": 102,
-          "y:3": 122,
-          "sizeX:3": 36,
-          "sizeY:3": 36
-        },
-        "14:10": {
-          "id:3": 184,
-          "x:3": 102,
-          "y:3": 202,
-          "sizeX:3": 36,
-          "sizeY:3": 36
-        },
-        "15:10": {
-          "id:3": 185,
-          "x:3": 162,
-          "y:3": 202,
+          "y:3": 242,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
         "16:10": {
-          "id:3": 186,
-          "x:3": 162,
+          "id:3": 184,
+          "x:3": 102,
           "y:3": 282,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
         "17:10": {
-          "id:3": 187,
-          "x:3": 108,
-          "y:3": 248,
-          "sizeX:3": 24,
-          "sizeY:3": 24
+          "id:3": 185,
+          "x:3": 162,
+          "y:3": 242,
+          "sizeX:3": 36,
+          "sizeY:3": 36
         },
         "18:10": {
-          "id:3": 188,
-          "x:3": 168,
-          "y:3": 248,
-          "sizeX:3": 24,
-          "sizeY:3": 24
+          "id:3": 186,
+          "x:3": 162,
+          "y:3": 202,
+          "sizeX:3": 36,
+          "sizeY:3": 36
         },
         "19:10": {
-          "id:3": 189,
+          "id:3": 187,
           "x:3": 108,
           "y:3": 368,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "20:10": {
-          "id:3": 190,
+          "id:3": 188,
           "x:3": 168,
-          "y:3": -12,
+          "y:3": 288,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "21:10": {
-          "id:3": 191,
+          "id:3": 189,
+          "x:3": 108,
+          "y:3": 328,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "22:10": {
+          "id:3": 190,
           "x:3": 168,
           "y:3": 28,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
-        "22:10": {
-          "id:3": 192,
-          "x:3": 102,
-          "y:3": 322,
-          "sizeX:3": 36,
-          "sizeY:3": 36
-        },
         "23:10": {
-          "id:3": 193,
+          "id:3": 191,
           "x:3": 168,
-          "y:3": 328,
+          "y:3": -12,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "24:10": {
+          "id:3": 192,
+          "x:3": 102,
+          "y:3": 162,
+          "sizeX:3": 36,
+          "sizeY:3": 36
+        },
+        "25:10": {
+          "id:3": 193,
+          "x:3": 168,
+          "y:3": 168,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "26:10": {
           "id:3": 194,
           "x:3": 102,
           "y:3": 402,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
-        "25:10": {
+        "27:10": {
           "id:3": 195,
           "x:3": 168,
           "y:3": 108,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
-        "26:10": {
+        "28:10": {
           "id:3": 196,
           "x:3": 168,
           "y:3": 388,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
-        "27:10": {
+        "29:10": {
           "id:3": 197,
           "x:3": 228,
-          "y:3": 288,
+          "y:3": 208,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
-        "28:10": {
+        "30:10": {
           "id:3": 198,
           "x:3": 48,
           "y:3": 148,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
-        "29:10": {
+        "31:10": {
           "id:3": 199,
           "x:3": 168,
           "y:3": 428,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
-        "30:10": {
+        "32:10": {
           "id:3": 200,
-          "x:3": 288,
-          "y:3": 168,
-          "sizeX:3": 24,
-          "sizeY:3": 24
-        },
-        "31:10": {
-          "id:3": 201,
           "x:3": 288,
           "y:3": 208,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
-        "32:10": {
-          "id:3": 202,
-          "x:3": 168,
-          "y:3": 168,
-          "sizeX:3": 24,
-          "sizeY:3": 24
-        },
         "33:10": {
-          "id:3": 203,
+          "id:3": 201,
           "x:3": 288,
           "y:3": 248,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "34:10": {
-          "id:3": 204,
-          "x:3": 348,
-          "y:3": 248,
+          "id:3": 202,
+          "x:3": 168,
+          "y:3": 328,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "35:10": {
-          "id:3": 205,
-          "x:3": 408,
-          "y:3": 248,
+          "id:3": 203,
+          "x:3": 288,
+          "y:3": 288,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "36:10": {
-          "id:3": 206,
-          "x:3": 468,
-          "y:3": 248,
+          "id:3": 204,
+          "x:3": 348,
+          "y:3": 288,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "37:10": {
+          "id:3": 205,
+          "x:3": 408,
+          "y:3": 288,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "38:10": {
+          "id:3": 206,
+          "x:3": 468,
+          "y:3": 288,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "39:10": {
           "id:3": 207,
           "x:3": 162,
           "y:3": 62,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
-        "38:10": {
+        "40:10": {
           "id:3": 208,
           "x:3": 168,
           "y:3": 468,

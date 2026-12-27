@@ -36,7 +36,8 @@ An aqueduct that ends at a Railcraft water tank also fills the tank.
 
 - IC2 Classic's stone macerator only takes what is on its own list: ores give one dust and every other time a second, and nothing else grinds clay to dust.
 - Railcraft's rock crusher gives a dust of IC2 Classic's for an ore, every other time a second, and at times nuggets of another metal. Lead, nickel and zinc become nuggets, up to 15 for an ore.
-- Advanced Rocketry's rocket fuel is made of BuildCraft's light fuel and oxygen instead of hydrogen and oxygen.
+- Railcraft's battery blocks hold ten times as much and give it out five times as fast, enough for one or two to run a rock crusher.
+- Advanced Rocketry's rocket fuel is made of oxygen and either BuildCraft's light fuel or Extra Trees' neutral spirit, instead of hydrogen.
 
 ## Recipe pages
 

@@ -7,14 +7,15 @@ import java.util.List;
 import java.util.stream.Collectors;
 import java.util.stream.Stream;
 
-/** Found by the mod loader, which applies these patches once the other mods' classes are available. One file per patched mod. */
+/** Found by the mod loader, which applies these patches once the other mods' classes are available. One file per patched mod, and one for what aqueducts do for Railcraft. */
 public class MixinLoader implements ILateMixinLoader {
 
     @Override
     public List<String> getMixinConfigs() {
-        return Stream.of("forestry", "ic2", "betterwithaddons", "railcraft").filter(Loader::isModLoaded)
-                // The tank is filled by the other mod's aqueducts.
-                .filter(mod -> !mod.equals("railcraft") || Loader.isModLoaded("betterwithaddons"))
-                .map(mod -> "mixins." + Tags.MOD_ID + "." + mod + ".json").collect(Collectors.toList());
+        List<String> patches = Stream.of("forestry", "ic2", "betterwithaddons", "railcraft").filter(Loader::isModLoaded).collect(Collectors.toList());
+        if (patches.contains("railcraft") && patches.contains("betterwithaddons")) {
+            patches.add("aqueduct");
+        }
+        return patches.stream().map(patch -> "mixins." + Tags.MOD_ID + "." + patch + ".json").collect(Collectors.toList());
     }
 }
