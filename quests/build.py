@@ -2,10 +2,9 @@
 
 ids.json keeps the number of every quest. Players' progress hangs on those numbers, so an entry there never changes.
 Raise VERSION with every change that should reach worlds that already exist."""
-import json, os
+import json, math, os, random
 
-VERSION = 2
-TALLEST = 8
+VERSION = 3
 HERE = os.path.dirname(os.path.abspath(__file__))
 BOOK = os.path.join(HERE, '../instance/.minecraft/config/betterquesting/DefaultQuests.json')
 IDS = os.path.join(HERE, 'ids.json')
@@ -35,56 +34,98 @@ def needed(key):
         return set(quests[k]['after']).union(*(before(a) for a in quests[k]['after']))
     return [a for a in quests[key]['after'] if not any(a in before(b) for b in quests[key]['after'])]
 
+def crosses(a, b, c, d):
+    """Whether the line from a to b runs through the line from c to d. Lines that share an end do not."""
+    def side(p, q, r):
+        return (q[0] - p[0]) * (r[1] - p[1]) - (q[1] - p[1]) * (r[0] - p[0])
+    return not {a, b} & {c, d} and side(a, b, c) * side(a, b, d) <= 0 and side(c, d, a) * side(c, d, b) <= 0
+
 def layout(keys):
-    """Columns from left to right, every quest behind all it needs and as close to its neighbours as there is room."""
+    """Every quest hangs on the last one it needs, one column further right, so those lines never cross.
+    Any other line is drawn only where it is short and in nobody's way; the book shows the rest while the mouse is on the quest.
+    Returns the places and the pairs (quest, needed quest) whose line is always drawn."""
     parents = {k: [a for a in needed(k) if a in keys] for k in keys}
-    children = {k: [c for c in keys if k in parents[c]] for k in keys}
-    linked = [k for k in keys if parents[k] or children[k]]
-    lonely = [k for k in keys if k not in linked]
-    column = {}
     def depth(key):
         return 1 + max((depth(a) for a in parents[key]), default=-1)
-    for key in linked:
-        column[key] = depth(key)
-    for key in linked:
-        if not parents[key]:
-            column[key] = min(column[c] for c in children[key]) - 1
-    # What nothing else waits for can stand further right when its column is full.
-    for n in range(len(keys)):
-        full = [k for k in linked if column[k] == n]
-        for key in [k for k in full if not children[k] and not quests[k]['main']][::-1][:max(0, len(full) - TALLEST)]:
-            column[key] += 1
-    row = {k: 0.0 for k in keys}
-    columns = [[k for k in linked if column[k] == n] for n in range(max(column.values(), default=-1) + 1)]
-    for turn in range(60):
-        for stack in columns if turn % 2 == 0 else columns[::-1]:
-            wish = {k: sum(row[o] for o in parents[k] + children[k]) / len(parents[k] + children[k]) for k in stack}
-            stack.sort(key=lambda k: wish[k])
-            # Quests that would overlap are spread evenly around the place they all want to be.
-            groups = [[k] for k in stack]
-            def top(group):
-                return sum(wish[k] - n for n, k in enumerate(group)) / len(group)
-            n = 1
-            while n < len(groups):
-                if n > 0 and top(groups[n]) < top(groups[n - 1]) + len(groups[n - 1]):
-                    groups[n - 1] += groups.pop(n)
-                    n -= 1
-                else:
-                    n += 1
-            for group in groups:
-                start = top(group)
-                for n, key in enumerate(group):
-                    row[key] = start + n
-    highest = min((row[k] for k in linked), default=0)
-    lowest = max((row[k] for k in linked), default=highest - 1)
+    trunk, branches = {}, {k: [] for k in keys}
+    for key in keys:
+        if parents[key]:
+            trunk[key] = max(parents[key], key=lambda a: (depth(a), not branches[a], quests[a]['main']))
+            branches[trunk[key]].append(key)
+    links = [(k, a) for k in keys for a in parents[k]]
+    followed = {a for _, a in links}
+    lonely = [k for k in keys if not parents[k] and k not in followed]
+    roots = [k for k in keys if not parents[k] and k in followed]
+    # A quest that starts something further on stands right in front of it.
+    first = {r: 0 if branches[r] else min(depth(k) for k, a in links if a == r) - 1 for r in roots}
+    order = {None: roots, **branches}
+
+    def place():
+        spots, free = {}, {}
+        def put(key, column):
+            """Puts the branch with its first quest as high as it goes; returns its rows as {column: (top, bottom)}."""
+            rows, mine = {}, []
+            for child in order[key]:
+                below = put(child, column + 1)
+                down = max((rows[c][1] + 1 - below[c][0] for c in below if c in rows), default=0)
+                move(child, down)
+                mine.append(spots[child][1])
+                for c, (top, bottom) in below.items():
+                    rows[c] = (rows[c][0] if c in rows else top + down, bottom + down)
+            spots[key] = (column, (mine[0] + mine[-1]) / 2 if mine else 0.0)
+            rows[column] = (spots[key][1], spots[key][1])
+            return rows
+        def move(key, down):
+            spots[key] = (spots[key][0], spots[key][1] + down)
+            for child in order[key]:
+                move(child, down)
+        for root in order[None]:
+            rows = put(root, first[root])
+            move(root, down := max(free.get(c, 0) - top for c, (top, _) in rows.items()))
+            free.update({c: bottom + down + 1 for c, (_, bottom) in rows.items()})
+        return spots
+
+    def price(spots):
+        height = max((y for _, y in spots.values()), default=0)
+        return 3 * height + sum(abs(spots[k][1] - spots[a][1]) + 0.5 * (spots[k][0] - spots[a][0]) for k, a in links)
+
+    # Try other orders of the branches and keep what brings quests that belong together closer.
+    luck, spots = random.Random(1), place()
+    best, shuffled = price(spots), [k for k in order if len(order[k]) > 1]
+    for _ in range(4000 if shuffled else 0):
+        group = order[luck.choice(shuffled)]
+        before = group[:]
+        group.insert(luck.randrange(len(group)), group.pop(luck.randrange(len(group))))
+        tried = place()
+        if price(tried) <= best:
+            spots, best = tried, price(tried)
+        else:
+            group[:] = before
+
+    drawn = [(k, trunk[k]) for k in trunk]
+    def length(link):
+        return math.dist(spots[link[0]], spots[link[1]])
+    for link in sorted((l for l in links if l not in drawn), key=length):
+        a, b = spots[link[0]], spots[link[1]]
+        blocked = any(crosses(a, b, spots[c], spots[d]) for c, d in drawn) or any(
+            crosses(a, b, (x, y - 0.4), (x, y + 0.4)) for k, (x, y) in spots.items() if k not in link)
+        if length(link) <= 2.5 and not blocked:
+            drawn.append(link)
+
+    bottom = max((y for _, y in spots.values()), default=-1.5)
     for n, key in enumerate(lonely):
-        column[key], row[key] = n % 6, lowest + 1.5 + n // 6 if linked else n // 6
-    return {k: (column[k] * 56, round((row[k] - highest) * 44)) for k in keys}
+        spots[key] = (n % 6, bottom + 1.5 + n // 6)
+    return {k: (x * 60, round(y * 40)) for k, (x, y) in spots.items()}, set(drawn)
 
 exec(open(os.path.join(HERE, 'quests.py')).read())
 for key in quests:
     ids.setdefault(key, max(ids.values()) + 1)
 json.dump(ids, open(IDS, 'w'), indent=0)
+places, drawn = {}, set()
+for part in lines:
+    spots, links = layout(part['quests'])
+    places.update(spots)
+    drawn |= links
 
 def entry(key, quest):
     if quest['items']:
@@ -94,15 +135,18 @@ def entry(key, quest):
         task = {"taskID:8": "bq_standard:checkbox", "index:3": 0}
     rewards = {"0:10": {"rewardID:8": "bq_standard:item", "index:3": 0, "rewards:9": stacks(quest['reward'])}} if quest['reward'] else {}
     return {"questID:3": ids[key], "preRequisites:11": [ids[a] for a in needed(key)],
+            "preRequisiteTypes:7": [0 if (key, a) in drawn else 1 for a in needed(key)],  # 1: a line only under the mouse
             "properties:10": {"betterquesting:10": {"name:8": quest['name'], "desc:8": quest['desc'], "icon:10": stack(quest['icon']),
                 "ismain:1": int(quest['main']), "visibility:8": "ALWAYS", "autoclaim:1": 0, "questlogic:8": "AND", "tasklogic:8": "AND",
                 "lockedprogress:1": 0}},
             "tasks:9": {"0:10": task}, "rewards:9": rewards}
 
 def chapter(number, chapter):
-    spots = layout(chapter['quests'])
-    placed = {f"{n}:10": {"id:3": ids[k], "x:3": spots[k][0] + (0 if quests[k]['main'] else 6), "y:3": spots[k][1] + (0 if quests[k]['main'] else 6),
-                          "sizeX:3": 36 if quests[k]['main'] else 24, "sizeY:3": 36 if quests[k]['main'] else 24} for n, k in enumerate(chapter['quests'])}
+    def button(key):
+        size = 36 if quests[key]['main'] else 24
+        x, y = places[key]
+        return {"id:3": ids[key], "x:3": x - size // 2, "y:3": y - size // 2, "sizeX:3": size, "sizeY:3": size}
+    placed = {f"{n}:10": button(k) for n, k in enumerate(chapter['quests'])}
     return {"lineID:3": number, "order:3": number, "quests:9": placed,
             "properties:10": {"betterquesting:10": {"name:8": chapter['name'], "desc:8": chapter['desc'], "icon:10": stack(chapter['icon']), "visibility:8": "NORMAL"}}}
 
@@ -111,4 +155,4 @@ book = {"format:8": "2.1.0",
         "questDatabase:9": {f"{n}:10": entry(k, v) for n, (k, v) in enumerate(quests.items())},
         "questLines:9": {f"{n}:10": chapter(n, c) for n, c in enumerate(lines)}}
 json.dump(book, open(BOOK, 'w'), indent=2, ensure_ascii=True)
-print(len(quests), 'quests in', len(lines), 'chapters')
+print(len(quests), 'quests in', len(lines), 'chapters,', len(drawn), 'lines drawn')

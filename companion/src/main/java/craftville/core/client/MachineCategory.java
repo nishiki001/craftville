@@ -1,7 +1,7 @@
 package craftville.core.client;
 
 import craftville.core.Tags;
-import craftville.core.recipes.GrowthcraftMachine;
+import craftville.core.recipes.Machine;
 import mezz.jei.api.IGuiHelper;
 import mezz.jei.api.gui.IDrawable;
 import mezz.jei.api.gui.IGuiFluidStackGroup;
@@ -11,47 +11,42 @@ import mezz.jei.api.ingredients.IIngredients;
 import mezz.jei.api.ingredients.VanillaTypes;
 import mezz.jei.api.recipe.IRecipeCategory;
 import net.minecraft.client.Minecraft;
-import net.minecraft.item.ItemStack;
+import net.minecraft.client.resources.I18n;
 import net.minecraft.util.ResourceLocation;
 import net.minecraftforge.fluids.FluidStack;
 
 import java.util.List;
 
-/** The tab of one machine in the recipe viewer, titled and marked with the machine itself. */
+/** The tab of one machine in the recipe viewer, marked with the machine itself. */
 public class MachineCategory implements IRecipeCategory<MachinePage> {
 
     private static final int WIDTH = 160, HEIGHT = MachinePage.TEXT_Y + 3 * MachinePage.LINE, ARROW_X = 60;
     private static final ResourceLocation FURNACE = new ResourceLocation("textures/gui/container/furnace.png");
 
-    private final String uid;
-    private final ItemStack machine;
+    private final Machine machine;
     private final IDrawable background, icon, arrow;
 
-    MachineCategory(String uid, ItemStack machine, IGuiHelper gui) {
-        this.uid = uid;
+    MachineCategory(Machine machine, IGuiHelper gui) {
         this.machine = machine;
         this.background = gui.createBlankDrawable(WIDTH, HEIGHT);
-        this.icon = gui.createDrawableIngredient(machine);
+        this.icon = gui.createDrawableIngredient(machine.stack());
         this.arrow = gui.createDrawable(FURNACE, 79, 35, 24, 17);
-    }
-
-    static String uid(GrowthcraftMachine machine) {
-        return Tags.MOD_ID + "." + machine.block;
     }
 
     @Override
     public String getUid() {
-        return uid;
+        return machine.uid();
     }
 
     @Override
     public String getTitle() {
-        return machine.getDisplayName();
+        String title = Tags.MOD_ID + ".machine." + machine.id();
+        return I18n.hasKey(title) ? I18n.format(title) : machine.stack().getDisplayName();
     }
 
     @Override
     public String getModName() {
-        return "Growthcraft";
+        return machine.modName();
     }
 
     @Override

@@ -95,7 +95,12 @@ public class ProgressionTests {
         gate(all, "buildcraftsilicon:redstone_chipset:2", "ic2:itemmisc:452", "logisticspipes:pipe_basic:0");
         gate(all, "ic2:blockmachinelv:0", "ic2:blockgenerator:0", "ic2:blockmachinelv:2", "ic2:blockmachinelv:3");
         gate(all, "railcraft:boiler_firebox_solid:0", "ic2:blockgenerator:0");
-        gate(all, "ic2:blockmachinelv:15", "ic2:blockmachinelv:3");
+        gate(all, "betterwithmods:material:45", "ic2:blockmachinelv:15", "ic2:blockmachinelv:3");
+        gate(all, "ic2:blockmachinelv:15", BLAST_FURNACE, "railcraft:ingot:0", "advancedrocketry:blastbrick:0");
+        gate(all, "buildcraftcore:gear_iron:0", "buildcraftcore:engine:1");
+        gate(all, "betterwithaddons:aqueduct:0", "craftvillecore:spring_salt:0", "ic2:itembatre:0", "ic2:blockgenerator:0");
+        gate(all, "railcraft:steam_turbine:0", "railcraft:generic:7", "advancedrocketry:concrete:0");
+        gate(all, "railcraft:battery_zinc_silver:0", "advancedrocketry:spacechestplate:0");
         gate(all, "betterwithaddons:japanmat:11", "ic2:blockelectric:0");
         gate(all, "aether_legacy:zanite_gemstone:0", "ic2:blockmachinemv:0", "libvulpes:structuremachine:0");
         gate(all, "tropicraft:zirconium:0", "ic2:blockchambers:0");
@@ -255,6 +260,11 @@ public class ProgressionTests {
         machine("advancedrocketry:wafer:0", "advancedrocketry:cuttingmachine:0", "libvulpes:productboule:3");
         machine("advancedrocketry:itemcircuitplate:0", ASSEMBLER, "minecraft:gold_ingot:0", "advancedrocketry:wafer:0");
         machine("advancedrocketry:ic:0", "advancedrocketry:cuttingmachine:0", "advancedrocketry:itemcircuitplate:0");
+        machine("ic2:itemmisc:8", "ic2:blockmachinelv:15", "minecraft:clay:0");
+        machine("craftvillecore:spring_salt:0", "betterwithaddons:aqueduct:0", "betterwithaddons:cherrybox:0", "minecraft:clay_ball:0");
+        machine("craftvillecore:spring_egg:0", "betterwithaddons:aqueduct:0", "betterwithaddons:cherrybox:0", "minecraft:egg:0");
+        // The turbine is the first thing that makes enough charge for the crusher.
+        machine("railcraft:generic:7", "railcraft:rock_crusher:0", "railcraft:steam_turbine:0", "minecraft:obsidian:0");
         machine("arsmagica2:essence_arcane:0", "arsmagica2:essence_refiner:0", "arsmagica2:arcane_ash:0");
         // Advanced Rocketry's other metal parts, and the blocks a chisel makes out of others, are not lying around either.
         for (String item : items) {
@@ -402,5 +412,5 @@ public class ProgressionTests {
     /** Drops, world finds and Better With Mods machine products that also have a recipe, such as unpacking a block of them. */
     private static final Collection<String> FOUND = Arrays.asList("minecraft:leather:0", "minecraft:string:0", "minecraft:soul_sand:0",
             "minecraft:wheat:0", "aether_legacy:zanite_gemstone:0", "betterwithmods:material:3", "betterwithmods:material:6", "betterwithmods:material:17", "betterwithmods:material:21", "minecraft:gravel:0", "minecraft:sand:1",
-            "minecraft:milk_bucket:0", "betterwithmods:material:2");
+            "minecraft:milk_bucket:0", "minecraft:egg:0", "betterwithmods:material:2");
 }

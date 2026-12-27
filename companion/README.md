@@ -26,9 +26,21 @@ A farm plants in its owner's name. Millénaire crops and saplings are only plant
 
 Forestry plants in the wrong dimension when one player owns farms in several; this mod fixes that.
 
+## Hot springs
+
+With Better With Addons installed, hot springs rise on open, level ground. Bathing in one heals. No bucket or pump can carry the water, but an aqueduct can, as long as its channel runs all the way from the spring. A soaking unit in that water turns clay into spring salt, which counts as saltpeter, and eggs into hot spring eggs.
+
+An aqueduct that ends at a Railcraft water tank also fills the tank.
+
+## Machines
+
+- IC2 Classic's stone macerator only takes what is on its own list: ores give one dust and every other time a second, and nothing else grinds clay to dust.
+- Railcraft's rock crusher gives a dust of IC2 Classic's for an ore, every other time a second, and at times nuggets of another metal. Lead, nickel and zinc become nuggets, up to 15 for an ore.
+- Advanced Rocketry's rocket fuel is made of BuildCraft's light fuel and oxygen instead of hydrogen and oxygen.
+
 ## Recipe pages
 
-Growthcraft has no pages in Just Enough Items or Had Enough Items. This mod adds one for each of its machines: fruit press, brew kettle, culture jar, fermentation barrel, pancheon, churn, cheese vat and cheese press. They are read from Growthcraft's own recipe lists, so changes made with CraftTweaker show up too.
+Growthcraft has no pages in Just Enough Items or Had Enough Items. This mod adds one for each of its machines: fruit press, brew kettle, culture jar, fermentation barrel, pancheon, churn, cheese vat and cheese press. They are read from Growthcraft's own recipe lists, so changes made with CraftTweaker show up too. The stone macerator and the hot spring bath have pages as well.
 
 ## Building and testing
 

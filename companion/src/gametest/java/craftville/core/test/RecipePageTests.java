@@ -1,8 +1,9 @@
 package craftville.core.test;
 
 import craftville.core.recipes.GrowthcraftMachine;
+import craftville.core.recipes.Machine;
 import craftville.core.recipes.MachineRecipe;
-import net.minecraft.item.Item;
+import craftville.core.recipes.PackMachine;
 import net.minecraft.item.ItemStack;
 import net.minecraft.util.text.translation.I18n;
 import net.minecraftforge.fluids.FluidStack;
@@ -11,6 +12,7 @@ import net.minecraftforge.fml.common.Mod;
 import net.minecraftforge.fml.common.event.FMLServerStartedEvent;
 
 import java.util.ArrayList;
+import java.util.Collections;
 import java.util.HashSet;
 import java.util.List;
 import java.util.Set;
@@ -27,14 +29,17 @@ public class RecipePageTests {
 
     @Mod.EventHandler
     public void started(FMLServerStartedEvent event) {
-        if (!Loader.isModLoaded("growthcraft")) {
-            return;
+        List<Machine> machines = new ArrayList<>();
+        Collections.addAll(machines, PackMachine.values());
+        if (Loader.isModLoaded("growthcraft")) {
+            Collections.addAll(machines, GrowthcraftMachine.values());
         }
+        machines.removeIf(machine -> !machine.isLoaded());
         int pages = 0, failed = 0;
-        for (GrowthcraftMachine machine : GrowthcraftMachine.values()) {
+        for (Machine machine : machines) {
             List<MachineRecipe> recipes = machine.recipes();
             List<String> problems = new ArrayList<>();
-            if (Item.getByNameOrId(machine.modId + ":" + machine.block) == null) {
+            if (machine.stack().isEmpty()) {
                 problems.add("no such machine");
             }
             if (recipes.isEmpty()) {
@@ -45,7 +50,8 @@ public class RecipePageTests {
                 check(recipe, problems);
                 products.addAll(products(recipe));
             }
-            for (MachineRecipe recipe : machine.allRecipes()) {
+            List<MachineRecipe> unfiltered = machine instanceof GrowthcraftMachine ? ((GrowthcraftMachine) machine).allRecipes() : recipes;
+            for (MachineRecipe recipe : unfiltered) {
                 for (String product : products(recipe)) {
                     if (products.add(product) && !product.endsWith(SPOILED)) {
                         problems.add("no way to make " + product + ": " + recipe);

@@ -4,7 +4,10 @@ import craftville.core.CraftvilleCore;
 import craftville.core.Tags;
 import craftville.core.farming.ItemFarmTube;
 import craftville.core.farming.SpecialFarm;
+import net.minecraft.block.state.IBlockState;
 import net.minecraft.client.renderer.block.model.ModelResourceLocation;
+import net.minecraft.client.renderer.block.statemap.StateMapperBase;
+import net.minecraft.item.Item;
 import net.minecraftforge.client.event.ColorHandlerEvent;
 import net.minecraftforge.client.event.ModelRegistryEvent;
 import net.minecraftforge.client.model.ModelLoader;
@@ -12,13 +15,13 @@ import net.minecraftforge.fml.common.Mod;
 import net.minecraftforge.fml.common.eventhandler.SubscribeEvent;
 import net.minecraftforge.fml.relauncher.Side;
 
-/** Draws the tubes with Forestry's own model, tinted in the colour of their farm. */
+/** The models of our items and blocks. The tubes use Forestry's own, tinted in the colour of their farm. */
 @Mod.EventBusSubscriber(modid = Tags.MOD_ID, value = Side.CLIENT)
-public final class TubeRendering {
+public final class Models {
 
     private static final int WHITE = 0xFFFFFFFF;
 
-    private TubeRendering() {
+    private Models() {
     }
 
     @SubscribeEvent
@@ -27,6 +30,16 @@ public final class TubeRendering {
         for (SpecialFarm farm : SpecialFarm.values()) {
             ModelLoader.setCustomModelResourceLocation(CraftvilleCore.TUBE, farm.ordinal(), model);
         }
+        for (Item item : new Item[]{CraftvilleCore.SPRING_SALT, CraftvilleCore.SPRING_EGG}) {
+            ModelLoader.setCustomModelResourceLocation(item, 0, new ModelResourceLocation(item.getRegistryName(), "inventory"));
+        }
+        ModelResourceLocation water = new ModelResourceLocation(CraftvilleCore.HOT_SPRING.getRegistryName(), "normal");
+        ModelLoader.setCustomStateMapper(CraftvilleCore.HOT_SPRING, new StateMapperBase() {
+            @Override
+            protected ModelResourceLocation getModelResourceLocation(IBlockState state) {
+                return water;
+            }
+        });
     }
 
     @SubscribeEvent

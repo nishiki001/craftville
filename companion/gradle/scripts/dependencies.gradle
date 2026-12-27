@@ -36,6 +36,12 @@ configurations {
 dependencies {
     implementation rfg.deobf("curse.maven:forestry-59751:7398359")
     compileOnly rfg.deobf("curse.maven:growthcraft-community-edition-235092:7012518")
+    compileOnly rfg.deobf("curse.maven:ic2-classic-242942:8153677")
+    compileOnly rfg.deobf("curse.maven:railcraft-51195:3853491")
+    compileOnly rfg.deobf("curse.maven:better-with-everything-896908:9878764")
+    compileOnly rfg.deobf("curse.maven:advanced-rocketry-2-1024225:10562544")
+    // The pack runs ARLib, which no Maven serves; the original it grew out of has the same recipe API.
+    compileOnly rfg.deobf("curse.maven:libvulpes-236541:3801015")
     compileOnly rfg.deobf("curse.maven:had-enough-items-557549:10362240")
 
     // Include StripLatestForgeRequirements by default for the dev env, saves everyone a hassle

@@ -2,31 +2,81 @@ package craftville.core;
 
 import craftville.core.farming.FarmCrops;
 import craftville.core.farming.ItemFarmTube;
+import craftville.core.recipes.OreCrushing;
+import craftville.core.recipes.RocketFuel;
+import craftville.core.recipes.StoneMacerator;
+import craftville.core.water.BlockHotSpring;
+import craftville.core.water.BlockSpringVent;
+import craftville.core.water.SpringGenerator;
 import forestry.api.core.ForestryAPI;
 import forestry.api.modules.IModuleManager;
+import net.minecraft.block.Block;
+import net.minecraft.creativetab.CreativeTabs;
 import net.minecraft.item.Item;
+import net.minecraft.item.ItemFood;
 import net.minecraftforge.event.RegistryEvent;
+import net.minecraftforge.fml.common.Loader;
 import net.minecraftforge.fml.common.Mod;
+import net.minecraftforge.fml.common.event.FMLInitializationEvent;
 import net.minecraftforge.fml.common.event.FMLPostInitializationEvent;
 import net.minecraftforge.fml.common.eventhandler.SubscribeEvent;
+import net.minecraftforge.fml.common.registry.GameRegistry;
+import net.minecraftforge.oredict.OreDictionary;
 import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
 
-@Mod(modid = Tags.MOD_ID, name = Tags.MOD_NAME, version = Tags.VERSION, dependencies = "required-after:forestry@[5.8.2.387,)")
+@Mod(modid = Tags.MOD_ID, name = Tags.MOD_NAME, version = Tags.VERSION, 
+        dependencies = "required-after:forestry@[5.8.2.387,);after:ic2;after:railcraft;after:betterwithaddons;after:advancedrocketry")
 @Mod.EventBusSubscriber(modid = Tags.MOD_ID)
 public class CraftvilleCore {
 
     public static final Logger LOGGER = LogManager.getLogger(Tags.MOD_NAME);
     public static final ItemFarmTube TUBE = new ItemFarmTube();
+    public static final Item SPRING_SALT = named(new Item(), "spring_salt").setCreativeTab(CreativeTabs.MATERIALS);
+    public static final Item SPRING_EGG = named(new ItemFood(5, 0.8F, false), "spring_egg");
+    public static final BlockHotSpring HOT_SPRING = new BlockHotSpring();
+    public static final BlockSpringVent SPRING_VENT = new BlockSpringVent();
+
+    private static Item named(Item item, String name) {
+        return item.setRegistryName(Tags.MOD_ID, name).setTranslationKey(Tags.MOD_ID + "." + name);
+    }
+
+    @SubscribeEvent
+    public static void registerBlocks(RegistryEvent.Register<Block> event) {
+        event.getRegistry().registerAll(HOT_SPRING, SPRING_VENT);
+    }
 
     @SubscribeEvent
     public static void registerItems(RegistryEvent.Register<Item> event) {
-        event.getRegistry().register(TUBE);
+        event.getRegistry().registerAll(TUBE, SPRING_SALT, SPRING_EGG);
+        // What a spring leaves behind is mostly saltpeter.
+        OreDictionary.registerOre("dustSaltpeter", SPRING_SALT);
+    }
+
+    @Mod.EventHandler
+    public void init(FMLInitializationEvent event) {
+        if (Loader.isModLoaded("betterwithaddons")) {
+            GameRegistry.registerWorldGenerator(new SpringGenerator(), 0);
+        }
+    }
+
+    /** The other mods have their recipes by post-init, and the recipe viewer has not read them yet. */
+    private static void registerMachines() {
+        if (Loader.isModLoaded("ic2")) {
+            StoneMacerator.register();
+            if (Loader.isModLoaded("railcraft")) {
+                OreCrushing.register();
+            }
+        }
+        if (Loader.isModLoaded("advancedrocketry")) {
+            RocketFuel.register();
+        }
     }
 
     /** Forestry creates its farms in init, so by post-init they exist and nothing has read their crop lists yet. */
     @Mod.EventHandler
     public void postInit(FMLPostInitializationEvent event) {
+        registerMachines();
         IModuleManager modules = ForestryAPI.moduleManager;
         if (modules.isModuleEnabled("forestry", "farming")) {
             FarmCrops.register(ForestryAPI.farmRegistry);

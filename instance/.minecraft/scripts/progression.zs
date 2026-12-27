@@ -21,7 +21,7 @@ val diamondChipset = <buildcraftsilicon:redstone_chipset:4>;
 // ---------------------------------------------------------------- Stage 1: Better With Mods
 
 // White brick comes from End stone, which would put the aqueduct at the very end. Stone brick does the job.
-recipes.addShaped("aqueduct_from_stone_brick", <betterwithaddons:aqueduct:0> * 3,
+recipes.addShaped("aqueduct_from_stone_brick", <betterwithaddons:aqueduct:0> * 6,
     [[<minecraft:clay>, <minecraft:clay>, <minecraft:clay>],
      [<minecraft:stonebrick>, <minecraft:stonebrick>, <minecraft:stonebrick>]]);
 
@@ -41,12 +41,13 @@ recipes.addShaped("rolling_machine", <railcraft:equipment:0>,
      [<betterwithmods:material:9>, <minecraft:crafting_table>, <betterwithmods:material:9>],
      [<ore:gearBronze>, <minecraft:piston>, <ore:gearBronze>]]);
 
-// Steel needs hellfire. A batch makes twice as many bricks as before.
+// Steel needs hellfire, and fireclay that only the stone macerator grinds. A batch makes twice as many bricks as before.
+val fireclay = <ore:dustClay>;
 recipes.remove(<railcraft:blast_furnace>);
 recipes.addShaped("blast_furnace_brick", <railcraft:blast_furnace> * 8,
-    [[<minecraft:soul_sand>, <minecraft:nether_brick>, <minecraft:soul_sand>],
-     [<minecraft:nether_brick>, <betterwithmods:material:17>, <minecraft:nether_brick>],
-     [<minecraft:soul_sand>, <minecraft:nether_brick>, <minecraft:soul_sand>]]);
+    [[fireclay, <minecraft:nether_brick>, fireclay],
+     [<minecraft:soul_sand>, <betterwithmods:material:17>, <minecraft:soul_sand>],
+     [fireclay, <minecraft:nether_brick>, fireclay]]);
 
 // The bricks of the coke oven are bound with potash from a stoked cauldron. The other ways to make them are gone.
 for oven in [<railcraft:coke_oven>, <railcraft:coke_oven_red>] as crafttweaker.item.IItemStack[] {
@@ -77,17 +78,17 @@ recipes.addShaped("solid_firebox", <railcraft:boiler_firebox_solid>,
      [plateIron, <minecraft:fire_charge>, plateIron],
      [<minecraft:netherbrick>, <minecraft:furnace>, <minecraft:netherbrick>]]);
 
-// Two dusts from one ore is worth a few plates, even without electricity.
+// A mill stone with teeth of diamond and a fire under it. It has recipes of its own, see StoneMacerator in Craftville Core.
 recipes.remove(<ic2:blockmachinelv:15>);
 recipes.addShaped("stone_macerator", <ic2:blockmachinelv:15>,
-    [[<minecraft:flint>, <minecraft:flint>, <minecraft:flint>],
-     [plateIron, <minecraft:piston>, plateIron],
-     [cobble, <minecraft:furnace>, cobble]]);
+    [[diamondIngot, <minecraft:piston>, diamondIngot],
+     [plateIron, <betterwithmods:single_machine:0>, plateIron],
+     [<minecraft:stonebrick>, <minecraft:furnace>, <minecraft:stonebrick>]]);
 
-// The boiler's water tank is fed by an aqueduct.
+// The tank only collects rain now. An aqueduct that ends at its wall fills it, see WaterTankMixin in Craftville Core.
 recipes.remove(<railcraft:tank_water>);
 recipes.addShaped("water_tank_siding", <railcraft:tank_water> * 6,
-    [[plank, <betterwithaddons:aqueduct:*>, plank],
+    [[plank, plank, plank],
      [<ore:plateBronze>, <ore:slimeball>, <ore:plateBronze>],
      [plank, plank, plank]]);
 
@@ -122,6 +123,11 @@ recipes.addShaped("sturdy_casing", <forestry:sturdy_machine>,
 // The scarab that opens the way to Atum has a golden shell.
 recipes.removeByRecipeName("atum:scarab");
 recipes.addShaped("scarab", <atum:scarab>, [[<ore:plateGold>, <ore:gemDiamond>, <ore:plateGold>], [null, <ore:plateGold>, null]]);
+
+// The Stirling engine gives half the power of the hobbyist's engine, but it needs no water. It comes just after it.
+recipes.remove(<buildcraftcore:engine:1>);
+recipes.addShaped("stirling_engine", <buildcraftcore:engine:1>,
+    [[cobble, cobble, cobble], [null, glassPane, null], [<ore:gearIron>, <minecraft:piston>, <ore:gearIron>]]);
 
 // Digging and burning oil are work for steel.
 recipes.remove(<buildcraftcore:engine:2>);
@@ -192,8 +198,8 @@ recipes.addShaped("machine_block", machineBlock,
 // Taking one apart must not turn steel back into more refined iron than went in.
 recipes.removeByRecipeName("ic2:shaped_item.itemingotadviron_845672146");
 
-// The first machines are built around the ones they replace: the boiler's firebox, the iron furnace and the stone
-// macerator. All of them have a machine block in the middle.
+// The first machines are built around the ones they replace: the boiler's firebox and the iron furnace. The macerator is
+// not, as the stone one keeps its job. All of them have a machine block in the middle.
 recipes.remove(<ic2:blockgenerator:0>);
 recipes.addShaped("generator", <ic2:blockgenerator:0>,
     [[null, <ic2:itembatre>, null], [plateIron, machineBlock, plateIron], [null, <railcraft:boiler_firebox_solid>, null]]);
@@ -204,7 +210,7 @@ recipes.remove(<ic2:blockmachinelv:3>);
 recipes.addShaped("macerator", <ic2:blockmachinelv:3>,
     [[<minecraft:flint>, <minecraft:flint>, <minecraft:flint>],
      [<ic2:itemmisc:451>, machineBlock, <ic2:itemmisc:451>],
-     [cobble, <ic2:blockmachinelv:15>, cobble]]);
+     [cobble, diamondIngot, cobble]]);
 
 recipes.remove(<ic2:itemmisc:451>);
 // A chipset is a couple of minutes of one laser, so it makes two.
@@ -212,6 +218,13 @@ recipes.addShaped("electronic_circuit", <ic2:itemmisc:451> * 2,
     [[<ic2:itemcable:1>, <ic2:itemcable:1>, <ic2:itemcable:1>],
      [redstone, <buildcraftsilicon:redstone_chipset:0>, redstone],
      [<ic2:itemcable:1>, <ic2:itemcable:1>, <ic2:itemcable:1>]]);
+
+// The salt of a hot spring is what makes a battery rechargeable.
+recipes.remove(<ic2:itembatre>);
+recipes.addShaped("re_battery", <ic2:itembatre>,
+    [[null, <ic2:itemcable:1>, null],
+     [<ore:ingotTin>, <craftvillecore:spring_salt>, <ore:ingotTin>],
+     [<ore:ingotTin>, redstone, <ore:ingotTin>]]);
 
 // Paper insulates the BatBox: washi, which has been through the soaking and the drying unit.
 recipes.remove(<ic2:blockelectric:0>);
@@ -319,6 +332,25 @@ recipes.addShaped("precision_assembler", <advancedrocketry:precisionassemblingma
     [[<ic2:itemmisc:452>, userInterface, <ic2:itemmisc:452>],
      [<advancedrocketry:ic:4>, casing, <advancedrocketry:ic:4>],
      [<ore:gearSteel>, <advancedrocketry:ic:3>, <ore:gearSteel>]]);
+
+// The launch pad stands on what the rock crusher makes of obsidian, and the furnaces of space are lined with fireclay too.
+val crushedObsidian = <railcraft:generic:7>;
+recipes.remove(<advancedrocketry:concrete>);
+recipes.addShaped("concrete", <advancedrocketry:concrete> * 16,
+    [[<ore:sand>, <minecraft:water_bucket>, <ore:sand>],
+     [<ore:gravel>, crushedObsidian, <ore:gravel>],
+     [<ore:sand>, <ore:gravel>, <ore:sand>]]);
+recipes.remove(<advancedrocketry:blastbrick>);
+recipes.addShaped("heat_proof_brick", <advancedrocketry:blastbrick> * 16,
+    [[fireclay, <minecraft:brick_block>, fireclay],
+     [<minecraft:brick_block>, <minecraft:magma_cream>, <minecraft:brick_block>],
+     [fireclay, <minecraft:brick_block>, fireclay]]);
+// Zinc and silver batteries ran the suits and the ships of the real flights to the Moon.
+recipes.remove(<advancedrocketry:spacechestplate>);
+recipes.addShaped("space_suit_chest", <advancedrocketry:spacechestplate>,
+    [[<ore:wool>, <ore:stickIron>, <ore:wool>],
+     [<railcraft:battery_zinc_silver>, <advancedrocketry:fueltank>, <railcraft:battery_zinc_silver>],
+     [<ore:wool>, <libvulpes:productfan:6>, <ore:wool>]]);
 
 // The first rocket is made of everywhere you have been.
 // Zirconium from the Tropics lines the engine, as it does not melt.

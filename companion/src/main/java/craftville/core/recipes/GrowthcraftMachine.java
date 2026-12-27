@@ -26,6 +26,7 @@ import growthcraft.milk.shared.processing.churn.ChurnRegistry;
 import growthcraft.milk.shared.processing.churn.IChurnRecipe;
 import growthcraft.milk.shared.processing.pancheon.IPancheonRecipe;
 import growthcraft.milk.shared.processing.pancheon.PancheonRegistry;
+import net.minecraft.item.Item;
 import net.minecraft.item.ItemStack;
 import net.minecraftforge.fluids.Fluid;
 import net.minecraftforge.fluids.FluidStack;
@@ -40,7 +41,7 @@ import java.util.Map;
 import java.util.function.Consumer;
 
 /** Growthcraft's machines and their recipes, read from its own registries. Growthcraft must be installed. */
-public enum GrowthcraftMachine {
+public enum GrowthcraftMachine implements Machine {
 
     FRUIT_PRESS("growthcraft_cellar", "fruit_press", GrowthcraftMachine::pressing),
     BREW_KETTLE("growthcraft_cellar", "brew_kettle", GrowthcraftMachine::brewing),
@@ -55,8 +56,8 @@ public enum GrowthcraftMachine {
     /** The vat's own steps, which it has in its code and not in a registry. */
     private static final int VAT_TIME = 2400, VAT_MILK = 5000, VAT_RENNET = 250, VAT_WHEY = 1000;
 
-    public final String modId;
-    public final String block;
+    private final String modId;
+    private final String block;
     private final Consumer<List<MachineRecipe>> reader;
 
     GrowthcraftMachine(String modId, String block, Consumer<List<MachineRecipe>> reader) {
@@ -65,14 +66,31 @@ public enum GrowthcraftMachine {
         this.reader = reader;
     }
 
+    @Override
+    public String id() {
+        return block;
+    }
+
+    @Override
+    public String modName() {
+        return "Growthcraft";
+    }
+
+    @Override
     public boolean isLoaded() {
         return Loader.isModLoaded(modId);
+    }
+
+    @Override
+    public ItemStack stack() {
+        return new ItemStack(Item.getByNameOrId(modId + ":" + block));
     }
 
     /**
      * The recipes that can be made. Growthcraft registers one for every name an ingredient may have in some mod,
      * so many ask for something nobody has and others are the same once the names are resolved.
      */
+    @Override
     public List<MachineRecipe> recipes() {
         Map<String, MachineRecipe> pages = new LinkedHashMap<>();
         for (MachineRecipe recipe : allRecipes()) {

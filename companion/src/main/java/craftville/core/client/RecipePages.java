@@ -1,55 +1,47 @@
 package craftville.core.client;
 
 import craftville.core.recipes.GrowthcraftMachine;
-import craftville.core.recipes.MachineRecipe;
+import craftville.core.recipes.Machine;
+import craftville.core.recipes.PackMachine;
 import mezz.jei.api.IGuiHelper;
 import mezz.jei.api.IModPlugin;
 import mezz.jei.api.IModRegistry;
 import mezz.jei.api.JEIPlugin;
 import mezz.jei.api.gui.IDrawable;
 import mezz.jei.api.recipe.IRecipeCategoryRegistration;
-import net.minecraft.item.Item;
-import net.minecraft.item.ItemStack;
 import net.minecraftforge.fml.common.Loader;
 
 import java.util.ArrayList;
+import java.util.Collections;
 import java.util.List;
+import java.util.stream.Collectors;
 
-/** Found by the recipe viewer. Adds the pages Growthcraft does not bring itself. */
+/** Found by the recipe viewer. Adds the pages that Growthcraft does not bring itself, and those of our own recipes. */
 @JEIPlugin
 public class RecipePages implements IModPlugin {
 
     @Override
     public void registerCategories(IRecipeCategoryRegistration registry) {
-        if (Loader.isModLoaded("growthcraft")) {
-            IGuiHelper gui = registry.getJeiHelpers().getGuiHelper();
-            for (GrowthcraftMachine machine : GrowthcraftMachine.values()) {
-                if (machine.isLoaded()) {
-                    registry.addRecipeCategories(new MachineCategory(MachineCategory.uid(machine), stack(machine), gui));
-                }
-            }
-        }
+        IGuiHelper gui = registry.getJeiHelpers().getGuiHelper();
+        machines().forEach(machine -> registry.addRecipeCategories(new MachineCategory(machine, gui)));
     }
 
     @Override
     public void register(IModRegistry registry) {
-        if (Loader.isModLoaded("growthcraft")) {
-            IDrawable slot = registry.getJeiHelpers().getGuiHelper().getSlotDrawable();
-            for (GrowthcraftMachine machine : GrowthcraftMachine.values()) {
-                if (machine.isLoaded()) {
-                    String uid = MachineCategory.uid(machine);
-                    List<MachinePage> pages = new ArrayList<>();
-                    for (MachineRecipe recipe : machine.recipes()) {
-                        pages.add(new MachinePage(recipe, slot));
-                    }
-                    registry.addRecipes(pages, uid);
-                    registry.addRecipeCatalyst(stack(machine), uid);
-                }
-            }
+        IDrawable slot = registry.getJeiHelpers().getGuiHelper().getSlotDrawable();
+        for (Machine machine : machines()) {
+            registry.addRecipes(machine.recipes().stream().map(recipe -> new MachinePage(recipe, slot)).collect(Collectors.toList()), machine.uid());
+            registry.addRecipeCatalyst(machine.stack(), machine.uid());
         }
     }
 
-    private static ItemStack stack(GrowthcraftMachine machine) {
-        return new ItemStack(Item.getByNameOrId(machine.modId + ":" + machine.block));
+    private static List<Machine> machines() {
+        List<Machine> machines = new ArrayList<>();
+        Collections.addAll(machines, PackMachine.values());
+        if (Loader.isModLoaded("growthcraft")) {
+            Collections.addAll(machines, GrowthcraftMachine.values());
+        }
+        machines.removeIf(machine -> !machine.isLoaded());
+        return machines;
     }
 }

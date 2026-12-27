@@ -1,0 +1,11 @@
+{
+    "package": "craftville.core.mixin",
+    "required": true,
+    "minVersion": "0.8",
+    "compatibilityLevel": "JAVA_8",
+    "mixins": ["StoneMaceratorMixin"],
+    "client": ["Ic2PagesMixin"],
+    "injectors": {
+        "defaultRequire": 1
+    }
+}

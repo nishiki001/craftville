@@ -2,6 +2,13 @@ item.craftvillecore.electron_tube.name=Electron Tube
 item.craftvillecore.electron_tube.arcane.name=Arcane Electron Tube
 item.craftvillecore.electron_tube.alien.name=Alien Electron Tube
 item.craftvillecore.electron_tube.spirit.name=Spirit Electron Tube
+item.craftvillecore.spring_salt.name=Spring Salt
+item.craftvillecore.spring_egg.name=Hot Spring Egg
+tile.craftvillecore.hot_spring.name=Hot Spring
+tile.craftvillecore.spring_vent.name=Spring Vent
+fluid.hot_spring_water=Hot Spring Water
+
+craftvillecore.machine.hot_spring=Hot Spring Bath
 
 craftvillecore.farm.arcane=Witchwood Grove
 craftvillecore.farm.arcane.description.1=Grows witchwood on coarse dirt
@@ -22,3 +29,6 @@ craftvillecore.recipe.residue=By-product every %s rounds
 craftvillecore.recipe.churns=Work the churn %s times
 craftvillecore.recipe.dried=Hang the curds to dry first
 craftvillecore.recipe.whole_barrel=One item per barrel
+craftvillecore.recipe.maybe_second=Every other time a second one
+craftvillecore.recipe.hot_water=Needs hot spring water, brought
+craftvillecore.recipe.hot_aqueduct=to the unit by an aqueduct
