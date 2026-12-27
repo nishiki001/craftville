@@ -3,7 +3,7 @@
   "questSettings:10": {
     "betterquesting:10": {
       "pack_name:8": "",
-      "pack_version:3": 10,
+      "pack_version:3": 11,
       "editmode:1": 0,
       "hardcore:1": 0,
       "party_enable:1": 1
@@ -12585,6 +12585,1381 @@
       "rewards:9": {}
     },
     "249:10": {
+      "questID:3": 343,
+      "preRequisites:11": [
+        44
+      ],
+      "preRequisiteTypes:7": [
+        1
+      ],
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "Volts and Amperes",
+          "desc:8": "A new kind of electricity. It has a voltage, cables that lose some of it on the way, and machines that want exactly what is written on them: 50 volts here, 200 later.\n\nGive a machine too much and it is gone.",
+          "icon:10": {
+            "id:8": "eln:shared_item",
+            "Count:3": 1,
+            "Damage:2": 7684,
+            "OreDict:8": ""
+          },
+          "ismain:1": 1,
+          "visibility:8": "ALWAYS",
+          "autoclaim:1": 0,
+          "questlogic:8": "AND",
+          "tasklogic:8": "AND",
+          "lockedprogress:1": 0
+        }
+      },
+      "tasks:9": {
+        "0:10": {
+          "taskID:8": "bq_standard:retrieval",
+          "index:3": 0,
+          "partialMatch:1": 1,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 0,
+          "autoConsume:1": 0,
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "eln:shared_item",
+              "Count:3": 1,
+              "Damage:2": 7684,
+              "OreDict:8": ""
+            },
+            "1:10": {
+              "id:8": "eln:sixnode",
+              "Count:3": 16,
+              "Damage:2": 2052,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {}
+    },
+    "250:10": {
+      "questID:3": 344,
+      "preRequisites:11": [
+        343
+      ],
+      "preRequisiteTypes:7": [
+        0
+      ],
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "The Motor",
+          "desc:8": "Iron, and a coil of cable around it. It is in every machine from here on, and later in a rocket's.",
+          "icon:10": {
+            "id:8": "eln:shared_item",
+            "Count:3": 1,
+            "Damage:2": 640,
+            "OreDict:8": ""
+          },
+          "ismain:1": 1,
+          "visibility:8": "ALWAYS",
+          "autoclaim:1": 0,
+          "questlogic:8": "AND",
+          "tasklogic:8": "AND",
+          "lockedprogress:1": 0
+        }
+      },
+      "tasks:9": {
+        "0:10": {
+          "taskID:8": "bq_standard:retrieval",
+          "index:3": 0,
+          "partialMatch:1": 1,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 0,
+          "autoConsume:1": 0,
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "eln:shared_item",
+              "Count:3": 4,
+              "Damage:2": 640,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {}
+    },
+    "251:10": {
+      "questID:3": 345,
+      "preRequisites:11": [
+        344
+      ],
+      "preRequisiteTypes:7": [
+        0
+      ],
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "Fifty Volts for Free",
+          "desc:8": "A wind turbine wants open air around it and works best high up. A small solar panel wants silicon plates, so that one comes a little later.",
+          "icon:10": {
+            "id:8": "eln:transparentnode",
+            "Count:3": 1,
+            "Damage:2": 3136,
+            "OreDict:8": ""
+          },
+          "ismain:1": 0,
+          "visibility:8": "ALWAYS",
+          "autoclaim:1": 0,
+          "questlogic:8": "AND",
+          "tasklogic:8": "AND",
+          "lockedprogress:1": 0
+        }
+      },
+      "tasks:9": {
+        "0:10": {
+          "taskID:8": "bq_standard:retrieval",
+          "index:3": 0,
+          "partialMatch:1": 1,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 0,
+          "autoConsume:1": 0,
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "eln:transparentnode",
+              "Count:3": 1,
+              "Damage:2": 3136,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {}
+    },
+    "252:10": {
+      "questID:3": 346,
+      "preRequisites:11": [
+        344
+      ],
+      "preRequisiteTypes:7": [
+        0
+      ],
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "Fire on One Side, Ice on the Other",
+          "desc:8": "A turbine makes power out of a difference in temperature. The stone heat furnace burns coal once you put a combustion chamber into it. Lead its heat to one side of the turbine, and put a dissipator on the other side to keep that cool.",
+          "icon:10": {
+            "id:8": "eln:transparentnode",
+            "Count:3": 1,
+            "Damage:2": 192,
+            "OreDict:8": ""
+          },
+          "ismain:1": 1,
+          "visibility:8": "ALWAYS",
+          "autoclaim:1": 0,
+          "questlogic:8": "AND",
+          "tasklogic:8": "AND",
+          "lockedprogress:1": 0
+        }
+      },
+      "tasks:9": {
+        "0:10": {
+          "taskID:8": "bq_standard:retrieval",
+          "index:3": 0,
+          "partialMatch:1": 1,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 0,
+          "autoConsume:1": 0,
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "eln:transparentnode",
+              "Count:3": 1,
+              "Damage:2": 192,
+              "OreDict:8": ""
+            },
+            "1:10": {
+              "id:8": "eln:shared_item",
+              "Count:3": 1,
+              "Damage:2": 384,
+              "OreDict:8": ""
+            },
+            "2:10": {
+              "id:8": "eln:sixnode",
+              "Count:3": 4,
+              "Damage:2": 3072,
+              "OreDict:8": ""
+            },
+            "3:10": {
+              "id:8": "eln:transparentnode",
+              "Count:3": 1,
+              "Damage:2": 257,
+              "OreDict:8": ""
+            },
+            "4:10": {
+              "id:8": "eln:transparentnode",
+              "Count:3": 1,
+              "Damage:2": 4096,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {}
+    },
+    "253:10": {
+      "questID:3": 347,
+      "preRequisites:11": [
+        346
+      ],
+      "preRequisiteTypes:7": [
+        0
+      ],
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "Lead and Patience",
+          "desc:8": "This battery fills while your machines rest. Cable goes on its two poles.",
+          "icon:10": {
+            "id:8": "eln:transparentnode",
+            "Count:3": 1,
+            "Damage:2": 1024,
+            "OreDict:8": ""
+          },
+          "ismain:1": 0,
+          "visibility:8": "ALWAYS",
+          "autoclaim:1": 0,
+          "questlogic:8": "AND",
+          "tasklogic:8": "AND",
+          "lockedprogress:1": 0
+        }
+      },
+      "tasks:9": {
+        "0:10": {
+          "taskID:8": "bq_standard:retrieval",
+          "index:3": 0,
+          "partialMatch:1": 1,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 0,
+          "autoConsume:1": 0,
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "eln:transparentnode",
+              "Count:3": 1,
+              "Damage:2": 1024,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {}
+    },
+    "254:10": {
+      "questID:3": 348,
+      "preRequisites:11": [
+        343
+      ],
+      "preRequisiteTypes:7": [
+        0
+      ],
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "Know Your Wires",
+          "desc:8": "The multimeter tells you volts and amperes, the thermometer how hot a thing is. Carry both in one tool, before something melts.",
+          "icon:10": {
+            "id:8": "eln:shared_item",
+            "Count:3": 1,
+            "Damage:2": 898,
+            "OreDict:8": ""
+          },
+          "ismain:1": 0,
+          "visibility:8": "ALWAYS",
+          "autoclaim:1": 0,
+          "questlogic:8": "AND",
+          "tasklogic:8": "AND",
+          "lockedprogress:1": 0
+        }
+      },
+      "tasks:9": {
+        "0:10": {
+          "taskID:8": "bq_standard:retrieval",
+          "index:3": 0,
+          "partialMatch:1": 1,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 0,
+          "autoConsume:1": 0,
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "eln:shared_item",
+              "Count:3": 1,
+              "Damage:2": 898,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {}
+    },
+    "255:10": {
+      "questID:3": 349,
+      "preRequisites:11": [
+        346
+      ],
+      "preRequisiteTypes:7": [
+        0
+      ],
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "A Different Macerator",
+          "desc:8": "It grinds sand into silicon and gets two dusts out of tungsten and cinnabar, the ores that no other mill here can use.",
+          "icon:10": {
+            "id:8": "eln:transparentnode",
+            "Count:3": 1,
+            "Damage:2": 2112,
+            "OreDict:8": ""
+          },
+          "ismain:1": 1,
+          "visibility:8": "ALWAYS",
+          "autoclaim:1": 0,
+          "questlogic:8": "AND",
+          "tasklogic:8": "AND",
+          "lockedprogress:1": 0
+        }
+      },
+      "tasks:9": {
+        "0:10": {
+          "taskID:8": "bq_standard:retrieval",
+          "index:3": 0,
+          "partialMatch:1": 1,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 0,
+          "autoConsume:1": 0,
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "eln:transparentnode",
+              "Count:3": 1,
+              "Damage:2": 2112,
+              "OreDict:8": ""
+            },
+            "1:10": {
+              "id:8": "eln:shared_item",
+              "Count:3": 4,
+              "Damage:2": 519,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {}
+    },
+    "256:10": {
+      "questID:3": 350,
+      "preRequisites:11": [
+        349
+      ],
+      "preRequisiteTypes:7": [
+        0
+      ],
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "Chips from Sand",
+          "desc:8": "Silicon with redstone around it. The logic gates, probes and converters are made of these.",
+          "icon:10": {
+            "id:8": "eln:shared_item",
+            "Count:3": 1,
+            "Damage:2": 7680,
+            "OreDict:8": ""
+          },
+          "ismain:1": 1,
+          "visibility:8": "ALWAYS",
+          "autoclaim:1": 0,
+          "questlogic:8": "AND",
+          "tasklogic:8": "AND",
+          "lockedprogress:1": 0
+        }
+      },
+      "tasks:9": {
+        "0:10": {
+          "taskID:8": "bq_standard:retrieval",
+          "index:3": 0,
+          "partialMatch:1": 1,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 0,
+          "autoConsume:1": 0,
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "eln:shared_item",
+              "Count:3": 4,
+              "Damage:2": 7680,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {}
+    },
+    "257:10": {
+      "questID:3": 351,
+      "preRequisites:11": [
+        349
+      ],
+      "preRequisiteTypes:7": [
+        0
+      ],
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "Quicksilver",
+          "desc:8": "Cinnabar is a red ore in the rock of the Nether. Grind it and heat the dust, and you get mercury.",
+          "icon:10": {
+            "id:8": "eln:shared_item",
+            "Count:3": 1,
+            "Damage:2": 7683,
+            "OreDict:8": ""
+          },
+          "ismain:1": 1,
+          "visibility:8": "ALWAYS",
+          "autoclaim:1": 0,
+          "questlogic:8": "AND",
+          "tasklogic:8": "AND",
+          "lockedprogress:1": 0
+        }
+      },
+      "tasks:9": {
+        "0:10": {
+          "taskID:8": "bq_standard:retrieval",
+          "index:3": 0,
+          "partialMatch:1": 1,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 0,
+          "autoConsume:1": 0,
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "eln:shared_item",
+              "Count:3": 2,
+              "Damage:2": 7683,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {}
+    },
+    "258:10": {
+      "questID:3": 352,
+      "preRequisites:11": [
+        351,
+        350
+      ],
+      "preRequisiteTypes:7": [
+        0,
+        1
+      ],
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "The Rectifier",
+          "desc:8": "The first rectifiers were bulbs of mercury that glowed blue. This one turns volts into EU: cable in at the front, IC2 at the back. Three joules make one EU, and you can set how much it takes.",
+          "icon:10": {
+            "id:8": "eln:energy_converter_lv",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          },
+          "ismain:1": 1,
+          "visibility:8": "ALWAYS",
+          "autoclaim:1": 0,
+          "questlogic:8": "AND",
+          "tasklogic:8": "AND",
+          "lockedprogress:1": 0
+        }
+      },
+      "tasks:9": {
+        "0:10": {
+          "taskID:8": "bq_standard:retrieval",
+          "index:3": 0,
+          "partialMatch:1": 1,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 0,
+          "autoConsume:1": 0,
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "eln:energy_converter_lv",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {}
+    },
+    "259:10": {
+      "questID:3": 353,
+      "preRequisites:11": [
+        349
+      ],
+      "preRequisiteTypes:7": [
+        0
+      ],
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "The Magnetizer",
+          "desc:8": "It makes magnets out of iron, and better ones out of a better metal.",
+          "icon:10": {
+            "id:8": "eln:transparentnode",
+            "Count:3": 1,
+            "Damage:2": 2304,
+            "OreDict:8": ""
+          },
+          "ismain:1": 1,
+          "visibility:8": "ALWAYS",
+          "autoclaim:1": 0,
+          "questlogic:8": "AND",
+          "tasklogic:8": "AND",
+          "lockedprogress:1": 0
+        }
+      },
+      "tasks:9": {
+        "0:10": {
+          "taskID:8": "bq_standard:retrieval",
+          "index:3": 0,
+          "partialMatch:1": 1,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 0,
+          "autoConsume:1": 0,
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "eln:transparentnode",
+              "Count:3": 1,
+              "Damage:2": 2304,
+              "OreDict:8": ""
+            },
+            "1:10": {
+              "id:8": "eln:shared_item",
+              "Count:3": 1,
+              "Damage:2": 832,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {}
+    },
+    "260:10": {
+      "questID:3": 354,
+      "preRequisites:11": [
+        349
+      ],
+      "preRequisiteTypes:7": [
+        0
+      ],
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "The Plate Machine",
+          "desc:8": "Four ingots of silicon in one plate. Solar panels are made of them.",
+          "icon:10": {
+            "id:8": "eln:transparentnode",
+            "Count:3": 1,
+            "Damage:2": 2368,
+            "OreDict:8": ""
+          },
+          "ismain:1": 1,
+          "visibility:8": "ALWAYS",
+          "autoclaim:1": 0,
+          "questlogic:8": "AND",
+          "tasklogic:8": "AND",
+          "lockedprogress:1": 0
+        }
+      },
+      "tasks:9": {
+        "0:10": {
+          "taskID:8": "bq_standard:retrieval",
+          "index:3": 0,
+          "partialMatch:1": 1,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 0,
+          "autoConsume:1": 0,
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "eln:transparentnode",
+              "Count:3": 1,
+              "Damage:2": 2368,
+              "OreDict:8": ""
+            },
+            "1:10": {
+              "id:8": "eln:shared_item",
+              "Count:3": 1,
+              "Damage:2": 772,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {}
+    },
+    "261:10": {
+      "questID:3": 355,
+      "preRequisites:11": [
+        349,
+        55
+      ],
+      "preRequisiteTypes:7": [
+        0,
+        1
+      ],
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "Tungsten",
+          "desc:8": "No metal melts later. It lies in the stone of the Aurorian.\n\nThere is a bee that finds a grain of it now and then. Four grains set around an ingot of moonstone.",
+          "icon:10": {
+            "id:8": "eln:shared_item",
+            "Count:3": 1,
+            "Damage:2": 517,
+            "OreDict:8": ""
+          },
+          "ismain:1": 1,
+          "visibility:8": "ALWAYS",
+          "autoclaim:1": 0,
+          "questlogic:8": "AND",
+          "tasklogic:8": "AND",
+          "lockedprogress:1": 0
+        }
+      },
+      "tasks:9": {
+        "0:10": {
+          "taskID:8": "bq_standard:retrieval",
+          "index:3": 0,
+          "partialMatch:1": 1,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 0,
+          "autoConsume:1": 0,
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "eln:shared_item",
+              "Count:3": 4,
+              "Damage:2": 517,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {}
+    },
+    "262:10": {
+      "questID:3": 356,
+      "preRequisites:11": [
+        355,
+        354
+      ],
+      "preRequisiteTypes:7": [
+        0,
+        1
+      ],
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "The Alloy",
+          "desc:8": "Two iron dusts, one of coal and one of tungsten. Pressed into plates it holds the better machine block together.",
+          "icon:10": {
+            "id:8": "eln:shared_item",
+            "Count:3": 1,
+            "Damage:2": 773,
+            "OreDict:8": ""
+          },
+          "ismain:1": 1,
+          "visibility:8": "ALWAYS",
+          "autoclaim:1": 0,
+          "questlogic:8": "AND",
+          "tasklogic:8": "AND",
+          "lockedprogress:1": 0
+        }
+      },
+      "tasks:9": {
+        "0:10": {
+          "taskID:8": "bq_standard:retrieval",
+          "index:3": 0,
+          "partialMatch:1": 1,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 0,
+          "autoConsume:1": 0,
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "eln:shared_item",
+              "Count:3": 4,
+              "Damage:2": 773,
+              "OreDict:8": ""
+            },
+            "1:10": {
+              "id:8": "eln:shared_item",
+              "Count:3": 1,
+              "Damage:2": 7685,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {}
+    },
+    "263:10": {
+      "questID:3": 357,
+      "preRequisites:11": [
+        356,
+        353
+      ],
+      "preRequisiteTypes:7": [
+        0,
+        1
+      ],
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "The Advanced Motor",
+          "desc:8": "The magnetizer turns two alloy ingots into an advanced magnet. Wind cable for 200 volts around it.",
+          "icon:10": {
+            "id:8": "eln:shared_item",
+            "Count:3": 1,
+            "Damage:2": 641,
+            "OreDict:8": ""
+          },
+          "ismain:1": 1,
+          "visibility:8": "ALWAYS",
+          "autoclaim:1": 0,
+          "questlogic:8": "AND",
+          "tasklogic:8": "AND",
+          "lockedprogress:1": 0
+        }
+      },
+      "tasks:9": {
+        "0:10": {
+          "taskID:8": "bq_standard:retrieval",
+          "index:3": 0,
+          "partialMatch:1": 1,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 0,
+          "autoConsume:1": 0,
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "eln:shared_item",
+              "Count:3": 2,
+              "Damage:2": 641,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {}
+    },
+    "264:10": {
+      "questID:3": 358,
+      "preRequisites:11": [
+        357
+      ],
+      "preRequisiteTypes:7": [
+        0
+      ],
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "What Turns in Space",
+          "desc:8": "The rolling machine, the lathe, the cutting machine, the precision assembler and the chemical reactor of Advanced Rocketry all have motors in them. Every one of those has an advanced motor at its heart.",
+          "icon:10": {
+            "id:8": "libvulpes:motor",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          },
+          "ismain:1": 1,
+          "visibility:8": "ALWAYS",
+          "autoclaim:1": 0,
+          "questlogic:8": "AND",
+          "tasklogic:8": "AND",
+          "lockedprogress:1": 0
+        }
+      },
+      "tasks:9": {
+        "0:10": {
+          "taskID:8": "bq_standard:retrieval",
+          "index:3": 0,
+          "partialMatch:1": 1,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 0,
+          "autoConsume:1": 0,
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "libvulpes:motor",
+              "Count:3": 4,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {}
+    },
+    "265:10": {
+      "questID:3": 359,
+      "preRequisites:11": [
+        357,
+        341
+      ],
+      "preRequisiteTypes:7": [
+        0,
+        1
+      ],
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "Whirr",
+          "desc:8": "A shaft with a turbine on one end and a generator on the other. The gas turbine burns wood gas, light fuel and ethanol.\n\nIt does not start by itself. Put power into the generator, and it turns the shaft until the turbine catches.",
+          "icon:10": {
+            "id:8": "eln:transparentnode",
+            "Count:3": 1,
+            "Damage:2": 521,
+            "OreDict:8": ""
+          },
+          "ismain:1": 0,
+          "visibility:8": "ALWAYS",
+          "autoclaim:1": 0,
+          "questlogic:8": "AND",
+          "tasklogic:8": "AND",
+          "lockedprogress:1": 0
+        }
+      },
+      "tasks:9": {
+        "0:10": {
+          "taskID:8": "bq_standard:retrieval",
+          "index:3": 0,
+          "partialMatch:1": 1,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 0,
+          "autoConsume:1": 0,
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "eln:transparentnode",
+              "Count:3": 1,
+              "Damage:2": 521,
+              "OreDict:8": ""
+            },
+            "1:10": {
+              "id:8": "eln:transparentnode",
+              "Count:3": 1,
+              "Damage:2": 513,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {}
+    },
+    "266:10": {
+      "questID:3": 360,
+      "preRequisites:11": [
+        357
+      ],
+      "preRequisiteTypes:7": [
+        0
+      ],
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "Steam, Once More",
+          "desc:8": "It drinks more steam than you would think, and it can just about start on its own. Railcraft's boilers feed it.",
+          "icon:10": {
+            "id:8": "eln:transparentnode",
+            "Count:3": 1,
+            "Damage:2": 520,
+            "OreDict:8": ""
+          },
+          "ismain:1": 0,
+          "visibility:8": "ALWAYS",
+          "autoclaim:1": 0,
+          "questlogic:8": "AND",
+          "tasklogic:8": "AND",
+          "lockedprogress:1": 0
+        }
+      },
+      "tasks:9": {
+        "0:10": {
+          "taskID:8": "bq_standard:retrieval",
+          "index:3": 0,
+          "partialMatch:1": 1,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 0,
+          "autoConsume:1": 0,
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "eln:transparentnode",
+              "Count:3": 1,
+              "Damage:2": 520,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {}
+    },
+    "267:10": {
+      "questID:3": 361,
+      "preRequisites:11": [
+        359
+      ],
+      "preRequisiteTypes:7": [
+        0
+      ],
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "The Flywheel",
+          "desc:8": "It keeps the shaft turning when the turbine stops. A battery you can hear.",
+          "icon:10": {
+            "id:8": "eln:transparentnode",
+            "Count:3": 1,
+            "Damage:2": 528,
+            "OreDict:8": ""
+          },
+          "ismain:1": 0,
+          "visibility:8": "ALWAYS",
+          "autoclaim:1": 0,
+          "questlogic:8": "AND",
+          "tasklogic:8": "AND",
+          "lockedprogress:1": 0
+        }
+      },
+      "tasks:9": {
+        "0:10": {
+          "taskID:8": "bq_standard:retrieval",
+          "index:3": 0,
+          "partialMatch:1": 1,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 0,
+          "autoConsume:1": 0,
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "eln:transparentnode",
+              "Count:3": 1,
+              "Damage:2": 528,
+              "OreDict:8": ""
+            },
+            "1:10": {
+              "id:8": "eln:transparentnode",
+              "Count:3": 1,
+              "Damage:2": 531,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {}
+    },
+    "268:10": {
+      "questID:3": 362,
+      "preRequisites:11": [
+        352,
+        356
+      ],
+      "preRequisiteTypes:7": [
+        0,
+        1
+      ],
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "Two Hundred Volts",
+          "desc:8": "The second converter contains the first one. An MFE takes what comes out of it.",
+          "icon:10": {
+            "id:8": "eln:energy_converter_mv",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          },
+          "ismain:1": 0,
+          "visibility:8": "ALWAYS",
+          "autoclaim:1": 0,
+          "questlogic:8": "AND",
+          "tasklogic:8": "AND",
+          "lockedprogress:1": 0
+        }
+      },
+      "tasks:9": {
+        "0:10": {
+          "taskID:8": "bq_standard:retrieval",
+          "index:3": 0,
+          "partialMatch:1": 1,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 0,
+          "autoConsume:1": 0,
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "eln:energy_converter_mv",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {}
+    },
+    "269:10": {
+      "questID:3": 363,
+      "preRequisites:11": [
+        350
+      ],
+      "preRequisiteTypes:7": [
+        0
+      ],
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "The Data Logger",
+          "desc:8": "Put a probe on a cable and a data logger behind it, and it draws you a curve. Now you can see when the wind blows.",
+          "icon:10": {
+            "id:8": "eln:sixnode",
+            "Count:3": 1,
+            "Damage:2": 5952,
+            "OreDict:8": ""
+          },
+          "ismain:1": 0,
+          "visibility:8": "ALWAYS",
+          "autoclaim:1": 0,
+          "questlogic:8": "AND",
+          "tasklogic:8": "AND",
+          "lockedprogress:1": 0
+        }
+      },
+      "tasks:9": {
+        "0:10": {
+          "taskID:8": "bq_standard:retrieval",
+          "index:3": 0,
+          "partialMatch:1": 1,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 0,
+          "autoConsume:1": 0,
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "eln:sixnode",
+              "Count:3": 1,
+              "Damage:2": 5952,
+              "OreDict:8": ""
+            },
+            "1:10": {
+              "id:8": "eln:sixnode",
+              "Count:3": 1,
+              "Damage:2": 6401,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {}
+    },
+    "270:10": {
+      "questID:3": 364,
+      "preRequisites:11": [
+        350
+      ],
+      "preRequisiteTypes:7": [
+        0
+      ],
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "Thinking in Volts",
+          "desc:8": "Gates, timers and amplifiers that work with a voltage instead of a pulse. A converter turns redstone into it and back.",
+          "icon:10": {
+            "id:8": "eln:sixnode",
+            "Count:3": 1,
+            "Damage:2": 6977,
+            "OreDict:8": ""
+          },
+          "ismain:1": 0,
+          "visibility:8": "ALWAYS",
+          "autoclaim:1": 0,
+          "questlogic:8": "AND",
+          "tasklogic:8": "AND",
+          "lockedprogress:1": 0
+        }
+      },
+      "tasks:9": {
+        "0:10": {
+          "taskID:8": "bq_standard:retrieval",
+          "index:3": 0,
+          "partialMatch:1": 1,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 0,
+          "autoConsume:1": 0,
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "eln:sixnode",
+              "Count:3": 1,
+              "Damage:2": 6977,
+              "OreDict:8": ""
+            },
+            "1:10": {
+              "id:8": "eln:sixnode",
+              "Count:3": 1,
+              "Damage:2": 6912,
+              "OreDict:8": ""
+            },
+            "2:10": {
+              "id:8": "eln:sixnode",
+              "Count:3": 1,
+              "Damage:2": 6913,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {}
+    },
+    "271:10": {
+      "questID:3": 365,
+      "preRequisites:11": [
+        349
+      ],
+      "preRequisiteTypes:7": [
+        0
+      ],
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "Let There Be Light",
+          "desc:8": "Lamp sockets take a bulb, and bulbs wear out. LEDs last longest.",
+          "icon:10": {
+            "id:8": "eln:sixnode",
+            "Count:3": 1,
+            "Damage:2": 4102,
+            "OreDict:8": ""
+          },
+          "ismain:1": 0,
+          "visibility:8": "ALWAYS",
+          "autoclaim:1": 0,
+          "questlogic:8": "AND",
+          "tasklogic:8": "AND",
+          "lockedprogress:1": 0
+        }
+      },
+      "tasks:9": {
+        "0:10": {
+          "taskID:8": "bq_standard:retrieval",
+          "index:3": 0,
+          "partialMatch:1": 1,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 0,
+          "autoConsume:1": 0,
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "eln:sixnode",
+              "Count:3": 1,
+              "Damage:2": 4102,
+              "OreDict:8": ""
+            },
+            "1:10": {
+              "id:8": "eln:shared_item",
+              "Count:3": 2,
+              "Damage:2": 293,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {}
+    },
+    "272:10": {
+      "questID:3": 366,
+      "preRequisites:11": [
+        350,
+        355
+      ],
+      "preRequisiteTypes:7": [
+        0,
+        0
+      ],
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "Fifty-Volt Chickens",
+          "desc:8": "Every egg hatches. All of them.",
+          "icon:10": {
+            "id:8": "eln:transparentnode",
+            "Count:3": 1,
+            "Damage:2": 2624,
+            "OreDict:8": ""
+          },
+          "ismain:1": 0,
+          "visibility:8": "ALWAYS",
+          "autoclaim:1": 0,
+          "questlogic:8": "AND",
+          "tasklogic:8": "AND",
+          "lockedprogress:1": 0
+        }
+      },
+      "tasks:9": {
+        "0:10": {
+          "taskID:8": "bq_standard:retrieval",
+          "index:3": 0,
+          "partialMatch:1": 1,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 0,
+          "autoConsume:1": 0,
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "eln:transparentnode",
+              "Count:3": 1,
+              "Damage:2": 2624,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {}
+    },
+    "273:10": {
+      "questID:3": 367,
+      "preRequisites:11": [
+        356
+      ],
+      "preRequisiteTypes:7": [
+        0
+      ],
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "Across the Valley",
+          "desc:8": "Utility poles carry power over long distances, with the wires hanging in the air as they should.",
+          "icon:10": {
+            "id:8": "eln:transparentnode",
+            "Count:3": 1,
+            "Damage:2": 7876,
+            "OreDict:8": ""
+          },
+          "ismain:1": 0,
+          "visibility:8": "ALWAYS",
+          "autoclaim:1": 0,
+          "questlogic:8": "AND",
+          "tasklogic:8": "AND",
+          "lockedprogress:1": 0
+        }
+      },
+      "tasks:9": {
+        "0:10": {
+          "taskID:8": "bq_standard:retrieval",
+          "index:3": 0,
+          "partialMatch:1": 1,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 0,
+          "autoConsume:1": 0,
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "eln:transparentnode",
+              "Count:3": 2,
+              "Damage:2": 7876,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {}
+    },
+    "274:10": {
+      "questID:3": 368,
+      "preRequisites:11": [
+        357,
+        350
+      ],
+      "preRequisiteTypes:7": [
+        0,
+        1
+      ],
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "The Auto Miner",
+          "desc:8": "It drills a pipe down and pulls in the ores around it, the further down the wider.",
+          "icon:10": {
+            "id:8": "eln:transparentnode",
+            "Count:3": 1,
+            "Damage:2": 2688,
+            "OreDict:8": ""
+          },
+          "ismain:1": 0,
+          "visibility:8": "ALWAYS",
+          "autoclaim:1": 0,
+          "questlogic:8": "AND",
+          "tasklogic:8": "AND",
+          "lockedprogress:1": 0
+        }
+      },
+      "tasks:9": {
+        "0:10": {
+          "taskID:8": "bq_standard:retrieval",
+          "index:3": 0,
+          "partialMatch:1": 1,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 0,
+          "autoConsume:1": 0,
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "eln:transparentnode",
+              "Count:3": 1,
+              "Damage:2": 2688,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {}
+    },
+    "275:10": {
+      "questID:3": 369,
+      "preRequisites:11": [
+        350
+      ],
+      "preRequisiteTypes:7": [
+        0
+      ],
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "Eyes for Ore",
+          "desc:8": "The scanner in your hand shows you what is behind the stone.",
+          "icon:10": {
+            "id:8": "eln:shared_item_stack_one",
+            "Count:3": 1,
+            "Damage:2": 7840,
+            "OreDict:8": ""
+          },
+          "ismain:1": 0,
+          "visibility:8": "ALWAYS",
+          "autoclaim:1": 0,
+          "questlogic:8": "AND",
+          "tasklogic:8": "AND",
+          "lockedprogress:1": 0
+        }
+      },
+      "tasks:9": {
+        "0:10": {
+          "taskID:8": "bq_standard:retrieval",
+          "index:3": 0,
+          "partialMatch:1": 1,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 0,
+          "autoConsume:1": 0,
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "eln:shared_item_stack_one",
+              "Count:3": 1,
+              "Damage:2": 7840,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {}
+    },
+    "276:10": {
       "questID:3": 58,
       "preRequisites:11": [
         49
@@ -12631,7 +14006,7 @@
       },
       "rewards:9": {}
     },
-    "250:10": {
+    "277:10": {
       "questID:3": 59,
       "preRequisites:11": [
         58,
@@ -12686,7 +14061,7 @@
       },
       "rewards:9": {}
     },
-    "251:10": {
+    "278:10": {
       "questID:3": 60,
       "preRequisites:11": [
         242,
@@ -12747,7 +14122,7 @@
       },
       "rewards:9": {}
     },
-    "252:10": {
+    "279:10": {
       "questID:3": 61,
       "preRequisites:11": [
         59,
@@ -12800,7 +14175,7 @@
         }
       }
     },
-    "253:10": {
+    "280:10": {
       "questID:3": 232,
       "preRequisites:11": [
         125
@@ -12847,7 +14222,7 @@
       },
       "rewards:9": {}
     },
-    "254:10": {
+    "281:10": {
       "questID:3": 233,
       "preRequisites:11": [
         58
@@ -12906,7 +14281,7 @@
       },
       "rewards:9": {}
     },
-    "255:10": {
+    "282:10": {
       "questID:3": 234,
       "preRequisites:11": [
         233,
@@ -12967,7 +14342,7 @@
       },
       "rewards:9": {}
     },
-    "256:10": {
+    "283:10": {
       "questID:3": 235,
       "preRequisites:11": [
         234,
@@ -13022,7 +14397,7 @@
       },
       "rewards:9": {}
     },
-    "257:10": {
+    "284:10": {
       "questID:3": 236,
       "preRequisites:11": [
         235
@@ -13069,13 +14444,15 @@
       },
       "rewards:9": {}
     },
-    "258:10": {
+    "285:10": {
       "questID:3": 237,
       "preRequisites:11": [
-        236
+        236,
+        358
       ],
       "preRequisiteTypes:7": [
-        0
+        0,
+        1
       ],
       "properties:10": {
         "betterquesting:10": {
@@ -13122,7 +14499,7 @@
       },
       "rewards:9": {}
     },
-    "259:10": {
+    "286:10": {
       "questID:3": 238,
       "preRequisites:11": [
         237
@@ -13169,7 +14546,7 @@
       },
       "rewards:9": {}
     },
-    "260:10": {
+    "287:10": {
       "questID:3": 239,
       "preRequisites:11": [
         235
@@ -13216,7 +14593,7 @@
       },
       "rewards:9": {}
     },
-    "261:10": {
+    "288:10": {
       "questID:3": 240,
       "preRequisites:11": [
         239
@@ -13263,13 +14640,15 @@
       },
       "rewards:9": {}
     },
-    "262:10": {
+    "289:10": {
       "questID:3": 241,
       "preRequisites:11": [
-        240
+        240,
+        358
       ],
       "preRequisiteTypes:7": [
-        0
+        0,
+        1
       ],
       "properties:10": {
         "betterquesting:10": {
@@ -13316,7 +14695,7 @@
       },
       "rewards:9": {}
     },
-    "263:10": {
+    "290:10": {
       "questID:3": 242,
       "preRequisites:11": [
         241
@@ -13369,7 +14748,7 @@
       },
       "rewards:9": {}
     },
-    "264:10": {
+    "291:10": {
       "questID:3": 243,
       "preRequisites:11": [
         242
@@ -13416,7 +14795,7 @@
       },
       "rewards:9": {}
     },
-    "265:10": {
+    "292:10": {
       "questID:3": 244,
       "preRequisites:11": [
         237,
@@ -13477,7 +14856,7 @@
       },
       "rewards:9": {}
     },
-    "266:10": {
+    "293:10": {
       "questID:3": 245,
       "preRequisites:11": [
         242
@@ -13524,7 +14903,7 @@
       },
       "rewards:9": {}
     },
-    "267:10": {
+    "294:10": {
       "questID:3": 246,
       "preRequisites:11": [
         245,
@@ -13585,7 +14964,7 @@
       },
       "rewards:9": {}
     },
-    "268:10": {
+    "295:10": {
       "questID:3": 247,
       "preRequisites:11": [
         237,
@@ -13660,7 +15039,7 @@
       },
       "rewards:9": {}
     },
-    "269:10": {
+    "296:10": {
       "questID:3": 248,
       "preRequisites:11": [
         60
@@ -13707,7 +15086,7 @@
       },
       "rewards:9": {}
     },
-    "270:10": {
+    "297:10": {
       "questID:3": 249,
       "preRequisites:11": [
         61
@@ -13754,7 +15133,7 @@
         }
       }
     },
-    "271:10": {
+    "298:10": {
       "questID:3": 250,
       "preRequisites:11": [
         61
@@ -13807,7 +15186,7 @@
       },
       "rewards:9": {}
     },
-    "272:10": {
+    "299:10": {
       "questID:3": 251,
       "preRequisites:11": [
         61
@@ -13854,7 +15233,7 @@
       },
       "rewards:9": {}
     },
-    "273:10": {
+    "300:10": {
       "questID:3": 252,
       "preRequisites:11": [
         249,
@@ -13903,7 +15282,7 @@
       },
       "rewards:9": {}
     },
-    "274:10": {
+    "301:10": {
       "questID:3": 253,
       "preRequisites:11": [
         252
@@ -13962,7 +15341,7 @@
       },
       "rewards:9": {}
     },
-    "275:10": {
+    "302:10": {
       "questID:3": 254,
       "preRequisites:11": [
         61
@@ -14009,7 +15388,7 @@
       },
       "rewards:9": {}
     },
-    "276:10": {
+    "303:10": {
       "questID:3": 255,
       "preRequisites:11": [
         252,
@@ -14072,7 +15451,7 @@
       },
       "rewards:9": {}
     },
-    "277:10": {
+    "304:10": {
       "questID:3": 256,
       "preRequisites:11": [
         255
@@ -14119,7 +15498,7 @@
       },
       "rewards:9": {}
     },
-    "278:10": {
+    "305:10": {
       "questID:3": 257,
       "preRequisites:11": [
         254
@@ -14166,7 +15545,7 @@
       },
       "rewards:9": {}
     },
-    "279:10": {
+    "306:10": {
       "questID:3": 258,
       "preRequisites:11": [
         252
@@ -14213,7 +15592,7 @@
       },
       "rewards:9": {}
     },
-    "280:10": {
+    "307:10": {
       "questID:3": 259,
       "preRequisites:11": [
         255
@@ -14260,7 +15639,7 @@
         }
       }
     },
-    "281:10": {
+    "308:10": {
       "questID:3": 314,
       "preRequisites:11": [
         311
@@ -14307,7 +15686,7 @@
       },
       "rewards:9": {}
     },
-    "282:10": {
+    "309:10": {
       "questID:3": 315,
       "preRequisites:11": [
         313
@@ -14360,7 +15739,7 @@
       },
       "rewards:9": {}
     },
-    "283:10": {
+    "310:10": {
       "questID:3": 316,
       "preRequisites:11": [
         315
@@ -14407,7 +15786,7 @@
       },
       "rewards:9": {}
     },
-    "284:10": {
+    "311:10": {
       "questID:3": 317,
       "preRequisites:11": [
         315,
@@ -14462,7 +15841,7 @@
       },
       "rewards:9": {}
     },
-    "285:10": {
+    "312:10": {
       "questID:3": 318,
       "preRequisites:11": [
         317
@@ -14515,7 +15894,7 @@
       },
       "rewards:9": {}
     },
-    "286:10": {
+    "313:10": {
       "questID:3": 319,
       "preRequisites:11": [
         312
@@ -14549,7 +15928,7 @@
       },
       "rewards:9": {}
     },
-    "287:10": {
+    "314:10": {
       "questID:3": 320,
       "preRequisites:11": [
         319
@@ -14596,7 +15975,7 @@
       },
       "rewards:9": {}
     },
-    "288:10": {
+    "315:10": {
       "questID:3": 321,
       "preRequisites:11": [
         320
@@ -14643,7 +16022,7 @@
       },
       "rewards:9": {}
     },
-    "289:10": {
+    "316:10": {
       "questID:3": 322,
       "preRequisites:11": [
         321
@@ -14690,7 +16069,7 @@
       },
       "rewards:9": {}
     },
-    "290:10": {
+    "317:10": {
       "questID:3": 323,
       "preRequisites:11": [
         320
@@ -14737,7 +16116,7 @@
       },
       "rewards:9": {}
     },
-    "291:10": {
+    "318:10": {
       "questID:3": 324,
       "preRequisites:11": [
         320
@@ -14784,7 +16163,7 @@
       },
       "rewards:9": {}
     },
-    "292:10": {
+    "319:10": {
       "questID:3": 325,
       "preRequisites:11": [
         324,
@@ -14833,7 +16212,7 @@
       },
       "rewards:9": {}
     },
-    "293:10": {
+    "320:10": {
       "questID:3": 326,
       "preRequisites:11": [
         312
@@ -14880,7 +16259,7 @@
       },
       "rewards:9": {}
     },
-    "294:10": {
+    "321:10": {
       "questID:3": 327,
       "preRequisites:11": [
         312
@@ -14927,7 +16306,7 @@
       },
       "rewards:9": {}
     },
-    "295:10": {
+    "322:10": {
       "questID:3": 328,
       "preRequisites:11": [
         326
@@ -14974,7 +16353,7 @@
       },
       "rewards:9": {}
     },
-    "296:10": {
+    "323:10": {
       "questID:3": 329,
       "preRequisites:11": [
         312
@@ -15021,7 +16400,7 @@
       },
       "rewards:9": {}
     },
-    "297:10": {
+    "324:10": {
       "questID:3": 330,
       "preRequisites:11": [
         0
@@ -15068,7 +16447,7 @@
       },
       "rewards:9": {}
     },
-    "298:10": {
+    "325:10": {
       "questID:3": 337,
       "preRequisites:11": [
         307
@@ -15218,7 +16597,7 @@
         }
       }
     },
-    "299:10": {
+    "326:10": {
       "questID:3": 338,
       "preRequisites:11": [
         314
@@ -15368,7 +16747,7 @@
         }
       }
     },
-    "300:10": {
+    "327:10": {
       "questID:3": 332,
       "preRequisites:11": [
         30
@@ -15458,7 +16837,7 @@
         }
       }
     },
-    "301:10": {
+    "328:10": {
       "questID:3": 333,
       "preRequisites:11": [
         41
@@ -15548,7 +16927,7 @@
         }
       }
     },
-    "302:10": {
+    "329:10": {
       "questID:3": 334,
       "preRequisites:11": [
         47
@@ -15638,7 +17017,7 @@
         }
       }
     },
-    "303:10": {
+    "330:10": {
       "questID:3": 335,
       "preRequisites:11": [
         55
@@ -15728,7 +17107,7 @@
         }
       }
     },
-    "304:10": {
+    "331:10": {
       "questID:3": 336,
       "preRequisites:11": [
         249
@@ -15818,7 +17197,7 @@
         }
       }
     },
-    "305:10": {
+    "332:10": {
       "questID:3": 339,
       "preRequisites:11": [
         317
@@ -15968,7 +17347,7 @@
         }
       }
     },
-    "306:10": {
+    "333:10": {
       "questID:3": 340,
       "preRequisites:11": [
         337,
@@ -16029,7 +17408,7 @@
         }
       }
     },
-    "307:10": {
+    "334:10": {
       "questID:3": 260,
       "preRequisites:11": [
         0
@@ -16076,7 +17455,7 @@
       },
       "rewards:9": {}
     },
-    "308:10": {
+    "335:10": {
       "questID:3": 261,
       "preRequisites:11": [
         260
@@ -16123,7 +17502,7 @@
       },
       "rewards:9": {}
     },
-    "309:10": {
+    "336:10": {
       "questID:3": 262,
       "preRequisites:11": [
         260
@@ -16170,7 +17549,7 @@
       },
       "rewards:9": {}
     },
-    "310:10": {
+    "337:10": {
       "questID:3": 263,
       "preRequisites:11": [
         264
@@ -16217,7 +17596,7 @@
       },
       "rewards:9": {}
     },
-    "311:10": {
+    "338:10": {
       "questID:3": 264,
       "preRequisites:11": [
         261,
@@ -16272,7 +17651,7 @@
       },
       "rewards:9": {}
     },
-    "312:10": {
+    "339:10": {
       "questID:3": 265,
       "preRequisites:11": [
         0
@@ -16319,7 +17698,7 @@
       },
       "rewards:9": {}
     },
-    "313:10": {
+    "340:10": {
       "questID:3": 266,
       "preRequisites:11": [
         265
@@ -16366,7 +17745,7 @@
       },
       "rewards:9": {}
     },
-    "314:10": {
+    "341:10": {
       "questID:3": 267,
       "preRequisites:11": [
         0
@@ -16413,7 +17792,7 @@
       },
       "rewards:9": {}
     },
-    "315:10": {
+    "342:10": {
       "questID:3": 268,
       "preRequisites:11": [
         267
@@ -16466,7 +17845,7 @@
       },
       "rewards:9": {}
     },
-    "316:10": {
+    "343:10": {
       "questID:3": 269,
       "preRequisites:11": [
         267
@@ -16513,7 +17892,7 @@
       },
       "rewards:9": {}
     },
-    "317:10": {
+    "344:10": {
       "questID:3": 270,
       "preRequisites:11": [
         269
@@ -16566,7 +17945,7 @@
       },
       "rewards:9": {}
     },
-    "318:10": {
+    "345:10": {
       "questID:3": 271,
       "preRequisites:11": [
         268
@@ -16613,7 +17992,7 @@
       },
       "rewards:9": {}
     },
-    "319:10": {
+    "346:10": {
       "questID:3": 272,
       "preRequisites:11": [
         0
@@ -16660,7 +18039,7 @@
       },
       "rewards:9": {}
     },
-    "320:10": {
+    "347:10": {
       "questID:3": 273,
       "preRequisites:11": [
         272
@@ -16713,7 +18092,7 @@
       },
       "rewards:9": {}
     },
-    "321:10": {
+    "348:10": {
       "questID:3": 274,
       "preRequisites:11": [
         272
@@ -16779,7 +18158,7 @@
         }
       }
     },
-    "322:10": {
+    "349:10": {
       "questID:3": 275,
       "preRequisites:11": [
         274
@@ -16832,7 +18211,7 @@
       },
       "rewards:9": {}
     },
-    "323:10": {
+    "350:10": {
       "questID:3": 276,
       "preRequisites:11": [
         275
@@ -16879,7 +18258,7 @@
       },
       "rewards:9": {}
     },
-    "324:10": {
+    "351:10": {
       "questID:3": 277,
       "preRequisites:11": [
         272
@@ -16926,7 +18305,7 @@
       },
       "rewards:9": {}
     },
-    "325:10": {
+    "352:10": {
       "questID:3": 278,
       "preRequisites:11": [
         274
@@ -16973,7 +18352,7 @@
       },
       "rewards:9": {}
     },
-    "326:10": {
+    "353:10": {
       "questID:3": 62,
       "preRequisites:11": [
         0
@@ -17020,7 +18399,7 @@
       },
       "rewards:9": {}
     },
-    "327:10": {
+    "354:10": {
       "questID:3": 63,
       "preRequisites:11": [
         0
@@ -17080,7 +18459,7 @@
         }
       }
     },
-    "328:10": {
+    "355:10": {
       "questID:3": 64,
       "preRequisites:11": [
         0
@@ -17127,7 +18506,7 @@
       },
       "rewards:9": {}
     },
-    "329:10": {
+    "356:10": {
       "questID:3": 65,
       "preRequisites:11": [
         0
@@ -17174,7 +18553,7 @@
       },
       "rewards:9": {}
     },
-    "330:10": {
+    "357:10": {
       "questID:3": 66,
       "preRequisites:11": [
         0
@@ -17221,7 +18600,7 @@
       },
       "rewards:9": {}
     },
-    "331:10": {
+    "358:10": {
       "questID:3": 67,
       "preRequisites:11": [
         0
@@ -17268,7 +18647,7 @@
       },
       "rewards:9": {}
     },
-    "332:10": {
+    "359:10": {
       "questID:3": 68,
       "preRequisites:11": [
         0
@@ -17315,7 +18694,7 @@
       },
       "rewards:9": {}
     },
-    "333:10": {
+    "360:10": {
       "questID:3": 69,
       "preRequisites:11": [
         0
@@ -17362,7 +18741,7 @@
       },
       "rewards:9": {}
     },
-    "334:10": {
+    "361:10": {
       "questID:3": 70,
       "preRequisites:11": [
         3
@@ -17422,7 +18801,7 @@
         }
       }
     },
-    "335:10": {
+    "362:10": {
       "questID:3": 71,
       "preRequisites:11": [
         3
@@ -17469,7 +18848,7 @@
       },
       "rewards:9": {}
     },
-    "336:10": {
+    "363:10": {
       "questID:3": 72,
       "preRequisites:11": [
         3
@@ -17516,7 +18895,7 @@
       },
       "rewards:9": {}
     },
-    "337:10": {
+    "364:10": {
       "questID:3": 73,
       "preRequisites:11": [
         3
@@ -17563,7 +18942,7 @@
       },
       "rewards:9": {}
     },
-    "338:10": {
+    "365:10": {
       "questID:3": 74,
       "preRequisites:11": [
         3
@@ -17610,7 +18989,7 @@
       },
       "rewards:9": {}
     },
-    "339:10": {
+    "366:10": {
       "questID:3": 75,
       "preRequisites:11": [
         4
@@ -17644,7 +19023,7 @@
       },
       "rewards:9": {}
     },
-    "340:10": {
+    "367:10": {
       "questID:3": 76,
       "preRequisites:11": [
         10
@@ -17691,7 +19070,7 @@
       },
       "rewards:9": {}
     },
-    "341:10": {
+    "368:10": {
       "questID:3": 77,
       "preRequisites:11": [
         3
@@ -17738,7 +19117,7 @@
       },
       "rewards:9": {}
     },
-    "342:10": {
+    "369:10": {
       "questID:3": 78,
       "preRequisites:11": [
         3
@@ -19687,6 +21066,214 @@
       "order:3": 8,
       "quests:9": {
         "0:10": {
+          "id:3": 343,
+          "x:3": -18,
+          "y:3": 102,
+          "sizeX:3": 36,
+          "sizeY:3": 36
+        },
+        "1:10": {
+          "id:3": 344,
+          "x:3": 42,
+          "y:3": 132,
+          "sizeX:3": 36,
+          "sizeY:3": 36
+        },
+        "2:10": {
+          "id:3": 345,
+          "x:3": 108,
+          "y:3": 168,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "3:10": {
+          "id:3": 346,
+          "x:3": 102,
+          "y:3": 102,
+          "sizeX:3": 36,
+          "sizeY:3": 36
+        },
+        "4:10": {
+          "id:3": 347,
+          "x:3": 168,
+          "y:3": 78,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "5:10": {
+          "id:3": 348,
+          "x:3": 48,
+          "y:3": 78,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "6:10": {
+          "id:3": 349,
+          "x:3": 162,
+          "y:3": 132,
+          "sizeX:3": 36,
+          "sizeY:3": 36
+        },
+        "7:10": {
+          "id:3": 350,
+          "x:3": 222,
+          "y:3": 222,
+          "sizeX:3": 36,
+          "sizeY:3": 36
+        },
+        "8:10": {
+          "id:3": 351,
+          "x:3": 222,
+          "y:3": -18,
+          "sizeX:3": 36,
+          "sizeY:3": 36
+        },
+        "9:10": {
+          "id:3": 352,
+          "x:3": 282,
+          "y:3": -18,
+          "sizeX:3": 36,
+          "sizeY:3": 36
+        },
+        "10:10": {
+          "id:3": 353,
+          "x:3": 222,
+          "y:3": 42,
+          "sizeX:3": 36,
+          "sizeY:3": 36
+        },
+        "11:10": {
+          "id:3": 354,
+          "x:3": 222,
+          "y:3": 282,
+          "sizeX:3": 36,
+          "sizeY:3": 36
+        },
+        "12:10": {
+          "id:3": 355,
+          "x:3": 222,
+          "y:3": 102,
+          "sizeX:3": 36,
+          "sizeY:3": 36
+        },
+        "13:10": {
+          "id:3": 356,
+          "x:3": 282,
+          "y:3": 102,
+          "sizeX:3": 36,
+          "sizeY:3": 36
+        },
+        "14:10": {
+          "id:3": 357,
+          "x:3": 342,
+          "y:3": 132,
+          "sizeX:3": 36,
+          "sizeY:3": 36
+        },
+        "15:10": {
+          "id:3": 358,
+          "x:3": 402,
+          "y:3": 122,
+          "sizeX:3": 36,
+          "sizeY:3": 36
+        },
+        "16:10": {
+          "id:3": 359,
+          "x:3": 408,
+          "y:3": 68,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "17:10": {
+          "id:3": 360,
+          "x:3": 408,
+          "y:3": 168,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "18:10": {
+          "id:3": 361,
+          "x:3": 468,
+          "y:3": 68,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "19:10": {
+          "id:3": 362,
+          "x:3": 348,
+          "y:3": -12,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "20:10": {
+          "id:3": 363,
+          "x:3": 288,
+          "y:3": 248,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "21:10": {
+          "id:3": 364,
+          "x:3": 288,
+          "y:3": 288,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "22:10": {
+          "id:3": 365,
+          "x:3": 228,
+          "y:3": 168,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "23:10": {
+          "id:3": 366,
+          "x:3": 288,
+          "y:3": 168,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "24:10": {
+          "id:3": 367,
+          "x:3": 348,
+          "y:3": 78,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "25:10": {
+          "id:3": 368,
+          "x:3": 408,
+          "y:3": 208,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "26:10": {
+          "id:3": 369,
+          "x:3": 288,
+          "y:3": 208,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        }
+      },
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "9. Live Wires",
+          "desc:8": "Electrical Age: real volts, real amperes, and turbines you have to start yourself.",
+          "icon:10": {
+            "id:8": "eln:shared_item",
+            "Count:3": 1,
+            "Damage:2": 640,
+            "OreDict:8": ""
+          },
+          "visibility:8": "NORMAL"
+        }
+      }
+    },
+    "9:10": {
+      "lineID:3": 9,
+      "order:3": 9,
+      "quests:9": {
+        "0:10": {
           "id:3": 58,
           "x:3": -18,
           "y:3": 12,
@@ -19836,7 +21423,7 @@
       },
       "properties:10": {
         "betterquesting:10": {
-          "name:8": "9. Leaving Home",
+          "name:8": "10. Leaving Home",
           "desc:8": "Advanced Rocketry: a computer made of everywhere you have been.",
           "icon:10": {
             "id:8": "advancedrocketry:guidancecomputer",
@@ -19848,9 +21435,9 @@
         }
       }
     },
-    "9:10": {
-      "lineID:3": 9,
-      "order:3": 9,
+    "10:10": {
+      "lineID:3": 10,
+      "order:3": 10,
       "quests:9": {
         "0:10": {
           "id:3": 249,
@@ -19932,7 +21519,7 @@
       },
       "properties:10": {
         "betterquesting:10": {
-          "name:8": "10. Among the Stars",
+          "name:8": "11. Among the Stars",
           "desc:8": "You made it. From here on nobody can tell you where to go.",
           "icon:10": {
             "id:8": "advancedrocketry:satellite",
@@ -19944,9 +21531,9 @@
         }
       }
     },
-    "10:10": {
-      "lineID:3": 10,
-      "order:3": 10,
+    "11:10": {
+      "lineID:3": 11,
+      "order:3": 11,
       "quests:9": {
         "0:10": {
           "id:3": 314,
@@ -20145,9 +21732,9 @@
         }
       }
     },
-    "11:10": {
-      "lineID:3": 11,
-      "order:3": 11,
+    "12:10": {
+      "lineID:3": 12,
+      "order:3": 12,
       "quests:9": {
         "0:10": {
           "id:3": 260,
@@ -20248,9 +21835,9 @@
         }
       }
     },
-    "12:10": {
-      "lineID:3": 12,
-      "order:3": 12,
+    "13:10": {
+      "lineID:3": 13,
+      "order:3": 13,
       "quests:9": {
         "0:10": {
           "id:3": 272,
@@ -20316,9 +21903,9 @@
         }
       }
     },
-    "13:10": {
-      "lineID:3": 13,
-      "order:3": 13,
+    "14:10": {
+      "lineID:3": 14,
+      "order:3": 14,
       "quests:9": {
         "0:10": {
           "id:3": 62,
@@ -20391,9 +21978,9 @@
         }
       }
     },
-    "14:10": {
-      "lineID:3": 14,
-      "order:3": 14,
+    "15:10": {
+      "lineID:3": 15,
+      "order:3": 15,
       "quests:9": {
         "0:10": {
           "id:3": 70,

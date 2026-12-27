@@ -59,6 +59,7 @@ public class ProgressionTests {
     private static final String ARC_FURNACE = "advancedrocketry:arcfurnace:0", ASSEMBLER = "advancedrocketry:precisionassemblingmachine:0";
 
     private static final String IRON_TIP = "silentgems:tipupgrade:0", DIAMOND_TIP = "silentgems:tipupgrade:2", RUBY = "silentgems:gemsuper:0", UU_MATTER = "ic2:itemmisc:202";
+    private static final String ELECTRIC_BLOCK = "eln:shared_item:7684", MOTOR = "libvulpes:motor:0";
     private static final String STRIKER = "craftvillecore:chaos_striker:0";
 
     private final List<Way> ways = new ArrayList<>();
@@ -157,6 +158,13 @@ public class ProgressionTests {
         treasure(all, "craftvillecore:tidal_pearl:0", "arsmagica2:crafting_altar:0", "tropicraft:sifter:0", "tropicraft:cocktail:0", "tropicraft:eudialyte:0");
         treasure(all, "craftvillecore:moon_core:0", ARC_FURNACE, "theaurorian:moonlightforge:0", "theaurorian:trophymoonqueen:0", "theaurorian:keeperamulet:0", "theaurorian:darkamulet:0");
         gate(all, "ic2:blockmachinelv:5", "ic2:blockmachinemv:0");
+        // Volts come after EU, and what turns in the machines of the space age is wound here.
+        gate(all, "ic2:blockmachinelv:0", ELECTRIC_BLOCK, "eln:transparentnode:512", "eln:transparentnode:2112", "eln:transparentnode:3136", "eln:shared_item:7680");
+        gate(all, ELECTRIC_BLOCK, "eln:shared_item:641", "eln:energy_converter_lv:0", MOTOR);
+        gate(all, "theaurorian:aurorianportalframebricks:0", "eln:shared_item:641", "eln:shared_item:7685", "eln:energy_converter_mv:0", MOTOR);
+        gate(all, "eln:cinnabar_ore:0", "eln:energy_converter_lv:0", "eln:energy_converter_hv:0");
+        gate(all, "eln:transparentnode:2304", MOTOR);
+        gate(all, MOTOR, "libvulpes:advancedmotor:0", "libvulpes:enhancedmotor:0", "libvulpes:elitemotor:0", "advancedrocketry:ic:0");
         gate(all, "minecraft:ice:0", "betterwithaddons:japanmat:11");
         gate(all, "ic2:itemmisc:452", ASSEMBLER, "advancedrocketry:ic:0");
         for (String part : new String[]{"betterwithaddons:japanmat:24", "buildcraftsilicon:redstone_chipset:4", "aether_legacy:enchanted_gravitite:0", "arsmagica2:greater_focus:0", "theaurorian:moonstoneingot:0"}) {
@@ -342,9 +350,9 @@ public class ProgressionTests {
         machine("libvulpes:productingot:7", ARC_FURNACE, "libvulpes:ore0:8");
         machine("libvulpes:productingot:3", ARC_FURNACE, "minecraft:sand:0");
         machine("libvulpes:productboule:3", "advancedrocketry:crystallizer:0", "libvulpes:productingot:3");
-        machine("advancedrocketry:wafer:0", "advancedrocketry:cuttingmachine:0", "libvulpes:productboule:3");
-        machine("advancedrocketry:itemcircuitplate:0", ASSEMBLER, "minecraft:gold_ingot:0", "advancedrocketry:wafer:0");
-        machine("advancedrocketry:ic:0", "advancedrocketry:cuttingmachine:0", "advancedrocketry:itemcircuitplate:0");
+        machine("advancedrocketry:wafer:0", "advancedrocketry:cuttingmachine:0", MOTOR, "libvulpes:productboule:3");
+        machine("advancedrocketry:itemcircuitplate:0", ASSEMBLER, MOTOR, "minecraft:gold_ingot:0", "advancedrocketry:wafer:0");
+        machine("advancedrocketry:ic:0", "advancedrocketry:cuttingmachine:0", MOTOR, "advancedrocketry:itemcircuitplate:0");
         machine("ic2:itemmisc:256", "ic2:blockmachinelv:5", "ic2:itemmisc:255");
         machine("ic2:itemmisc:257", "ic2:blockmachinelv:5", "ic2:itemmisc:56");
         machine("ic2:itemmisc:8", "ic2:blockmachinelv:15", "minecraft:clay:0");
@@ -357,6 +365,7 @@ public class ProgressionTests {
         machine("tropicraft:cocktail:0", "forestry:carpenter:0", "extratrees:machine:6", "extratrees:machine:5", "extratrees:machine:4", "tropicraft:bamboo_mug:0",
                 "tropicraft:pineapple:0", "tropicraft:coconut:0");
         realms();
+        electricalAge();
         machine("arsmagica2:essence_arcane:0", "arsmagica2:essence_refiner:0", "arsmagica2:arcane_ash:0");
         // Advanced Rocketry's other metal parts, and the blocks a chisel makes out of others, are not lying around either.
         for (String item : items) {
@@ -414,6 +423,22 @@ public class ProgressionTests {
                 check(recipe.getRemainingItems(grid).stream().anyMatch(left -> name(left).equals(treasure)), machine + " uses up " + treasure);
             }
         }
+    }
+
+    /** Electrical Age's own machines, all of which need a source of power. */
+    private void electricalAge() {
+        machine("eln:cinnabar_ore:0", STRIKER, IRON_TIP);
+        machine("eln:tungsten_ore:0", "theaurorian:aurorianportalframebricks:0", IRON_TIP);
+        String macerator = "eln:transparentnode:2112", compressor = "eln:transparentnode:2240", magnetizer = "eln:transparentnode:2304", plates = "eln:transparentnode:2368";
+        machine("eln:shared_item:582", macerator, "eln:tungsten_ore:0");
+        machine("eln:shared_item:588", macerator, "eln:cinnabar_ore:0");
+        machine("eln:shared_item:586", macerator, "minecraft:sand:0");
+        machine("eln:shared_item:774", compressor, "minecraft:coal:0");
+        machine("eln:shared_item:7682", compressor, "minecraft:sand:0");
+        machine("eln:shared_item:772", plates, "eln:shared_item:519");
+        machine("eln:shared_item:773", plates, "eln:shared_item:520");
+        machine("eln:shared_item:832", magnetizer, "minecraft:iron_ingot:0");
+        machine("eln:shared_item:833", magnetizer, "eln:shared_item:520");
     }
 
     /** What comes from another dimension needs the key to it. */
@@ -572,7 +597,7 @@ public class ProgressionTests {
         StringBuilder route = new StringBuilder();
         Set<String> seen = new HashSet<>(Collections.singleton(goal));
         List<String> open = new ArrayList<>(seen);
-        while (!open.isEmpty() && seen.size() < 25) {
+        while (!open.isEmpty() && seen.size() < 60) {
             String next = open.remove(0);
             Way way = have.get(next);
             route.append(next).append(way == null ? " is found; " : " <-");

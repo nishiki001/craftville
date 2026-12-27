@@ -406,6 +406,59 @@ recipes.addShaped("advanced_solar_panel", <advancedsolars:advancedsolarpanel>,
      [alloy, <ic2:blockcompactedgenerator:0>, alloy],
      [<ic2:itemmisc:452>, <advancedsolars:irradiantreinforcedplate>, <ic2:itemmisc:452>]]);
 
+// ---------------------------------------------------------------- Electrical Age
+
+// Volts and amperes begin with IC2's machine block. Its tungsten lies in the Aurorian and its cinnabar in the Nether, see eln.cfg.
+val copperWire = <eln:shared_item:4160>;
+val cheapChip = <ore:circuitElnBasic>;
+val advancedChip = <ore:circuitElnAdvanced>;
+val mercury = <eln:shared_item:7683>;
+recipes.remove(<eln:shared_item:7684>);
+recipes.addShaped("electrical_machine_block", <eln:shared_item:7684>,
+    [[plateIron, copperWire, plateIron],
+     [copperWire, machineBlock, copperWire],
+     [plateIron, copperWire, plateIron]]);
+// The better one contains the first one.
+recipes.remove(<eln:shared_item:7685>);
+recipes.addShaped("electrical_advanced_machine_block", <eln:shared_item:7685>,
+    [[null, <eln:shared_item:773>, null],
+     [<eln:shared_item:773>, <eln:shared_item:7684>, <eln:shared_item:773>],
+     [null, <eln:shared_item:773>, null]]);
+// Extra Bees has a bee that finds tungsten. Its grains set around moonstone, so that it saves digging but not the way to the Aurorian.
+recipes.remove(<eln:shared_item:582>);
+recipes.addShaped("tungsten_from_bees", <eln:shared_item:582> * 2,
+    [[<extrabees:misc:16>, null, <extrabees:misc:16>],
+     [null, <ore:ingotMoonstone>, null],
+     [<extrabees:misc:16>, null, <extrabees:misc:16>]]);
+// The first rectifiers were bulbs of mercury. These turn volts into EU.
+recipes.remove(<eln:energy_converter_lv>);
+recipes.addShaped("converter_50v", <eln:energy_converter_lv>,
+    [[plateIron, mercury, plateIron],
+     [<eln:sixnode:2052>, <eln:shared_item:7684>, <eln:sixnode:2052>],
+     [plateIron, cheapChip, plateIron]]);
+recipes.remove(<eln:energy_converter_mv>);
+recipes.addShaped("converter_200v", <eln:energy_converter_mv>,
+    [[plateSteel, mercury, plateSteel],
+     [<eln:sixnode:2060>, <eln:energy_converter_lv>, <eln:sixnode:2060>],
+     [plateSteel, <eln:shared_item:7685>, plateSteel]]);
+recipes.remove(<eln:energy_converter_hv>);
+recipes.addShaped("converter_800v", <eln:energy_converter_hv>,
+    [[plateSteel, mercury, plateSteel],
+     [<eln:sixnode:2064>, <eln:energy_converter_mv>, <eln:sixnode:2064>],
+     [plateSteel, advancedChip, plateSteel]]);
+
+// ---------------------------------------------------------------- Stage 6: motors
+
+// GATE: what turns in the machines of the space age is an advanced motor of Electrical Age. Each better motor contains the last.
+function motor(name as string, result as IItemStack, core as IIngredient, plate as IIngredient, coil as IIngredient, rod as IIngredient) {
+    recipes.remove(result);
+    recipes.addShaped(name, result, [[plate, coil, plate], [rod, core, rod], [plate, coil, plate]]);
+}
+motor("motor", <libvulpes:motor>, <eln:shared_item:641>, plateSteel, <ore:coilCopper>, <ore:stickSteel>);
+motor("advanced_motor", <libvulpes:advancedmotor>, <libvulpes:motor>, plateSteel, <ore:coilGold>, <ore:stickSteel>);
+motor("enhanced_motor", <libvulpes:enhancedmotor>, <libvulpes:advancedmotor>, <ore:plateTitanium>, <ore:coilAluminum>, <ore:stickTitanium>);
+motor("elite_motor", <libvulpes:elitemotor>, <libvulpes:enhancedmotor>, <ore:plateIridium>, <ore:coilTitanium>, <ore:stickIridium>);
+
 // ---------------------------------------------------------------- Stage 6: Advanced Rocketry
 
 // GATE: every space machine is built from this casing.
