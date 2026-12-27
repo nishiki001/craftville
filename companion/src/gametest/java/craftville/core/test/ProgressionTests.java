@@ -85,6 +85,7 @@ public class ProgressionTests {
     private static final String ARC_FURNACE = "advancedrocketry:arcfurnace:0", ASSEMBLER = "advancedrocketry:precisionassemblingmachine:0";
 
     private static final String IRON_TIP = "silentgems:tipupgrade:0", DIAMOND_TIP = "silentgems:tipupgrade:2", RUBY = "silentgems:gemsuper:0", UU_MATTER = "ic2:itemmisc:202";
+    private static final String IRIDIUM_ORE = "ic2:itemmisc:181", IRIDIUM = "ic2:itemmisc:258", REACTOR = "ic2:blockgenerator:5";
     private static final String ELECTRIC_BLOCK = "eln:shared_item:7684", MOTOR = "libvulpes:motor:0";
     private static final String STRIKER = "craftvillecore:chaos_striker:0";
 
@@ -187,6 +188,9 @@ public class ProgressionTests {
         treasure(all, "craftvillecore:moon_core:0", ARC_FURNACE, "theaurorian:moonlightforge:0", "theaurorian:trophymoonqueen:0", "theaurorian:keeperamulet:0", "theaurorian:darkamulet:0");
         gate(all, "ic2:blockmachinelv:5", "ic2:blockmachinemv:0");
         // Volts come after EU, and what turns in the machines of the space age is wound here.
+        for (String part : new String[]{UU_MATTER, IRIDIUM_ORE, IRIDIUM, REACTOR, "tropicraft:zirconium:0", "ic2:blockmachinemv:0"}) {
+            gate(all, part, ELECTRIC_BLOCK, "eln:energy_converter_lv:0", MOTOR);
+        }
         gate(all, "ic2:blockmachinelv:0", ELECTRIC_BLOCK, "eln:transparentnode:512", "eln:transparentnode:2112", "eln:transparentnode:3136", "eln:shared_item:7680");
         gate(all, ELECTRIC_BLOCK, "eln:shared_item:641", "eln:energy_converter_lv:0", MOTOR);
         gate(all, "theaurorian:aurorianportalframebricks:0", "eln:shared_item:641", "eln:shared_item:7685", "eln:energy_converter_mv:0", MOTOR);
@@ -432,7 +436,8 @@ public class ProgressionTests {
                 }
             }
             // UU matter makes bones and cobblestone as well, but nobody starts with that.
-            if (!needs.isEmpty() && !needs.contains(Collections.singleton(UU_MATTER)) && !recipe.getRecipeOutput().isEmpty()) {
+            boolean matter = needs.contains(Collections.singleton(UU_MATTER)) && !name(recipe.getRecipeOutput()).equals(IRIDIUM_ORE);
+            if (!needs.isEmpty() && !matter && !recipe.getRecipeOutput().isEmpty()) {
                 way(name(recipe.getRecipeOutput()), needs);
             }
         }
@@ -595,8 +600,12 @@ public class ProgressionTests {
         machine("silentgems:fluffypuff:0", "silentgems:fluffypuffseeds:0");
         machine("minecraft:coal:1", "forestry:wood_pile:0", "minecraft:dirt:0");
         machine("extrabees:misc:1", "forestry:centrifuge:0");
-        machine(UU_MATTER, "ic2:blockmachinemv:0");
+        machine(UU_MATTER, "ic2:blockmachinehv:1");
+        for (int cell = 0; cell < 6; cell++) {
+            machine("ic2:itemmisc:" + (550 + cell), REACTOR, "ic2:itemreactorrods:0", "ic2:itemdepletedrods:" + cell);
+        }
         machine("ic2:itemmisc:253", "ic2:blockmachinelv:5");
+        machine("ic2:itemmisc:55", "ic2:blockmachinelv:5", "ic2:itemmisc:180");
         for (String good : new String[]{"netherrack", "soul_sand", "glowstone_dust", "quartz", "blaze_rod", "nether_wart"}) {
             machine("minecraft:" + good + ":0", "minecraft:obsidian:0", STRIKER);
         }

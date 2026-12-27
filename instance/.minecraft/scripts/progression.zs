@@ -417,16 +417,23 @@ recipes.addShaped("advanced_solar_panel", <advancedsolars:advancedsolarpanel>,
 
 // ---------------------------------------------------------------- Electrical Age
 
-// Volts and amperes begin with IC2's machine block. Its tungsten lies in the Aurorian and its cinnabar in the Nether, see eln.cfg.
+// GATE: volts and amperes begin where IC2 ends, with contacts of iridium and uranium that was bred in a running reactor.
+// Near-depleted cells will not do, those can be crafted. From here on everything is built anew, as nothing turns EU back into volts.
+// Its tungsten lies in the Aurorian and its cinnabar in the Nether, see eln.cfg.
 val copperWire = <eln:shared_item:4160>;
 val cheapChip = <ore:circuitElnBasic>;
 val advancedChip = <ore:circuitElnAdvanced>;
 val mercury = <eln:shared_item:7683>;
+val bredCell = <ore:cellReEnrichedUranium>;
+for cell in [<ic2:itemmisc:550>, <ic2:itemmisc:551>, <ic2:itemmisc:552>, <ic2:itemmisc:553>, <ic2:itemmisc:554>, <ic2:itemmisc:555>] as IItemStack[] {
+    bredCell.add(cell);
+    mods.jei.JEI.addDescription(cell, "Bred in a reactor: put a depleted isotope cell beside uranium cells and let the reactor run. The more uranium cells touch it and the hotter the reactor is, the sooner it is done.", "Two of them go into the first machine blocks of Electrical Age.");
+}
 recipes.remove(<eln:shared_item:7684>);
-recipes.addShaped("electrical_machine_block", <eln:shared_item:7684>,
-    [[plateIron, copperWire, plateIron],
-     [copperWire, machineBlock, copperWire],
-     [plateIron, copperWire, plateIron]]);
+recipes.addShaped("electrical_machine_block", <eln:shared_item:7684> * 8,
+    [[plateSteel, copperWire, plateSteel],
+     [bredCell, <ic2:itemmisc:258>, bredCell],
+     [plateSteel, copperWire, plateSteel]]);
 // The better one contains the first one.
 recipes.remove(<eln:shared_item:7685>);
 recipes.addShaped("electrical_advanced_machine_block", <eln:shared_item:7685>,

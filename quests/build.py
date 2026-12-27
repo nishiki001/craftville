@@ -5,7 +5,7 @@ Raise VERSION with every change that should reach worlds that already exist."""
 import functools, json, math, os, random
 from multiprocessing import get_context
 
-VERSION = 14
+VERSION = 15
 HERE = os.path.dirname(os.path.abspath(__file__))
 BOOK = os.path.join(HERE, '../instance/.minecraft/config/betterquesting/DefaultQuests.json')
 IDS = os.path.join(HERE, 'ids.json')
@@ -61,10 +61,10 @@ def pull(a, b):
     """What it costs that quest b, which follows a, stands where it does: beside it is best, to the left of it is bad."""
     return math.dist(a, b) ** 1.6 + 2.5 * max(0, a[0] - b[0])
 
-def layout(keys):
+def layout(keys, seed):
     """Puts a chapter on a grid in the shape of the screen, so that quests that belong together stand together and the
     story runs from left to right. It starts with the order of the story, moves single quests or swaps two, and keeps what is better.
-    Returns the places and the pairs (quest, needed quest) whose line is always drawn; the book shows the others under the mouse."""
+    Returns how good it is, the places and the pairs (quest, needed quest) whose line is always drawn; the book shows the others under the mouse."""
     links = [(k, a) for k in keys for a in needed(k) if a in keys]
     touching = {k: [l for l in links if k in l] for k in keys}
     def depth(key):
@@ -82,7 +82,7 @@ def layout(keys):
     grid = [(x, y) for x in range(wide) for y in range(high)]
     if not links:
         grid.sort(key=lambda c: (c[1], c[0]))
-        return {k: (x * CELL, y * CELL) for k, (x, y) in zip(keys, grid)}, set()
+        return 0, {k: (x * CELL, y * CELL) for k, (x, y) in zip(keys, grid)}, set()
     spots = dict(zip(sorted(keys, key=depth), grid))
     taken = {c: k for k, c in spots.items()}
     centre, middle = (wide - 1) / 2, (high - 1) / 2
@@ -106,7 +106,7 @@ def layout(keys):
             cost += 0.12 * math.hypot((here[0] - centre) / SCREEN, here[1] - middle) ** 2
         return cost
 
-    luck, tries = random.Random(1), 1500 * len(keys)
+    luck, tries = random.Random(seed), 1500 * len(keys)
     best, cost, least = dict(spots), 0.0, 0.0
     for n in range(tries):
         heat = 4 * (0.01 / 4) ** (n / tries)
@@ -145,17 +145,17 @@ def layout(keys):
         line = spots[a], spots[k]
         if math.dist(*line) < 5 and not under(*line) & set(spots.values()) and not any(crosses(*line, spots[c], spots[d]) for c, d in drawn):
             drawn.append((k, a))
-    return {k: ((x - left) * CELL, (y - up) * CELL) for k, (x, y) in spots.items()}, set(drawn)
+    return least, {k: ((x - left) * CELL, (y - up) * CELL) for k, (x, y) in spots.items()}, set(drawn)
 
 exec(open(os.path.join(HERE, 'quests.py')).read())
 for key in quests:
     ids.setdefault(key, max(ids.values()) + 1)
 json.dump(ids, open(IDS, 'w'), indent=0)
 places, drawn = {}, set()
-with get_context('fork').Pool(6) as pool:
-    # The big chapters take longest and go first.
-    waiting = {n: pool.apply_async(layout, [lines[n]['quests']]) for n in sorted(range(len(lines)), key=lambda n: -len(lines[n]['quests']))}
-    chapters = [waiting[n].get() for n in range(len(lines))]
+with get_context('fork').Pool(8) as pool:
+    # Three tries for each chapter, and the best one counts. The big chapters take longest and go first.
+    waiting = {n: [pool.apply_async(layout, [lines[n]['quests'], seed]) for seed in range(3)] for n in sorted(range(len(lines)), key=lambda n: -len(lines[n]['quests']))}
+    chapters = [min((job.get() for job in waiting[n]), key=lambda found: found[0])[1:] for n in range(len(lines))]
 for spots, links in chapters:
     places.update(spots)
     drawn |= links
