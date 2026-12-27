@@ -3,7 +3,7 @@
   "questSettings:10": {
     "betterquesting:10": {
       "pack_name:8": "",
-      "pack_version:3": 11,
+      "pack_version:3": 12,
       "editmode:1": 0,
       "hardcore:1": 0,
       "party_enable:1": 1
@@ -2386,7 +2386,7 @@
       "properties:10": {
         "betterquesting:10": {
           "name:8": "Planters",
-          "desc:8": "Fired on the kiln and filled with whatever you want to grow things in. Fertile ones keep plants happy without water.",
+          "desc:8": "A pot for real plants, fired on the kiln. Click it with dirt, sand, soul sand or another soil to fill it, and plant on top: a sapling, a cactus, nether wart, whatever likes that soil. Fertile soil makes crops grow faster, until one day it is plain dirt again.",
           "icon:10": {
             "id:8": "betterwithmods:planter",
             "Count:3": 1,
@@ -3628,7 +3628,7 @@
       "properties:10": {
         "betterquesting:10": {
           "name:8": "Coke Oven",
-          "desc:8": "Twenty-six coke oven bricks, three wide, three deep, three high and hollow. The bricks are bound with potash. The oven turns coal into coke and gives creosote oil.",
+          "desc:8": "Twenty-six coke oven bricks, three wide, three deep, three high and hollow. The bricks are bound with potash. The oven turns coal into coke and gives creosote oil.\n\nIt also turns logs into charcoal, and a furnace does not. Nor does it take long to be too slow for you: a stoked kiln and Forestry's wood pile do it too, and with electricity a gasifier does it best.",
           "icon:10": {
             "id:8": "railcraft:coke_oven",
             "Count:3": 1,
@@ -4959,14 +4959,14 @@
       "properties:10": {
         "betterquesting:10": {
           "name:8": "The Rock Crusher",
-          "desc:8": "Three wide, two deep and two high. It crushes ores, stones and machines you regret.\n\nA macerator gives two clean dusts. The crusher gives one or two, and besides them what else was in the stone: nickel from iron ore, zinc from copper and tin, silver from gold. It is also the only machine that gets more than one ingot out of lead, nickel and zinc ore.\n\nIt eats 160 charge a tick and nothing else: no engine can drive it. Give it a steam turbine, and a battery if the turbine has a small boiler. Crush some obsidian while you are here: the launch pad is made of it.",
+          "desc:8": "Three wide, two deep and two high. It crushes ores, stones and machines you regret.\n\nA macerator gives two clean dusts. The crusher gives one or two, and besides them what else was in the stone: nickel from iron ore, zinc from copper and tin, silver from gold. It is also the only machine that gets more than one ingot out of lead, nickel and zinc ore.\n\nIt eats 160 charge a tick and nothing else: no engine can drive it. Give it a steam turbine, and a battery if the turbine has a small boiler. It will be your ore mill for a good while: the macerator comes with electricity.\n\nCrush some obsidian while you are here. BuildCraft's lasers stand in it, and one day the launch pad.",
           "icon:10": {
             "id:8": "railcraft:rock_crusher",
             "Count:3": 1,
             "Damage:2": 0,
             "OreDict:8": ""
           },
-          "ismain:1": 0,
+          "ismain:1": 1,
           "visibility:8": "ALWAYS",
           "autoclaim:1": 0,
           "questlogic:8": "AND",
@@ -5749,17 +5749,19 @@
       "preRequisites:11": [
         143,
         296,
-        313
+        313,
+        125
       ],
       "preRequisiteTypes:7": [
         0,
+        1,
         1,
         1
       ],
       "properties:10": {
         "betterquesting:10": {
           "name:8": "Lasers",
-          "desc:8": "A supercharged ruby behind a lens. The assembly table sits in its beam, set with khnumite and lined up with the Eye of Ra. Lasers add up, so build a few, and give them good engines.",
+          "desc:8": "A supercharged ruby behind a lens, in a frame of crushed obsidian from the rock crusher. The assembly table sits in its beam, set with khnumite and lined up with the Eye of Ra. Lasers add up, so build a few, and give them good engines.",
           "icon:10": {
             "id:8": "buildcraftsilicon:laser",
             "Count:3": 1,
@@ -6305,11 +6307,9 @@
     "123:10": {
       "questID:3": 145,
       "preRequisites:11": [
-        24,
         149
       ],
       "preRequisiteTypes:7": [
-        1,
         0
       ],
       "properties:10": {
@@ -8772,12 +8772,10 @@
     "173:10": {
       "questID:3": 44,
       "preRequisites:11": [
-        42,
-        24
+        42
       ],
       "preRequisiteTypes:7": [
-        0,
-        1
+        0
       ],
       "properties:10": {
         "betterquesting:10": {
@@ -8822,12 +8820,10 @@
       "questID:3": 45,
       "preRequisites:11": [
         44,
-        19,
-        26
+        19
       ],
       "preRequisiteTypes:7": [
         0,
-        1,
         1
       ],
       "properties:10": {
@@ -9864,7 +9860,7 @@
             "Damage:2": 7,
             "OreDict:8": ""
           },
-          "ismain:1": 0,
+          "ismain:1": 1,
           "visibility:8": "ALWAYS",
           "autoclaim:1": 0,
           "questlogic:8": "AND",
@@ -9901,7 +9897,7 @@
       ],
       "preRequisiteTypes:7": [
         0,
-        0
+        1
       ],
       "properties:10": {
         "betterquesting:10": {
@@ -10057,13 +10053,13 @@
       ],
       "preRequisiteTypes:7": [
         1,
-        0,
+        1,
         0
       ],
       "properties:10": {
         "betterquesting:10": {
           "name:8": "Power Out of Thin Wood",
-          "desc:8": "A wood gasifier bakes a log until gas comes out. The log ends up as charcoal, and the gas runs a liquid fuel generator: far more power than the log would give in a fire.\n\nThe electric one needs no coal and hardly any power. Pipe the gas over, and let a multi-farm of trees bring the wood.",
+          "desc:8": "A wood gasifier bakes a log until gas comes out. The log ends up as charcoal, and the gas runs a liquid fuel generator: far more power than the log would give in a fire.\n\nThe electric one needs no coal and hardly any power. Pipe the gas over, and let a multi-farm of trees bring the wood. Nothing else makes charcoal by the stack with so little trouble.",
           "icon:10": {
             "id:8": "ic2:blockmachinelv2",
             "Count:3": 1,
@@ -10421,7 +10417,7 @@
       ],
       "preRequisiteTypes:7": [
         0,
-        0
+        1
       ],
       "properties:10": {
         "betterquesting:10": {
@@ -10969,6 +10965,669 @@
       "rewards:9": {}
     },
     "217:10": {
+      "questID:3": 370,
+      "preRequisites:11": [
+        183,
+        188
+      ],
+      "preRequisiteTypes:7": [
+        1,
+        0
+      ],
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "Rare Earth",
+          "desc:8": "There are traces of rare metals in every stone. This extractor collects them, crumb by crumb, until there is enough for a pinch of dust.\n\nCobblestone and granite have very little. Netherrack has more than twice as much, clay seven times, and obsidian and soul sand thirty times. Ten of those make one dust.",
+          "icon:10": {
+            "id:8": "ic2:blockmachinelv2",
+            "Count:3": 1,
+            "Damage:2": 2,
+            "OreDict:8": ""
+          },
+          "ismain:1": 1,
+          "visibility:8": "ALWAYS",
+          "autoclaim:1": 0,
+          "questlogic:8": "AND",
+          "tasklogic:8": "AND",
+          "lockedprogress:1": 0
+        }
+      },
+      "tasks:9": {
+        "0:10": {
+          "taskID:8": "bq_standard:retrieval",
+          "index:3": 0,
+          "partialMatch:1": 1,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 0,
+          "autoConsume:1": 0,
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "ic2:blockmachinelv2",
+              "Count:3": 1,
+              "Damage:2": 2,
+              "OreDict:8": ""
+            },
+            "1:10": {
+              "id:8": "ic2:itemmisc",
+              "Count:3": 4,
+              "Damage:2": 14,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {}
+    },
+    "218:10": {
+      "questID:3": 371,
+      "preRequisites:11": [
+        370,
+        45
+      ],
+      "preRequisiteTypes:7": [
+        0,
+        1
+      ],
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "Magnets",
+          "desc:8": "Four rare earth dusts around an iron ingot make a chunk, and the compressor presses it into a magnet, but a dead one. The electrolyzer charges it, with power from a BatBox or MFE right beside it.\n\nThe motors of the space age turn between two of these.",
+          "icon:10": {
+            "id:8": "ic2:blockmachinelv",
+            "Count:3": 1,
+            "Damage:2": 8,
+            "OreDict:8": ""
+          },
+          "ismain:1": 1,
+          "visibility:8": "ALWAYS",
+          "autoclaim:1": 0,
+          "questlogic:8": "AND",
+          "tasklogic:8": "AND",
+          "lockedprogress:1": 0
+        }
+      },
+      "tasks:9": {
+        "0:10": {
+          "taskID:8": "bq_standard:retrieval",
+          "index:3": 0,
+          "partialMatch:1": 1,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 0,
+          "autoConsume:1": 0,
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "ic2:blockmachinelv",
+              "Count:3": 1,
+              "Damage:2": 8,
+              "OreDict:8": ""
+            },
+            "1:10": {
+              "id:8": "ic2:itemmisc",
+              "Count:3": 2,
+              "Damage:2": 263,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {}
+    },
+    "219:10": {
+      "questID:3": 372,
+      "preRequisites:11": [
+        45
+      ],
+      "preRequisiteTypes:7": [
+        0
+      ],
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "The Basic Steam Turbine",
+          "desc:8": "A small turbine in one block. It takes 64 steam a tick and makes 40 EU of it, once it is up to speed. Railcraft's boiler will do: pipe its steam over. One day there is a boiler made for it.",
+          "icon:10": {
+            "id:8": "ic2:blockgenerator",
+            "Count:3": 1,
+            "Damage:2": 7,
+            "OreDict:8": ""
+          },
+          "ismain:1": 0,
+          "visibility:8": "ALWAYS",
+          "autoclaim:1": 0,
+          "questlogic:8": "AND",
+          "tasklogic:8": "AND",
+          "lockedprogress:1": 0
+        }
+      },
+      "tasks:9": {
+        "0:10": {
+          "taskID:8": "bq_standard:retrieval",
+          "index:3": 0,
+          "partialMatch:1": 1,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 0,
+          "autoConsume:1": 0,
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "ic2:blockgenerator",
+              "Count:3": 1,
+              "Damage:2": 7,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {}
+    },
+    "220:10": {
+      "questID:3": 373,
+      "preRequisites:11": [
+        191,
+        49
+      ],
+      "preRequisiteTypes:7": [
+        1,
+        0
+      ],
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "The Thermal Generator",
+          "desc:8": "The geothermal generator's big brother. It burns lava, and it also feels the heat of the blocks around it: set it among lava and magma and it makes a little power out of nothing at all.",
+          "icon:10": {
+            "id:8": "ic2:blockgenerator",
+            "Count:3": 1,
+            "Damage:2": 8,
+            "OreDict:8": ""
+          },
+          "ismain:1": 0,
+          "visibility:8": "ALWAYS",
+          "autoclaim:1": 0,
+          "questlogic:8": "AND",
+          "tasklogic:8": "AND",
+          "lockedprogress:1": 0
+        }
+      },
+      "tasks:9": {
+        "0:10": {
+          "taskID:8": "bq_standard:retrieval",
+          "index:3": 0,
+          "partialMatch:1": 1,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 0,
+          "autoConsume:1": 0,
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "ic2:blockgenerator",
+              "Count:3": 1,
+              "Damage:2": 8,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {}
+    },
+    "221:10": {
+      "questID:3": 374,
+      "preRequisites:11": [
+        188,
+        49
+      ],
+      "preRequisiteTypes:7": [
+        0,
+        0
+      ],
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "The Slag Generator",
+          "desc:8": "It burns anything a generator burns, for a quarter of the power, and leaves scrap behind. If you want scrap more than power, burn what your farms have too much of.",
+          "icon:10": {
+            "id:8": "ic2:blockgenerator",
+            "Count:3": 1,
+            "Damage:2": 11,
+            "OreDict:8": ""
+          },
+          "ismain:1": 0,
+          "visibility:8": "ALWAYS",
+          "autoclaim:1": 0,
+          "questlogic:8": "AND",
+          "tasklogic:8": "AND",
+          "lockedprogress:1": 0
+        }
+      },
+      "tasks:9": {
+        "0:10": {
+          "taskID:8": "bq_standard:retrieval",
+          "index:3": 0,
+          "partialMatch:1": 1,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 0,
+          "autoConsume:1": 0,
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "ic2:blockgenerator",
+              "Count:3": 1,
+              "Damage:2": 11,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {}
+    },
+    "222:10": {
+      "questID:3": 375,
+      "preRequisites:11": [
+        190,
+        49,
+        183
+      ],
+      "preRequisiteTypes:7": [
+        1,
+        0,
+        1
+      ],
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "The Solar Turbine",
+          "desc:8": "It boils water with sunlight. It takes most of a day to get hot, so keep it in water and never put a roof over it.",
+          "icon:10": {
+            "id:8": "ic2:blockgenerator",
+            "Count:3": 1,
+            "Damage:2": 9,
+            "OreDict:8": ""
+          },
+          "ismain:1": 0,
+          "visibility:8": "ALWAYS",
+          "autoclaim:1": 0,
+          "questlogic:8": "AND",
+          "tasklogic:8": "AND",
+          "lockedprogress:1": 0
+        }
+      },
+      "tasks:9": {
+        "0:10": {
+          "taskID:8": "bq_standard:retrieval",
+          "index:3": 0,
+          "partialMatch:1": 1,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 0,
+          "autoConsume:1": 0,
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "ic2:blockgenerator",
+              "Count:3": 1,
+              "Damage:2": 9,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {}
+    },
+    "223:10": {
+      "questID:3": 376,
+      "preRequisites:11": [
+        188,
+        49
+      ],
+      "preRequisiteTypes:7": [
+        1,
+        0
+      ],
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "The Compacting Recycler",
+          "desc:8": "A recycler that gets faster the longer it runs, and presses its scrap into boxes by itself. Put it at the end of the quarry, where all the cobblestone goes.",
+          "icon:10": {
+            "id:8": "ic2:blockmachinemv",
+            "Count:3": 1,
+            "Damage:2": 6,
+            "OreDict:8": ""
+          },
+          "ismain:1": 0,
+          "visibility:8": "ALWAYS",
+          "autoclaim:1": 0,
+          "questlogic:8": "AND",
+          "tasklogic:8": "AND",
+          "lockedprogress:1": 0
+        }
+      },
+      "tasks:9": {
+        "0:10": {
+          "taskID:8": "bq_standard:retrieval",
+          "index:3": 0,
+          "partialMatch:1": 1,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 0,
+          "autoConsume:1": 0,
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "ic2:blockmachinemv",
+              "Count:3": 1,
+              "Damage:2": 6,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {}
+    },
+    "224:10": {
+      "questID:3": 377,
+      "preRequisites:11": [
+        187,
+        49
+      ],
+      "preRequisiteTypes:7": [
+        1,
+        0
+      ],
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "The Vacuum Canner",
+          "desc:8": "A canning machine that gets faster while it runs. Made with cells full of compressed air.",
+          "icon:10": {
+            "id:8": "ic2:blockmachinemv",
+            "Count:3": 1,
+            "Damage:2": 5,
+            "OreDict:8": ""
+          },
+          "ismain:1": 0,
+          "visibility:8": "ALWAYS",
+          "autoclaim:1": 0,
+          "questlogic:8": "AND",
+          "tasklogic:8": "AND",
+          "lockedprogress:1": 0
+        }
+      },
+      "tasks:9": {
+        "0:10": {
+          "taskID:8": "bq_standard:retrieval",
+          "index:3": 0,
+          "partialMatch:1": 1,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 0,
+          "autoConsume:1": 0,
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "ic2:blockmachinemv",
+              "Count:3": 1,
+              "Damage:2": 5,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {}
+    },
+    "225:10": {
+      "questID:3": 378,
+      "preRequisites:11": [
+        49,
+        199
+      ],
+      "preRequisiteTypes:7": [
+        0,
+        1
+      ],
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "The Overclocked Pump",
+          "desc:8": "The same pump with overclockers and coolant in it, for lakes instead of puddles.",
+          "icon:10": {
+            "id:8": "ic2:blockmachinemv",
+            "Count:3": 1,
+            "Damage:2": 12,
+            "OreDict:8": ""
+          },
+          "ismain:1": 0,
+          "visibility:8": "ALWAYS",
+          "autoclaim:1": 0,
+          "questlogic:8": "AND",
+          "tasklogic:8": "AND",
+          "lockedprogress:1": 0
+        }
+      },
+      "tasks:9": {
+        "0:10": {
+          "taskID:8": "bq_standard:retrieval",
+          "index:3": 0,
+          "partialMatch:1": 1,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 0,
+          "autoConsume:1": 0,
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "ic2:blockmachinemv",
+              "Count:3": 1,
+              "Damage:2": 12,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {}
+    },
+    "226:10": {
+      "questID:3": 379,
+      "preRequisites:11": [
+        378,
+        189,
+        371
+      ],
+      "preRequisiteTypes:7": [
+        1,
+        1,
+        0
+      ],
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "The Ranged Pump",
+          "desc:8": "Give it a scanner and mining pipes. It lets the pipe down and drinks everything around it, not just what lies below. A sea of lava in the Nether will keep it busy.",
+          "icon:10": {
+            "id:8": "ic2:blockmachinemv",
+            "Count:3": 1,
+            "Damage:2": 13,
+            "OreDict:8": ""
+          },
+          "ismain:1": 0,
+          "visibility:8": "ALWAYS",
+          "autoclaim:1": 0,
+          "questlogic:8": "AND",
+          "tasklogic:8": "AND",
+          "lockedprogress:1": 0
+        }
+      },
+      "tasks:9": {
+        "0:10": {
+          "taskID:8": "bq_standard:retrieval",
+          "index:3": 0,
+          "partialMatch:1": 1,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 0,
+          "autoConsume:1": 0,
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "ic2:blockmachinemv",
+              "Count:3": 1,
+              "Damage:2": 13,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {}
+    },
+    "227:10": {
+      "questID:3": 380,
+      "preRequisites:11": [
+        48,
+        372
+      ],
+      "preRequisiteTypes:7": [
+        0,
+        0
+      ],
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "The Steam Reactor",
+          "desc:8": "A reactor that makes steam instead of electricity. Water goes in, steam comes out, and a row of turbines does the rest. The rods and the danger are the same.",
+          "icon:10": {
+            "id:8": "ic2:blockgenerator",
+            "Count:3": 1,
+            "Damage:2": 6,
+            "OreDict:8": ""
+          },
+          "ismain:1": 0,
+          "visibility:8": "ALWAYS",
+          "autoclaim:1": 0,
+          "questlogic:8": "AND",
+          "tasklogic:8": "AND",
+          "lockedprogress:1": 0
+        }
+      },
+      "tasks:9": {
+        "0:10": {
+          "taskID:8": "bq_standard:retrieval",
+          "index:3": 0,
+          "partialMatch:1": 1,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 0,
+          "autoConsume:1": 0,
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "ic2:blockgenerator",
+              "Count:3": 1,
+              "Damage:2": 6,
+              "OreDict:8": ""
+            },
+            "1:10": {
+              "id:8": "ic2:blockchambers",
+              "Count:3": 1,
+              "Damage:2": 1,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {}
+    },
+    "228:10": {
+      "questID:3": 381,
+      "preRequisites:11": [
+        205,
+        372
+      ],
+      "preRequisiteTypes:7": [
+        0,
+        1
+      ],
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "The Fuel Boiler",
+          "desc:8": "It takes twenty minutes to get hot, and eats a lot of fuel in that time. After that it hardly needs any, and feeds four basic turbines standing against it. So never let it go out.",
+          "icon:10": {
+            "id:8": "ic2:blockgenerator",
+            "Count:3": 1,
+            "Damage:2": 14,
+            "OreDict:8": ""
+          },
+          "ismain:1": 0,
+          "visibility:8": "ALWAYS",
+          "autoclaim:1": 0,
+          "questlogic:8": "AND",
+          "tasklogic:8": "AND",
+          "lockedprogress:1": 0
+        }
+      },
+      "tasks:9": {
+        "0:10": {
+          "taskID:8": "bq_standard:retrieval",
+          "index:3": 0,
+          "partialMatch:1": 1,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 0,
+          "autoConsume:1": 0,
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "ic2:blockgenerator",
+              "Count:3": 1,
+              "Damage:2": 14,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {}
+    },
+    "229:10": {
+      "questID:3": 382,
+      "preRequisites:11": [
+        205,
+        200
+      ],
+      "preRequisiteTypes:7": [
+        0,
+        1
+      ],
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "Plasma",
+          "desc:8": "The plasmafier burns UU-matter with more than ten million EU, for one cell of plasma. The best solar panels are made with it, and so is a plasma core.",
+          "icon:10": {
+            "id:8": "ic2:blockmachinehv",
+            "Count:3": 1,
+            "Damage:2": 5,
+            "OreDict:8": ""
+          },
+          "ismain:1": 0,
+          "visibility:8": "ALWAYS",
+          "autoclaim:1": 0,
+          "questlogic:8": "AND",
+          "tasklogic:8": "AND",
+          "lockedprogress:1": 0
+        }
+      },
+      "tasks:9": {
+        "0:10": {
+          "taskID:8": "bq_standard:retrieval",
+          "index:3": 0,
+          "partialMatch:1": 1,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 0,
+          "autoConsume:1": 0,
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "ic2:blockmachinehv",
+              "Count:3": 1,
+              "Damage:2": 5,
+              "OreDict:8": ""
+            },
+            "1:10": {
+              "id:8": "ic2:itemmisc",
+              "Count:3": 1,
+              "Damage:2": 108,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {}
+    },
+    "230:10": {
       "questID:3": 208,
       "preRequisites:11": [
         50
@@ -11027,7 +11686,7 @@
       },
       "rewards:9": {}
     },
-    "218:10": {
+    "231:10": {
       "questID:3": 52,
       "preRequisites:11": [
         0
@@ -11080,7 +11739,7 @@
       },
       "rewards:9": {}
     },
-    "219:10": {
+    "232:10": {
       "questID:3": 53,
       "preRequisites:11": [
         52,
@@ -11133,7 +11792,7 @@
       },
       "rewards:9": {}
     },
-    "220:10": {
+    "233:10": {
       "questID:3": 54,
       "preRequisites:11": [
         214
@@ -11180,7 +11839,7 @@
       },
       "rewards:9": {}
     },
-    "221:10": {
+    "234:10": {
       "questID:3": 55,
       "preRequisites:11": [
         214
@@ -11227,7 +11886,7 @@
       },
       "rewards:9": {}
     },
-    "222:10": {
+    "235:10": {
       "questID:3": 56,
       "preRequisites:11": [
         55,
@@ -11276,7 +11935,7 @@
       },
       "rewards:9": {}
     },
-    "223:10": {
+    "236:10": {
       "questID:3": 57,
       "preRequisites:11": [
         56
@@ -11323,7 +11982,7 @@
       },
       "rewards:9": {}
     },
-    "224:10": {
+    "237:10": {
       "questID:3": 209,
       "preRequisites:11": [
         0
@@ -11382,7 +12041,7 @@
       },
       "rewards:9": {}
     },
-    "225:10": {
+    "238:10": {
       "questID:3": 210,
       "preRequisites:11": [
         209
@@ -11429,7 +12088,7 @@
       },
       "rewards:9": {}
     },
-    "226:10": {
+    "239:10": {
       "questID:3": 211,
       "preRequisites:11": [
         52
@@ -11482,7 +12141,7 @@
       },
       "rewards:9": {}
     },
-    "227:10": {
+    "240:10": {
       "questID:3": 212,
       "preRequisites:11": [
         53,
@@ -11531,7 +12190,7 @@
       },
       "rewards:9": {}
     },
-    "228:10": {
+    "241:10": {
       "questID:3": 213,
       "preRequisites:11": [
         210
@@ -11578,7 +12237,7 @@
       },
       "rewards:9": {}
     },
-    "229:10": {
+    "242:10": {
       "questID:3": 214,
       "preRequisites:11": [
         49,
@@ -11635,7 +12294,7 @@
       },
       "rewards:9": {}
     },
-    "230:10": {
+    "243:10": {
       "questID:3": 215,
       "preRequisites:11": [
         209
@@ -11682,7 +12341,7 @@
       },
       "rewards:9": {}
     },
-    "231:10": {
+    "244:10": {
       "questID:3": 216,
       "preRequisites:11": [
         214
@@ -11747,7 +12406,7 @@
       },
       "rewards:9": {}
     },
-    "232:10": {
+    "245:10": {
       "questID:3": 217,
       "preRequisites:11": [
         214
@@ -11800,7 +12459,7 @@
       },
       "rewards:9": {}
     },
-    "233:10": {
+    "246:10": {
       "questID:3": 218,
       "preRequisites:11": [
         215
@@ -11847,7 +12506,7 @@
       },
       "rewards:9": {}
     },
-    "234:10": {
+    "247:10": {
       "questID:3": 219,
       "preRequisites:11": [
         209
@@ -11900,7 +12559,7 @@
       },
       "rewards:9": {}
     },
-    "235:10": {
+    "248:10": {
       "questID:3": 220,
       "preRequisites:11": [
         210
@@ -11947,7 +12606,7 @@
       },
       "rewards:9": {}
     },
-    "236:10": {
+    "249:10": {
       "questID:3": 221,
       "preRequisites:11": [
         210
@@ -11994,7 +12653,7 @@
       },
       "rewards:9": {}
     },
-    "237:10": {
+    "250:10": {
       "questID:3": 222,
       "preRequisites:11": [
         53
@@ -12041,7 +12700,7 @@
       },
       "rewards:9": {}
     },
-    "238:10": {
+    "251:10": {
       "questID:3": 223,
       "preRequisites:11": [
         55
@@ -12094,7 +12753,7 @@
       },
       "rewards:9": {}
     },
-    "239:10": {
+    "252:10": {
       "questID:3": 224,
       "preRequisites:11": [
         223
@@ -12147,7 +12806,7 @@
       },
       "rewards:9": {}
     },
-    "240:10": {
+    "253:10": {
       "questID:3": 279,
       "preRequisites:11": [
         224
@@ -12194,7 +12853,7 @@
       },
       "rewards:9": {}
     },
-    "241:10": {
+    "254:10": {
       "questID:3": 225,
       "preRequisites:11": [
         279
@@ -12247,7 +12906,7 @@
       },
       "rewards:9": {}
     },
-    "242:10": {
+    "255:10": {
       "questID:3": 226,
       "preRequisites:11": [
         225
@@ -12294,7 +12953,7 @@
       },
       "rewards:9": {}
     },
-    "243:10": {
+    "256:10": {
       "questID:3": 304,
       "preRequisites:11": [
         226,
@@ -12343,7 +13002,7 @@
       },
       "rewards:9": {}
     },
-    "244:10": {
+    "257:10": {
       "questID:3": 227,
       "preRequisites:11": [
         224
@@ -12396,7 +13055,7 @@
       },
       "rewards:9": {}
     },
-    "245:10": {
+    "258:10": {
       "questID:3": 228,
       "preRequisites:11": [
         56
@@ -12443,7 +13102,7 @@
       },
       "rewards:9": {}
     },
-    "246:10": {
+    "259:10": {
       "questID:3": 229,
       "preRequisites:11": [
         49
@@ -12490,7 +13149,7 @@
       },
       "rewards:9": {}
     },
-    "247:10": {
+    "260:10": {
       "questID:3": 230,
       "preRequisites:11": [
         229
@@ -12537,7 +13196,7 @@
       },
       "rewards:9": {}
     },
-    "248:10": {
+    "261:10": {
       "questID:3": 231,
       "preRequisites:11": [
         230
@@ -12584,7 +13243,7 @@
       },
       "rewards:9": {}
     },
-    "249:10": {
+    "262:10": {
       "questID:3": 343,
       "preRequisites:11": [
         44
@@ -12595,7 +13254,7 @@
       "properties:10": {
         "betterquesting:10": {
           "name:8": "Volts and Amperes",
-          "desc:8": "A new kind of electricity. It has a voltage, cables that lose some of it on the way, and machines that want exactly what is written on them: 50 volts here, 200 later.\n\nGive a machine too much and it is gone.",
+          "desc:8": "A new kind of electricity. It has a voltage, cables that lose some of it on the way, and machines that want exactly what is written on them: 50 volts here, 200 later.\n\nGive a machine too much and it is gone.\n\nEvery part of this has a page in the recipe viewer that tells you how to use it: look it up and open the information tab.",
           "icon:10": {
             "id:8": "eln:shared_item",
             "Count:3": 1,
@@ -12637,7 +13296,7 @@
       },
       "rewards:9": {}
     },
-    "250:10": {
+    "263:10": {
       "questID:3": 344,
       "preRequisites:11": [
         343
@@ -12684,7 +13343,7 @@
       },
       "rewards:9": {}
     },
-    "251:10": {
+    "264:10": {
       "questID:3": 345,
       "preRequisites:11": [
         344
@@ -12731,7 +13390,7 @@
       },
       "rewards:9": {}
     },
-    "252:10": {
+    "265:10": {
       "questID:3": 346,
       "preRequisites:11": [
         344
@@ -12802,7 +13461,7 @@
       },
       "rewards:9": {}
     },
-    "253:10": {
+    "266:10": {
       "questID:3": 347,
       "preRequisites:11": [
         346
@@ -12849,7 +13508,7 @@
       },
       "rewards:9": {}
     },
-    "254:10": {
+    "267:10": {
       "questID:3": 348,
       "preRequisites:11": [
         343
@@ -12896,7 +13555,7 @@
       },
       "rewards:9": {}
     },
-    "255:10": {
+    "268:10": {
       "questID:3": 349,
       "preRequisites:11": [
         346
@@ -12949,7 +13608,7 @@
       },
       "rewards:9": {}
     },
-    "256:10": {
+    "269:10": {
       "questID:3": 350,
       "preRequisites:11": [
         349
@@ -12996,7 +13655,7 @@
       },
       "rewards:9": {}
     },
-    "257:10": {
+    "270:10": {
       "questID:3": 351,
       "preRequisites:11": [
         349
@@ -13043,7 +13702,7 @@
       },
       "rewards:9": {}
     },
-    "258:10": {
+    "271:10": {
       "questID:3": 352,
       "preRequisites:11": [
         351,
@@ -13092,7 +13751,7 @@
       },
       "rewards:9": {}
     },
-    "259:10": {
+    "272:10": {
       "questID:3": 353,
       "preRequisites:11": [
         349
@@ -13145,7 +13804,7 @@
       },
       "rewards:9": {}
     },
-    "260:10": {
+    "273:10": {
       "questID:3": 354,
       "preRequisites:11": [
         349
@@ -13198,7 +13857,7 @@
       },
       "rewards:9": {}
     },
-    "261:10": {
+    "274:10": {
       "questID:3": 355,
       "preRequisites:11": [
         349,
@@ -13247,7 +13906,7 @@
       },
       "rewards:9": {}
     },
-    "262:10": {
+    "275:10": {
       "questID:3": 356,
       "preRequisites:11": [
         355,
@@ -13255,7 +13914,7 @@
       ],
       "preRequisiteTypes:7": [
         0,
-        1
+        0
       ],
       "properties:10": {
         "betterquesting:10": {
@@ -13302,7 +13961,7 @@
       },
       "rewards:9": {}
     },
-    "263:10": {
+    "276:10": {
       "questID:3": 357,
       "preRequisites:11": [
         356,
@@ -13351,18 +14010,20 @@
       },
       "rewards:9": {}
     },
-    "264:10": {
+    "277:10": {
       "questID:3": 358,
       "preRequisites:11": [
-        357
+        357,
+        371
       ],
       "preRequisiteTypes:7": [
-        0
+        0,
+        1
       ],
       "properties:10": {
         "betterquesting:10": {
           "name:8": "What Turns in Space",
-          "desc:8": "The rolling machine, the lathe, the cutting machine, the precision assembler and the chemical reactor of Advanced Rocketry all have motors in them. Every one of those has an advanced motor at its heart.",
+          "desc:8": "The rolling machine, the lathe, the cutting machine, the precision assembler and the chemical reactor of Advanced Rocketry all have motors in them. Every one of those has an advanced motor at its heart, between two magnets of rare earth.",
           "icon:10": {
             "id:8": "libvulpes:motor",
             "Count:3": 1,
@@ -13398,7 +14059,7 @@
       },
       "rewards:9": {}
     },
-    "265:10": {
+    "278:10": {
       "questID:3": 359,
       "preRequisites:11": [
         357,
@@ -13453,7 +14114,7 @@
       },
       "rewards:9": {}
     },
-    "266:10": {
+    "279:10": {
       "questID:3": 360,
       "preRequisites:11": [
         357
@@ -13500,7 +14161,7 @@
       },
       "rewards:9": {}
     },
-    "267:10": {
+    "280:10": {
       "questID:3": 361,
       "preRequisites:11": [
         359
@@ -13553,7 +14214,7 @@
       },
       "rewards:9": {}
     },
-    "268:10": {
+    "281:10": {
       "questID:3": 362,
       "preRequisites:11": [
         352,
@@ -13602,7 +14263,7 @@
       },
       "rewards:9": {}
     },
-    "269:10": {
+    "282:10": {
       "questID:3": 363,
       "preRequisites:11": [
         350
@@ -13655,7 +14316,7 @@
       },
       "rewards:9": {}
     },
-    "270:10": {
+    "283:10": {
       "questID:3": 364,
       "preRequisites:11": [
         350
@@ -13714,7 +14375,7 @@
       },
       "rewards:9": {}
     },
-    "271:10": {
+    "284:10": {
       "questID:3": 365,
       "preRequisites:11": [
         349
@@ -13767,7 +14428,7 @@
       },
       "rewards:9": {}
     },
-    "272:10": {
+    "285:10": {
       "questID:3": 366,
       "preRequisites:11": [
         350,
@@ -13816,7 +14477,458 @@
       },
       "rewards:9": {}
     },
-    "273:10": {
+    "286:10": {
+      "questID:3": 383,
+      "preRequisites:11": [
+        357
+      ],
+      "preRequisiteTypes:7": [
+        0
+      ],
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "The Arc Furnace",
+          "desc:8": "A lightning between two graphite rods, at 800 volts. It gets one more ingot out of tungsten and cinnabar ore than a mill does.\n\nThe rods are pressed out of plates of coal. Press four of them together, and you have a diamond.",
+          "icon:10": {
+            "id:8": "eln:transparentnode",
+            "Count:3": 1,
+            "Damage:2": 2176,
+            "OreDict:8": ""
+          },
+          "ismain:1": 0,
+          "visibility:8": "ALWAYS",
+          "autoclaim:1": 0,
+          "questlogic:8": "AND",
+          "tasklogic:8": "AND",
+          "lockedprogress:1": 0
+        }
+      },
+      "tasks:9": {
+        "0:10": {
+          "taskID:8": "bq_standard:retrieval",
+          "index:3": 0,
+          "partialMatch:1": 1,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 0,
+          "autoConsume:1": 0,
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "eln:transparentnode",
+              "Count:3": 1,
+              "Damage:2": 2176,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {}
+    },
+    "287:10": {
+      "questID:3": 384,
+      "preRequisites:11": [
+        359
+      ],
+      "preRequisiteTypes:7": [
+        0
+      ],
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "The Clutch",
+          "desc:8": "It joins two shafts as hard as its signal tells it to. Start the turbine alone, and let the clutch in when it runs. Without one, two shafts at different speeds must not touch.\n\nIt needs a plate, and plates wear out.",
+          "icon:10": {
+            "id:8": "eln:transparentnode",
+            "Count:3": 1,
+            "Damage:2": 532,
+            "OreDict:8": ""
+          },
+          "ismain:1": 0,
+          "visibility:8": "ALWAYS",
+          "autoclaim:1": 0,
+          "questlogic:8": "AND",
+          "tasklogic:8": "AND",
+          "lockedprogress:1": 0
+        }
+      },
+      "tasks:9": {
+        "0:10": {
+          "taskID:8": "bq_standard:retrieval",
+          "index:3": 0,
+          "partialMatch:1": 1,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 0,
+          "autoConsume:1": 0,
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "eln:transparentnode",
+              "Count:3": 1,
+              "Damage:2": 532,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {}
+    },
+    "288:10": {
+      "questID:3": 385,
+      "preRequisites:11": [
+        359
+      ],
+      "preRequisiteTypes:7": [
+        0
+      ],
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "Motors on a Shaft",
+          "desc:8": "One turns volts into motion, one burns gas, and one has a crank for you. The rolling shaft machine presses plates with nothing but the turning of the shaft.",
+          "icon:10": {
+            "id:8": "eln:transparentnode",
+            "Count:3": 1,
+            "Damage:2": 514,
+            "OreDict:8": ""
+          },
+          "ismain:1": 0,
+          "visibility:8": "ALWAYS",
+          "autoclaim:1": 0,
+          "questlogic:8": "AND",
+          "tasklogic:8": "AND",
+          "lockedprogress:1": 0
+        }
+      },
+      "tasks:9": {
+        "0:10": {
+          "taskID:8": "bq_standard:retrieval",
+          "index:3": 0,
+          "partialMatch:1": 1,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 0,
+          "autoConsume:1": 0,
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "eln:transparentnode",
+              "Count:3": 1,
+              "Damage:2": 514,
+              "OreDict:8": ""
+            },
+            "1:10": {
+              "id:8": "eln:transparentnode",
+              "Count:3": 1,
+              "Damage:2": 535,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {}
+    },
+    "289:10": {
+      "questID:3": 386,
+      "preRequisites:11": [
+        359,
+        367
+      ],
+      "preRequisiteTypes:7": [
+        0,
+        1
+      ],
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "Something Bigger",
+          "desc:8": "Large turbines, a large generator and a large flywheel, built around the small ones. The generator gives 3200 volts, so have the poles ready.",
+          "icon:10": {
+            "id:8": "eln:transparentnode",
+            "Count:3": 1,
+            "Damage:2": 545,
+            "OreDict:8": ""
+          },
+          "ismain:1": 0,
+          "visibility:8": "ALWAYS",
+          "autoclaim:1": 0,
+          "questlogic:8": "AND",
+          "tasklogic:8": "AND",
+          "lockedprogress:1": 0
+        }
+      },
+      "tasks:9": {
+        "0:10": {
+          "taskID:8": "bq_standard:retrieval",
+          "index:3": 0,
+          "partialMatch:1": 1,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 0,
+          "autoConsume:1": 0,
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "eln:transparentnode",
+              "Count:3": 1,
+              "Damage:2": 545,
+              "OreDict:8": ""
+            },
+            "1:10": {
+              "id:8": "eln:transparentnode",
+              "Count:3": 1,
+              "Damage:2": 546,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {}
+    },
+    "290:10": {
+      "questID:3": 387,
+      "preRequisites:11": [
+        344,
+        45
+      ],
+      "preRequisiteTypes:7": [
+        0,
+        1
+      ],
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "The Fuel Generator",
+          "desc:8": "It burns light fuel or ethanol straight into power. Fill it with a bucket or a pipe and click it to start.",
+          "icon:10": {
+            "id:8": "eln:transparentnode",
+            "Count:3": 1,
+            "Damage:2": 4289,
+            "OreDict:8": ""
+          },
+          "ismain:1": 0,
+          "visibility:8": "ALWAYS",
+          "autoclaim:1": 0,
+          "questlogic:8": "AND",
+          "tasklogic:8": "AND",
+          "lockedprogress:1": 0
+        }
+      },
+      "tasks:9": {
+        "0:10": {
+          "taskID:8": "bq_standard:retrieval",
+          "index:3": 0,
+          "partialMatch:1": 1,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 0,
+          "autoConsume:1": 0,
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "eln:transparentnode",
+              "Count:3": 1,
+              "Damage:2": 4289,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {}
+    },
+    "291:10": {
+      "questID:3": 388,
+      "preRequisites:11": [
+        360
+      ],
+      "preRequisiteTypes:7": [
+        0
+      ],
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "The Heat Exchanger",
+          "desc:8": "Heat in at the back and water from a pipe: steam comes out. Put lava in instead, and it is the lava that gives the heat.",
+          "icon:10": {
+            "id:8": "eln:transparentnode",
+            "Count:3": 1,
+            "Damage:2": 194,
+            "OreDict:8": ""
+          },
+          "ismain:1": 0,
+          "visibility:8": "ALWAYS",
+          "autoclaim:1": 0,
+          "questlogic:8": "AND",
+          "tasklogic:8": "AND",
+          "lockedprogress:1": 0
+        }
+      },
+      "tasks:9": {
+        "0:10": {
+          "taskID:8": "bq_standard:retrieval",
+          "index:3": 0,
+          "partialMatch:1": 1,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 0,
+          "autoConsume:1": 0,
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "eln:transparentnode",
+              "Count:3": 1,
+              "Damage:2": 194,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {}
+    },
+    "292:10": {
+      "questID:3": 389,
+      "preRequisites:11": [
+        364
+      ],
+      "preRequisiteTypes:7": [
+        0
+      ],
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "The Regulator",
+          "desc:8": "Give it the value you have and the value you want, and it turns the knob until they are the same. It can hold a furnace at one temperature or a turbine at one speed. Engineers study this for years. You have three trimmers.",
+          "icon:10": {
+            "id:8": "eln:sixnode",
+            "Count:3": 1,
+            "Damage:2": 7937,
+            "OreDict:8": ""
+          },
+          "ismain:1": 0,
+          "visibility:8": "ALWAYS",
+          "autoclaim:1": 0,
+          "questlogic:8": "AND",
+          "tasklogic:8": "AND",
+          "lockedprogress:1": 0
+        }
+      },
+      "tasks:9": {
+        "0:10": {
+          "taskID:8": "bq_standard:retrieval",
+          "index:3": 0,
+          "partialMatch:1": 1,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 0,
+          "autoConsume:1": 0,
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "eln:sixnode",
+              "Count:3": 1,
+              "Damage:2": 7937,
+              "OreDict:8": ""
+            },
+            "1:10": {
+              "id:8": "eln:sixnode",
+              "Count:3": 1,
+              "Damage:2": 7936,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {}
+    },
+    "293:10": {
+      "questID:3": 390,
+      "preRequisites:11": [
+        365
+      ],
+      "preRequisiteTypes:7": [
+        0
+      ],
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "Power without Cables",
+          "desc:8": "A lamp supply sends its power out on a channel. Lamps take it, and so do power sockets with the same name on them, for anything else you want to plug in.",
+          "icon:10": {
+            "id:8": "eln:sixnode",
+            "Count:3": 1,
+            "Damage:2": 4160,
+            "OreDict:8": ""
+          },
+          "ismain:1": 0,
+          "visibility:8": "ALWAYS",
+          "autoclaim:1": 0,
+          "questlogic:8": "AND",
+          "tasklogic:8": "AND",
+          "lockedprogress:1": 0
+        }
+      },
+      "tasks:9": {
+        "0:10": {
+          "taskID:8": "bq_standard:retrieval",
+          "index:3": 0,
+          "partialMatch:1": 1,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 0,
+          "autoConsume:1": 0,
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "eln:sixnode",
+              "Count:3": 1,
+              "Damage:2": 4160,
+              "OreDict:8": ""
+            },
+            "1:10": {
+              "id:8": "eln:sixnode",
+              "Count:3": 1,
+              "Damage:2": 4290,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {}
+    },
+    "294:10": {
+      "questID:3": 391,
+      "preRequisites:11": [
+        365
+      ],
+      "preRequisiteTypes:7": [
+        0
+      ],
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "The Floodlight",
+          "desc:8": "Two halogen bulbs and a beam that lights up the whole yard. The motorized one turns where a signal tells it to.",
+          "icon:10": {
+            "id:8": "eln:transparentnode",
+            "Count:3": 1,
+            "Damage:2": 4352,
+            "OreDict:8": ""
+          },
+          "ismain:1": 0,
+          "visibility:8": "ALWAYS",
+          "autoclaim:1": 0,
+          "questlogic:8": "AND",
+          "tasklogic:8": "AND",
+          "lockedprogress:1": 0
+        }
+      },
+      "tasks:9": {
+        "0:10": {
+          "taskID:8": "bq_standard:retrieval",
+          "index:3": 0,
+          "partialMatch:1": 1,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 0,
+          "autoConsume:1": 0,
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "eln:transparentnode",
+              "Count:3": 1,
+              "Damage:2": 4352,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {}
+    },
+    "295:10": {
       "questID:3": 367,
       "preRequisites:11": [
         356
@@ -13863,7 +14975,7 @@
       },
       "rewards:9": {}
     },
-    "274:10": {
+    "296:10": {
       "questID:3": 368,
       "preRequisites:11": [
         357,
@@ -13912,7 +15024,7 @@
       },
       "rewards:9": {}
     },
-    "275:10": {
+    "297:10": {
       "questID:3": 369,
       "preRequisites:11": [
         350
@@ -13959,7 +15071,7 @@
       },
       "rewards:9": {}
     },
-    "276:10": {
+    "298:10": {
       "questID:3": 58,
       "preRequisites:11": [
         49
@@ -14006,7 +15118,7 @@
       },
       "rewards:9": {}
     },
-    "277:10": {
+    "299:10": {
       "questID:3": 59,
       "preRequisites:11": [
         58,
@@ -14061,7 +15173,7 @@
       },
       "rewards:9": {}
     },
-    "278:10": {
+    "300:10": {
       "questID:3": 60,
       "preRequisites:11": [
         242,
@@ -14122,7 +15234,7 @@
       },
       "rewards:9": {}
     },
-    "279:10": {
+    "301:10": {
       "questID:3": 61,
       "preRequisites:11": [
         59,
@@ -14175,7 +15287,7 @@
         }
       }
     },
-    "280:10": {
+    "302:10": {
       "questID:3": 232,
       "preRequisites:11": [
         125
@@ -14222,7 +15334,7 @@
       },
       "rewards:9": {}
     },
-    "281:10": {
+    "303:10": {
       "questID:3": 233,
       "preRequisites:11": [
         58
@@ -14281,7 +15393,7 @@
       },
       "rewards:9": {}
     },
-    "282:10": {
+    "304:10": {
       "questID:3": 234,
       "preRequisites:11": [
         233,
@@ -14342,7 +15454,7 @@
       },
       "rewards:9": {}
     },
-    "283:10": {
+    "305:10": {
       "questID:3": 235,
       "preRequisites:11": [
         234,
@@ -14397,7 +15509,7 @@
       },
       "rewards:9": {}
     },
-    "284:10": {
+    "306:10": {
       "questID:3": 236,
       "preRequisites:11": [
         235
@@ -14444,7 +15556,7 @@
       },
       "rewards:9": {}
     },
-    "285:10": {
+    "307:10": {
       "questID:3": 237,
       "preRequisites:11": [
         236,
@@ -14499,7 +15611,7 @@
       },
       "rewards:9": {}
     },
-    "286:10": {
+    "308:10": {
       "questID:3": 238,
       "preRequisites:11": [
         237
@@ -14546,7 +15658,7 @@
       },
       "rewards:9": {}
     },
-    "287:10": {
+    "309:10": {
       "questID:3": 239,
       "preRequisites:11": [
         235
@@ -14593,7 +15705,7 @@
       },
       "rewards:9": {}
     },
-    "288:10": {
+    "310:10": {
       "questID:3": 240,
       "preRequisites:11": [
         239
@@ -14640,7 +15752,7 @@
       },
       "rewards:9": {}
     },
-    "289:10": {
+    "311:10": {
       "questID:3": 241,
       "preRequisites:11": [
         240,
@@ -14695,7 +15807,7 @@
       },
       "rewards:9": {}
     },
-    "290:10": {
+    "312:10": {
       "questID:3": 242,
       "preRequisites:11": [
         241
@@ -14748,7 +15860,7 @@
       },
       "rewards:9": {}
     },
-    "291:10": {
+    "313:10": {
       "questID:3": 243,
       "preRequisites:11": [
         242
@@ -14795,7 +15907,7 @@
       },
       "rewards:9": {}
     },
-    "292:10": {
+    "314:10": {
       "questID:3": 244,
       "preRequisites:11": [
         237,
@@ -14856,7 +15968,7 @@
       },
       "rewards:9": {}
     },
-    "293:10": {
+    "315:10": {
       "questID:3": 245,
       "preRequisites:11": [
         242
@@ -14903,7 +16015,7 @@
       },
       "rewards:9": {}
     },
-    "294:10": {
+    "316:10": {
       "questID:3": 246,
       "preRequisites:11": [
         245,
@@ -14964,7 +16076,7 @@
       },
       "rewards:9": {}
     },
-    "295:10": {
+    "317:10": {
       "questID:3": 247,
       "preRequisites:11": [
         237,
@@ -15039,7 +16151,7 @@
       },
       "rewards:9": {}
     },
-    "296:10": {
+    "318:10": {
       "questID:3": 248,
       "preRequisites:11": [
         60
@@ -15086,7 +16198,7 @@
       },
       "rewards:9": {}
     },
-    "297:10": {
+    "319:10": {
       "questID:3": 249,
       "preRequisites:11": [
         61
@@ -15133,7 +16245,7 @@
         }
       }
     },
-    "298:10": {
+    "320:10": {
       "questID:3": 250,
       "preRequisites:11": [
         61
@@ -15186,7 +16298,7 @@
       },
       "rewards:9": {}
     },
-    "299:10": {
+    "321:10": {
       "questID:3": 251,
       "preRequisites:11": [
         61
@@ -15233,7 +16345,7 @@
       },
       "rewards:9": {}
     },
-    "300:10": {
+    "322:10": {
       "questID:3": 252,
       "preRequisites:11": [
         249,
@@ -15282,7 +16394,7 @@
       },
       "rewards:9": {}
     },
-    "301:10": {
+    "323:10": {
       "questID:3": 253,
       "preRequisites:11": [
         252
@@ -15341,7 +16453,7 @@
       },
       "rewards:9": {}
     },
-    "302:10": {
+    "324:10": {
       "questID:3": 254,
       "preRequisites:11": [
         61
@@ -15388,7 +16500,7 @@
       },
       "rewards:9": {}
     },
-    "303:10": {
+    "325:10": {
       "questID:3": 255,
       "preRequisites:11": [
         252,
@@ -15451,7 +16563,7 @@
       },
       "rewards:9": {}
     },
-    "304:10": {
+    "326:10": {
       "questID:3": 256,
       "preRequisites:11": [
         255
@@ -15498,7 +16610,7 @@
       },
       "rewards:9": {}
     },
-    "305:10": {
+    "327:10": {
       "questID:3": 257,
       "preRequisites:11": [
         254
@@ -15545,7 +16657,7 @@
       },
       "rewards:9": {}
     },
-    "306:10": {
+    "328:10": {
       "questID:3": 258,
       "preRequisites:11": [
         252
@@ -15592,7 +16704,7 @@
       },
       "rewards:9": {}
     },
-    "307:10": {
+    "329:10": {
       "questID:3": 259,
       "preRequisites:11": [
         255
@@ -15639,7 +16751,7 @@
         }
       }
     },
-    "308:10": {
+    "330:10": {
       "questID:3": 314,
       "preRequisites:11": [
         311
@@ -15686,7 +16798,7 @@
       },
       "rewards:9": {}
     },
-    "309:10": {
+    "331:10": {
       "questID:3": 315,
       "preRequisites:11": [
         313
@@ -15739,7 +16851,7 @@
       },
       "rewards:9": {}
     },
-    "310:10": {
+    "332:10": {
       "questID:3": 316,
       "preRequisites:11": [
         315
@@ -15786,7 +16898,7 @@
       },
       "rewards:9": {}
     },
-    "311:10": {
+    "333:10": {
       "questID:3": 317,
       "preRequisites:11": [
         315,
@@ -15841,7 +16953,7 @@
       },
       "rewards:9": {}
     },
-    "312:10": {
+    "334:10": {
       "questID:3": 318,
       "preRequisites:11": [
         317
@@ -15894,7 +17006,7 @@
       },
       "rewards:9": {}
     },
-    "313:10": {
+    "335:10": {
       "questID:3": 319,
       "preRequisites:11": [
         312
@@ -15928,7 +17040,7 @@
       },
       "rewards:9": {}
     },
-    "314:10": {
+    "336:10": {
       "questID:3": 320,
       "preRequisites:11": [
         319
@@ -15975,7 +17087,7 @@
       },
       "rewards:9": {}
     },
-    "315:10": {
+    "337:10": {
       "questID:3": 321,
       "preRequisites:11": [
         320
@@ -16022,7 +17134,7 @@
       },
       "rewards:9": {}
     },
-    "316:10": {
+    "338:10": {
       "questID:3": 322,
       "preRequisites:11": [
         321
@@ -16069,7 +17181,7 @@
       },
       "rewards:9": {}
     },
-    "317:10": {
+    "339:10": {
       "questID:3": 323,
       "preRequisites:11": [
         320
@@ -16116,7 +17228,7 @@
       },
       "rewards:9": {}
     },
-    "318:10": {
+    "340:10": {
       "questID:3": 324,
       "preRequisites:11": [
         320
@@ -16163,7 +17275,7 @@
       },
       "rewards:9": {}
     },
-    "319:10": {
+    "341:10": {
       "questID:3": 325,
       "preRequisites:11": [
         324,
@@ -16212,7 +17324,7 @@
       },
       "rewards:9": {}
     },
-    "320:10": {
+    "342:10": {
       "questID:3": 326,
       "preRequisites:11": [
         312
@@ -16259,7 +17371,7 @@
       },
       "rewards:9": {}
     },
-    "321:10": {
+    "343:10": {
       "questID:3": 327,
       "preRequisites:11": [
         312
@@ -16306,7 +17418,7 @@
       },
       "rewards:9": {}
     },
-    "322:10": {
+    "344:10": {
       "questID:3": 328,
       "preRequisites:11": [
         326
@@ -16353,7 +17465,7 @@
       },
       "rewards:9": {}
     },
-    "323:10": {
+    "345:10": {
       "questID:3": 329,
       "preRequisites:11": [
         312
@@ -16400,7 +17512,7 @@
       },
       "rewards:9": {}
     },
-    "324:10": {
+    "346:10": {
       "questID:3": 330,
       "preRequisites:11": [
         0
@@ -16447,7 +17559,7 @@
       },
       "rewards:9": {}
     },
-    "325:10": {
+    "347:10": {
       "questID:3": 337,
       "preRequisites:11": [
         307
@@ -16597,7 +17709,7 @@
         }
       }
     },
-    "326:10": {
+    "348:10": {
       "questID:3": 338,
       "preRequisites:11": [
         314
@@ -16747,7 +17859,7 @@
         }
       }
     },
-    "327:10": {
+    "349:10": {
       "questID:3": 332,
       "preRequisites:11": [
         30
@@ -16837,7 +17949,7 @@
         }
       }
     },
-    "328:10": {
+    "350:10": {
       "questID:3": 333,
       "preRequisites:11": [
         41
@@ -16927,7 +18039,7 @@
         }
       }
     },
-    "329:10": {
+    "351:10": {
       "questID:3": 334,
       "preRequisites:11": [
         47
@@ -17017,7 +18129,7 @@
         }
       }
     },
-    "330:10": {
+    "352:10": {
       "questID:3": 335,
       "preRequisites:11": [
         55
@@ -17107,7 +18219,7 @@
         }
       }
     },
-    "331:10": {
+    "353:10": {
       "questID:3": 336,
       "preRequisites:11": [
         249
@@ -17197,7 +18309,7 @@
         }
       }
     },
-    "332:10": {
+    "354:10": {
       "questID:3": 339,
       "preRequisites:11": [
         317
@@ -17347,7 +18459,7 @@
         }
       }
     },
-    "333:10": {
+    "355:10": {
       "questID:3": 340,
       "preRequisites:11": [
         337,
@@ -17408,7 +18520,7 @@
         }
       }
     },
-    "334:10": {
+    "356:10": {
       "questID:3": 260,
       "preRequisites:11": [
         0
@@ -17455,7 +18567,7 @@
       },
       "rewards:9": {}
     },
-    "335:10": {
+    "357:10": {
       "questID:3": 261,
       "preRequisites:11": [
         260
@@ -17502,7 +18614,7 @@
       },
       "rewards:9": {}
     },
-    "336:10": {
+    "358:10": {
       "questID:3": 262,
       "preRequisites:11": [
         260
@@ -17549,7 +18661,7 @@
       },
       "rewards:9": {}
     },
-    "337:10": {
+    "359:10": {
       "questID:3": 263,
       "preRequisites:11": [
         264
@@ -17596,7 +18708,7 @@
       },
       "rewards:9": {}
     },
-    "338:10": {
+    "360:10": {
       "questID:3": 264,
       "preRequisites:11": [
         261,
@@ -17651,7 +18763,7 @@
       },
       "rewards:9": {}
     },
-    "339:10": {
+    "361:10": {
       "questID:3": 265,
       "preRequisites:11": [
         0
@@ -17698,7 +18810,7 @@
       },
       "rewards:9": {}
     },
-    "340:10": {
+    "362:10": {
       "questID:3": 266,
       "preRequisites:11": [
         265
@@ -17745,7 +18857,7 @@
       },
       "rewards:9": {}
     },
-    "341:10": {
+    "363:10": {
       "questID:3": 267,
       "preRequisites:11": [
         0
@@ -17792,7 +18904,7 @@
       },
       "rewards:9": {}
     },
-    "342:10": {
+    "364:10": {
       "questID:3": 268,
       "preRequisites:11": [
         267
@@ -17845,7 +18957,7 @@
       },
       "rewards:9": {}
     },
-    "343:10": {
+    "365:10": {
       "questID:3": 269,
       "preRequisites:11": [
         267
@@ -17892,7 +19004,7 @@
       },
       "rewards:9": {}
     },
-    "344:10": {
+    "366:10": {
       "questID:3": 270,
       "preRequisites:11": [
         269
@@ -17945,7 +19057,7 @@
       },
       "rewards:9": {}
     },
-    "345:10": {
+    "367:10": {
       "questID:3": 271,
       "preRequisites:11": [
         268
@@ -17992,7 +19104,7 @@
       },
       "rewards:9": {}
     },
-    "346:10": {
+    "368:10": {
       "questID:3": 272,
       "preRequisites:11": [
         0
@@ -18039,7 +19151,7 @@
       },
       "rewards:9": {}
     },
-    "347:10": {
+    "369:10": {
       "questID:3": 273,
       "preRequisites:11": [
         272
@@ -18092,7 +19204,7 @@
       },
       "rewards:9": {}
     },
-    "348:10": {
+    "370:10": {
       "questID:3": 274,
       "preRequisites:11": [
         272
@@ -18158,7 +19270,7 @@
         }
       }
     },
-    "349:10": {
+    "371:10": {
       "questID:3": 275,
       "preRequisites:11": [
         274
@@ -18211,7 +19323,7 @@
       },
       "rewards:9": {}
     },
-    "350:10": {
+    "372:10": {
       "questID:3": 276,
       "preRequisites:11": [
         275
@@ -18258,7 +19370,7 @@
       },
       "rewards:9": {}
     },
-    "351:10": {
+    "373:10": {
       "questID:3": 277,
       "preRequisites:11": [
         272
@@ -18305,7 +19417,7 @@
       },
       "rewards:9": {}
     },
-    "352:10": {
+    "374:10": {
       "questID:3": 278,
       "preRequisites:11": [
         274
@@ -18352,7 +19464,7 @@
       },
       "rewards:9": {}
     },
-    "353:10": {
+    "375:10": {
       "questID:3": 62,
       "preRequisites:11": [
         0
@@ -18399,7 +19511,7 @@
       },
       "rewards:9": {}
     },
-    "354:10": {
+    "376:10": {
       "questID:3": 63,
       "preRequisites:11": [
         0
@@ -18459,7 +19571,7 @@
         }
       }
     },
-    "355:10": {
+    "377:10": {
       "questID:3": 64,
       "preRequisites:11": [
         0
@@ -18506,7 +19618,7 @@
       },
       "rewards:9": {}
     },
-    "356:10": {
+    "378:10": {
       "questID:3": 65,
       "preRequisites:11": [
         0
@@ -18553,7 +19665,7 @@
       },
       "rewards:9": {}
     },
-    "357:10": {
+    "379:10": {
       "questID:3": 66,
       "preRequisites:11": [
         0
@@ -18600,7 +19712,7 @@
       },
       "rewards:9": {}
     },
-    "358:10": {
+    "380:10": {
       "questID:3": 67,
       "preRequisites:11": [
         0
@@ -18647,7 +19759,7 @@
       },
       "rewards:9": {}
     },
-    "359:10": {
+    "381:10": {
       "questID:3": 68,
       "preRequisites:11": [
         0
@@ -18694,7 +19806,7 @@
       },
       "rewards:9": {}
     },
-    "360:10": {
+    "382:10": {
       "questID:3": 69,
       "preRequisites:11": [
         0
@@ -18741,7 +19853,7 @@
       },
       "rewards:9": {}
     },
-    "361:10": {
+    "383:10": {
       "questID:3": 70,
       "preRequisites:11": [
         3
@@ -18801,7 +19913,7 @@
         }
       }
     },
-    "362:10": {
+    "384:10": {
       "questID:3": 71,
       "preRequisites:11": [
         3
@@ -18848,7 +19960,7 @@
       },
       "rewards:9": {}
     },
-    "363:10": {
+    "385:10": {
       "questID:3": 72,
       "preRequisites:11": [
         3
@@ -18895,7 +20007,7 @@
       },
       "rewards:9": {}
     },
-    "364:10": {
+    "386:10": {
       "questID:3": 73,
       "preRequisites:11": [
         3
@@ -18942,7 +20054,7 @@
       },
       "rewards:9": {}
     },
-    "365:10": {
+    "387:10": {
       "questID:3": 74,
       "preRequisites:11": [
         3
@@ -18989,7 +20101,7 @@
       },
       "rewards:9": {}
     },
-    "366:10": {
+    "388:10": {
       "questID:3": 75,
       "preRequisites:11": [
         4
@@ -19023,7 +20135,7 @@
       },
       "rewards:9": {}
     },
-    "367:10": {
+    "389:10": {
       "questID:3": 76,
       "preRequisites:11": [
         10
@@ -19070,7 +20182,7 @@
       },
       "rewards:9": {}
     },
-    "368:10": {
+    "390:10": {
       "questID:3": 77,
       "preRequisites:11": [
         3
@@ -19117,7 +20229,7 @@
       },
       "rewards:9": {}
     },
-    "369:10": {
+    "391:10": {
       "questID:3": 78,
       "preRequisites:11": [
         3
@@ -19902,16 +21014,16 @@
         "25:10": {
           "id:3": 283,
           "x:3": 408,
-          "y:3": 198,
+          "y:3": 138,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "26:10": {
           "id:3": 125,
-          "x:3": 348,
-          "y:3": 138,
-          "sizeX:3": 24,
-          "sizeY:3": 24
+          "x:3": 342,
+          "y:3": 132,
+          "sizeX:3": 36,
+          "sizeY:3": 36
         },
         "27:10": {
           "id:3": 126,
@@ -20470,343 +21582,434 @@
         "0:10": {
           "id:3": 284,
           "x:3": -12,
-          "y:3": 698,
+          "y:3": -12,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "1:10": {
           "id:3": 285,
           "x:3": 48,
-          "y:3": 698,
+          "y:3": -12,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "2:10": {
           "id:3": 42,
           "x:3": -18,
-          "y:3": 450,
+          "y:3": 523,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
         "3:10": {
           "id:3": 43,
           "x:3": 42,
-          "y:3": 267,
+          "y:3": 264,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
         "4:10": {
           "id:3": 44,
           "x:3": 42,
-          "y:3": 632,
+          "y:3": 782,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
         "5:10": {
           "id:3": 45,
           "x:3": 102,
-          "y:3": 632,
+          "y:3": 782,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
         "6:10": {
           "id:3": 46,
           "x:3": 102,
-          "y:3": 202,
+          "y:3": 212,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
         "7:10": {
           "id:3": 287,
           "x:3": 102,
-          "y:3": 492,
+          "y:3": 52,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
         "8:10": {
           "id:3": 47,
           "x:3": 162,
-          "y:3": 492,
+          "y:3": 52,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
         "9:10": {
           "id:3": 299,
           "x:3": 222,
-          "y:3": 422,
+          "y:3": -18,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
         "10:10": {
           "id:3": 300,
           "x:3": 222,
-          "y:3": 482,
+          "y:3": 42,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
         "11:10": {
           "id:3": 301,
           "x:3": 282,
-          "y:3": 422,
+          "y:3": -18,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
         "12:10": {
           "id:3": 302,
           "x:3": 228,
-          "y:3": 568,
+          "y:3": 128,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "13:10": {
           "id:3": 303,
           "x:3": 228,
-          "y:3": 528,
+          "y:3": 88,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "14:10": {
           "id:3": 48,
           "x:3": 228,
-          "y:3": 368,
+          "y:3": 628,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "15:10": {
           "id:3": 49,
           "x:3": 222,
-          "y:3": 302,
+          "y:3": 332,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
         "16:10": {
           "id:3": 50,
           "x:3": 108,
-          "y:3": -12,
+          "y:3": -2,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "17:10": {
           "id:3": 51,
           "x:3": -12,
-          "y:3": 778,
+          "y:3": 948,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "18:10": {
           "id:3": 180,
           "x:3": 42,
-          "y:3": 367,
+          "y:3": 404,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
         "19:10": {
           "id:3": 181,
           "x:3": 42,
-          "y:3": 407,
+          "y:3": 324,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
         "20:10": {
           "id:3": 182,
           "x:3": 108,
-          "y:3": 268,
+          "y:3": 338,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "21:10": {
           "id:3": 183,
           "x:3": 102,
-          "y:3": 302,
+          "y:3": 412,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
         "22:10": {
           "id:3": 184,
           "x:3": 102,
-          "y:3": 362,
+          "y:3": 477,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
         "23:10": {
           "id:3": 185,
           "x:3": 162,
-          "y:3": 302,
+          "y:3": 332,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
         "24:10": {
           "id:3": 186,
           "x:3": 162,
-          "y:3": 202,
+          "y:3": 212,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
         "25:10": {
           "id:3": 187,
           "x:3": 108,
-          "y:3": 428,
+          "y:3": 378,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "26:10": {
           "id:3": 188,
-          "x:3": 168,
-          "y:3": 428,
-          "sizeX:3": 24,
-          "sizeY:3": 24
+          "x:3": 162,
+          "y:3": 562,
+          "sizeX:3": 36,
+          "sizeY:3": 36
         },
         "27:10": {
           "id:3": 189,
           "x:3": 108,
-          "y:3": 558,
+          "y:3": 543,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "28:10": {
           "id:3": 190,
           "x:3": 168,
-          "y:3": 718,
+          "y:3": 768,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "29:10": {
           "id:3": 191,
           "x:3": 168,
-          "y:3": 558,
+          "y:3": 728,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "30:10": {
           "id:3": 341,
           "x:3": 228,
-          "y:3": 228,
+          "y:3": 238,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "31:10": {
           "id:3": 342,
           "x:3": 168,
-          "y:3": 678,
+          "y:3": 808,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "32:10": {
           "id:3": 192,
           "x:3": 102,
-          "y:3": 142,
+          "y:3": 272,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
         "33:10": {
           "id:3": 193,
           "x:3": 168,
-          "y:3": 148,
+          "y:3": 278,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "34:10": {
           "id:3": 194,
           "x:3": 102,
-          "y:3": 62,
+          "y:3": 132,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
         "35:10": {
           "id:3": 195,
           "x:3": 168,
-          "y:3": 598,
+          "y:3": 888,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "36:10": {
           "id:3": 196,
           "x:3": 168,
-          "y:3": 88,
+          "y:3": 158,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "37:10": {
           "id:3": 197,
           "x:3": 228,
-          "y:3": 188,
+          "y:3": 198,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "38:10": {
           "id:3": 198,
           "x:3": 48,
-          "y:3": 333,
+          "y:3": 370,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "39:10": {
           "id:3": 199,
           "x:3": 168,
-          "y:3": 48,
+          "y:3": 118,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "40:10": {
           "id:3": 200,
           "x:3": 288,
-          "y:3": 318,
+          "y:3": 268,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "41:10": {
           "id:3": 201,
           "x:3": 288,
-          "y:3": 358,
+          "y:3": 388,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "42:10": {
           "id:3": 202,
           "x:3": 168,
-          "y:3": 368,
+          "y:3": 628,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "43:10": {
           "id:3": 203,
           "x:3": 288,
-          "y:3": 258,
+          "y:3": 168,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "44:10": {
           "id:3": 204,
           "x:3": 348,
-          "y:3": 258,
+          "y:3": 168,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "45:10": {
           "id:3": 205,
           "x:3": 408,
-          "y:3": 258,
+          "y:3": 168,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "46:10": {
           "id:3": 206,
           "x:3": 468,
-          "y:3": 258,
+          "y:3": 128,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "47:10": {
           "id:3": 207,
           "x:3": 162,
-          "y:3": 632,
+          "y:3": 842,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
         "48:10": {
+          "id:3": 370,
+          "x:3": 222,
+          "y:3": 562,
+          "sizeX:3": 36,
+          "sizeY:3": 36
+        },
+        "49:10": {
+          "id:3": 371,
+          "x:3": 282,
+          "y:3": 562,
+          "sizeX:3": 36,
+          "sizeY:3": 36
+        },
+        "50:10": {
+          "id:3": 372,
+          "x:3": 168,
+          "y:3": 688,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "51:10": {
+          "id:3": 373,
+          "x:3": 288,
+          "y:3": 468,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "52:10": {
+          "id:3": 374,
+          "x:3": 288,
+          "y:3": 508,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "53:10": {
+          "id:3": 375,
+          "x:3": 288,
+          "y:3": 428,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "54:10": {
+          "id:3": 376,
+          "x:3": 288,
+          "y:3": 308,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "55:10": {
+          "id:3": 377,
+          "x:3": 288,
+          "y:3": 348,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "56:10": {
+          "id:3": 378,
+          "x:3": 288,
+          "y:3": 228,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "57:10": {
+          "id:3": 379,
+          "x:3": 348,
+          "y:3": 568,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "58:10": {
+          "id:3": 380,
+          "x:3": 288,
+          "y:3": 628,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "59:10": {
+          "id:3": 381,
+          "x:3": 468,
+          "y:3": 168,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "60:10": {
+          "id:3": 382,
+          "x:3": 468,
+          "y:3": 208,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "61:10": {
           "id:3": 208,
           "x:3": 168,
-          "y:3": -12,
+          "y:3": -2,
           "sizeX:3": 24,
           "sizeY:3": 24
         }
@@ -21068,189 +22271,252 @@
         "0:10": {
           "id:3": 343,
           "x:3": -18,
-          "y:3": 102,
+          "y:3": 167,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
         "1:10": {
           "id:3": 344,
           "x:3": 42,
-          "y:3": 132,
+          "y:3": 137,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
         "2:10": {
           "id:3": 345,
           "x:3": 108,
-          "y:3": 168,
+          "y:3": 133,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "3:10": {
           "id:3": 346,
           "x:3": 102,
-          "y:3": 102,
+          "y:3": 187,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
         "4:10": {
           "id:3": 347,
           "x:3": 168,
-          "y:3": 78,
+          "y:3": 163,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "5:10": {
           "id:3": 348,
           "x:3": 48,
-          "y:3": 78,
+          "y:3": 203,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "6:10": {
           "id:3": 349,
           "x:3": 162,
-          "y:3": 132,
+          "y:3": 217,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
         "7:10": {
           "id:3": 350,
           "x:3": 222,
-          "y:3": 222,
+          "y:3": 52,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
         "8:10": {
           "id:3": 351,
           "x:3": 222,
-          "y:3": -18,
+          "y:3": 302,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
         "9:10": {
           "id:3": 352,
           "x:3": 282,
-          "y:3": -18,
+          "y:3": 302,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
         "10:10": {
           "id:3": 353,
           "x:3": 222,
-          "y:3": 42,
+          "y:3": 112,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
         "11:10": {
           "id:3": 354,
           "x:3": 222,
-          "y:3": 282,
+          "y:3": 242,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
         "12:10": {
           "id:3": 355,
           "x:3": 222,
-          "y:3": 102,
+          "y:3": 182,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
         "13:10": {
           "id:3": 356,
           "x:3": 282,
-          "y:3": 102,
+          "y:3": 182,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
         "14:10": {
           "id:3": 357,
           "x:3": 342,
-          "y:3": 132,
+          "y:3": 152,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
         "15:10": {
           "id:3": 358,
           "x:3": 402,
-          "y:3": 122,
+          "y:3": 202,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
         "16:10": {
           "id:3": 359,
           "x:3": 408,
-          "y:3": 68,
+          "y:3": 148,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "17:10": {
           "id:3": 360,
           "x:3": 408,
-          "y:3": 168,
+          "y:3": 268,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "18:10": {
           "id:3": 361,
           "x:3": 468,
-          "y:3": 68,
+          "y:3": 168,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "19:10": {
           "id:3": 362,
           "x:3": 348,
-          "y:3": -12,
+          "y:3": 308,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "20:10": {
           "id:3": 363,
           "x:3": 288,
-          "y:3": 248,
+          "y:3": 88,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "21:10": {
           "id:3": 364,
           "x:3": 288,
-          "y:3": 288,
+          "y:3": -12,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "22:10": {
           "id:3": 365,
           "x:3": 228,
-          "y:3": 168,
+          "y:3": 388,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "23:10": {
           "id:3": 366,
           "x:3": 288,
-          "y:3": 168,
+          "y:3": 128,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "24:10": {
-          "id:3": 367,
-          "x:3": 348,
-          "y:3": 78,
+          "id:3": 383,
+          "x:3": 408,
+          "y:3": 88,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "25:10": {
-          "id:3": 368,
-          "x:3": 408,
-          "y:3": 208,
+          "id:3": 384,
+          "x:3": 468,
+          "y:3": 128,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "26:10": {
+          "id:3": 385,
+          "x:3": 468,
+          "y:3": 88,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "27:10": {
+          "id:3": 386,
+          "x:3": 468,
+          "y:3": 208,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "28:10": {
+          "id:3": 387,
+          "x:3": 108,
+          "y:3": 93,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "29:10": {
+          "id:3": 388,
+          "x:3": 468,
+          "y:3": 268,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "30:10": {
+          "id:3": 389,
+          "x:3": 348,
+          "y:3": -12,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "31:10": {
+          "id:3": 390,
+          "x:3": 288,
+          "y:3": 408,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "32:10": {
+          "id:3": 391,
+          "x:3": 288,
+          "y:3": 368,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "33:10": {
+          "id:3": 367,
+          "x:3": 348,
+          "y:3": 218,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "34:10": {
+          "id:3": 368,
+          "x:3": 408,
+          "y:3": 48,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "35:10": {
           "id:3": 369,
           "x:3": 288,
-          "y:3": 208,
+          "y:3": 48,
           "sizeX:3": 24,
           "sizeY:3": 24
         }

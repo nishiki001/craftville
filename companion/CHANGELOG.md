@@ -25,4 +25,5 @@
 - Only a piña colada takes a player on a beach chair to the Tropics. The sawmill cuts mugs for it, and Forestry's carpenter mixes it with neutral spirit.
 
 ### Fixed
+- Yabba's barrels and decorative blocks being invisible when ConnectedTexturesMod is installed.
 - Forestry farms and planters planting into another dimension when their owner has farms in several.

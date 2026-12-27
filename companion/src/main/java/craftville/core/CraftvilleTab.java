@@ -1,5 +1,6 @@
 package craftville.core;
 
+import craftville.core.farming.SpecialFarm;
 import net.minecraft.creativetab.CreativeTabs;
 import net.minecraft.item.ItemStack;
 import net.minecraftforge.fml.relauncher.Side;
@@ -17,6 +18,6 @@ public final class CraftvilleTab extends CreativeTabs {
     @Override
     @SideOnly(Side.CLIENT)
     public ItemStack createIcon() {
-        return new ItemStack(CraftvilleCore.EYE_OF_RA);
+        return new ItemStack(CraftvilleCore.TUBE, 1, SpecialFarm.SPIRIT.ordinal());
     }
 }

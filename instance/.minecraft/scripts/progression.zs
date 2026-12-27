@@ -177,12 +177,14 @@ recipes.addShaped("eye_of_ra", eyeOfRa,
      [<ore:ingotKhnumite>, <craftvillecore:sun_disc>, <ore:ingotKhnumite>],
      [ceramic, linen, ceramic]]);
 
+// GATE: a laser stands in crushed obsidian, so the rock crusher and its turbine come before IndustrialCraft's macerator.
 // A laser is a lens and a ruby full of energy, like the very first one; the table it shines on is set with khnumite, and the Eye of Ra lines the beam up.
+val crushedObsidian = <railcraft:generic:7>;
 recipes.remove(<buildcraftsilicon:laser>);
 recipes.addShaped("laser", <buildcraftsilicon:laser>,
-    [[redstone, redstone, obsidian],
+    [[redstone, redstone, crushedObsidian],
      [redstone, <silentgems:gemsuper:0>, <betterwithmods:lens>],
-     [redstone, redstone, obsidian]]);
+     [redstone, redstone, crushedObsidian]]);
 
 recipes.remove(<buildcraftsilicon:assembly_table>);
 recipes.addShaped("assembly_table", <buildcraftsilicon:assembly_table>,
@@ -449,12 +451,13 @@ recipes.addShaped("converter_800v", <eln:energy_converter_hv>,
 
 // ---------------------------------------------------------------- Stage 6: motors
 
-// GATE: what turns in the machines of the space age is an advanced motor of Electrical Age. Each better motor contains the last.
+// GATE: what turns in the machines of the space age is an advanced motor of Electrical Age, between two magnets of rare earth:
+// IC2's extractor finds it in stone, the compressor presses it and the electrolyzer charges it. Each better motor contains the last.
 function motor(name as string, result as IItemStack, core as IIngredient, plate as IIngredient, coil as IIngredient, rod as IIngredient) {
     recipes.remove(result);
     recipes.addShaped(name, result, [[plate, coil, plate], [rod, core, rod], [plate, coil, plate]]);
 }
-motor("motor", <libvulpes:motor>, <eln:shared_item:641>, plateSteel, <ore:coilCopper>, <ore:stickSteel>);
+motor("motor", <libvulpes:motor>, <eln:shared_item:641>, plateSteel, <ore:coilCopper>, <ic2:itemmisc:263>);
 motor("advanced_motor", <libvulpes:advancedmotor>, <libvulpes:motor>, plateSteel, <ore:coilGold>, <ore:stickSteel>);
 motor("enhanced_motor", <libvulpes:enhancedmotor>, <libvulpes:advancedmotor>, <ore:plateTitanium>, <ore:coilAluminum>, <ore:stickTitanium>);
 motor("elite_motor", <libvulpes:elitemotor>, <libvulpes:enhancedmotor>, <ore:plateIridium>, <ore:coilTitanium>, <ore:stickIridium>);
@@ -498,7 +501,6 @@ recipes.addShaped("precision_assembler", <advancedrocketry:precisionassemblingma
      [<ore:gearSteel>, <advancedrocketry:ic:3>, <ore:gearSteel>]]);
 
 // The launch pad stands on what the rock crusher makes of obsidian, and the furnaces of space are lined with fireclay too.
-val crushedObsidian = <railcraft:generic:7>;
 recipes.remove(<advancedrocketry:concrete>);
 recipes.addShaped("concrete", <advancedrocketry:concrete> * 16,
     [[<ore:sand>, <minecraft:water_bucket>, <ore:sand>],

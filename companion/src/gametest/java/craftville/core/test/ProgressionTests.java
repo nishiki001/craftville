@@ -121,6 +121,8 @@ public class ProgressionTests {
         gate(all, "buildcraftcore:gear_iron:0", "buildcraftcore:engine:1");
         gate(all, "betterwithaddons:aqueduct:0", "craftvillecore:spring_salt:0", "ic2:itembatre:0", "ic2:blockgenerator:0");
         gate(all, "railcraft:steam_turbine:0", "railcraft:generic:7", "advancedrocketry:concrete:0");
+        // The rock crusher has its time before the macerator.
+        gate(all, "railcraft:rock_crusher:0", LASER, "buildcraftsilicon:redstone_chipset:0", "ic2:blockmachinelv:3", "advancedrocketry:concrete:0");
         gate(all, "railcraft:battery_zinc_silver:0", "advancedrocketry:spacechestplate:0");
         gate(all, "betterwithaddons:japanmat:11", "ic2:blockelectric:0");
         gate(all, "aether_legacy:zanite_gemstone:0", "ic2:blockmachinemv:0", "libvulpes:structuremachine:0");
@@ -164,6 +166,9 @@ public class ProgressionTests {
         gate(all, "theaurorian:aurorianportalframebricks:0", "eln:shared_item:641", "eln:shared_item:7685", "eln:energy_converter_mv:0", MOTOR);
         gate(all, "eln:cinnabar_ore:0", "eln:energy_converter_lv:0", "eln:energy_converter_hv:0");
         gate(all, "eln:transparentnode:2304", MOTOR);
+        for (String part : new String[]{"ic2:blockmachinelv2:2", "ic2:blockmachinelv:8", "ic2:blockmachinelv:7", "ic2:itemmisc:263"}) {
+            gate(all, part, MOTOR);
+        }
         gate(all, MOTOR, "libvulpes:advancedmotor:0", "libvulpes:enhancedmotor:0", "libvulpes:elitemotor:0", "advancedrocketry:ic:0");
         gate(all, "minecraft:ice:0", "betterwithaddons:japanmat:11");
         gate(all, "ic2:itemmisc:452", ASSEMBLER, "advancedrocketry:ic:0");
@@ -322,6 +327,7 @@ public class ProgressionTests {
             }
         }
         for (Map.Entry<ItemStack, ItemStack> smelting : FurnaceRecipes.instance().getSmeltingList().entrySet()) {
+            check(!name(smelting.getValue()).equals("minecraft:coal:1"), "a furnace makes charcoal of " + name(smelting.getKey()));
             way(name(smelting.getValue()), Collections.singletonList(Collections.singleton(name(smelting.getKey()))));
         }
         for (Way way : ways) {
@@ -356,6 +362,9 @@ public class ProgressionTests {
         machine("ic2:itemmisc:256", "ic2:blockmachinelv:5", "ic2:itemmisc:255");
         machine("ic2:itemmisc:257", "ic2:blockmachinelv:5", "ic2:itemmisc:56");
         machine("ic2:itemmisc:8", "ic2:blockmachinelv:15", "minecraft:clay:0");
+        machine("ic2:itemmisc:14", "ic2:blockmachinelv2:2", "minecraft:cobblestone:0");
+        machine("ic2:itemmisc:262", "ic2:blockmachinelv:5", "ic2:itemmisc:261");
+        machine("ic2:itemmisc:263", "ic2:blockmachinelv:8", "ic2:itemmisc:262");
         machine("craftvillecore:spring_salt:0", "betterwithaddons:aqueduct:0", "betterwithaddons:cherrybox:0", "minecraft:clay_ball:0");
         machine("craftvillecore:spring_egg:0", "betterwithaddons:aqueduct:0", "betterwithaddons:cherrybox:0", "minecraft:egg:0");
         // The turbine is the first thing that makes enough charge for the crusher.
@@ -434,6 +443,7 @@ public class ProgressionTests {
         machine("eln:shared_item:588", macerator, "eln:cinnabar_ore:0");
         machine("eln:shared_item:586", macerator, "minecraft:sand:0");
         machine("eln:shared_item:774", compressor, "minecraft:coal:0");
+        machine("eln:shared_item:1284", compressor, "eln:shared_item:774");
         machine("eln:shared_item:7682", compressor, "minecraft:sand:0");
         machine("eln:shared_item:772", plates, "eln:shared_item:519");
         machine("eln:shared_item:773", plates, "eln:shared_item:520");
