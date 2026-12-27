@@ -8,6 +8,7 @@ By nishiki001 and Claude. Work in progress.
 | --- | --- |
 | `companion/` | Craftville Core, the pack's own mod, with its in-game tests |
 | `instance/` | The pack: configs, recipe scripts and the list of mods. The mods themselves are not in here |
+| `release/` | Everything for publishing on CurseForge |
 | `quests/` | The quest book. Edit `quests.py`, then run `python3 quests/build.py`. `ids.json` keeps players' progress: never change a number in it |
 
 ## Please fork this

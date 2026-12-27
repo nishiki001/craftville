@@ -18,7 +18,7 @@ BiblioCraft[v2.4.6][MC1.12.2].jar
 binnie-mods-1.12.2-2.5.1.214.jar
 Bubbles-2.4.10.jar
 buildcraft-all-8.0.0.jar
-celeritas-forge-mc12.2-2.6.0-dev.jar
+01-celeritas-forge-mc12.2-2.6.0-dev.jar
 chibi-5.34.jar
 Chisel-MC1.12.2-1.0.2.45.jar
 codechickenlib-3.3.10-universal.jar
@@ -27,7 +27,7 @@ craftvillecore-0.1.0.jar
 CTM-MC1.12.2-1.0.2.31.jar
 DoggyTalents-1.12.2-1.15.1.6.jar
 dynamicsurroundings-forge-1.12.2-4.0.1.jar
-eln-2.0.0-alpha.2-16-g46092a6c.jar
+eln-2.0.0-alpha.2-17-g3f44a307.jar
 forestry_1.12.2-5.8.2.427.jar
 ForgeMultipart-1.12.2-2.6.2.83-universal.jar
 FTBLib-5.4.7.2.jar

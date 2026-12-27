@@ -1,0 +1,10 @@
+{
+  "selectedVersion": "0.7.21-alpha",
+  "latestVersion": "0.7.21-alpha",
+  "targetJavaVersion": 25,
+  "targetVendor": "ZULU",
+  "args": "",
+  "autoSetup": true,
+  "enableRelauncher": true,
+  "fetchUpdates": false
+}
