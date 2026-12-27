@@ -8,9 +8,9 @@ import net.minecraft.item.Item;
 import net.minecraft.item.ItemStack;
 import net.minecraft.item.crafting.FurnaceRecipes;
 import net.minecraft.item.crafting.IRecipe;
-import net.minecraft.item.crafting.Ingredient;
 import net.minecraft.util.NonNullList;
 import net.minecraft.creativetab.CreativeTabs;
+import net.minecraftforge.common.crafting.IShapedRecipe;
 import net.minecraftforge.fml.common.Loader;
 import net.minecraftforge.fml.common.Mod;
 import net.minecraftforge.fml.common.event.FMLServerStartedEvent;
@@ -51,6 +51,7 @@ public class ProgressionTests {
 
     private static final String ROLLING_MACHINE = "railcraft:equipment:0", BLAST_FURNACE = "railcraft:blast_furnace:0";
     private static final String LASER = "buildcraftsilicon:laser:0", ASSEMBLY_TABLE = "buildcraftsilicon:assembly_table:0";
+    private static final String ARC_FURNACE = "advancedrocketry:arcfurnace:0", ASSEMBLER = "advancedrocketry:precisionassemblingmachine:0";
 
     private final List<Way> ways = new ArrayList<>();
     private final Set<String> made = new HashSet<>();
@@ -79,29 +80,41 @@ public class ProgressionTests {
 
         Map<String, Way> all = reach();
         gate(all, "betterwithmods:material:9", ROLLING_MACHINE, "railcraft:plate:0", "railcraft:plate:1", "railcraft:plate:6",
+                "libvulpes:productplate:1", "ic2:blockmachinelv:15", "railcraft:boiler_firebox_solid:0", "atum:scarab:0",
                 "buildcraftcore:gear_iron:0", "railcraft:engine_steam_low:0", "railcraft:engine_steam_high:0", "forestry:sturdy_machine:0", "ic2:blockmachinelv:0", "libvulpes:structuremachine:0");
-        gate(all, "betterwithmods:material:17", BLAST_FURNACE, "railcraft:ingot:0", "ic2:blockmachinelv:0");
+        gate(all, "betterwithmods:material:17", BLAST_FURNACE, "railcraft:ingot:0", "libvulpes:productplate:6", "buildcraftfactory:mining_well:0", "ic2:blockmachinelv:0");
+        gate(all, "betterwithmods:material:21", "railcraft:coke_oven:0", "railcraft:coke_oven_red:0");
+        gate(all, "betterwithmods:steel_pickaxe:0", "buildcraftbuilders:quarry:0");
         gate(all, "betterwithaddons:aqueduct:3", "betterwithaddons:aqueduct:3");
         gate(all, "betterwithaddons:bolt:0", "growthcraft_cellar:fruit_press:0");
         gate(all, "betterwithmods:material:45", LASER, "buildcraftsilicon:redstone_chipset:0", "ic2:itemmisc:451");
         gate(all, "betterwithmods:lens:0", LASER);
         gate(all, "atum:khnumite:0", ASSEMBLY_TABLE, "ic2:itemmisc:451");
         gate(all, "betterwithaddons:block_matcher:0", "buildcraftbuilders:architect:0");
-        gate(all, "buildcraftsilicon:redstone_chipset:0", "ic2:itemmisc:451", "ic2:blockmachinelv:3");
+        gate(all, "buildcraftsilicon:redstone_chipset:0", "ic2:itemmisc:451", "ic2:blockmachinelv:3", "ic2:itembatcrystal:0");
+        gate(all, "buildcraftsilicon:redstone_chipset:2", "ic2:itemmisc:452", "logisticspipes:pipe_basic:0");
+        gate(all, "ic2:blockmachinelv:0", "ic2:blockgenerator:0", "ic2:blockmachinelv:2", "ic2:blockmachinelv:3");
+        gate(all, "railcraft:boiler_firebox_solid:0", "ic2:blockgenerator:0");
+        gate(all, "ic2:blockmachinelv:15", "ic2:blockmachinelv:3");
         gate(all, "betterwithaddons:japanmat:11", "ic2:blockelectric:0");
         gate(all, "aether_legacy:zanite_gemstone:0", "ic2:blockmachinemv:0", "libvulpes:structuremachine:0");
         gate(all, "tropicraft:zirconium:0", "ic2:blockchambers:0");
-        gate(all, "ic2:itembatcrystal:0", "arsmagica2:crafting_altar:0");
+        gate(all, "ic2:itembatcrystal:0", "arsmagica2:crafting_altar:0", "arsmagica2:essence_refiner:0", "arsmagica2:greater_focus:0", "theaurorian:aurorianportalframebricks:0");
         gate(all, "theaurorian:moonstoneingot:0", "advancedsolars:advancedsolarpanel:0");
-        gate(all, "ic2:blockmachinemv:0", "libvulpes:structuremachine:0", "advancedrocketry:rocketbuilder:0");
-        for (String part : new String[]{"tropicraft:zirconium:0", "betterwithaddons:japanmat:24", "atum:khnumite:0", "buildcraftsilicon:redstone_chipset:4",
-                "ic2:itemmisc:452", "aether_legacy:enchanted_gravitite:0", "arsmagica2:greater_focus:0", "theaurorian:moonstoneingot:0"}) {
+        gate(all, "ic2:blockmachinemv:0", "arsmagica2:essence_refiner:0", "libvulpes:structuremachine:0");
+        gate(all, "libvulpes:structuremachine:0", "advancedrocketry:platepress:0", ARC_FURNACE, "libvulpes:coalgenerator:0", ASSEMBLER, "advancedrocketry:crystallizer:0",
+                "advancedrocketry:cuttingmachine:0", "advancedrocketry:rocketbuilder:0", "advancedrocketry:rocketmotor:0");
+        gate(all, "tropicraft:zirconium:0", "advancedrocketry:rocketmotor:0");
+        gate(all, "atum:khnumite:0", "advancedrocketry:rocketbuilder:0");
+        gate(all, "ic2:itemmisc:452", ASSEMBLER, "advancedrocketry:ic:0");
+        for (String part : new String[]{"betterwithaddons:japanmat:24", "buildcraftsilicon:redstone_chipset:4", "aether_legacy:enchanted_gravitite:0", "arsmagica2:greater_focus:0", "theaurorian:moonstoneingot:0"}) {
             gate(all, part, "advancedrocketry:guidancecomputer:0");
         }
         for (String fertilizer : new String[]{"forestry:fertilizer_compound", "betterwithmods:fertilizer", "ic2:itemmisc:151", "tropicraft:fertilizer"}) {
             check(ForestryAPI.farmRegistry.getFertilizeValue(TestFarm.stack(fertilizer, 1)) > 0, "farms refuse " + fertilizer);
         }
         questItems(all.keySet());
+        mirrored();
         FarmTests.LOGGER.info("Progression: {} of {} passed", passed, passed + failed);
     }
 
@@ -127,6 +140,32 @@ public class ProgressionTests {
         } catch (IOException e) {
             check(false, "cannot read the quest book: " + e);
         }
+    }
+
+    /** The pack's own shaped recipes look the same from both sides, either left to right or top to bottom. */
+    private void mirrored() {
+        for (IRecipe recipe : ForgeRegistries.RECIPES) {
+            if (recipe instanceof IShapedRecipe && recipe.getRegistryName().getNamespace().equals("crafttweaker")) {
+                int width = ((IShapedRecipe) recipe).getRecipeWidth(), height = ((IShapedRecipe) recipe).getRecipeHeight();
+                boolean sides = true, ends = true;
+                for (int y = 0; y < height; y++) {
+                    for (int x = 0; x < width; x++) {
+                        Set<String> here = choices(recipe, x + y * width);
+                        sides &= here.equals(choices(recipe, width - 1 - x + y * width));
+                        ends &= here.equals(choices(recipe, x + (height - 1 - y) * width));
+                    }
+                }
+                check(sides || ends, recipe.getRegistryName() + " is lopsided");
+            }
+        }
+    }
+
+    private static Set<String> choices(IRecipe recipe, int slot) {
+        Set<String> choices = new HashSet<>();
+        for (ItemStack stack : recipe.getIngredients().get(slot).getMatchingStacks()) {
+            choices.add(name(stack));
+        }
+        return choices;
     }
 
     /** Every goal can be reached, but not without the part. */
@@ -174,11 +213,8 @@ public class ProgressionTests {
         }
         for (IRecipe recipe : ForgeRegistries.RECIPES) {
             List<Set<String>> needs = new ArrayList<>();
-            for (Ingredient ingredient : recipe.getIngredients()) {
-                Set<String> choices = new HashSet<>();
-                for (ItemStack stack : ingredient.getMatchingStacks()) {
-                    choices.add(name(stack));
-                }
+            for (int slot = 0; slot < recipe.getIngredients().size(); slot++) {
+                Set<String> choices = choices(recipe, slot);
                 if (!choices.isEmpty()) {
                     needs.add(choices);
                 }
@@ -206,7 +242,21 @@ public class ProgressionTests {
         machine("railcraft:ingot:0", BLAST_FURNACE, "minecraft:iron_ingot:0");
         machine("buildcraftsilicon:redstone_chipset:0", LASER, ASSEMBLY_TABLE, "minecraft:redstone:0");
         machine("buildcraftsilicon:redstone_chipset:4", LASER, ASSEMBLY_TABLE, "minecraft:redstone:0", "minecraft:diamond:0");
-        // Advanced Rocketry's own metal parts, and the blocks a chisel makes out of others, are not lying around either.
+        machine("buildcraftsilicon:redstone_chipset:1", LASER, ASSEMBLY_TABLE, "minecraft:redstone:0", "minecraft:iron_ingot:0");
+        machine("buildcraftsilicon:redstone_chipset:2", LASER, ASSEMBLY_TABLE, "minecraft:redstone:0", "minecraft:gold_ingot:0");
+        // The ways Advanced Rocketry has of its own to plates, steel and titanium, and its road to the first circuit.
+        machine("libvulpes:productplate:1", "advancedrocketry:platepress:0", "minecraft:iron_block:0");
+        machine("libvulpes:productplate:6", "advancedrocketry:platepress:0", "railcraft:metal:3");
+        machine("libvulpes:productplate:7", "advancedrocketry:platepress:0", "libvulpes:metal0:7");
+        machine("railcraft:ingot:0", ARC_FURNACE, "minecraft:coal:1", "minecraft:iron_ingot:0");
+        machine("libvulpes:productingot:7", ARC_FURNACE, "libvulpes:ore0:8");
+        machine("libvulpes:productingot:3", ARC_FURNACE, "minecraft:sand:0");
+        machine("libvulpes:productboule:3", "advancedrocketry:crystallizer:0", "libvulpes:productingot:3");
+        machine("advancedrocketry:wafer:0", "advancedrocketry:cuttingmachine:0", "libvulpes:productboule:3");
+        machine("advancedrocketry:itemcircuitplate:0", ASSEMBLER, "minecraft:gold_ingot:0", "advancedrocketry:wafer:0");
+        machine("advancedrocketry:ic:0", "advancedrocketry:cuttingmachine:0", "advancedrocketry:itemcircuitplate:0");
+        machine("arsmagica2:essence_arcane:0", "arsmagica2:essence_refiner:0", "arsmagica2:arcane_ash:0");
+        // Advanced Rocketry's other metal parts, and the blocks a chisel makes out of others, are not lying around either.
         for (String item : items) {
             if (item.matches("libvulpes:(product(plate|sheet|rod|dust|ingot|nugget|gear|fan)|metal0|coil0):.*") && !made.contains(item)) {
                 machine(item, "libvulpes:structuremachine:0");
@@ -214,10 +264,31 @@ public class ProgressionTests {
                 unavailable.add(item);
             }
         }
+        // These only lie around in Atum, and the scarab is the way there.
+        unavailable.addAll(Arrays.asList("atum:crunchy_golden_scarab:0", "atum:crunchy_scarab:0"));
+        machine("betterwithmods:steel_pickaxe:0", "betterwithmods:steel_anvil:0", "betterwithmods:material:14");
         machine("betterwithaddons:japanmat:11", "betterwithaddons:japanmat:10");
-        for (String item : new String[]{"cherrybox:0", "cherrybox:1", "nabe:0", "tatara:0"}) {
+        for (String item : new String[]{"cherrybox:0", "cherrybox:1", "nabe:0", "tatara:0", "netted_screen:0", "crop_rice:0", "crop_rush:0", "crop_tea:0",
+                "yumi:0", "ya:0"}) {
             machine("betterwithaddons:" + item, "betterwithaddons:ancestry_infuser:0");
         }
+        machine("betterwithaddons:iron_sand:0", "betterwithaddons:netted_screen:0", "minecraft:iron_ingot:0", "minecraft:sand:0");
+        machine("betterwithaddons:japanmat:20", "betterwithaddons:tatara:0", "betterwithaddons:iron_sand:0");
+        machine("betterwithaddons:japanmat:26", "betterwithaddons:tatara:0", "betterwithaddons:iron_sand:0");
+        machine("betterwithaddons:katana:0", "betterwithaddons:ancestry_infuser:0", "betterwithaddons:japanmat:20", "betterwithaddons:japanmat:26");
+        String cauldron = "betterwithmods:cooking_pot:1", turntable = "betterwithmods:single_machine:3", anvil = "betterwithmods:steel_anvil:0";
+        machine("betterwithmods:urn:0", turntable, "minecraft:clay:0");
+        machine("betterwithmods:planter:0", turntable, "minecraft:clay:0");
+        machine("betterwithmods:material:16", "betterwithmods:single_machine:2", "betterwithmods:material:15");
+        machine("betterwithmods:material:1", cauldron, "betterwithmods:material:16", "betterwithmods:material:18");
+        machine("betterwithmods:material:50", cauldron, "betterwithmods:material:13", "betterwithmods:material:21");
+        machine("betterwithmods:steel_chest:0", anvil, "betterwithmods:material:14", "betterwithmods:material:42");
+        machine("betterwithmods:block_dispenser:0", anvil, "betterwithmods:urn:8", "minecraft:mossy_cobblestone:0");
+        machine("betterwithmods:buddy_block:0", anvil, "betterwithmods:material:20");
+        machine("betterwithmods:detector:0", anvil, "betterwithmods:material:20");
+        machine("railcraft:wire:0", ROLLING_MACHINE, "railcraft:charge:4", "railcraft:ingot:3");
+        machine("forestry:soldering_iron:0", "forestry:carpenter:0", "minecraft:iron_ingot:0", "railcraft:ingot:5");
+        machine("forestry:portable_alyzer:0", "forestry:carpenter:0", "minecraft:diamond:0", "railcraft:ingot:2");
         machine("betterwithaddons:thorn_rose:0", "betterwithmods:cooking_pot:1", "minecraft:cactus:0", "minecraft:double_plant:4");
     }
 
@@ -227,6 +298,7 @@ public class ProgressionTests {
             check(items.contains(need), "there is no item " + need);
             list.add(Collections.singleton(need));
         }
+        items.add(result);
         way(result, list);
     }
 
@@ -329,5 +401,6 @@ public class ProgressionTests {
 
     /** Drops, world finds and Better With Mods machine products that also have a recipe, such as unpacking a block of them. */
     private static final Collection<String> FOUND = Arrays.asList("minecraft:leather:0", "minecraft:string:0", "minecraft:soul_sand:0",
-            "minecraft:wheat:0", "aether_legacy:zanite_gemstone:0", "betterwithmods:material:3", "betterwithmods:material:6", "betterwithmods:material:17", "minecraft:gravel:0");
+            "minecraft:wheat:0", "aether_legacy:zanite_gemstone:0", "betterwithmods:material:3", "betterwithmods:material:6", "betterwithmods:material:17", "betterwithmods:material:21", "minecraft:gravel:0", "minecraft:sand:1",
+            "minecraft:milk_bucket:0", "betterwithmods:material:2");
 }

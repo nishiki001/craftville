@@ -1,5 +1,6 @@
 // The way through the pack. Each stage has one hard gate; the other parts here give the lesser-known corners of a mod
 // one job on the way. When a gate changes, change ProgressionTests in Craftville Core with it.
+// Every shaped recipe here is a mirror image, either left to right or top to bottom. The tests check that too.
 import crafttweaker.item.IIngredient;
 
 val plank = <ore:plankWood>;
@@ -11,6 +12,11 @@ val hempBolt = <betterwithaddons:bolt:0>;
 val washi = <betterwithaddons:japanmat:11>;
 val machineBlock = <ic2:blockmachinelv:0>;
 val advancedMachineBlock = <ic2:blockmachinemv:0>;
+val plateIron = <ore:plateIron>;
+val plateSteel = <ore:plateSteel>;
+val glassPane = <ore:blockGlass>;
+val goldChipset = <buildcraftsilicon:redstone_chipset:2>;
+val diamondChipset = <buildcraftsilicon:redstone_chipset:4>;
 
 // ---------------------------------------------------------------- Stage 1: Better With Mods
 
@@ -41,6 +47,42 @@ recipes.addShaped("blast_furnace_brick", <railcraft:blast_furnace> * 8,
     [[<minecraft:soul_sand>, <minecraft:nether_brick>, <minecraft:soul_sand>],
      [<minecraft:nether_brick>, <betterwithmods:material:17>, <minecraft:nether_brick>],
      [<minecraft:soul_sand>, <minecraft:nether_brick>, <minecraft:soul_sand>]]);
+
+// The bricks of the coke oven are bound with potash from a stoked cauldron. The other ways to make them are gone.
+for oven in [<railcraft:coke_oven>, <railcraft:coke_oven_red>] as crafttweaker.item.IItemStack[] {
+    recipes.remove(oven);
+}
+recipes.addShaped("coke_oven_brick", <railcraft:coke_oven> * 4,
+    [[<minecraft:sand:0>, <minecraft:brick>, <minecraft:sand:0>],
+     [<minecraft:brick>, <betterwithmods:material:21>, <minecraft:brick>],
+     [<minecraft:sand:0>, <minecraft:brick>, <minecraft:sand:0>]]);
+recipes.addShaped("coke_oven_brick_red", <railcraft:coke_oven_red> * 4,
+    [[<minecraft:sand:1>, <minecraft:brick>, <minecraft:sand:1>],
+     [<minecraft:brick>, <betterwithmods:material:21>, <minecraft:brick>],
+     [<minecraft:sand:1>, <minecraft:brick>, <minecraft:sand:1>]]);
+
+// Railcraft's steam engines work, but this version comes without their recipes. Same shape as BuildCraft's engines.
+// The hobbyist's engine makes its own steam, so it is the first engine of all. The other two need a boiler.
+recipes.addShaped("steam_engine_hobby", <railcraft:engine_steam_hobby>,
+    [[<ore:nuggetGold>, <ore:nuggetGold>, <ore:nuggetGold>], [null, glassPane, null], [<ore:gearBronze>, <minecraft:piston>, <ore:gearBronze>]]);
+recipes.addShaped("steam_engine_low", <railcraft:engine_steam_low>,
+    [[plateIron, plateIron, plateIron], [null, glassPane, null], [<ore:gearIron>, <minecraft:piston>, <ore:gearIron>]]);
+recipes.addShaped("steam_engine_high", <railcraft:engine_steam_high>,
+    [[plateSteel, plateSteel, plateSteel], [null, glassPane, null], [<ore:gearSteel>, <minecraft:piston>, <ore:gearSteel>]]);
+
+// A firebox is lined with plates.
+recipes.remove(<railcraft:boiler_firebox_solid>);
+recipes.addShaped("solid_firebox", <railcraft:boiler_firebox_solid>,
+    [[<minecraft:netherbrick>, <minecraft:netherbrick>, <minecraft:netherbrick>],
+     [plateIron, <minecraft:fire_charge>, plateIron],
+     [<minecraft:netherbrick>, <minecraft:furnace>, <minecraft:netherbrick>]]);
+
+// Two dusts from one ore is worth a few plates, even without electricity.
+recipes.remove(<ic2:blockmachinelv:15>);
+recipes.addShaped("stone_macerator", <ic2:blockmachinelv:15>,
+    [[<minecraft:flint>, <minecraft:flint>, <minecraft:flint>],
+     [plateIron, <minecraft:piston>, plateIron],
+     [cobble, <minecraft:furnace>, cobble]]);
 
 // The boiler's water tank is fed by an aqueduct.
 recipes.remove(<railcraft:tank_water>);
@@ -77,6 +119,20 @@ recipes.addShaped("sturdy_casing", <forestry:sturdy_machine>,
      [<ore:plateBronze>, null, <ore:plateBronze>],
      [<ore:plateBronze>, <ore:plateBronze>, <ore:plateBronze>]]);
 
+// The scarab that opens the way to Atum has a golden shell.
+recipes.removeByRecipeName("atum:scarab");
+recipes.addShaped("scarab", <atum:scarab>, [[<ore:plateGold>, <ore:gemDiamond>, <ore:plateGold>], [null, <ore:plateGold>, null]]);
+
+// Digging and burning oil are work for steel.
+recipes.remove(<buildcraftcore:engine:2>);
+recipes.addShaped("combustion_engine", <buildcraftcore:engine:2>,
+    [[plateSteel, plateSteel, plateSteel], [null, glassPane, null], [<ore:gearIron>, <minecraft:piston>, <ore:gearIron>]]);
+recipes.remove(<buildcraftfactory:mining_well>);
+recipes.addShaped("mining_well", <buildcraftfactory:mining_well>,
+    [[plateSteel, redstone, plateSteel],
+     [plateSteel, <ore:gearIron>, plateSteel],
+     [plateSteel, <minecraft:iron_pickaxe>, plateSteel]]);
+
 // A laser is a lens and a diamond ingot; the table it shines on is set with khnumite from Atum.
 recipes.remove(<buildcraftsilicon:laser>);
 recipes.addShaped("laser", <buildcraftsilicon:laser>,
@@ -90,12 +146,40 @@ recipes.addShaped("assembly_table", <buildcraftsilicon:assembly_table>,
      [obsidian, redstone, obsidian],
      [obsidian, <ore:gearDiamond>, obsidian]]);
 
+// The quarry digs with a pickaxe from the soulforged steel anvil, and a chipset tells it where.
+recipes.remove(<buildcraftbuilders:quarry>);
+recipes.addShaped("quarry", <buildcraftbuilders:quarry>,
+    [[<ore:gearIron>, <buildcraftsilicon:redstone_chipset:1>, <ore:gearIron>],
+     [<ore:gearGold>, <forestry:sturdy_machine>, <ore:gearGold>],
+     [<ore:gearDiamond>, <betterwithmods:steel_pickaxe>, <ore:gearDiamond>]]);
+
+// Every logistics pipe has this chip in it.
+recipes.remove(<logisticspipes:chip_fpga_raw>);
+recipes.addShaped("raw_fpga", <logisticspipes:chip_fpga_raw> * 16,
+    [[<ore:sand>, goldChipset, <ore:sand>],
+     [<ore:ingotGold>, redstone, <ore:ingotGold>],
+     [<ore:sand>, <minecraft:dye:4>, <ore:sand>]]);
+
+// A barrel without a bottom takes a nether star, not a handful of gems.
+recipes.removeByRecipeName("yabba:upgrade/star_alt");
+recipes.removeByRecipeName("yabba:upgrade/star_alt2");
+
 // The architect table compares blocks with its blueprint, which is what a block matcher does.
 recipes.remove(<buildcraftbuilders:architect>);
 recipes.addShaped("architect_table", <buildcraftbuilders:architect>,
     [[<ore:dyeBlack>, <buildcraftcore:marker_volume>, <ore:dyeBlack>],
      [<ore:dyeYellow>, <betterwithaddons:block_matcher>, <ore:dyeYellow>],
      [<ore:gearDiamond>, <buildcraftbuilders:snapshot:2>, <ore:gearDiamond>]]);
+
+// BuildCraft 8 has a builder and a filler but forgot their recipes. These are the ones they had before.
+recipes.addShaped("builder", <buildcraftbuilders:builder>,
+    [[<ore:dyeBlack>, <buildcraftcore:marker_volume>, <ore:dyeBlack>],
+     [<ore:dyeYellow>, <ore:workbench>, <ore:dyeYellow>],
+     [<ore:gearDiamond>, <ore:chestWood>, <ore:gearDiamond>]]);
+recipes.addShaped("filler", <buildcraftbuilders:filler>,
+    [[<ore:dyeBlack>, <buildcraftcore:marker_volume>, <ore:dyeBlack>],
+     [<ore:dyeYellow>, <ore:workbench>, <ore:dyeYellow>],
+     [<ore:gearGold>, <ore:chestWood>, <ore:gearGold>]]);
 
 // ---------------------------------------------------------------- Stage 4: IndustrialCraft
 
@@ -107,8 +191,20 @@ recipes.addShaped("machine_block", machineBlock,
      [<ore:plateSteel>, <ore:ingotRefinedIron>, <ore:plateSteel>]]);
 // Taking one apart must not turn steel back into more refined iron than went in.
 recipes.removeByRecipeName("ic2:shaped_item.itemingotadviron_845672146");
-// This way round the machine block.
-recipes.removeByRecipeName("ic2:shaped_tile.blockgenerator_234578637");
+
+// The first machines are built around the ones they replace: the boiler's firebox, the iron furnace and the stone
+// macerator. All of them have a machine block in the middle.
+recipes.remove(<ic2:blockgenerator:0>);
+recipes.addShaped("generator", <ic2:blockgenerator:0>,
+    [[null, <ic2:itembatre>, null], [plateIron, machineBlock, plateIron], [null, <railcraft:boiler_firebox_solid>, null]]);
+recipes.remove(<ic2:blockmachinelv:2>);
+recipes.addShaped("electric_furnace", <ic2:blockmachinelv:2>,
+    [[null, <ic2:itemmisc:451>, null], [redstone, machineBlock, redstone], [null, <ic2:blockmachinelv:1>, null]]);
+recipes.remove(<ic2:blockmachinelv:3>);
+recipes.addShaped("macerator", <ic2:blockmachinelv:3>,
+    [[<minecraft:flint>, <minecraft:flint>, <minecraft:flint>],
+     [<ic2:itemmisc:451>, machineBlock, <ic2:itemmisc:451>],
+     [cobble, <ic2:blockmachinelv:15>, cobble]]);
 
 recipes.remove(<ic2:itemmisc:451>);
 // A chipset is a couple of minutes of one laser, so it makes two.
@@ -125,26 +221,63 @@ recipes.addShaped("batbox", <ic2:blockelectric:0>,
      [plank, washi, plank]]);
 recipes.addShapeless("batbox_from_cart", <ic2:blockelectric:0>, [<railcraft:cart_ic2_batbox>]);
 
-// Advanced machines take zanite from the Aether.
+// A crystal that holds a million units has a circuit to let them out again.
+recipes.remove(<ic2:itembatcrystal>);
+recipes.addShaped("energy_crystal", <ic2:itembatcrystal>,
+    [[redstone, <ic2:itemmisc:451>, redstone],
+     [redstone, <ore:gemDiamond>, redstone],
+     [redstone, redstone, redstone]]);
+
+// The better circuit has the better chipset.
+recipes.remove(<ic2:itemmisc:452>);
+recipes.addShaped("advanced_circuit", <ic2:itemmisc:452>,
+    [[redstone, goldChipset, redstone],
+     [<ore:dustGlowstone>, <ic2:itemmisc:451>, <ore:dustGlowstone>],
+     [redstone, <minecraft:dye:4>, redstone]]);
+
+// Advanced machines are held together by zanite from the Aether, one gem in every corner.
 val alloy = <ic2:itemmisc:257>;
 val carbon = <ic2:itemmisc:256>;
 recipes.remove(advancedMachineBlock);
 recipes.addShaped("advanced_machine_block", advancedMachineBlock,
-    [[<ore:gemZanite>, carbon, null], [alloy, machineBlock, alloy], [null, carbon, null]]);
+    [[<ore:gemZanite>, carbon, <ore:gemZanite>], [alloy, machineBlock, alloy], [<ore:gemZanite>, carbon, <ore:gemZanite>]]);
 recipes.addShaped("advanced_machine_block_turned", advancedMachineBlock,
-    [[<ore:gemZanite>, alloy, null], [carbon, machineBlock, carbon], [null, alloy, null]]);
+    [[<ore:gemZanite>, alloy, <ore:gemZanite>], [carbon, machineBlock, carbon], [<ore:gemZanite>, alloy, <ore:gemZanite>]]);
 
 // Reactors are clad in zirconium, as real ones are. It comes from the Tropics.
 val chamberPlate = <ic2:itemmisc:259>;
 recipes.remove(<ic2:blockchambers:0>);
 recipes.addShaped("reactor_chamber", <ic2:blockchambers:0>,
-    [[<ore:gemZirconium>, chamberPlate, null], [chamberPlate, machineBlock, chamberPlate], [null, chamberPlate, null]]);
+    [[<ore:gemZirconium>, chamberPlate, <ore:gemZirconium>], [chamberPlate, machineBlock, chamberPlate], [<ore:gemZirconium>, chamberPlate, <ore:gemZirconium>]]);
 
 // ---------------------------------------------------------------- Stage 5: Ars Magica and Advanced Solars
 
-// GATE: a crafting altar is woken with an energy crystal.
+// GATE: advanced machine blocks and energy crystals. They wake a crafting altar, and they drive the essence refiner,
+// without which there is no greater focus.
+val vinteum = <arsmagica2:vinteum_dust>;
+val energyCrystal = <ic2:itembatcrystal:*>;
 recipes.remove(<arsmagica2:crafting_altar>);
-recipes.addShapeless("crafting_altar", <arsmagica2:crafting_altar>, [<arsmagica2:vinteum_dust>, <ore:stone>, <ic2:itembatcrystal>]);
+recipes.addShaped("crafting_altar", <arsmagica2:crafting_altar>,
+    [[<ore:stone>, vinteum, <ore:stone>],
+     [energyCrystal, advancedMachineBlock, energyCrystal],
+     [<ore:stone>, vinteum, <ore:stone>]]);
+recipes.remove(<arsmagica2:essence_refiner>);
+recipes.addShaped("essence_refiner", <arsmagica2:essence_refiner>,
+    [[<arsmagica2:arcane_ash>, energyCrystal, <arsmagica2:arcane_ash>],
+     [obsidian, advancedMachineBlock, obsidian],
+     [plank, plank, plank]]);
+recipes.remove(<arsmagica2:greater_focus>);
+recipes.addShaped("greater_focus", <arsmagica2:greater_focus>,
+    [[<arsmagica2:arcane_ash>, <arsmagica2:essence_arcane>, <arsmagica2:arcane_ash>],
+     [<arsmagica2:purified_vinteum_dust>, <arsmagica2:standard_focus>, <arsmagica2:purified_vinteum_dust>],
+     [<arsmagica2:arcane_ash>, <arsmagica2:essence_arcane>, <arsmagica2:arcane_ash>]]);
+
+// Only magic opens the way to the Aurorian: arcane essence binds the bricks of its portal.
+recipes.remove(<theaurorian:aurorianportalframebricks>);
+recipes.addShaped("aurorian_portal_frame", <theaurorian:aurorianportalframebricks> * 8,
+    [[<theaurorian:aurorianstone>, <theaurorian:aurorianstone>, <theaurorian:aurorianstone>],
+     [<theaurorian:aurorianstone>, <arsmagica2:essence_arcane>, <theaurorian:aurorianstone>],
+     [<theaurorian:aurorianstone>, <theaurorian:aurorianstone>, <theaurorian:aurorianstone>]]);
 
 // Panels that also work at night hold moonstone from the Aurorian.
 val glass = <advancedsolars:irradiantglasspane>;
@@ -159,21 +292,50 @@ recipes.addShaped("advanced_solar_panel", <advancedsolars:advancedsolarpanel>,
 // GATE: every space machine is built from this casing.
 recipes.remove(<libvulpes:structuremachine>);
 recipes.addShaped("machine_structure", <libvulpes:structuremachine> * 16,
-    [[<ore:stickIron>, <ore:plateIron>, <ore:stickIron>],
-     [<ore:plateIron>, advancedMachineBlock, <ore:plateIron>],
-     [<ore:stickIron>, <ore:plateIron>, <ore:stickIron>]]);
+    [[<ore:stickIron>, plateSteel, <ore:stickIron>],
+     [plateSteel, advancedMachineBlock, plateSteel],
+     [<ore:stickIron>, plateSteel, <ore:stickIron>]]);
 
-// The computer that flies the first rocket carries a piece of everywhere you have been.
+// These three came without the casing. The press and the furnace made plates and steel long before Railcraft could.
+val casing = <libvulpes:structuremachine>;
+val userInterface = <advancedrocketry:misc:0>;
+recipes.remove(<advancedrocketry:platepress>);
+recipes.addShaped("small_plate_press", <advancedrocketry:platepress>,
+    [[plateSteel, <minecraft:piston>, plateSteel],
+     [plateSteel, casing, plateSteel],
+     [<ore:ingotIron>, <ore:ingotIron>, <ore:ingotIron>]]);
+recipes.remove(<advancedrocketry:arcfurnace>);
+recipes.addShaped("electric_arc_furnace", <advancedrocketry:arcfurnace>,
+    [[<minecraft:netherbrick>, userInterface, <minecraft:netherbrick>],
+     [<advancedrocketry:ic:4>, casing, <advancedrocketry:ic:4>],
+     [<minecraft:netherbrick>, <advancedrocketry:ic:3>, <minecraft:netherbrick>]]);
+recipes.remove(<libvulpes:coalgenerator>);
+recipes.addShaped("coal_generator", <libvulpes:coalgenerator>,
+    [[null, <libvulpes:battery:0>, null], [plateSteel, casing, plateSteel], [null, <minecraft:furnace>, null]]);
+
+// The assembler that makes every space circuit needs clever hands.
+recipes.remove(<advancedrocketry:precisionassemblingmachine>);
+recipes.addShaped("precision_assembler", <advancedrocketry:precisionassemblingmachine>,
+    [[<ic2:itemmisc:452>, userInterface, <ic2:itemmisc:452>],
+     [<advancedrocketry:ic:4>, casing, <advancedrocketry:ic:4>],
+     [<ore:gearSteel>, <advancedrocketry:ic:3>, <ore:gearSteel>]]);
+
+// The first rocket is made of everywhere you have been.
+// Zirconium from the Tropics lines the engine, as it does not melt.
+recipes.remove(<advancedrocketry:rocketmotor>);
+recipes.addShaped("rocket_engine", <advancedrocketry:rocketmotor>,
+    [[<ore:ingotSteel>, <ore:ingotSteel>, <ore:ingotSteel>],
+     [<ore:gemZirconium>, <ore:plateTitanium>, <ore:gemZirconium>],
+     [<ore:plateTitanium>, null, <ore:plateTitanium>]]);
+// Khnumite from Atum guides the machine that puts the rocket together, as it did the lasers.
+recipes.remove(<advancedrocketry:rocketbuilder>);
+recipes.addShaped("rocket_assembler", <advancedrocketry:rocketbuilder>,
+    [[<ore:stickTitanium>, userInterface, <ore:stickTitanium>],
+     [<advancedrocketry:ic:3>, casing, <advancedrocketry:ic:3>],
+     [<ore:gearTitanium>, <ore:ingotKhnumite>, <ore:gearTitanium>]]);
+// Moonstone from the Aurorian, gravitite from the Aether, a focus from the arcane and a blade's steel from the tatara.
 recipes.remove(<advancedrocketry:guidancecomputer>);
 recipes.addShaped("guidance_computer", <advancedrocketry:guidancecomputer>,
-    [[<ore:gemZirconium>, <betterwithaddons:japanmat:24>, <ore:ingotKhnumite>],
-     [<buildcraftsilicon:redstone_chipset:4>, <libvulpes:structuremachine>, <ic2:itemmisc:452>],
-     [<aether_legacy:enchanted_gravitite>, <arsmagica2:greater_focus>, <ore:ingotMoonstone>]]);
-
-// Railcraft's steam engines work, but this version comes without their recipes. Same shape as BuildCraft's engines.
-recipes.addShaped("craftville_engine_steam_hobby", <railcraft:engine_steam_hobby>,
-    [[<ore:nuggetGold>, <ore:nuggetGold>, <ore:nuggetGold>], [null, <ore:blockGlass>, null], [<ore:gearWood>, <minecraft:piston>, <ore:gearWood>]]);
-recipes.addShaped("craftville_engine_steam_low", <railcraft:engine_steam_low>,
-    [[<ore:plateIron>, <ore:plateIron>, <ore:plateIron>], [null, <ore:blockGlass>, null], [<ore:gearIron>, <minecraft:piston>, <ore:gearIron>]]);
-recipes.addShaped("craftville_engine_steam_high", <railcraft:engine_steam_high>,
-    [[<ore:plateSteel>, <ore:plateSteel>, <ore:plateSteel>], [null, <ore:blockGlass>, null], [<ore:gearSteel>, <minecraft:piston>, <ore:gearSteel>]]);
+    [[<ore:ingotMoonstone>, <arsmagica2:greater_focus>, <ore:ingotMoonstone>],
+     [diamondChipset, casing, diamondChipset],
+     [<aether_legacy:enchanted_gravitite>, <betterwithaddons:japanmat:24>, <aether_legacy:enchanted_gravitite>]]);

@@ -1,6 +1,6 @@
 # Craftville
 
-A Minecraft 1.12.2 modpack on [Cleanroom](https://cleanroommc.com): from a hand crank to a rocket, by way of the lesser-known corners of good old mods. A journey, not an expert pack.
+A Minecraft 1.12.2 modpack on [Cleanroom](https://cleanroommc.com): from a hand crank to a rocket, by way of the lesser-known corners of good old mods. A long journey with a real lock on every door.
 
 By nishiki001 and Claude. Work in progress.
 
@@ -8,7 +8,7 @@ By nishiki001 and Claude. Work in progress.
 | --- | --- |
 | `companion/` | Craftville Core, the pack's own mod, with its in-game tests |
 | `instance/` | The pack: configs, recipe scripts and the list of mods. The mods themselves are not in here |
-| `quests/` | The quest book. Edit `quests.py`, then run `python3 quests/build.py` |
+| `quests/` | The quest book. Edit `quests.py`, then run `python3 quests/build.py`. `ids.json` keeps players' progress: never change a number in it |
 
 ## The road
 
@@ -19,6 +19,6 @@ By nishiki001 and Claude. Work in progress.
 5. Ars Magica 2 and Advanced Solars
 6. Advanced Rocketry: lift-off
 
-Each stage opens with one part from the stage before, and every dimension gives one thing the road needs. `instance/.minecraft/scripts/progression.zs` has all of it, stage by stage.
+Each stage opens with one part from the stage before, and every dimension gives one thing the road needs. `instance/.minecraft/scripts/progression.zs` has all of it, stage by stage. Every recipe of our own is a mirror image of itself.
 
 Runs on Cleanroom 0.7.21-alpha with Java 25; the mods are listed in `instance/mods.txt`.

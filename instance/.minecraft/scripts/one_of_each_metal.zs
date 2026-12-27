@@ -57,9 +57,9 @@ for input, output in smelted {
 // Recipes that went with the retired items and have no other source.
 val uu = <ic2:itemmisc:202>;
 recipes.addShapeless("bronze_ingot", bronze * 4, [<ore:ingotTin>, <ore:ingotCopper>, <ore:ingotCopper>, <ore:ingotCopper>]);
-recipes.addShaped("uu_copper_ore", <railcraft:ore_metal:0> * 5, [[null, null, uu], [uu, null, uu], [null, null, null]]);
-recipes.addShaped("uu_tin_ore", <railcraft:ore_metal:1> * 5, [[null, null, null], [uu, null, uu], [null, null, uu]]);
-recipes.addShaped("uu_silver_ore", <railcraft:ore_metal:3> * 2, [[null, uu, null], [uu, null, uu], [uu, uu, null]]);
+recipes.addShaped("uu_copper_ore", <railcraft:ore_metal:0> * 5, [[uu, null, uu], [null, uu, null]]);
+recipes.addShaped("uu_tin_ore", <railcraft:ore_metal:1> * 5, [[null, uu, null], [null, null, null], [uu, null, uu]]);
+recipes.addShaped("uu_silver_ore", <railcraft:ore_metal:3> * 2, [[null, uu, null], [uu, null, uu], [uu, null, uu]]);
 recipes.addShapeless("greenhouse_gearbox_to_tin", tin * 12, [<forestry:greenhouse:3>]);
 
 // Ars Magica and the Aurorian each have a moonstone, and they are not the same thing.
