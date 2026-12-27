@@ -11,6 +11,7 @@ Lets Forestry's multi-farms grow the crops, fruit and trees of other mods. All o
 | Crops | Dirt | Atum emmer and flax; Aurorian lavender and silkberry; Better With Addons rice, rush and tea; Millénaire rice, turmeric, maize, cotton and grapes; Extra Trees hops; Silent's Gems fluffy puffs; Tropicraft pineapple |
 | Crops | Clay (becomes rice paddies) | Growthcraft rice |
 | Orchard | planted by hand | Growthcraft hops, grapes and apples; Atum dates; Aether blue berries; the apples, olives, pistachios, cherries and blossoms of Millénaire's trees |
+| Reeds | planted by hand | Tropicraft bamboo |
 | Arboretum | Coarse dirt (most also take dirt) | Trees of Growthcraft, Better With Addons and Millénaire, Aurorian silentwood; Growthcraft bamboo; Atum palm and Tropicraft mahogany and fruit trees need coarse dirt |
 | Arboretum | Sand | Tropicraft palm |
 | Arboretum | Aether dirt | Skyroot and golden oak |
@@ -53,6 +54,9 @@ Four items without a use of their own, for packs that lock a tier of machines be
 - Railcraft's battery blocks hold ten times as much and give it out five times as fast, enough for one or two to run a rock crusher.
 - Advanced Rocketry's rocket fuel is made of oxygen and BuildCraft's light fuel, instead of hydrogen.
 - IC2 Classic's sawmill cuts bamboo mugs from bundles of bamboo, and Forestry's carpenter mixes a piña colada with Extra Trees' neutral spirit.
+- Rutile and bauxite take a pickaxe with an iron tip or better. Flint used to dig them.
+- With Better With Mods, a bed takes hemp cloth and two pieces of wooden siding in place of planks.
+- The quest book no longer blows small chapters up until they fill the window.
 - Only a piña colada takes a player on a beach chair to the Tropics, not everything that makes dizzy.
 
 ## Recipe pages

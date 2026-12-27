@@ -68,6 +68,11 @@ public class FarmTests {
         crop("millenaire:grapes", dirt, "millenaire:grapes");
         crop("extratrees:hops", dirt, "extratrees:hops");
         crop("tropicraft:pineapple", dirt, "tropicraft:pineapple");
+        // Reeds are planted by hand; the farm cuts them.
+        add(new TestFarm(ForestryFarmIdentifier.POALES, null, null, "tropicraft:bamboo_shoot", (world, soil) -> {
+            world.setBlockState(soil, Blocks.DIRT.getDefaultState());
+            world.setBlockState(soil.up(), state("tropicraft:bamboo_shoot"));
+        }));
         crop("growthcraft_rice:rice", clay, "growthcraft_rice:rice");
         untouched("farmCrops", "growthcraft_rice:rice", dirt);
 

@@ -1,6 +1,4 @@
-!configanytime-3.0.jar
-!Red-Core-MC-1.8-1.12-0.7.1.jar
-+Fugue-0.25.5.jar
+01-celeritas-forge-mc12.2-2.6.0-dev.jar
 advancedrocketry-2.2.21.jar
 advancedsolars-1.0.8.jar
 aether-1.12.2-v1.5.4.1.jar
@@ -18,19 +16,20 @@ BiblioCraft[v2.4.6][MC1.12.2].jar
 binnie-mods-1.12.2-2.5.1.214.jar
 Bubbles-2.4.10.jar
 buildcraft-all-8.0.0.jar
-01-celeritas-forge-mc12.2-2.6.0-dev.jar
 chibi-5.34.jar
 Chisel-MC1.12.2-1.0.2.45.jar
 codechickenlib-3.3.10-universal.jar
+!configanytime-3.0.jar
 CraftTweaker2-1.12-4.1.20.718.jar
 craftvillecore-0.1.0.jar
 CTM-MC1.12.2-1.0.2.31.jar
 DoggyTalents-1.12.2-1.15.1.6.jar
 dynamicsurroundings-forge-1.12.2-4.0.1.jar
-eln-2.0.0-alpha.2-17-g3f44a307.jar
+eln-2.0.0-alpha.2-19-gcaa6c205.jar
 forestry_1.12.2-5.8.2.427.jar
 ForgeMultipart-1.12.2-2.6.2.83-universal.jar
 FTBLib-5.4.7.2.jar
++Fugue-0.25.5.jar
 gnetum-1.4.3.jar
 gravisuit-1.0.8.5.jar
 growthcraft-1.12.2-4.4.0.jar
@@ -38,6 +37,7 @@ HadEnoughItems_1.12.2-4.39.1.jar
 Hwyla-1.8.26-B41_1.12.2.jar
 IC2Classic-1.12.2-1.5.15.jar
 ic2cuumatter-1.12.2-1.1.3.jar
+InventoryTweaks-1.64+dev.151.jar
 ironchest-1.12.2-7.0.72.847.jar
 irontanks-2.4.0+mc1.12.2.jar
 jei_area_fixer-2.4.0.jar
@@ -50,6 +50,7 @@ logisticspipes-0.10.4.49.jar
 millenaire-8.1.2.jar
 millenairejei-1.12.2-1.0.0-beta001.jar
 modtweaker-4.0.20.11.jar
+MouseTweaks-2.10.1-mc1.12.2.jar
 MrTJPCore-1.12.2-2.1.4.43-universal.jar
 mteenoughitems-1.0.5.jar
 MTLib-3.0.7.jar
@@ -65,6 +66,8 @@ ProjectRed-1.12.2-4.9.4.120-mechanical.jar
 ProjectRed-1.12.2-4.9.4.120-world.jar
 railcraft-12.1.0-beta-8.jar
 RailwayDepotWorker-1.10.8+build.35.jar
+!Red-Core-MC-1.8-1.12-0.7.1.jar
+RLFoliage-MC1.12-2.5.4.jar
 Scalar Legacy-1.0.1.jar
 SilentLib-1.12.2-3.0.14+168.jar
 SilentsGems-1.12.2-2.8.22+327.jar

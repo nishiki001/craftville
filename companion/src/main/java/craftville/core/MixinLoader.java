@@ -12,7 +12,7 @@ public class MixinLoader implements ILateMixinLoader {
 
     @Override
     public List<String> getMixinConfigs() {
-        List<String> patches = Stream.of("forestry", "ic2", "betterwithaddons", "railcraft", "tropicraft").filter(Loader::isModLoaded).collect(Collectors.toList());
+        List<String> patches = Stream.of("forestry", "ic2", "betterwithaddons", "railcraft", "tropicraft", "betterquesting").filter(Loader::isModLoaded).collect(Collectors.toList());
         if (patches.contains("railcraft") && patches.contains("betterwithaddons")) {
             patches.add("aqueduct");
         }

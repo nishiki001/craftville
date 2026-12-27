@@ -5,7 +5,7 @@ Raise VERSION with every change that should reach worlds that already exist."""
 import functools, json, math, os, random
 from multiprocessing import get_context
 
-VERSION = 15
+VERSION = 16
 HERE = os.path.dirname(os.path.abspath(__file__))
 BOOK = os.path.join(HERE, '../instance/.minecraft/config/betterquesting/DefaultQuests.json')
 IDS = os.path.join(HERE, 'ids.json')
@@ -40,7 +40,7 @@ def needed(key):
 
 # One place of the grid, how much wider than high a chapter is, as the screen is, and how much of the grid is taken.
 CELL, SCREEN, TAKEN = 44, 2, 0.8
-ICON, MAIN_ICON = 30, 38
+ICON, MAIN_ICON = 28, 36
 
 @functools.lru_cache(None)
 def crosses(a, b, c, d):

@@ -7,6 +7,7 @@ import craftville.core.gems.ItemChaosStriker;
 import craftville.core.gems.WorldGems;
 import craftville.core.recipes.MoaDown;
 import craftville.core.recipes.OreCrushing;
+import craftville.core.recipes.OreHardness;
 import craftville.core.recipes.PinaColada;
 import craftville.core.recipes.RocketFuel;
 import craftville.core.recipes.StoneMacerator;
@@ -22,6 +23,7 @@ import net.minecraft.item.ItemFood;
 import net.minecraft.item.crafting.IRecipe;
 import net.minecraftforge.common.MinecraftForge;
 import net.minecraftforge.event.RegistryEvent;
+import craftville.core.recipes.BedRecipes;
 import craftville.core.recipes.ChestFinds;
 import net.minecraftforge.fml.common.Loader;
 import net.minecraftforge.fml.common.Mod;
@@ -29,6 +31,7 @@ import net.minecraftforge.fml.common.ModContainer;
 import net.minecraftforge.fml.common.event.FMLInitializationEvent;
 import net.minecraftforge.fml.common.event.FMLPreInitializationEvent;
 import net.minecraftforge.fml.common.event.FMLPostInitializationEvent;
+import net.minecraftforge.fml.common.eventhandler.EventPriority;
 import net.minecraftforge.fml.common.eventhandler.SubscribeEvent;
 import net.minecraftforge.fml.common.registry.GameRegistry;
 import net.minecraftforge.oredict.OreDictionary;
@@ -80,8 +83,12 @@ public class CraftvilleCore {
         }
     }
 
-    @SubscribeEvent
+    /** Last of all, so that the recipes of the other mods are there. */
+    @SubscribeEvent(priority = EventPriority.LOWEST)
     public static void registerRecipes(RegistryEvent.Register<IRecipe> event) {
+        if (Loader.isModLoaded("betterwithmods")) {
+            BedRecipes.register(event.getRegistry());
+        }
         if (Loader.isModLoaded("silentgems")) {
             WorldGems.registerRecipes(event.getRegistry());
         }
@@ -134,6 +141,7 @@ public class CraftvilleCore {
                 WorldGems.registerAltar();
             }
             RocketFuel.register();
+            OreHardness.register();
         }
     }
 

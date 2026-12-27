@@ -1,4 +1,4 @@
-**Summary:** From a hand crank to a rocket, through the lesser-known corners of good old mods. 398 quests, one real lock per stage.
+**Summary:** From a hand crank to a rocket, through the lesser-known corners of good old mods. 399 quests, one real lock per stage.
 
 **Files:** the zip that `python3 release/curseforge.py` builds · Minecraft 1.12.2 · Forge · beta
 **Reward points:** leave them off, because of the art in Electrical Age
@@ -20,7 +20,7 @@ A long tech journey in the spirit of the old packs, for people who like to build
 
 On the way you visit Atum, the Aether, the Tropics and the Aurorian. Each has something the road needs, and gems of its own.
 
-- 398 quests in 16 chapters
+- 399 quests in 16 chapters
 - Forestry's farms grow the plants of nearly every mod
 - Our own mod, Craftville Core, ties it all together
 - An Electrical Age of our own, with circuits that run on the pages of its guide book
@@ -30,6 +30,7 @@ On the way you visit Atum, the Aether, the Tropics and the Aurorian. Each has so
 - **The first start takes longer.** The pack runs on [Cleanroom](https://cleanroommc.com), a modern successor to Forge 1.12.2. Cleanroom Relauncher downloads it and Java 25 by itself, about 500 MB, so you need to be online.
 - **Memory:** give it 6 GB.
 - **This is a beta.** Nobody has played it from start to finish yet. Tell us where it is too hard, too easy or stuck.
+- A bed takes a saw and hemp. Until then, look for a village that sells straw beds.
 - Vanilla's tools break right away. That is on purpose: the quest book shows what to use.
 
 By nishiki001 and Claude, an AI by Anthropic. You are welcome to fork the pack and its mods.
@@ -78,6 +79,7 @@ Everything here stands on the work of these people:
 - [Hwyla](https://www.curseforge.com/minecraft/mc-mods/hwyla) by TehNut
 - [IC2 Classic](https://www.curseforge.com/minecraft/mc-mods/ic2-classic) by sfPlayer1, Speiger
 - [IC2C UU-Matter](https://www.curseforge.com/minecraft/mc-mods/ic2cuumatter) by Christofmeg
+- [Inventory Tweaks [1.12 only]](https://www.curseforge.com/minecraft/mc-mods/inventory-tweaks) by JimeoWan, Forge\_User\_09631947
 - [Iron Chests](https://www.curseforge.com/minecraft/mc-mods/iron-chests) by ProgWML6, Alexbegt
 - [Iron Tanks](https://www.curseforge.com/minecraft/mc-mods/iron-tanks) by Indemnity83
 - [JEI Area Fixer](https://www.curseforge.com/minecraft/mc-mods/jei-area-fixer) by ZZZank
@@ -86,9 +88,10 @@ Everything here stands on the work of these people:
 - [Just Enough Recipe Integrations](https://www.curseforge.com/minecraft/mc-mods/jeri) by smileycorp
 - [Just Enough Resources (JER)](https://www.curseforge.com/minecraft/mc-mods/just-enough-resources-jer) by way2muchnoise
 - [Logistics Pipes](https://www.curseforge.com/minecraft/mc-mods/logistics-pipes) by mc\_rs485, theZorro266, davboecki
-- [Millenaire](https://www.curseforge.com/minecraft/mc-mods/millenaire) by kinniken, MoonCutter2B
 - [Millenaire-JEI](https://www.curseforge.com/minecraft/mc-mods/millenaire-jei) by aronson\_1
+- [Millenaire](https://www.curseforge.com/minecraft/mc-mods/millenaire) by kinniken, MoonCutter2B
 - [ModTweaker](https://www.curseforge.com/minecraft/mc-mods/modtweaker) by Jaredlll08
+- [Mouse Tweaks](https://www.curseforge.com/minecraft/mc-mods/mouse-tweaks) by YaLTeR
 - [MrTJPCore](https://www.curseforge.com/minecraft/mc-mods/mrtjpcore) by MrTJP
 - [MTEEnoughItems](https://www.curseforge.com/minecraft/mc-mods/mteenoughitems) by blue\_beaker
 - [MTLib](https://www.curseforge.com/minecraft/mc-mods/mtlib) by Jaredlll08
@@ -105,6 +108,7 @@ Everything here stands on the work of these people:
 - [Railcraft](https://www.curseforge.com/minecraft/mc-mods/railcraft) by Covert\_Jaguar
 - [Railway Depot Worker](https://www.curseforge.com/minecraft/mc-mods/railway-depot-worker) by tttusk
 - [Red Core](https://www.curseforge.com/minecraft/mc-mods/red-core) by Desoroxxx
+- [RLFoliage](https://www.curseforge.com/minecraft/mc-mods/rlfoliage) by fonnymunkey
 - [Scalar Legacy](https://www.curseforge.com/minecraft/mc-mods/scalar-legacy) by kappa\_maintainer
 - [Silent Lib (silentlib)](https://www.curseforge.com/minecraft/mc-mods/silent-lib) by SilentChaos512
 - [Silent's Gems](https://www.curseforge.com/minecraft/mc-mods/silents-gems) by SilentChaos512

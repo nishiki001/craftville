@@ -15,6 +15,8 @@ import net.minecraft.item.crafting.IRecipe;
 import net.minecraft.entity.monster.EntityZombie;
 import net.minecraft.entity.passive.EntityVillager;
 import net.minecraft.util.DamageSource;
+import net.minecraft.nbt.NBTTagCompound;
+import net.minecraft.nbt.NBTUtil;
 import net.minecraft.util.NonNullList;
 import net.minecraft.util.ResourceLocation;
 import net.minecraft.village.MerchantRecipeList;
@@ -132,6 +134,17 @@ public class ProgressionTests {
         gate(all, "betterwithmods:steel_pickaxe:0", "buildcraftbuilders:quarry:0");
         gate(all, "betterwithaddons:aqueduct:3", "betterwithaddons:aqueduct:3");
         gate(all, "betterwithaddons:bolt:0", "growthcraft_cellar:fruit_press:0");
+        gate(all, "betterwithmods:saw:0", "minecraft:bed:0", "minecraft:bed:14");
+        gate(all, "betterwithmods:material:4", "minecraft:bed:0", "minecraft:bed:14");
+        ItemStack wool = TestFarm.stack("minecraft:wool:14", 1), board = TestFarm.stack("betterwithmods:siding_wood", 1);
+        // The saw writes on every board what wood it is of.
+        NBTTagCompound wood = new NBTTagCompound();
+        wood.setTag("texture", NBTUtil.writeBlockState(new NBTTagCompound(), Blocks.PLANKS.getStateFromMeta(1)));
+        board.setTagCompound(wood);
+        ItemStack bed = GemTests.craft(wool, wool, wool, board, TestFarm.stack("betterwithmods:material:4", 1), board);
+        check(name(bed).equals("minecraft:bed:14"), "wool, siding and hemp cloth make " + name(bed));
+        gate(all, "atum:linen_cloth:0", "openblocks:sleeping_bag:0");
+        gate(all, "betterwithmods:material:6", "openblocks:sleeping_bag:0");
         gate(all, "betterwithmods:material:45", "buildcraftsilicon:redstone_chipset:0", "ic2:itemmisc:451");
         gate(all, "betterwithmods:lens:0", LASER);
         gate(all, "atum:khnumite:0", ASSEMBLY_TABLE, "ic2:itemmisc:451");
@@ -312,6 +325,12 @@ public class ProgressionTests {
         for (int i = 0; i < blocks.length; i++) {
             Block block = Block.getBlockFromName(blocks[i]);
             check(block != null && block != Blocks.AIR && block.getHarvestLevel(block.getDefaultState()) == levels[i], blocks[i] + " does not take a pickaxe of level " + levels[i]);
+        }
+        for (String late : new String[]{"oreRutile", "oreAluminum", "oreIridium", "oreUranium", "oreTungsten", "oreCinnabar", "oreDilithium"}) {
+            for (ItemStack ore : OreDictionary.getOres(late)) {
+                Block block = Block.getBlockFromItem(ore.getItem());
+                check(block.getHarvestLevel(block.getStateFromMeta(ore.getItem().getMetadata(ore))) >= 2, "a pickaxe of flint digs " + name(ore));
+            }
         }
         Map<String, Way> withoutDiamond = reach(DIAMOND_TIP);
         for (String material : new String[]{"stone", "iron", "golden", "diamond"}) {
@@ -516,6 +535,7 @@ public class ProgressionTests {
         machine("betterwithaddons:japanmat:26", "betterwithaddons:tatara:0", "betterwithaddons:iron_sand:0");
         machine("betterwithaddons:katana:0", "betterwithaddons:ancestry_infuser:0", "betterwithaddons:japanmat:20", "betterwithaddons:japanmat:26");
         String cauldron = "betterwithmods:cooking_pot:1", turntable = "betterwithmods:single_machine:3", anvil = "betterwithmods:steel_anvil:0";
+        machine("betterwithmods:siding_wood:0", "betterwithmods:saw:0", "minecraft:planks:0");
         machine("betterwithmods:urn:0", turntable, "minecraft:clay:0");
         machine("betterwithmods:planter:0", turntable, "minecraft:clay:0");
         machine("betterwithmods:material:16", "betterwithmods:single_machine:2", "betterwithmods:material:15");

@@ -26,6 +26,13 @@ recipes.addShaped("aqueduct_from_stone_brick", <betterwithaddons:aqueduct:0> * 6
     [[<minecraft:clay>, <minecraft:clay>, <minecraft:clay>],
      [<minecraft:stonebrick>, <minecraft:stonebrick>, <minecraft:stonebrick>]]);
 
+// A bed that needs no place of its own takes the cloth of Atum and tanned leather.
+recipes.remove(<openblocks:sleeping_bag>);
+recipes.addShaped("sleeping_bag", <openblocks:sleeping_bag>,
+    [[<atum:linen_cloth>, <atum:linen_cloth>, <atum:linen_cloth>],
+     [<betterwithmods:material:6>, <ore:wool>, <betterwithmods:material:6>],
+     [<atum:linen_cloth>, <atum:linen_cloth>, <atum:linen_cloth>]]);
+
 // The press strains through woven cloth: a bolt from the spinning wheel.
 recipes.remove(<growthcraft_cellar:fruit_press>);
 recipes.addShaped("fruit_press", <growthcraft_cellar:fruit_press>,

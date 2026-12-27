@@ -23,6 +23,7 @@ It also changes other mods. Some of this is always on:
 - With Silent's Gems, only the Chaos Striker lights a portal to the Nether.
 - IC2 Classic's stone macerator and Railcraft's rock crusher give less, Railcraft's batteries hold more.
 - Railcraft's chests no longer hold parts from much later in the Craftville modpack.
+- With Better With Mods, a bed takes hemp cloth and wooden siding.
 - Advanced Rocketry's rocket fuel is made of oxygen and BuildCraft's light fuel.
 
 It was made for and tested on Cleanroom. It has not been tested on plain Forge.

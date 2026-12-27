@@ -6,6 +6,10 @@
 - Multi-farm support for plants of Aether, Atum 2, The Aurorian, Better With Addons, Growthcraft, Millénaire, Silent's Gems and Tropicraft.
 - Three special farms with their own electron tubes: witchwood, Advanced Rocketry's lightwood and ecksie saplings.
 - Bloodwood in tree farms in the Nether.
+- Tropicraft's bamboo in reed farms.
+- Beds of wool, hemp cloth and wooden siding, with Better With Mods.
+- Rutile and bauxite need an iron tip.
+- Quest chapters no longer open blown up.
 - Recipe pages for all of Growthcraft's machines in Just Enough Items and Had Enough Items, drawn like the machines' own windows.
 - Hot springs, whose water only an aqueduct can carry; spring salt and hot spring eggs, and recipe pages for them.
 - Water in an aqueduct is teal and steams while it comes from a hot spring.

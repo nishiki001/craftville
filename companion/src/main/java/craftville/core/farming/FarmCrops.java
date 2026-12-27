@@ -9,6 +9,7 @@ import forestry.api.farming.IFarmable;
 import forestry.api.recipes.RecipeManagers;
 import forestry.farming.circuits.CircuitFarmLogic;
 import forestry.farming.logic.ForestryFarmIdentifier;
+import forestry.farming.logic.farmables.FarmableStacked;
 import net.minecraft.block.Block;
 import net.minecraft.block.BlockBush;
 import net.minecraft.block.BlockDirt;
@@ -78,6 +79,12 @@ public final class FarmCrops {
         Block paddy = block("growthcraft_rice:ricepaddy");
         if (paddy != null) {
             registry.getProperties(ForestryFarmIdentifier.CROPS).registerSoil(new ItemStack(Blocks.CLAY), paddy.getDefaultState());
+        }
+
+        // Tropicraft's bamboo is a reed.
+        Block bamboo = block("tropicraft:bamboo_shoot");
+        if (bamboo != null) {
+            add(ForestryFarmIdentifier.POALES, new FarmableStacked(new ItemStack(bamboo), bamboo, 3));
         }
 
         tallCrop("millenaire:crop_vine", "millenaire:grapes");
