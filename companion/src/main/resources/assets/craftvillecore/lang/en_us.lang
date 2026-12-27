@@ -112,6 +112,8 @@ item.craftvillecore.gem_super.pallasite.name=Supercharged Pallasite
 item.craftvillecore.gem_super.tranquillityite.name=Supercharged Tranquillityite
 item.craftvillecore.gem_super.armalcolite.name=Supercharged Armalcolite
 item.craftvillecore.gem_super.hibonite.name=Supercharged Hibonite
+itemGroup.craftvillecore=Craftville Core
+item.craftvillecore.charged_dilithium.name=Charged Dilithium
 item.craftvillecore.chaos_striker.name=Chaos Striker
 item.craftvillecore.chaos_striker.info=The only thing that lights a portal to the Nether. It also lights fires.
 craftvillecore.trade.lasting=Lasts longer than its neighbours
@@ -148,6 +150,7 @@ craftvillecore.recipe.churns=Work the churn %s times
 craftvillecore.recipe.dried=Hang the curds to dry first
 craftvillecore.recipe.whole_barrel=One item per barrel
 craftvillecore.recipe.maybe_second=Every other time a second one
+craftvillecore.recipe.gas_power=The gas burns for %s EU
 craftvillecore.recipe.hot_water=Hot spring water in aqueducts
 craftvillecore.recipe.hot_aqueduct=on all four sides
 

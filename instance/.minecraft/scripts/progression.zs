@@ -204,9 +204,24 @@ recipes.addShaped("raw_fpga", <logisticspipes:chip_fpga_raw> * 16,
      [<ore:ingotGold>, redstone, <ore:ingotGold>],
      [<ore:sand>, <minecraft:dye:4>, <ore:sand>]]);
 
-// A barrel without a bottom takes a nether star, not a handful of gems.
-recipes.removeByRecipeName("yabba:upgrade/star_alt");
-recipes.removeByRecipeName("yabba:upgrade/star_alt2");
+// Barrels grow with the pack. Iron plates come from the rolling machine, chipsets from the laser, and a barrel without a bottom
+// takes gems from space.
+val barrelUpgrade = <yabba:upgrade_blank>;
+val barrelTiers = {
+    <yabba:upgrade_iron_tier> : <ore:plateIron>,
+    <yabba:upgrade_gold_tier> : goldChipset,
+    <yabba:upgrade_diamond_tier> : <ic2:itemmisc:452>
+} as IIngredient[IItemStack];
+for tier, part in barrelTiers {
+    recipes.remove(tier);
+    recipes.addShaped(tier.definition.id.split(":")[1], tier, [[null, part, null], [part, barrelUpgrade, part], [null, part, null]]);
+}
+val spaceGem = <craftvillecore:gem_super:24> | <craftvillecore:gem_super:25> | <craftvillecore:gem_super:26> | <craftvillecore:gem_super:27> | <craftvillecore:gem_super:28> | <craftvillecore:gem_super:29>;
+recipes.remove(<yabba:upgrade_star_tier>);
+recipes.addShaped("upgrade_star_tier", <yabba:upgrade_star_tier> * 4,
+    [[barrelUpgrade, spaceGem, barrelUpgrade],
+     [spaceGem, <minecraft:nether_star>, spaceGem],
+     [barrelUpgrade, spaceGem, barrelUpgrade]]);
 
 // The architect table compares blocks with its blueprint, which is what a block matcher does.
 recipes.remove(<buildcraftbuilders:architect>);
@@ -467,3 +482,26 @@ recipes.addShaped("guidance_computer", <advancedrocketry:guidancecomputer>,
     [[<ore:ingotMoonstone>, <arsmagica2:greater_focus>, <ore:ingotMoonstone>],
      [diamondChipset, casing, diamondChipset],
      [<aether_legacy:enchanted_gravitite>, <betterwithaddons:japanmat:24>, <aether_legacy:enchanted_gravitite>]]);
+
+// The assembler packs a whole building, which is what BuildCraft's builder knows how to unpack.
+val titaniumPlate = <libvulpes:productplate:7>;
+val dilithiumDust = <libvulpes:productdust:0>;
+recipes.remove(<advancedrocketry:stationbuilder>);
+recipes.addShaped("station_assembler", <advancedrocketry:stationbuilder>,
+    [[<advancedrocketry:ic:2>, userInterface, <advancedrocketry:ic:2>],
+     [dilithiumDust, <buildcraftbuilders:builder>, dilithiumDust],
+     [<libvulpes:productgear:7>, <advancedrocketry:rocketbuilder>, <libvulpes:productgear:7>]]);
+
+// A warp core runs on dilithium that a chaos altar has charged, through the clearest gem there is.
+recipes.remove(<advancedrocketry:warpcore>);
+recipes.addShaped("warp_core", <advancedrocketry:warpcore>,
+    [[titaniumPlate, <advancedrocketry:ic:2>, titaniumPlate],
+     [<craftvillecore:charged_dilithium>, <libvulpes:coil0:4>, <craftvillecore:charged_dilithium>],
+     [titaniumPlate, <advancedrocketry:ic:2>, titaniumPlate]]);
+
+// A new world starts in a flower pot.
+recipes.remove(<advancedrocketry:terraformer>);
+recipes.addShaped("terraformer", <advancedrocketry:terraformer>,
+    [[<advancedrocketry:productgear:0>, <ore:gemDilithium>, <advancedrocketry:productgear:0>],
+     [<advancedrocketry:ic:5>, <libvulpes:advstructuremachine>, <advancedrocketry:ic:5>],
+     [<advancedrocketry:productgear:0>, <betterwithmods:planter>, <advancedrocketry:productgear:0>]]);

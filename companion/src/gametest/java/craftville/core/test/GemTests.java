@@ -23,6 +23,7 @@ import net.minecraftforge.common.util.FakePlayerFactory;
 import net.minecraftforge.fml.common.Loader;
 import net.minecraftforge.fml.common.Mod;
 import net.minecraftforge.fml.common.event.FMLServerStartedEvent;
+import net.silentchaos512.gems.tile.TileChaosAltar;
 import zmaster587.advancedRocketry.api.ARConfiguration;
 
 import java.util.HashSet;
@@ -62,6 +63,7 @@ public class GemTests {
             dig(realm, entry.getValue());
         }
         portal();
+        altar();
         FarmTests.LOGGER.info("Gems: {} worlds, {} problems", WorldGems.ORES.size(), failed);
     }
 
@@ -136,6 +138,28 @@ public class GemTests {
         check(world.getBlockState(inside).getBlock() != Blocks.PORTAL, "a flint and steel lights portals after the striker was used");
         check(ItemStack.EMPTY != craft(TestFarm.stack("silentgems:craftingmaterial:0", 1), ItemStack.EMPTY, TestFarm.stack("silentgems:craftingmaterial:0", 1), ItemStack.EMPTY,
                 new ItemStack(Items.FLINT_AND_STEEL, 1, 5), ItemStack.EMPTY, TestFarm.stack("silentgems:craftingmaterial:0", 1), ItemStack.EMPTY, TestFarm.stack("silentgems:craftingmaterial:0", 1)), "nobody can make a striker");
+    }
+
+    /** The altar charges dilithium with chaos and a hibonite, keeps the gem, and does nothing without one. */
+    private void altar() {
+        ItemStack dilithium = TestFarm.stack("libvulpes:productgem:0", 1), lens = WorldGems.SUPER_GEM.stack(WorldGem.HIBONITE, 1);
+        for (boolean charged : new boolean[]{true, false}) {
+            for (ItemStack catalyst : new ItemStack[]{lens, WorldGems.SUPER_GEM.stack(WorldGem.PALLASITE, 1), ItemStack.EMPTY}) {
+                TileChaosAltar altar = new TileChaosAltar();
+                altar.setWorld(DimensionManager.getWorld(0));
+                altar.setInventorySlotContents(0, dilithium.copy());
+                altar.setInventorySlotContents(2, catalyst.copy());
+                if (charged) {
+                    altar.receiveCharge(altar.getMaxCharge(), false);
+                }
+                for (int tick = 0; tick < 2000; tick++) {
+                    altar.update();
+                }
+                boolean made = altar.getStackInSlot(1).getItem() == WorldGems.CHARGED_DILITHIUM;
+                check(made == (charged && catalyst == lens), "an altar with " + catalyst + (charged ? "" : " and no chaos") + " made " + altar.getStackInSlot(1));
+                check(ItemStack.areItemStacksEqual(altar.getStackInSlot(2), catalyst), "the altar used up " + catalyst);
+            }
+        }
     }
 
     private static void strike(WorldServer world, BlockPos inside, Item lighter) {

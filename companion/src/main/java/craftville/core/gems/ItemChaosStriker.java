@@ -1,5 +1,6 @@
 package craftville.core.gems;
 
+import craftville.core.CraftvilleTab;
 import craftville.core.Tags;
 import net.minecraft.entity.player.EntityPlayer;
 import net.minecraft.item.ItemFlintAndSteel;
@@ -20,6 +21,7 @@ public class ItemChaosStriker extends ItemFlintAndSteel {
     ItemChaosStriker() {
         setRegistryName(Tags.MOD_ID, "chaos_striker");
         setTranslationKey(Tags.MOD_ID + ".chaos_striker");
+        setCreativeTab(CraftvilleTab.TAB);
     }
 
     @Override

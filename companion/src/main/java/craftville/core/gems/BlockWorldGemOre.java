@@ -1,5 +1,6 @@
 package craftville.core.gems;
 
+import craftville.core.CraftvilleTab;
 import craftville.core.Tags;
 import net.minecraft.block.Block;
 import net.minecraft.block.material.Material;
@@ -38,7 +39,7 @@ public class BlockWorldGemOre extends Block {
         setHardness(3);
         setResistance(5);
         setHarvestLevel("pickaxe", realm.harvestLevel);
-        setCreativeTab(CreativeTabs.BUILDING_BLOCKS);
+        setCreativeTab(CraftvilleTab.TAB);
     }
 
     ItemBlock createItem() {

@@ -1,7 +1,7 @@
 package craftville.core.farming;
 
+import craftville.core.CraftvilleTab;
 import craftville.core.Tags;
-import forestry.core.CreativeTabForestry;
 import net.minecraft.client.resources.I18n;
 import net.minecraft.client.util.ITooltipFlag;
 import net.minecraft.creativetab.CreativeTabs;
@@ -24,7 +24,7 @@ public class ItemFarmTube extends Item {
         setTranslationKey(Tags.MOD_ID + ".electron_tube");
         setHasSubtypes(true);
         setMaxDamage(0);
-        setCreativeTab(CreativeTabForestry.tabForestry);
+        setCreativeTab(CraftvilleTab.TAB);
     }
 
     ItemStack get(SpecialFarm farm, int count) {

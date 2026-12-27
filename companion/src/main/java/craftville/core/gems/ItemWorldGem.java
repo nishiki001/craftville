@@ -1,5 +1,6 @@
 package craftville.core.gems;
 
+import craftville.core.CraftvilleTab;
 import craftville.core.Tags;
 import net.minecraft.client.resources.I18n;
 import net.minecraft.client.util.ITooltipFlag;
@@ -21,7 +22,7 @@ public class ItemWorldGem extends Item {
         setRegistryName(Tags.MOD_ID, name);
         setTranslationKey(Tags.MOD_ID + "." + name);
         setHasSubtypes(true);
-        setCreativeTab(CreativeTabs.MATERIALS);
+        setCreativeTab(CraftvilleTab.TAB);
     }
 
     public ItemStack stack(WorldGem gem, int count) {

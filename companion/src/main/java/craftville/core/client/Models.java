@@ -71,7 +71,9 @@ public final class Models {
                 ModelLoader.setCustomModelResourceLocation(Item.getItemFromBlock(ore), gem.getNumber(), new ModelResourceLocation(ore.getRegistryName(), "gem=" + gem.getNumber()));
             }
         }
-        ModelLoader.setCustomModelResourceLocation(WorldGems.STRIKER, 0, new ModelResourceLocation(WorldGems.STRIKER.getRegistryName(), "inventory"));
+        for (Item item : new Item[]{WorldGems.STRIKER, WorldGems.CHARGED_DILITHIUM}) {
+            ModelLoader.setCustomModelResourceLocation(item, 0, new ModelResourceLocation(item.getRegistryName(), "inventory"));
+        }
     }
 
     /** Water in an aqueduct shows whether it is hot. */

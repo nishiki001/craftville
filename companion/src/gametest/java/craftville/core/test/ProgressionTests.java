@@ -108,7 +108,7 @@ public class ProgressionTests {
         gate(all, "betterwithmods:lens:0", LASER);
         gate(all, "atum:khnumite:0", ASSEMBLY_TABLE, "ic2:itemmisc:451");
         gate(all, "betterwithaddons:block_matcher:0", "buildcraftbuilders:architect:0");
-for (Way way : ways) {
+        for (Way way : ways) {
             check(!way.result.equals("buildcraftbuilders:builder:0") || way.needs.stream().anyMatch(need -> need.contains("millenaire:ulu:0")), "the builder does without a tool of the villages: " + way.needs);
         }
         gate(all, "buildcraftsilicon:redstone_chipset:0", "ic2:itemmisc:451", "ic2:blockmachinelv:3", "ic2:itembatcrystal:0");
@@ -142,6 +142,14 @@ for (Way way : ways) {
                 "advancedrocketry:cuttingmachine:0", "advancedrocketry:rocketbuilder:0", "advancedrocketry:rocketmotor:0");
         gate(all, "tropicraft:zirconium:0", "advancedrocketry:rocketmotor:0");
         gate(all, "atum:khnumite:0", "advancedrocketry:rocketbuilder:0");
+        gate(all, "buildcraftbuilders:builder:0", "advancedrocketry:stationbuilder:0");
+        gate(all, "silentgems:chaosaltar:0", "craftvillecore:charged_dilithium:0", "advancedrocketry:warpcore:0");
+        gate(all, "craftvillecore:gem_super:29", "advancedrocketry:warpcore:0");
+        gate(all, "betterwithmods:planter:0", "advancedrocketry:terraformer:0");
+        gate(all, ROLLING_MACHINE, "yabba:upgrade_iron_tier:0");
+        gate(all, LASER, "yabba:upgrade_gold_tier:0");
+        gate(all, "ic2:itemmisc:452", "yabba:upgrade_diamond_tier:0");
+        gate(all, "advancedrocketry:rocketmotor:0", "yabba:upgrade_star_tier:0");
         // Every world's machines and bosses lead to its treasure, and that to the next tier.
         treasure(all, "craftvillecore:eye_of_ra:0", ASSEMBLY_TABLE, "atum:kiln:0", "atum:spinning_wheel:0", "atum:khnumite:0", "craftvillecore:sun_disc:0");
         treasure(all, "craftvillecore:gyroscope:0", "ic2:blockmachinelv:5", "aether_legacy:enchanter:0", "aether_legacy:freezer:0", "aether_legacy:incubator:0",
@@ -429,6 +437,7 @@ for (Way way : ways) {
         for (int gem = 32; gem < 48; gem++) {
             machine("silentgems:gem:" + gem, "minecraft:ender_pearl:0", "minecraft:blaze_rod:0");
         }
+        machine("craftvillecore:charged_dilithium:0", "silentgems:chaosaltar:0", "craftvillecore:gem_super:29", "libvulpes:productgem:0");
         machine("minecraft:diamond:0", "minecraft:diamond_ore:0");
         machine("minecraft:obsidian:0", DIAMOND_TIP);
         machine("silentgems:essenceore:0", DIAMOND_TIP);

@@ -11,6 +11,9 @@
 - Water in an aqueduct is teal and steams while it comes from a hot spring.
 - A treasure for each of Atum, the Aether, the Tropics and the Aurorian, and parts for them from the pharaohs, the bosses of the Aether and hatching moas.
 - Thirty gems for Silent's Gems in Atum, the Aether, the Tropics, the Aurorian and on the planets, better from world to world.
+- Charged dilithium, made in a chaos altar with a supercharged hibonite, for warp cores.
+- Recipe pages for IC2 Classic's two wood gasifiers.
+- A creative tab.
 - The Chaos Striker. With Silent's Gems installed, nothing else lights a portal to the Nether.
 - Aqueducts fill Railcraft's water tanks.
 

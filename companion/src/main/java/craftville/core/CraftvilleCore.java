@@ -17,7 +17,6 @@ import craftville.core.water.SpringGenerator;
 import forestry.api.core.ForestryAPI;
 import forestry.api.modules.IModuleManager;
 import net.minecraft.block.Block;
-import net.minecraft.creativetab.CreativeTabs;
 import net.minecraft.item.Item;
 import net.minecraft.item.ItemFood;
 import net.minecraft.item.crafting.IRecipe;
@@ -42,24 +41,24 @@ public class CraftvilleCore {
 
     public static final Logger LOGGER = LogManager.getLogger(Tags.MOD_NAME);
     public static final ItemFarmTube TUBE = new ItemFarmTube();
-    public static final Item SPRING_SALT = named(new Item(), "spring_salt").setCreativeTab(CreativeTabs.MATERIALS);
+    public static final Item SPRING_SALT = named(new Item(), "spring_salt");
     public static final Item SPRING_EGG = named(new ItemFood(5, 0.8F, false), "spring_egg");
     /** Parts of the treasures, from bosses and an incubator. */
-    public static final Item SUN_DISC = named(new Item(), "sun_disc").setCreativeTab(CreativeTabs.MATERIALS);
-    public static final Item SLIDER_HEART = named(new Item(), "slider_heart").setCreativeTab(CreativeTabs.MATERIALS);
-    public static final Item QUEEN_FEATHER = named(new Item(), "queen_feather").setCreativeTab(CreativeTabs.MATERIALS);
-    public static final Item SUN_EMBER = named(new Item(), "sun_ember").setCreativeTab(CreativeTabs.MATERIALS);
-    public static final Item MOA_DOWN = named(new Item(), "moa_down").setCreativeTab(CreativeTabs.MATERIALS);
+    public static final Item SUN_DISC = named(new Item(), "sun_disc");
+    public static final Item SLIDER_HEART = named(new Item(), "slider_heart");
+    public static final Item QUEEN_FEATHER = named(new Item(), "queen_feather");
+    public static final Item SUN_EMBER = named(new Item(), "sun_ember");
+    public static final Item MOA_DOWN = named(new Item(), "moa_down");
     /** One treasure for each world, a tool for the machines of the next tier. */
-    public static final Item EYE_OF_RA = named(new Item(), "eye_of_ra").setCreativeTab(CreativeTabs.MATERIALS).setMaxStackSize(1);
-    public static final Item GYROSCOPE = named(new Item(), "gyroscope").setCreativeTab(CreativeTabs.MATERIALS).setMaxStackSize(1);
-    public static final Item TIDAL_PEARL = named(new Item(), "tidal_pearl").setCreativeTab(CreativeTabs.MATERIALS).setMaxStackSize(1);
-    public static final Item MOON_CORE = named(new Item(), "moon_core").setCreativeTab(CreativeTabs.MATERIALS).setMaxStackSize(1);
+    public static final Item EYE_OF_RA = named(new Item(), "eye_of_ra").setMaxStackSize(1);
+    public static final Item GYROSCOPE = named(new Item(), "gyroscope").setMaxStackSize(1);
+    public static final Item TIDAL_PEARL = named(new Item(), "tidal_pearl").setMaxStackSize(1);
+    public static final Item MOON_CORE = named(new Item(), "moon_core").setMaxStackSize(1);
     public static final BlockHotSpring HOT_SPRING = new BlockHotSpring();
     public static final BlockSpringVent SPRING_VENT = new BlockSpringVent();
 
     private static Item named(Item item, String name) {
-        return item.setRegistryName(Tags.MOD_ID, name).setTranslationKey(Tags.MOD_ID + "." + name);
+        return item.setRegistryName(Tags.MOD_ID, name).setTranslationKey(Tags.MOD_ID + "." + name).setCreativeTab(CraftvilleTab.TAB);
     }
 
     @SubscribeEvent
@@ -127,6 +126,9 @@ public class CraftvilleCore {
             }
         }
         if (Loader.isModLoaded("advancedrocketry")) {
+            if (Loader.isModLoaded("silentgems")) {
+                WorldGems.registerAltar();
+            }
             RocketFuel.register();
         }
     }
