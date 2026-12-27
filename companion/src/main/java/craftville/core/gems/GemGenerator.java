@@ -19,12 +19,12 @@ public class GemGenerator implements IWorldGenerator {
 
     @Override
     public void generate(Random random, int chunkX, int chunkZ, World world, IChunkGenerator generator, IChunkProvider provider) {
-        for (Map.Entry<Realm, BlockWorldGemOre> ore : WorldGems.ORES.entrySet()) {
+        for (Map.Entry<Realm, BlockWorldGem> ore : WorldGems.BLOCKS.get(GemKind.ORE).entrySet()) {
             Realm realm = ore.getKey();
             if (realm.isHere(world)) {
                 Block rock = realm.getRock();
                 for (int vein = 0; vein < VEINS; vein++) {
-                    IBlockState gem = ore.getValue().getDefaultState().withProperty(BlockWorldGemOre.GEM, random.nextInt(Realm.GEMS));
+                    IBlockState gem = ore.getValue().getDefaultState().withProperty(BlockWorldGem.GEM, random.nextInt(Realm.GEMS));
                     // Vanilla's generator moves the vein to where a chunk may still be decorated.
                     BlockPos pos = new BlockPos((chunkX << 4) + random.nextInt(16), realm.lowest + random.nextInt(realm.highest - realm.lowest), (chunkZ << 4) + random.nextInt(16));
                     new WorldGenMinable(gem, SIZE, state -> state != null && state.getBlock() == rock).generate(world, random, pos);

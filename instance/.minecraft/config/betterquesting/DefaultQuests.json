@@ -3,7 +3,7 @@
   "questSettings:10": {
     "betterquesting:10": {
       "pack_name:8": "",
-      "pack_version:3": 12,
+      "pack_version:3": 13,
       "editmode:1": 0,
       "hardcore:1": 0,
       "party_enable:1": 1
@@ -2287,7 +2287,7 @@
         95
       ],
       "preRequisiteTypes:7": [
-        0
+        1
       ],
       "properties:10": {
         "betterquesting:10": {
@@ -2475,7 +2475,7 @@
         95
       ],
       "preRequisiteTypes:7": [
-        0
+        1
       ],
       "properties:10": {
         "betterquesting:10": {
@@ -2522,7 +2522,7 @@
         95
       ],
       "preRequisiteTypes:7": [
-        0
+        1
       ],
       "properties:10": {
         "betterquesting:10": {
@@ -3995,7 +3995,7 @@
         23
       ],
       "preRequisiteTypes:7": [
-        0
+        1
       ],
       "properties:10": {
         "betterquesting:10": {
@@ -4195,7 +4195,7 @@
         30
       ],
       "preRequisiteTypes:7": [
-        0
+        1
       ],
       "properties:10": {
         "betterquesting:10": {
@@ -4248,7 +4248,7 @@
         30
       ],
       "preRequisiteTypes:7": [
-        0
+        1
       ],
       "properties:10": {
         "betterquesting:10": {
@@ -4298,8 +4298,8 @@
       ],
       "preRequisiteTypes:7": [
         0,
-        1,
-        0
+        0,
+        1
       ],
       "properties:10": {
         "betterquesting:10": {
@@ -4949,11 +4949,60 @@
       "rewards:9": {}
     },
     "97:10": {
+      "questID:3": 392,
+      "preRequisites:11": [
+        23
+      ],
+      "preRequisiteTypes:7": [
+        1
+      ],
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "The Monolith",
+          "desc:8": "A black tower of jaded stone, standing alone in the grass. Nobody knows who put it there. They are on the plains, where it does not snow, and high enough to be seen from far away.\n\nNothing wears this stone down, so the jaws of the rock crusher are made of it. Take some more along: it also makes fine bricks.",
+          "icon:10": {
+            "id:8": "railcraft:jaded_stone",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          },
+          "ismain:1": 1,
+          "visibility:8": "ALWAYS",
+          "autoclaim:1": 0,
+          "questlogic:8": "AND",
+          "tasklogic:8": "AND",
+          "lockedprogress:1": 0
+        }
+      },
+      "tasks:9": {
+        "0:10": {
+          "taskID:8": "bq_standard:retrieval",
+          "index:3": 0,
+          "partialMatch:1": 1,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 0,
+          "autoConsume:1": 0,
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "railcraft:jaded_stone",
+              "Count:3": 6,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {}
+    },
+    "98:10": {
       "questID:3": 125,
       "preRequisites:11": [
+        392,
         127
       ],
       "preRequisiteTypes:7": [
+        1,
         0
       ],
       "properties:10": {
@@ -5014,7 +5063,7 @@
         }
       }
     },
-    "98:10": {
+    "99:10": {
       "questID:3": 126,
       "preRequisites:11": [
         123
@@ -5061,7 +5110,7 @@
       },
       "rewards:9": {}
     },
-    "99:10": {
+    "100:10": {
       "questID:3": 127,
       "preRequisites:11": [
         122,
@@ -5118,7 +5167,7 @@
       },
       "rewards:9": {}
     },
-    "100:10": {
+    "101:10": {
       "questID:3": 128,
       "preRequisites:11": [
         26,
@@ -5167,7 +5216,7 @@
       },
       "rewards:9": {}
     },
-    "101:10": {
+    "102:10": {
       "questID:3": 129,
       "preRequisites:11": [
         118,
@@ -5175,7 +5224,7 @@
       ],
       "preRequisiteTypes:7": [
         0,
-        0
+        1
       ],
       "properties:10": {
         "betterquesting:10": {
@@ -5229,7 +5278,7 @@
         }
       }
     },
-    "102:10": {
+    "103:10": {
       "questID:3": 130,
       "preRequisites:11": [
         129,
@@ -5278,7 +5327,7 @@
       },
       "rewards:9": {}
     },
-    "103:10": {
+    "104:10": {
       "questID:3": 131,
       "preRequisites:11": [
         118,
@@ -5333,7 +5382,7 @@
       },
       "rewards:9": {}
     },
-    "104:10": {
+    "105:10": {
       "questID:3": 132,
       "preRequisites:11": [
         129
@@ -5386,13 +5435,13 @@
       },
       "rewards:9": {}
     },
-    "105:10": {
+    "106:10": {
       "questID:3": 133,
       "preRequisites:11": [
         24
       ],
       "preRequisiteTypes:7": [
-        0
+        1
       ],
       "properties:10": {
         "betterquesting:10": {
@@ -5439,13 +5488,13 @@
       },
       "rewards:9": {}
     },
-    "106:10": {
+    "107:10": {
       "questID:3": 134,
       "preRequisites:11": [
         24
       ],
       "preRequisiteTypes:7": [
-        0
+        1
       ],
       "properties:10": {
         "betterquesting:10": {
@@ -5492,13 +5541,13 @@
       },
       "rewards:9": {}
     },
-    "107:10": {
+    "108:10": {
       "questID:3": 135,
       "preRequisites:11": [
         23
       ],
       "preRequisiteTypes:7": [
-        0
+        1
       ],
       "properties:10": {
         "betterquesting:10": {
@@ -5539,13 +5588,13 @@
       },
       "rewards:9": {}
     },
-    "108:10": {
+    "109:10": {
       "questID:3": 136,
       "preRequisites:11": [
         24
       ],
       "preRequisiteTypes:7": [
-        0
+        1
       ],
       "properties:10": {
         "betterquesting:10": {
@@ -5586,13 +5635,13 @@
       },
       "rewards:9": {}
     },
-    "109:10": {
+    "110:10": {
       "questID:3": 137,
       "preRequisites:11": [
         24
       ],
       "preRequisiteTypes:7": [
-        0
+        1
       ],
       "properties:10": {
         "betterquesting:10": {
@@ -5633,7 +5682,7 @@
       },
       "rewards:9": {}
     },
-    "110:10": {
+    "111:10": {
       "questID:3": 31,
       "preRequisites:11": [
         23
@@ -5680,7 +5729,7 @@
       },
       "rewards:9": {}
     },
-    "111:10": {
+    "112:10": {
       "questID:3": 32,
       "preRequisites:11": [
         149,
@@ -5744,7 +5793,7 @@
         }
       }
     },
-    "112:10": {
+    "113:10": {
       "questID:3": 33,
       "preRequisites:11": [
         143,
@@ -5803,7 +5852,7 @@
       },
       "rewards:9": {}
     },
-    "113:10": {
+    "114:10": {
       "questID:3": 34,
       "preRequisites:11": [
         33
@@ -5850,7 +5899,7 @@
       },
       "rewards:9": {}
     },
-    "114:10": {
+    "115:10": {
       "questID:3": 35,
       "preRequisites:11": [
         33,
@@ -5899,7 +5948,7 @@
       },
       "rewards:9": {}
     },
-    "115:10": {
+    "116:10": {
       "questID:3": 40,
       "preRequisites:11": [
         34
@@ -5946,7 +5995,7 @@
       },
       "rewards:9": {}
     },
-    "116:10": {
+    "117:10": {
       "questID:3": 138,
       "preRequisites:11": [
         2
@@ -5993,7 +6042,7 @@
       },
       "rewards:9": {}
     },
-    "117:10": {
+    "118:10": {
       "questID:3": 139,
       "preRequisites:11": [
         138
@@ -6059,7 +6108,7 @@
         }
       }
     },
-    "118:10": {
+    "119:10": {
       "questID:3": 140,
       "preRequisites:11": [
         31,
@@ -6108,7 +6157,7 @@
       },
       "rewards:9": {}
     },
-    "119:10": {
+    "120:10": {
       "questID:3": 141,
       "preRequisites:11": [
         139
@@ -6155,7 +6204,7 @@
       },
       "rewards:9": {}
     },
-    "120:10": {
+    "121:10": {
       "questID:3": 142,
       "preRequisites:11": [
         138
@@ -6202,7 +6251,7 @@
       },
       "rewards:9": {}
     },
-    "121:10": {
+    "122:10": {
       "questID:3": 143,
       "preRequisites:11": [
         31
@@ -6255,7 +6304,7 @@
       },
       "rewards:9": {}
     },
-    "122:10": {
+    "123:10": {
       "questID:3": 144,
       "preRequisites:11": [
         31,
@@ -6304,7 +6353,7 @@
       },
       "rewards:9": {}
     },
-    "123:10": {
+    "124:10": {
       "questID:3": 145,
       "preRequisites:11": [
         149
@@ -6322,7 +6371,7 @@
             "Damage:2": 0,
             "OreDict:8": ""
           },
-          "ismain:1": 0,
+          "ismain:1": 1,
           "visibility:8": "ALWAYS",
           "autoclaim:1": 0,
           "questlogic:8": "AND",
@@ -6351,7 +6400,7 @@
       },
       "rewards:9": {}
     },
-    "124:10": {
+    "125:10": {
       "questID:3": 146,
       "preRequisites:11": [
         145
@@ -6369,7 +6418,7 @@
             "Damage:2": 0,
             "OreDict:8": ""
           },
-          "ismain:1": 0,
+          "ismain:1": 1,
           "visibility:8": "ALWAYS",
           "autoclaim:1": 0,
           "questlogic:8": "AND",
@@ -6398,7 +6447,7 @@
       },
       "rewards:9": {}
     },
-    "125:10": {
+    "126:10": {
       "questID:3": 147,
       "preRequisites:11": [
         146,
@@ -6410,15 +6459,15 @@
       ],
       "properties:10": {
         "betterquesting:10": {
-          "name:8": "Refining",
-          "desc:8": "The distiller splits oil into what burns well and what burns better, and a gold chipset keeps it from boiling over. The heat exchanger warms the oil up first.",
+          "name:8": "The Distiller",
+          "desc:8": "Crude oil is a mixture, and the distiller takes it apart: the light part goes out at the top, the heavy part at the bottom. A gold chipset keeps it from boiling over.\n\nCold oil only gives you gas, and a heavy oil it can do nothing more with. For everything better the oil has to be hot.",
           "icon:10": {
             "id:8": "buildcraftfactory:distiller",
             "Count:3": 1,
             "Damage:2": 0,
             "OreDict:8": ""
           },
-          "ismain:1": 0,
+          "ismain:1": 1,
           "visibility:8": "ALWAYS",
           "autoclaim:1": 0,
           "questlogic:8": "AND",
@@ -6441,8 +6490,49 @@
               "Count:3": 1,
               "Damage:2": 0,
               "OreDict:8": ""
-            },
-            "1:10": {
+            }
+          }
+        }
+      },
+      "rewards:9": {}
+    },
+    "127:10": {
+      "questID:3": 393,
+      "preRequisites:11": [
+        147
+      ],
+      "preRequisiteTypes:7": [
+        0
+      ],
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "Hot and Searing",
+          "desc:8": "A heat exchanger is a row of three to five blocks. One liquid runs through it lengthwise and gets hotter, the other runs across and gets colder. Lava will do for a start.\n\nWhy bother? The hotter the oil, the more the distiller gets out of it in one go, and with less than half the power: hot oil splits into light and dense parts, and searing oil leaves nothing but the residue behind.",
+          "icon:10": {
+            "id:8": "buildcraftfactory:heat_exchange",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          },
+          "ismain:1": 1,
+          "visibility:8": "ALWAYS",
+          "autoclaim:1": 0,
+          "questlogic:8": "AND",
+          "tasklogic:8": "AND",
+          "lockedprogress:1": 0
+        }
+      },
+      "tasks:9": {
+        "0:10": {
+          "taskID:8": "bq_standard:retrieval",
+          "index:3": 0,
+          "partialMatch:1": 1,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 0,
+          "autoConsume:1": 0,
+          "requiredItems:9": {
+            "0:10": {
               "id:8": "buildcraftfactory:heat_exchange",
               "Count:3": 1,
               "Damage:2": 0,
@@ -6453,7 +6543,41 @@
       },
       "rewards:9": {}
     },
-    "126:10": {
+    "128:10": {
+      "questID:3": 394,
+      "preRequisites:11": [
+        393
+      ],
+      "preRequisiteTypes:7": [
+        0
+      ],
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "Light Fuel",
+          "desc:8": "Heat the heavy oil once and distill it: hot light fuel at the top, hot dense oil at the bottom.\n\nNo engine burns anything hot. Send it through a second heat exchanger, against the cold oil that is on its way in. The fuel comes out cold and the oil comes out hot, and from then on you hardly need any lava.\n\nThe rocket flies on this. Tick it off when it flows.",
+          "icon:10": {
+            "id:8": "buildcraftfactory:distiller",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          },
+          "ismain:1": 1,
+          "visibility:8": "ALWAYS",
+          "autoclaim:1": 0,
+          "questlogic:8": "AND",
+          "tasklogic:8": "AND",
+          "lockedprogress:1": 0
+        }
+      },
+      "tasks:9": {
+        "0:10": {
+          "taskID:8": "bq_standard:checkbox",
+          "index:3": 0
+        }
+      },
+      "rewards:9": {}
+    },
+    "129:10": {
       "questID:3": 148,
       "preRequisites:11": [
         147
@@ -6500,7 +6624,7 @@
       },
       "rewards:9": {}
     },
-    "127:10": {
+    "130:10": {
       "questID:3": 149,
       "preRequisites:11": [
         34
@@ -6547,7 +6671,7 @@
       },
       "rewards:9": {}
     },
-    "128:10": {
+    "131:10": {
       "questID:3": 150,
       "preRequisites:11": [
         34
@@ -6594,7 +6718,7 @@
       },
       "rewards:9": {}
     },
-    "129:10": {
+    "132:10": {
       "questID:3": 151,
       "preRequisites:11": [
         150
@@ -6641,7 +6765,7 @@
       },
       "rewards:9": {}
     },
-    "130:10": {
+    "133:10": {
       "questID:3": 152,
       "preRequisites:11": [
         149
@@ -6688,7 +6812,7 @@
       },
       "rewards:9": {}
     },
-    "131:10": {
+    "134:10": {
       "questID:3": 153,
       "preRequisites:11": [
         35,
@@ -6737,7 +6861,7 @@
       },
       "rewards:9": {}
     },
-    "132:10": {
+    "135:10": {
       "questID:3": 154,
       "preRequisites:11": [
         143
@@ -6784,7 +6908,7 @@
       },
       "rewards:9": {}
     },
-    "133:10": {
+    "136:10": {
       "questID:3": 173,
       "preRequisites:11": [
         150
@@ -6831,7 +6955,7 @@
       },
       "rewards:9": {}
     },
-    "134:10": {
+    "137:10": {
       "questID:3": 174,
       "preRequisites:11": [
         40
@@ -6890,7 +7014,7 @@
       },
       "rewards:9": {}
     },
-    "135:10": {
+    "138:10": {
       "questID:3": 175,
       "preRequisites:11": [
         174
@@ -6937,7 +7061,7 @@
       },
       "rewards:9": {}
     },
-    "136:10": {
+    "139:10": {
       "questID:3": 176,
       "preRequisites:11": [
         174
@@ -6990,7 +7114,7 @@
       },
       "rewards:9": {}
     },
-    "137:10": {
+    "140:10": {
       "questID:3": 177,
       "preRequisites:11": [
         175,
@@ -7039,7 +7163,7 @@
       },
       "rewards:9": {}
     },
-    "138:10": {
+    "141:10": {
       "questID:3": 36,
       "preRequisites:11": [
         23
@@ -7086,7 +7210,7 @@
       },
       "rewards:9": {}
     },
-    "139:10": {
+    "142:10": {
       "questID:3": 37,
       "preRequisites:11": [
         36
@@ -7139,7 +7263,7 @@
       },
       "rewards:9": {}
     },
-    "140:10": {
+    "143:10": {
       "questID:3": 38,
       "preRequisites:11": [
         37,
@@ -7201,7 +7325,7 @@
         }
       }
     },
-    "141:10": {
+    "144:10": {
       "questID:3": 39,
       "preRequisites:11": [
         36
@@ -7248,7 +7372,7 @@
       },
       "rewards:9": {}
     },
-    "142:10": {
+    "145:10": {
       "questID:3": 155,
       "preRequisites:11": [
         36
@@ -7295,7 +7419,7 @@
       },
       "rewards:9": {}
     },
-    "143:10": {
+    "146:10": {
       "questID:3": 156,
       "preRequisites:11": [
         36
@@ -7342,7 +7466,7 @@
       },
       "rewards:9": {}
     },
-    "144:10": {
+    "147:10": {
       "questID:3": 286,
       "preRequisites:11": [
         156,
@@ -7397,7 +7521,7 @@
       },
       "rewards:9": {}
     },
-    "145:10": {
+    "148:10": {
       "questID:3": 41,
       "preRequisites:11": [
         286
@@ -7450,7 +7574,7 @@
       },
       "rewards:9": {}
     },
-    "146:10": {
+    "149:10": {
       "questID:3": 178,
       "preRequisites:11": [
         41
@@ -7503,7 +7627,7 @@
       },
       "rewards:9": {}
     },
-    "147:10": {
+    "150:10": {
       "questID:3": 297,
       "preRequisites:11": [
         178
@@ -7556,7 +7680,7 @@
       },
       "rewards:9": {}
     },
-    "148:10": {
+    "151:10": {
       "questID:3": 298,
       "preRequisites:11": [
         178
@@ -7609,7 +7733,7 @@
       },
       "rewards:9": {}
     },
-    "149:10": {
+    "152:10": {
       "questID:3": 179,
       "preRequisites:11": [
         178
@@ -7656,7 +7780,7 @@
       },
       "rewards:9": {}
     },
-    "150:10": {
+    "153:10": {
       "questID:3": 289,
       "preRequisites:11": [
         179
@@ -7703,7 +7827,7 @@
       },
       "rewards:9": {}
     },
-    "151:10": {
+    "154:10": {
       "questID:3": 290,
       "preRequisites:11": [
         289
@@ -7750,7 +7874,7 @@
       },
       "rewards:9": {}
     },
-    "152:10": {
+    "155:10": {
       "questID:3": 291,
       "preRequisites:11": [
         290,
@@ -7801,7 +7925,7 @@
       },
       "rewards:9": {}
     },
-    "153:10": {
+    "156:10": {
       "questID:3": 157,
       "preRequisites:11": [
         36
@@ -7848,7 +7972,7 @@
       },
       "rewards:9": {}
     },
-    "154:10": {
+    "157:10": {
       "questID:3": 158,
       "preRequisites:11": [
         159
@@ -7895,7 +8019,7 @@
       },
       "rewards:9": {}
     },
-    "155:10": {
+    "158:10": {
       "questID:3": 159,
       "preRequisites:11": [
         155
@@ -7942,7 +8066,7 @@
       },
       "rewards:9": {}
     },
-    "156:10": {
+    "159:10": {
       "questID:3": 160,
       "preRequisites:11": [
         158
@@ -7989,7 +8113,7 @@
       },
       "rewards:9": {}
     },
-    "157:10": {
+    "160:10": {
       "questID:3": 161,
       "preRequisites:11": [
         158
@@ -8036,13 +8160,13 @@
       },
       "rewards:9": {}
     },
-    "158:10": {
+    "161:10": {
       "questID:3": 162,
       "preRequisites:11": [
         36
       ],
       "preRequisiteTypes:7": [
-        0
+        1
       ],
       "properties:10": {
         "betterquesting:10": {
@@ -8089,7 +8213,7 @@
       },
       "rewards:9": {}
     },
-    "159:10": {
+    "162:10": {
       "questID:3": 163,
       "preRequisites:11": [
         37,
@@ -8144,7 +8268,7 @@
       },
       "rewards:9": {}
     },
-    "160:10": {
+    "163:10": {
       "questID:3": 164,
       "preRequisites:11": [
         38
@@ -8203,7 +8327,7 @@
       },
       "rewards:9": {}
     },
-    "161:10": {
+    "164:10": {
       "questID:3": 165,
       "preRequisites:11": [
         39
@@ -8250,14 +8374,14 @@
       },
       "rewards:9": {}
     },
-    "162:10": {
+    "165:10": {
       "questID:3": 166,
       "preRequisites:11": [
         39,
         156
       ],
       "preRequisiteTypes:7": [
-        1,
+        0,
         0
       ],
       "properties:10": {
@@ -8299,7 +8423,7 @@
       },
       "rewards:9": {}
     },
-    "163:10": {
+    "166:10": {
       "questID:3": 167,
       "preRequisites:11": [
         166
@@ -8346,7 +8470,7 @@
       },
       "rewards:9": {}
     },
-    "164:10": {
+    "167:10": {
       "questID:3": 168,
       "preRequisites:11": [
         167
@@ -8393,13 +8517,13 @@
       },
       "rewards:9": {}
     },
-    "165:10": {
+    "168:10": {
       "questID:3": 169,
       "preRequisites:11": [
         36
       ],
       "preRequisiteTypes:7": [
-        0
+        1
       ],
       "properties:10": {
         "betterquesting:10": {
@@ -8440,7 +8564,7 @@
       },
       "rewards:9": {}
     },
-    "166:10": {
+    "169:10": {
       "questID:3": 170,
       "preRequisites:11": [
         0
@@ -8487,7 +8611,7 @@
       },
       "rewards:9": {}
     },
-    "167:10": {
+    "170:10": {
       "questID:3": 171,
       "preRequisites:11": [
         36
@@ -8534,7 +8658,7 @@
       },
       "rewards:9": {}
     },
-    "168:10": {
+    "171:10": {
       "questID:3": 172,
       "preRequisites:11": [
         171
@@ -8581,7 +8705,7 @@
       },
       "rewards:9": {}
     },
-    "169:10": {
+    "172:10": {
       "questID:3": 284,
       "preRequisites:11": [
         172
@@ -8628,7 +8752,7 @@
       },
       "rewards:9": {}
     },
-    "170:10": {
+    "173:10": {
       "questID:3": 285,
       "preRequisites:11": [
         284
@@ -8675,7 +8799,7 @@
       },
       "rewards:9": {}
     },
-    "171:10": {
+    "174:10": {
       "questID:3": 42,
       "preRequisites:11": [
         34
@@ -8722,7 +8846,7 @@
       },
       "rewards:9": {}
     },
-    "172:10": {
+    "175:10": {
       "questID:3": 43,
       "preRequisites:11": [
         42
@@ -8769,7 +8893,7 @@
       },
       "rewards:9": {}
     },
-    "173:10": {
+    "176:10": {
       "questID:3": 44,
       "preRequisites:11": [
         42
@@ -8816,7 +8940,7 @@
       },
       "rewards:9": {}
     },
-    "174:10": {
+    "177:10": {
       "questID:3": 45,
       "preRequisites:11": [
         44,
@@ -8871,7 +8995,7 @@
       },
       "rewards:9": {}
     },
-    "175:10": {
+    "178:10": {
       "questID:3": 46,
       "preRequisites:11": [
         43,
@@ -8920,7 +9044,7 @@
       },
       "rewards:9": {}
     },
-    "176:10": {
+    "179:10": {
       "questID:3": 287,
       "preRequisites:11": [
         43,
@@ -8975,7 +9099,7 @@
       },
       "rewards:9": {}
     },
-    "177:10": {
+    "180:10": {
       "questID:3": 47,
       "preRequisites:11": [
         287,
@@ -9026,7 +9150,7 @@
       },
       "rewards:9": {}
     },
-    "178:10": {
+    "181:10": {
       "questID:3": 299,
       "preRequisites:11": [
         47
@@ -9079,13 +9203,13 @@
       },
       "rewards:9": {}
     },
-    "179:10": {
+    "182:10": {
       "questID:3": 300,
       "preRequisites:11": [
         47
       ],
       "preRequisiteTypes:7": [
-        0
+        1
       ],
       "properties:10": {
         "betterquesting:10": {
@@ -9126,7 +9250,7 @@
       },
       "rewards:9": {}
     },
-    "180:10": {
+    "183:10": {
       "questID:3": 301,
       "preRequisites:11": [
         299,
@@ -9134,7 +9258,7 @@
       ],
       "preRequisiteTypes:7": [
         0,
-        0
+        1
       ],
       "properties:10": {
         "betterquesting:10": {
@@ -9175,13 +9299,13 @@
       },
       "rewards:9": {}
     },
-    "181:10": {
+    "184:10": {
       "questID:3": 302,
       "preRequisites:11": [
         47
       ],
       "preRequisiteTypes:7": [
-        0
+        1
       ],
       "properties:10": {
         "betterquesting:10": {
@@ -9222,7 +9346,7 @@
       },
       "rewards:9": {}
     },
-    "182:10": {
+    "185:10": {
       "questID:3": 303,
       "preRequisites:11": [
         47
@@ -9269,7 +9393,7 @@
       },
       "rewards:9": {}
     },
-    "183:10": {
+    "186:10": {
       "questID:3": 48,
       "preRequisites:11": [
         47,
@@ -9320,7 +9444,7 @@
       },
       "rewards:9": {}
     },
-    "184:10": {
+    "187:10": {
       "questID:3": 49,
       "preRequisites:11": [
         185,
@@ -9371,7 +9495,7 @@
       },
       "rewards:9": {}
     },
-    "185:10": {
+    "188:10": {
       "questID:3": 50,
       "preRequisites:11": [
         43,
@@ -9420,7 +9544,7 @@
       },
       "rewards:9": {}
     },
-    "186:10": {
+    "189:10": {
       "questID:3": 51,
       "preRequisites:11": [
         0
@@ -9454,7 +9578,7 @@
       },
       "rewards:9": {}
     },
-    "187:10": {
+    "190:10": {
       "questID:3": 180,
       "preRequisites:11": [
         42
@@ -9501,13 +9625,13 @@
       },
       "rewards:9": {}
     },
-    "188:10": {
+    "191:10": {
       "questID:3": 181,
       "preRequisites:11": [
         42
       ],
       "preRequisiteTypes:7": [
-        0
+        1
       ],
       "properties:10": {
         "betterquesting:10": {
@@ -9548,14 +9672,14 @@
       },
       "rewards:9": {}
     },
-    "189:10": {
+    "192:10": {
       "questID:3": 182,
       "preRequisites:11": [
         43,
         44
       ],
       "preRequisiteTypes:7": [
-        0,
+        1,
         1
       ],
       "properties:10": {
@@ -9597,14 +9721,14 @@
       },
       "rewards:9": {}
     },
-    "190:10": {
+    "193:10": {
       "questID:3": 183,
       "preRequisites:11": [
         43,
         44
       ],
       "preRequisiteTypes:7": [
-        0,
+        1,
         1
       ],
       "properties:10": {
@@ -9646,7 +9770,7 @@
       },
       "rewards:9": {}
     },
-    "191:10": {
+    "194:10": {
       "questID:3": 184,
       "preRequisites:11": [
         43,
@@ -9697,7 +9821,7 @@
       },
       "rewards:9": {}
     },
-    "192:10": {
+    "195:10": {
       "questID:3": 185,
       "preRequisites:11": [
         184
@@ -9744,7 +9868,7 @@
       },
       "rewards:9": {}
     },
-    "193:10": {
+    "196:10": {
       "questID:3": 186,
       "preRequisites:11": [
         184,
@@ -9793,7 +9917,7 @@
       },
       "rewards:9": {}
     },
-    "194:10": {
+    "197:10": {
       "questID:3": 187,
       "preRequisites:11": [
         43,
@@ -9842,7 +9966,7 @@
       },
       "rewards:9": {}
     },
-    "195:10": {
+    "198:10": {
       "questID:3": 188,
       "preRequisites:11": [
         184
@@ -9889,14 +10013,14 @@
       },
       "rewards:9": {}
     },
-    "196:10": {
+    "199:10": {
       "questID:3": 189,
       "preRequisites:11": [
         43,
         44
       ],
       "preRequisiteTypes:7": [
-        0,
+        1,
         1
       ],
       "properties:10": {
@@ -9938,7 +10062,7 @@
       },
       "rewards:9": {}
     },
-    "197:10": {
+    "200:10": {
       "questID:3": 190,
       "preRequisites:11": [
         45
@@ -9997,13 +10121,13 @@
       },
       "rewards:9": {}
     },
-    "198:10": {
+    "201:10": {
       "questID:3": 191,
       "preRequisites:11": [
         45
       ],
       "preRequisiteTypes:7": [
-        0
+        1
       ],
       "properties:10": {
         "betterquesting:10": {
@@ -10044,7 +10168,7 @@
       },
       "rewards:9": {}
     },
-    "199:10": {
+    "202:10": {
       "questID:3": 341,
       "preRequisites:11": [
         183,
@@ -10052,7 +10176,7 @@
         186
       ],
       "preRequisiteTypes:7": [
-        1,
+        0,
         1,
         0
       ],
@@ -10107,14 +10231,14 @@
       },
       "rewards:9": {}
     },
-    "200:10": {
+    "203:10": {
       "questID:3": 342,
       "preRequisites:11": [
         45,
         160
       ],
       "preRequisiteTypes:7": [
-        0,
+        1,
         1
       ],
       "properties:10": {
@@ -10156,7 +10280,7 @@
       },
       "rewards:9": {}
     },
-    "201:10": {
+    "204:10": {
       "questID:3": 192,
       "preRequisites:11": [
         43
@@ -10203,7 +10327,7 @@
       },
       "rewards:9": {}
     },
-    "202:10": {
+    "205:10": {
       "questID:3": 193,
       "preRequisites:11": [
         192,
@@ -10258,7 +10382,7 @@
       },
       "rewards:9": {}
     },
-    "203:10": {
+    "206:10": {
       "questID:3": 194,
       "preRequisites:11": [
         43,
@@ -10307,13 +10431,13 @@
       },
       "rewards:9": {}
     },
-    "204:10": {
+    "207:10": {
       "questID:3": 195,
       "preRequisites:11": [
         45
       ],
       "preRequisiteTypes:7": [
-        0
+        1
       ],
       "properties:10": {
         "betterquesting:10": {
@@ -10360,7 +10484,7 @@
       },
       "rewards:9": {}
     },
-    "205:10": {
+    "208:10": {
       "questID:3": 196,
       "preRequisites:11": [
         194,
@@ -10409,7 +10533,7 @@
       },
       "rewards:9": {}
     },
-    "206:10": {
+    "209:10": {
       "questID:3": 197,
       "preRequisites:11": [
         186,
@@ -10417,7 +10541,7 @@
       ],
       "preRequisiteTypes:7": [
         0,
-        1
+        0
       ],
       "properties:10": {
         "betterquesting:10": {
@@ -10458,13 +10582,13 @@
       },
       "rewards:9": {}
     },
-    "207:10": {
+    "210:10": {
       "questID:3": 198,
       "preRequisites:11": [
         42
       ],
       "preRequisiteTypes:7": [
-        0
+        1
       ],
       "properties:10": {
         "betterquesting:10": {
@@ -10505,7 +10629,7 @@
       },
       "rewards:9": {}
     },
-    "208:10": {
+    "211:10": {
       "questID:3": 199,
       "preRequisites:11": [
         194
@@ -10552,14 +10676,14 @@
       },
       "rewards:9": {}
     },
-    "209:10": {
+    "212:10": {
       "questID:3": 200,
       "preRequisites:11": [
         49,
         182
       ],
       "preRequisiteTypes:7": [
-        0,
+        1,
         1
       ],
       "properties:10": {
@@ -10601,14 +10725,14 @@
       },
       "rewards:9": {}
     },
-    "210:10": {
+    "213:10": {
       "questID:3": 201,
       "preRequisites:11": [
         49,
         183
       ],
       "preRequisiteTypes:7": [
-        0,
+        1,
         1
       ],
       "properties:10": {
@@ -10662,7 +10786,7 @@
       },
       "rewards:9": {}
     },
-    "211:10": {
+    "214:10": {
       "questID:3": 202,
       "preRequisites:11": [
         184
@@ -10715,7 +10839,7 @@
       },
       "rewards:9": {}
     },
-    "212:10": {
+    "215:10": {
       "questID:3": 203,
       "preRequisites:11": [
         193,
@@ -10766,7 +10890,7 @@
       },
       "rewards:9": {}
     },
-    "213:10": {
+    "216:10": {
       "questID:3": 204,
       "preRequisites:11": [
         203,
@@ -10821,7 +10945,7 @@
       },
       "rewards:9": {}
     },
-    "214:10": {
+    "217:10": {
       "questID:3": 205,
       "preRequisites:11": [
         204
@@ -10868,7 +10992,7 @@
       },
       "rewards:9": {}
     },
-    "215:10": {
+    "218:10": {
       "questID:3": 206,
       "preRequisites:11": [
         205,
@@ -10917,13 +11041,13 @@
       },
       "rewards:9": {}
     },
-    "216:10": {
+    "219:10": {
       "questID:3": 207,
       "preRequisites:11": [
         45
       ],
       "preRequisiteTypes:7": [
-        0
+        1
       ],
       "properties:10": {
         "betterquesting:10": {
@@ -10964,7 +11088,7 @@
       },
       "rewards:9": {}
     },
-    "217:10": {
+    "220:10": {
       "questID:3": 370,
       "preRequisites:11": [
         183,
@@ -11019,7 +11143,7 @@
       },
       "rewards:9": {}
     },
-    "218:10": {
+    "221:10": {
       "questID:3": 371,
       "preRequisites:11": [
         370,
@@ -11032,7 +11156,7 @@
       "properties:10": {
         "betterquesting:10": {
           "name:8": "Magnets",
-          "desc:8": "Four rare earth dusts around an iron ingot make a chunk, and the compressor presses it into a magnet, but a dead one. The electrolyzer charges it, with power from a BatBox or MFE right beside it.\n\nThe motors of the space age turn between two of these.",
+          "desc:8": "Four rare earth dusts around an iron ingot make a chunk, and the compressor presses it into a magnet, but a dead one. The electrolyzer charges it, with power from a BatBox or MFE right beside it.\n\nThe motors of the space age turn between two of these. Electrical Age has magnets of its own, made in its magnetizer. Those are for its own motors, and neither can stand in for the other.",
           "icon:10": {
             "id:8": "ic2:blockmachinelv",
             "Count:3": 1,
@@ -11074,18 +11198,18 @@
       },
       "rewards:9": {}
     },
-    "219:10": {
+    "222:10": {
       "questID:3": 372,
       "preRequisites:11": [
         45
       ],
       "preRequisiteTypes:7": [
-        0
+        1
       ],
       "properties:10": {
         "betterquesting:10": {
           "name:8": "The Basic Steam Turbine",
-          "desc:8": "A small turbine in one block. It takes 64 steam a tick and makes 40 EU of it, once it is up to speed. Railcraft's boiler will do: pipe its steam over. One day there is a boiler made for it.",
+          "desc:8": "A small turbine in one block. It takes 64 steam a tick and makes 40 EU of it, once it is up to speed. Railcraft's boiler will do: pipe its steam over. It has no window to open: hold an EU reader to it to see what it gives. One day there is a boiler made for it.",
           "icon:10": {
             "id:8": "ic2:blockgenerator",
             "Count:3": 1,
@@ -11121,7 +11245,7 @@
       },
       "rewards:9": {}
     },
-    "220:10": {
+    "223:10": {
       "questID:3": 373,
       "preRequisites:11": [
         191,
@@ -11129,7 +11253,7 @@
       ],
       "preRequisiteTypes:7": [
         1,
-        0
+        1
       ],
       "properties:10": {
         "betterquesting:10": {
@@ -11170,15 +11294,15 @@
       },
       "rewards:9": {}
     },
-    "221:10": {
+    "224:10": {
       "questID:3": 374,
       "preRequisites:11": [
         188,
         49
       ],
       "preRequisiteTypes:7": [
-        0,
-        0
+        1,
+        1
       ],
       "properties:10": {
         "betterquesting:10": {
@@ -11219,7 +11343,7 @@
       },
       "rewards:9": {}
     },
-    "222:10": {
+    "225:10": {
       "questID:3": 375,
       "preRequisites:11": [
         190,
@@ -11228,7 +11352,7 @@
       ],
       "preRequisiteTypes:7": [
         1,
-        0,
+        1,
         1
       ],
       "properties:10": {
@@ -11270,7 +11394,7 @@
       },
       "rewards:9": {}
     },
-    "223:10": {
+    "226:10": {
       "questID:3": 376,
       "preRequisites:11": [
         188,
@@ -11278,7 +11402,7 @@
       ],
       "preRequisiteTypes:7": [
         1,
-        0
+        1
       ],
       "properties:10": {
         "betterquesting:10": {
@@ -11319,7 +11443,7 @@
       },
       "rewards:9": {}
     },
-    "224:10": {
+    "227:10": {
       "questID:3": 377,
       "preRequisites:11": [
         187,
@@ -11368,14 +11492,14 @@
       },
       "rewards:9": {}
     },
-    "225:10": {
+    "228:10": {
       "questID:3": 378,
       "preRequisites:11": [
         49,
         199
       ],
       "preRequisiteTypes:7": [
-        0,
+        1,
         1
       ],
       "properties:10": {
@@ -11417,7 +11541,7 @@
       },
       "rewards:9": {}
     },
-    "226:10": {
+    "229:10": {
       "questID:3": 379,
       "preRequisites:11": [
         378,
@@ -11468,7 +11592,7 @@
       },
       "rewards:9": {}
     },
-    "227:10": {
+    "230:10": {
       "questID:3": 380,
       "preRequisites:11": [
         48,
@@ -11476,7 +11600,7 @@
       ],
       "preRequisiteTypes:7": [
         0,
-        0
+        1
       ],
       "properties:10": {
         "betterquesting:10": {
@@ -11523,14 +11647,14 @@
       },
       "rewards:9": {}
     },
-    "228:10": {
+    "231:10": {
       "questID:3": 381,
       "preRequisites:11": [
         205,
         372
       ],
       "preRequisiteTypes:7": [
-        0,
+        1,
         1
       ],
       "properties:10": {
@@ -11572,14 +11696,14 @@
       },
       "rewards:9": {}
     },
-    "229:10": {
+    "232:10": {
       "questID:3": 382,
       "preRequisites:11": [
         205,
         200
       ],
       "preRequisiteTypes:7": [
-        0,
+        1,
         1
       ],
       "properties:10": {
@@ -11627,7 +11751,7 @@
       },
       "rewards:9": {}
     },
-    "230:10": {
+    "233:10": {
       "questID:3": 208,
       "preRequisites:11": [
         50
@@ -11686,7 +11810,7 @@
       },
       "rewards:9": {}
     },
-    "231:10": {
+    "234:10": {
       "questID:3": 52,
       "preRequisites:11": [
         0
@@ -11739,7 +11863,7 @@
       },
       "rewards:9": {}
     },
-    "232:10": {
+    "235:10": {
       "questID:3": 53,
       "preRequisites:11": [
         52,
@@ -11792,13 +11916,13 @@
       },
       "rewards:9": {}
     },
-    "233:10": {
+    "236:10": {
       "questID:3": 54,
       "preRequisites:11": [
         214
       ],
       "preRequisiteTypes:7": [
-        0
+        1
       ],
       "properties:10": {
         "betterquesting:10": {
@@ -11839,7 +11963,7 @@
       },
       "rewards:9": {}
     },
-    "234:10": {
+    "237:10": {
       "questID:3": 55,
       "preRequisites:11": [
         214
@@ -11886,7 +12010,7 @@
       },
       "rewards:9": {}
     },
-    "235:10": {
+    "238:10": {
       "questID:3": 56,
       "preRequisites:11": [
         55,
@@ -11935,7 +12059,7 @@
       },
       "rewards:9": {}
     },
-    "236:10": {
+    "239:10": {
       "questID:3": 57,
       "preRequisites:11": [
         56
@@ -11982,7 +12106,7 @@
       },
       "rewards:9": {}
     },
-    "237:10": {
+    "240:10": {
       "questID:3": 209,
       "preRequisites:11": [
         0
@@ -12041,7 +12165,7 @@
       },
       "rewards:9": {}
     },
-    "238:10": {
+    "241:10": {
       "questID:3": 210,
       "preRequisites:11": [
         209
@@ -12088,7 +12212,7 @@
       },
       "rewards:9": {}
     },
-    "239:10": {
+    "242:10": {
       "questID:3": 211,
       "preRequisites:11": [
         52
@@ -12141,7 +12265,7 @@
       },
       "rewards:9": {}
     },
-    "240:10": {
+    "243:10": {
       "questID:3": 212,
       "preRequisites:11": [
         53,
@@ -12149,7 +12273,7 @@
       ],
       "preRequisiteTypes:7": [
         0,
-        0
+        1
       ],
       "properties:10": {
         "betterquesting:10": {
@@ -12190,7 +12314,7 @@
       },
       "rewards:9": {}
     },
-    "241:10": {
+    "244:10": {
       "questID:3": 213,
       "preRequisites:11": [
         210
@@ -12237,7 +12361,7 @@
       },
       "rewards:9": {}
     },
-    "242:10": {
+    "245:10": {
       "questID:3": 214,
       "preRequisites:11": [
         49,
@@ -12294,7 +12418,7 @@
       },
       "rewards:9": {}
     },
-    "243:10": {
+    "246:10": {
       "questID:3": 215,
       "preRequisites:11": [
         209
@@ -12341,13 +12465,13 @@
       },
       "rewards:9": {}
     },
-    "244:10": {
+    "247:10": {
       "questID:3": 216,
       "preRequisites:11": [
         214
       ],
       "preRequisiteTypes:7": [
-        0
+        1
       ],
       "properties:10": {
         "betterquesting:10": {
@@ -12406,7 +12530,7 @@
       },
       "rewards:9": {}
     },
-    "245:10": {
+    "248:10": {
       "questID:3": 217,
       "preRequisites:11": [
         214
@@ -12459,7 +12583,7 @@
       },
       "rewards:9": {}
     },
-    "246:10": {
+    "249:10": {
       "questID:3": 218,
       "preRequisites:11": [
         215
@@ -12506,7 +12630,7 @@
       },
       "rewards:9": {}
     },
-    "247:10": {
+    "250:10": {
       "questID:3": 219,
       "preRequisites:11": [
         209
@@ -12559,7 +12683,7 @@
       },
       "rewards:9": {}
     },
-    "248:10": {
+    "251:10": {
       "questID:3": 220,
       "preRequisites:11": [
         210
@@ -12606,7 +12730,7 @@
       },
       "rewards:9": {}
     },
-    "249:10": {
+    "252:10": {
       "questID:3": 221,
       "preRequisites:11": [
         210
@@ -12653,7 +12777,7 @@
       },
       "rewards:9": {}
     },
-    "250:10": {
+    "253:10": {
       "questID:3": 222,
       "preRequisites:11": [
         53
@@ -12700,7 +12824,7 @@
       },
       "rewards:9": {}
     },
-    "251:10": {
+    "254:10": {
       "questID:3": 223,
       "preRequisites:11": [
         55
@@ -12753,7 +12877,7 @@
       },
       "rewards:9": {}
     },
-    "252:10": {
+    "255:10": {
       "questID:3": 224,
       "preRequisites:11": [
         223
@@ -12806,7 +12930,7 @@
       },
       "rewards:9": {}
     },
-    "253:10": {
+    "256:10": {
       "questID:3": 279,
       "preRequisites:11": [
         224
@@ -12853,7 +12977,7 @@
       },
       "rewards:9": {}
     },
-    "254:10": {
+    "257:10": {
       "questID:3": 225,
       "preRequisites:11": [
         279
@@ -12906,7 +13030,7 @@
       },
       "rewards:9": {}
     },
-    "255:10": {
+    "258:10": {
       "questID:3": 226,
       "preRequisites:11": [
         225
@@ -12953,7 +13077,7 @@
       },
       "rewards:9": {}
     },
-    "256:10": {
+    "259:10": {
       "questID:3": 304,
       "preRequisites:11": [
         226,
@@ -13002,7 +13126,7 @@
       },
       "rewards:9": {}
     },
-    "257:10": {
+    "260:10": {
       "questID:3": 227,
       "preRequisites:11": [
         224
@@ -13055,7 +13179,7 @@
       },
       "rewards:9": {}
     },
-    "258:10": {
+    "261:10": {
       "questID:3": 228,
       "preRequisites:11": [
         56
@@ -13102,7 +13226,7 @@
       },
       "rewards:9": {}
     },
-    "259:10": {
+    "262:10": {
       "questID:3": 229,
       "preRequisites:11": [
         49
@@ -13149,7 +13273,7 @@
       },
       "rewards:9": {}
     },
-    "260:10": {
+    "263:10": {
       "questID:3": 230,
       "preRequisites:11": [
         229
@@ -13196,7 +13320,7 @@
       },
       "rewards:9": {}
     },
-    "261:10": {
+    "264:10": {
       "questID:3": 231,
       "preRequisites:11": [
         230
@@ -13243,7 +13367,7 @@
       },
       "rewards:9": {}
     },
-    "262:10": {
+    "265:10": {
       "questID:3": 343,
       "preRequisites:11": [
         44
@@ -13296,7 +13420,7 @@
       },
       "rewards:9": {}
     },
-    "263:10": {
+    "266:10": {
       "questID:3": 344,
       "preRequisites:11": [
         343
@@ -13343,7 +13467,7 @@
       },
       "rewards:9": {}
     },
-    "264:10": {
+    "267:10": {
       "questID:3": 345,
       "preRequisites:11": [
         344
@@ -13390,7 +13514,7 @@
       },
       "rewards:9": {}
     },
-    "265:10": {
+    "268:10": {
       "questID:3": 346,
       "preRequisites:11": [
         344
@@ -13461,7 +13585,7 @@
       },
       "rewards:9": {}
     },
-    "266:10": {
+    "269:10": {
       "questID:3": 347,
       "preRequisites:11": [
         346
@@ -13508,7 +13632,7 @@
       },
       "rewards:9": {}
     },
-    "267:10": {
+    "270:10": {
       "questID:3": 348,
       "preRequisites:11": [
         343
@@ -13555,7 +13679,7 @@
       },
       "rewards:9": {}
     },
-    "268:10": {
+    "271:10": {
       "questID:3": 349,
       "preRequisites:11": [
         346
@@ -13608,7 +13732,7 @@
       },
       "rewards:9": {}
     },
-    "269:10": {
+    "272:10": {
       "questID:3": 350,
       "preRequisites:11": [
         349
@@ -13655,7 +13779,7 @@
       },
       "rewards:9": {}
     },
-    "270:10": {
+    "273:10": {
       "questID:3": 351,
       "preRequisites:11": [
         349
@@ -13702,7 +13826,7 @@
       },
       "rewards:9": {}
     },
-    "271:10": {
+    "274:10": {
       "questID:3": 352,
       "preRequisites:11": [
         351,
@@ -13751,7 +13875,7 @@
       },
       "rewards:9": {}
     },
-    "272:10": {
+    "275:10": {
       "questID:3": 353,
       "preRequisites:11": [
         349
@@ -13762,7 +13886,7 @@
       "properties:10": {
         "betterquesting:10": {
           "name:8": "The Magnetizer",
-          "desc:8": "It makes magnets out of iron, and better ones out of a better metal.",
+          "desc:8": "It makes magnets out of iron, and better ones out of a better metal. An advanced motor has one of the first kind in the middle and two of the second around it.\n\nIndustrialCraft's magnets of rare earth are something else. Those go into the motors of the space age.",
           "icon:10": {
             "id:8": "eln:transparentnode",
             "Count:3": 1,
@@ -13804,7 +13928,7 @@
       },
       "rewards:9": {}
     },
-    "273:10": {
+    "276:10": {
       "questID:3": 354,
       "preRequisites:11": [
         349
@@ -13857,7 +13981,7 @@
       },
       "rewards:9": {}
     },
-    "274:10": {
+    "277:10": {
       "questID:3": 355,
       "preRequisites:11": [
         349,
@@ -13906,7 +14030,7 @@
       },
       "rewards:9": {}
     },
-    "275:10": {
+    "278:10": {
       "questID:3": 356,
       "preRequisites:11": [
         355,
@@ -13961,7 +14085,7 @@
       },
       "rewards:9": {}
     },
-    "276:10": {
+    "279:10": {
       "questID:3": 357,
       "preRequisites:11": [
         356,
@@ -13974,7 +14098,7 @@
       "properties:10": {
         "betterquesting:10": {
           "name:8": "The Advanced Motor",
-          "desc:8": "The magnetizer turns two alloy ingots into an advanced magnet. Wind cable for 200 volts around it.",
+          "desc:8": "The magnetizer turns two alloy ingots into an advanced magnet. Set two of those around a plain one and wind cable for 200 volts around them.",
           "icon:10": {
             "id:8": "eln:shared_item",
             "Count:3": 1,
@@ -14010,14 +14134,14 @@
       },
       "rewards:9": {}
     },
-    "277:10": {
+    "280:10": {
       "questID:3": 358,
       "preRequisites:11": [
         357,
         371
       ],
       "preRequisiteTypes:7": [
-        0,
+        1,
         1
       ],
       "properties:10": {
@@ -14059,7 +14183,7 @@
       },
       "rewards:9": {}
     },
-    "278:10": {
+    "281:10": {
       "questID:3": 359,
       "preRequisites:11": [
         357,
@@ -14114,7 +14238,7 @@
       },
       "rewards:9": {}
     },
-    "279:10": {
+    "282:10": {
       "questID:3": 360,
       "preRequisites:11": [
         357
@@ -14161,7 +14285,7 @@
       },
       "rewards:9": {}
     },
-    "280:10": {
+    "283:10": {
       "questID:3": 361,
       "preRequisites:11": [
         359
@@ -14214,7 +14338,7 @@
       },
       "rewards:9": {}
     },
-    "281:10": {
+    "284:10": {
       "questID:3": 362,
       "preRequisites:11": [
         352,
@@ -14222,7 +14346,7 @@
       ],
       "preRequisiteTypes:7": [
         0,
-        1
+        0
       ],
       "properties:10": {
         "betterquesting:10": {
@@ -14263,7 +14387,7 @@
       },
       "rewards:9": {}
     },
-    "282:10": {
+    "285:10": {
       "questID:3": 363,
       "preRequisites:11": [
         350
@@ -14316,7 +14440,78 @@
       },
       "rewards:9": {}
     },
-    "283:10": {
+    "286:10": {
+      "questID:3": 395,
+      "preRequisites:11": [
+        363
+      ],
+      "preRequisiteTypes:7": [
+        0
+      ],
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "Build It Yourself",
+          "desc:8": "A coil, a switch, a diode and a capacitor: that is a boost converter, and it makes a hundred volts out of fifty. Put the same parts in another order, and it makes twenty-five.\n\nAn oscillator chip works the relay. The page of the power inductor in the recipe viewer tells you where each part goes. Four diodes make a rectifier, and four relays an inverter. Hang the data logger on it and watch.",
+          "icon:10": {
+            "id:8": "eln:sixnode",
+            "Count:3": 1,
+            "Damage:2": 6178,
+            "OreDict:8": ""
+          },
+          "ismain:1": 0,
+          "visibility:8": "ALWAYS",
+          "autoclaim:1": 0,
+          "questlogic:8": "AND",
+          "tasklogic:8": "AND",
+          "lockedprogress:1": 0
+        }
+      },
+      "tasks:9": {
+        "0:10": {
+          "taskID:8": "bq_standard:retrieval",
+          "index:3": 0,
+          "partialMatch:1": 1,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 0,
+          "autoConsume:1": 0,
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "eln:sixnode",
+              "Count:3": 1,
+              "Damage:2": 6178,
+              "OreDict:8": ""
+            },
+            "1:10": {
+              "id:8": "eln:sixnode",
+              "Count:3": 1,
+              "Damage:2": 6176,
+              "OreDict:8": ""
+            },
+            "2:10": {
+              "id:8": "eln:sixnode",
+              "Count:3": 1,
+              "Damage:2": 6017,
+              "OreDict:8": ""
+            },
+            "3:10": {
+              "id:8": "eln:sixnode",
+              "Count:3": 1,
+              "Damage:2": 6145,
+              "OreDict:8": ""
+            },
+            "4:10": {
+              "id:8": "eln:sixnode",
+              "Count:3": 1,
+              "Damage:2": 6986,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {}
+    },
+    "287:10": {
       "questID:3": 364,
       "preRequisites:11": [
         350
@@ -14375,7 +14570,7 @@
       },
       "rewards:9": {}
     },
-    "284:10": {
+    "288:10": {
       "questID:3": 365,
       "preRequisites:11": [
         349
@@ -14428,7 +14623,7 @@
       },
       "rewards:9": {}
     },
-    "285:10": {
+    "289:10": {
       "questID:3": 366,
       "preRequisites:11": [
         350,
@@ -14436,7 +14631,7 @@
       ],
       "preRequisiteTypes:7": [
         0,
-        0
+        1
       ],
       "properties:10": {
         "betterquesting:10": {
@@ -14477,18 +14672,18 @@
       },
       "rewards:9": {}
     },
-    "286:10": {
+    "290:10": {
       "questID:3": 383,
       "preRequisites:11": [
         357
       ],
       "preRequisiteTypes:7": [
-        0
+        1
       ],
       "properties:10": {
         "betterquesting:10": {
           "name:8": "The Arc Furnace",
-          "desc:8": "A lightning between two graphite rods, at 800 volts. It gets one more ingot out of tungsten and cinnabar ore than a mill does.\n\nThe rods are pressed out of plates of coal. Press four of them together, and you have a diamond.",
+          "desc:8": "A lightning between two graphite rods, at 800 volts. A kiln gets one ingot out of tungsten ore, a mill two. This gets three, and three from cinnabar as well.\n\nThe rods are pressed out of plates of coal. Press four of them together, and you have a diamond.",
           "icon:10": {
             "id:8": "eln:transparentnode",
             "Count:3": 1,
@@ -14524,13 +14719,13 @@
       },
       "rewards:9": {}
     },
-    "287:10": {
+    "291:10": {
       "questID:3": 384,
       "preRequisites:11": [
         359
       ],
       "preRequisiteTypes:7": [
-        0
+        1
       ],
       "properties:10": {
         "betterquesting:10": {
@@ -14571,18 +14766,18 @@
       },
       "rewards:9": {}
     },
-    "288:10": {
+    "292:10": {
       "questID:3": 385,
       "preRequisites:11": [
         359
       ],
       "preRequisiteTypes:7": [
-        0
+        1
       ],
       "properties:10": {
         "betterquesting:10": {
           "name:8": "Motors on a Shaft",
-          "desc:8": "One turns volts into motion, one burns gas, and one has a crank for you. The rolling shaft machine presses plates with nothing but the turning of the shaft.",
+          "desc:8": "One turns volts into motion, one burns gas or gasoline, and one has a crank for you. The radial one hangs below its shaft, so put it one block above the ground, and give it fuel through a pipe or from a bucket. The rolling shaft machine presses plates with nothing but the turning of the shaft.",
           "icon:10": {
             "id:8": "eln:transparentnode",
             "Count:3": 1,
@@ -14624,20 +14819,20 @@
       },
       "rewards:9": {}
     },
-    "289:10": {
+    "293:10": {
       "questID:3": 386,
       "preRequisites:11": [
         359,
         367
       ],
       "preRequisiteTypes:7": [
-        0,
+        1,
         1
       ],
       "properties:10": {
         "betterquesting:10": {
           "name:8": "Something Bigger",
-          "desc:8": "Large turbines, a large generator and a large flywheel, built around the small ones. The generator gives 3200 volts, so have the poles ready.",
+          "desc:8": "Large turbines, a large generator and a large flywheel, built around the small ones. Leave a room of three blocks each way for every one of them.\n\nThe axle runs through the middle of the left and right sides. The generator gives its 3200 volts at the block in the middle of the bottom row, front or back, so have the poles ready.",
           "icon:10": {
             "id:8": "eln:transparentnode",
             "Count:3": 1,
@@ -14679,7 +14874,7 @@
       },
       "rewards:9": {}
     },
-    "290:10": {
+    "294:10": {
       "questID:3": 387,
       "preRequisites:11": [
         344,
@@ -14728,7 +14923,7 @@
       },
       "rewards:9": {}
     },
-    "291:10": {
+    "295:10": {
       "questID:3": 388,
       "preRequisites:11": [
         360
@@ -14775,7 +14970,7 @@
       },
       "rewards:9": {}
     },
-    "292:10": {
+    "296:10": {
       "questID:3": 389,
       "preRequisites:11": [
         364
@@ -14828,7 +15023,7 @@
       },
       "rewards:9": {}
     },
-    "293:10": {
+    "297:10": {
       "questID:3": 390,
       "preRequisites:11": [
         365
@@ -14881,7 +15076,7 @@
       },
       "rewards:9": {}
     },
-    "294:10": {
+    "298:10": {
       "questID:3": 391,
       "preRequisites:11": [
         365
@@ -14928,7 +15123,7 @@
       },
       "rewards:9": {}
     },
-    "295:10": {
+    "299:10": {
       "questID:3": 367,
       "preRequisites:11": [
         356
@@ -14975,7 +15170,7 @@
       },
       "rewards:9": {}
     },
-    "296:10": {
+    "300:10": {
       "questID:3": 368,
       "preRequisites:11": [
         357,
@@ -15024,7 +15219,7 @@
       },
       "rewards:9": {}
     },
-    "297:10": {
+    "301:10": {
       "questID:3": 369,
       "preRequisites:11": [
         350
@@ -15071,7 +15266,7 @@
       },
       "rewards:9": {}
     },
-    "298:10": {
+    "302:10": {
       "questID:3": 58,
       "preRequisites:11": [
         49
@@ -15118,7 +15313,7 @@
       },
       "rewards:9": {}
     },
-    "299:10": {
+    "303:10": {
       "questID:3": 59,
       "preRequisites:11": [
         58,
@@ -15173,7 +15368,7 @@
       },
       "rewards:9": {}
     },
-    "300:10": {
+    "304:10": {
       "questID:3": 60,
       "preRequisites:11": [
         242,
@@ -15234,7 +15429,7 @@
       },
       "rewards:9": {}
     },
-    "301:10": {
+    "305:10": {
       "questID:3": 61,
       "preRequisites:11": [
         59,
@@ -15287,7 +15482,7 @@
         }
       }
     },
-    "302:10": {
+    "306:10": {
       "questID:3": 232,
       "preRequisites:11": [
         125
@@ -15334,7 +15529,7 @@
       },
       "rewards:9": {}
     },
-    "303:10": {
+    "307:10": {
       "questID:3": 233,
       "preRequisites:11": [
         58
@@ -15393,7 +15588,7 @@
       },
       "rewards:9": {}
     },
-    "304:10": {
+    "308:10": {
       "questID:3": 234,
       "preRequisites:11": [
         233,
@@ -15454,7 +15649,7 @@
       },
       "rewards:9": {}
     },
-    "305:10": {
+    "309:10": {
       "questID:3": 235,
       "preRequisites:11": [
         234,
@@ -15509,7 +15704,7 @@
       },
       "rewards:9": {}
     },
-    "306:10": {
+    "310:10": {
       "questID:3": 236,
       "preRequisites:11": [
         235
@@ -15556,7 +15751,7 @@
       },
       "rewards:9": {}
     },
-    "307:10": {
+    "311:10": {
       "questID:3": 237,
       "preRequisites:11": [
         236,
@@ -15611,7 +15806,7 @@
       },
       "rewards:9": {}
     },
-    "308:10": {
+    "312:10": {
       "questID:3": 238,
       "preRequisites:11": [
         237
@@ -15658,7 +15853,7 @@
       },
       "rewards:9": {}
     },
-    "309:10": {
+    "313:10": {
       "questID:3": 239,
       "preRequisites:11": [
         235
@@ -15705,7 +15900,7 @@
       },
       "rewards:9": {}
     },
-    "310:10": {
+    "314:10": {
       "questID:3": 240,
       "preRequisites:11": [
         239
@@ -15752,7 +15947,7 @@
       },
       "rewards:9": {}
     },
-    "311:10": {
+    "315:10": {
       "questID:3": 241,
       "preRequisites:11": [
         240,
@@ -15807,7 +16002,7 @@
       },
       "rewards:9": {}
     },
-    "312:10": {
+    "316:10": {
       "questID:3": 242,
       "preRequisites:11": [
         241
@@ -15860,7 +16055,7 @@
       },
       "rewards:9": {}
     },
-    "313:10": {
+    "317:10": {
       "questID:3": 243,
       "preRequisites:11": [
         242
@@ -15907,7 +16102,7 @@
       },
       "rewards:9": {}
     },
-    "314:10": {
+    "318:10": {
       "questID:3": 244,
       "preRequisites:11": [
         237,
@@ -15968,7 +16163,7 @@
       },
       "rewards:9": {}
     },
-    "315:10": {
+    "319:10": {
       "questID:3": 245,
       "preRequisites:11": [
         242
@@ -16015,11 +16210,11 @@
       },
       "rewards:9": {}
     },
-    "316:10": {
+    "320:10": {
       "questID:3": 246,
       "preRequisites:11": [
         245,
-        147
+        394
       ],
       "preRequisiteTypes:7": [
         0,
@@ -16076,7 +16271,7 @@
       },
       "rewards:9": {}
     },
-    "317:10": {
+    "321:10": {
       "questID:3": 247,
       "preRequisites:11": [
         237,
@@ -16151,7 +16346,7 @@
       },
       "rewards:9": {}
     },
-    "318:10": {
+    "322:10": {
       "questID:3": 248,
       "preRequisites:11": [
         60
@@ -16198,7 +16393,7 @@
       },
       "rewards:9": {}
     },
-    "319:10": {
+    "323:10": {
       "questID:3": 249,
       "preRequisites:11": [
         61
@@ -16245,7 +16440,7 @@
         }
       }
     },
-    "320:10": {
+    "324:10": {
       "questID:3": 250,
       "preRequisites:11": [
         61
@@ -16298,7 +16493,7 @@
       },
       "rewards:9": {}
     },
-    "321:10": {
+    "325:10": {
       "questID:3": 251,
       "preRequisites:11": [
         61
@@ -16345,7 +16540,7 @@
       },
       "rewards:9": {}
     },
-    "322:10": {
+    "326:10": {
       "questID:3": 252,
       "preRequisites:11": [
         249,
@@ -16394,7 +16589,7 @@
       },
       "rewards:9": {}
     },
-    "323:10": {
+    "327:10": {
       "questID:3": 253,
       "preRequisites:11": [
         252
@@ -16453,7 +16648,7 @@
       },
       "rewards:9": {}
     },
-    "324:10": {
+    "328:10": {
       "questID:3": 254,
       "preRequisites:11": [
         61
@@ -16500,7 +16695,7 @@
       },
       "rewards:9": {}
     },
-    "325:10": {
+    "329:10": {
       "questID:3": 255,
       "preRequisites:11": [
         252,
@@ -16563,7 +16758,7 @@
       },
       "rewards:9": {}
     },
-    "326:10": {
+    "330:10": {
       "questID:3": 256,
       "preRequisites:11": [
         255
@@ -16610,7 +16805,7 @@
       },
       "rewards:9": {}
     },
-    "327:10": {
+    "331:10": {
       "questID:3": 257,
       "preRequisites:11": [
         254
@@ -16657,7 +16852,7 @@
       },
       "rewards:9": {}
     },
-    "328:10": {
+    "332:10": {
       "questID:3": 258,
       "preRequisites:11": [
         252
@@ -16704,7 +16899,7 @@
       },
       "rewards:9": {}
     },
-    "329:10": {
+    "333:10": {
       "questID:3": 259,
       "preRequisites:11": [
         255
@@ -16751,7 +16946,7 @@
         }
       }
     },
-    "330:10": {
+    "334:10": {
       "questID:3": 314,
       "preRequisites:11": [
         311
@@ -16798,7 +16993,7 @@
       },
       "rewards:9": {}
     },
-    "331:10": {
+    "335:10": {
       "questID:3": 315,
       "preRequisites:11": [
         313
@@ -16851,7 +17046,7 @@
       },
       "rewards:9": {}
     },
-    "332:10": {
+    "336:10": {
       "questID:3": 316,
       "preRequisites:11": [
         315
@@ -16898,7 +17093,7 @@
       },
       "rewards:9": {}
     },
-    "333:10": {
+    "337:10": {
       "questID:3": 317,
       "preRequisites:11": [
         315,
@@ -16953,7 +17148,7 @@
       },
       "rewards:9": {}
     },
-    "334:10": {
+    "338:10": {
       "questID:3": 318,
       "preRequisites:11": [
         317
@@ -17006,7 +17201,7 @@
       },
       "rewards:9": {}
     },
-    "335:10": {
+    "339:10": {
       "questID:3": 319,
       "preRequisites:11": [
         312
@@ -17040,7 +17235,7 @@
       },
       "rewards:9": {}
     },
-    "336:10": {
+    "340:10": {
       "questID:3": 320,
       "preRequisites:11": [
         319
@@ -17087,7 +17282,7 @@
       },
       "rewards:9": {}
     },
-    "337:10": {
+    "341:10": {
       "questID:3": 321,
       "preRequisites:11": [
         320
@@ -17134,7 +17329,7 @@
       },
       "rewards:9": {}
     },
-    "338:10": {
+    "342:10": {
       "questID:3": 322,
       "preRequisites:11": [
         321
@@ -17181,7 +17376,7 @@
       },
       "rewards:9": {}
     },
-    "339:10": {
+    "343:10": {
       "questID:3": 323,
       "preRequisites:11": [
         320
@@ -17228,7 +17423,7 @@
       },
       "rewards:9": {}
     },
-    "340:10": {
+    "344:10": {
       "questID:3": 324,
       "preRequisites:11": [
         320
@@ -17275,7 +17470,7 @@
       },
       "rewards:9": {}
     },
-    "341:10": {
+    "345:10": {
       "questID:3": 325,
       "preRequisites:11": [
         324,
@@ -17324,7 +17519,7 @@
       },
       "rewards:9": {}
     },
-    "342:10": {
+    "346:10": {
       "questID:3": 326,
       "preRequisites:11": [
         312
@@ -17371,7 +17566,7 @@
       },
       "rewards:9": {}
     },
-    "343:10": {
+    "347:10": {
       "questID:3": 327,
       "preRequisites:11": [
         312
@@ -17418,7 +17613,7 @@
       },
       "rewards:9": {}
     },
-    "344:10": {
+    "348:10": {
       "questID:3": 328,
       "preRequisites:11": [
         326
@@ -17465,7 +17660,7 @@
       },
       "rewards:9": {}
     },
-    "345:10": {
+    "349:10": {
       "questID:3": 329,
       "preRequisites:11": [
         312
@@ -17512,7 +17707,7 @@
       },
       "rewards:9": {}
     },
-    "346:10": {
+    "350:10": {
       "questID:3": 330,
       "preRequisites:11": [
         0
@@ -17559,7 +17754,7 @@
       },
       "rewards:9": {}
     },
-    "347:10": {
+    "351:10": {
       "questID:3": 337,
       "preRequisites:11": [
         307
@@ -17709,7 +17904,7 @@
         }
       }
     },
-    "348:10": {
+    "352:10": {
       "questID:3": 338,
       "preRequisites:11": [
         314
@@ -17859,7 +18054,7 @@
         }
       }
     },
-    "349:10": {
+    "353:10": {
       "questID:3": 332,
       "preRequisites:11": [
         30
@@ -17949,7 +18144,7 @@
         }
       }
     },
-    "350:10": {
+    "354:10": {
       "questID:3": 333,
       "preRequisites:11": [
         41
@@ -18039,7 +18234,7 @@
         }
       }
     },
-    "351:10": {
+    "355:10": {
       "questID:3": 334,
       "preRequisites:11": [
         47
@@ -18129,7 +18324,7 @@
         }
       }
     },
-    "352:10": {
+    "356:10": {
       "questID:3": 335,
       "preRequisites:11": [
         55
@@ -18219,7 +18414,7 @@
         }
       }
     },
-    "353:10": {
+    "357:10": {
       "questID:3": 336,
       "preRequisites:11": [
         249
@@ -18309,7 +18504,7 @@
         }
       }
     },
-    "354:10": {
+    "358:10": {
       "questID:3": 339,
       "preRequisites:11": [
         317
@@ -18459,7 +18654,66 @@
         }
       }
     },
-    "355:10": {
+    "359:10": {
+      "questID:3": 396,
+      "preRequisites:11": [
+        332
+      ],
+      "preRequisiteTypes:7": [
+        0
+      ],
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "More than a Stone",
+          "desc:8": "Whatever Silent's Gems makes of its own gems works with these too: blocks and supercharged blocks, glass, bricks, shards, and lamps that listen to redstone.\n\nA block of any of them is the heart of a chaos gem or a gem teleporter. Those come in the colour that is closest to your gem.",
+          "icon:10": {
+            "id:8": "craftvillecore:gem_block_atum",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          },
+          "ismain:1": 0,
+          "visibility:8": "ALWAYS",
+          "autoclaim:1": 0,
+          "questlogic:8": "AND",
+          "tasklogic:8": "AND",
+          "lockedprogress:1": 0
+        }
+      },
+      "tasks:9": {
+        "0:10": {
+          "taskID:8": "bq_standard:retrieval",
+          "index:3": 0,
+          "partialMatch:1": 1,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 0,
+          "autoConsume:1": 0,
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "craftvillecore:gem_block_atum",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            },
+            "1:10": {
+              "id:8": "craftvillecore:gem_glass_atum",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            },
+            "2:10": {
+              "id:8": "craftvillecore:gem_lamp_atum",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {}
+    },
+    "360:10": {
       "questID:3": 340,
       "preRequisites:11": [
         337,
@@ -18520,7 +18774,7 @@
         }
       }
     },
-    "356:10": {
+    "361:10": {
       "questID:3": 260,
       "preRequisites:11": [
         0
@@ -18567,7 +18821,7 @@
       },
       "rewards:9": {}
     },
-    "357:10": {
+    "362:10": {
       "questID:3": 261,
       "preRequisites:11": [
         260
@@ -18614,7 +18868,7 @@
       },
       "rewards:9": {}
     },
-    "358:10": {
+    "363:10": {
       "questID:3": 262,
       "preRequisites:11": [
         260
@@ -18661,7 +18915,7 @@
       },
       "rewards:9": {}
     },
-    "359:10": {
+    "364:10": {
       "questID:3": 263,
       "preRequisites:11": [
         264
@@ -18708,7 +18962,7 @@
       },
       "rewards:9": {}
     },
-    "360:10": {
+    "365:10": {
       "questID:3": 264,
       "preRequisites:11": [
         261,
@@ -18763,7 +19017,7 @@
       },
       "rewards:9": {}
     },
-    "361:10": {
+    "366:10": {
       "questID:3": 265,
       "preRequisites:11": [
         0
@@ -18810,7 +19064,7 @@
       },
       "rewards:9": {}
     },
-    "362:10": {
+    "367:10": {
       "questID:3": 266,
       "preRequisites:11": [
         265
@@ -18857,7 +19111,7 @@
       },
       "rewards:9": {}
     },
-    "363:10": {
+    "368:10": {
       "questID:3": 267,
       "preRequisites:11": [
         0
@@ -18904,7 +19158,7 @@
       },
       "rewards:9": {}
     },
-    "364:10": {
+    "369:10": {
       "questID:3": 268,
       "preRequisites:11": [
         267
@@ -18957,7 +19211,7 @@
       },
       "rewards:9": {}
     },
-    "365:10": {
+    "370:10": {
       "questID:3": 269,
       "preRequisites:11": [
         267
@@ -19004,7 +19258,7 @@
       },
       "rewards:9": {}
     },
-    "366:10": {
+    "371:10": {
       "questID:3": 270,
       "preRequisites:11": [
         269
@@ -19057,7 +19311,7 @@
       },
       "rewards:9": {}
     },
-    "367:10": {
+    "372:10": {
       "questID:3": 271,
       "preRequisites:11": [
         268
@@ -19104,7 +19358,7 @@
       },
       "rewards:9": {}
     },
-    "368:10": {
+    "373:10": {
       "questID:3": 272,
       "preRequisites:11": [
         0
@@ -19151,7 +19405,7 @@
       },
       "rewards:9": {}
     },
-    "369:10": {
+    "374:10": {
       "questID:3": 273,
       "preRequisites:11": [
         272
@@ -19204,7 +19458,7 @@
       },
       "rewards:9": {}
     },
-    "370:10": {
+    "375:10": {
       "questID:3": 274,
       "preRequisites:11": [
         272
@@ -19270,7 +19524,7 @@
         }
       }
     },
-    "371:10": {
+    "376:10": {
       "questID:3": 275,
       "preRequisites:11": [
         274
@@ -19323,7 +19577,7 @@
       },
       "rewards:9": {}
     },
-    "372:10": {
+    "377:10": {
       "questID:3": 276,
       "preRequisites:11": [
         275
@@ -19370,7 +19624,7 @@
       },
       "rewards:9": {}
     },
-    "373:10": {
+    "378:10": {
       "questID:3": 277,
       "preRequisites:11": [
         272
@@ -19417,7 +19671,7 @@
       },
       "rewards:9": {}
     },
-    "374:10": {
+    "379:10": {
       "questID:3": 278,
       "preRequisites:11": [
         274
@@ -19464,7 +19718,7 @@
       },
       "rewards:9": {}
     },
-    "375:10": {
+    "380:10": {
       "questID:3": 62,
       "preRequisites:11": [
         0
@@ -19511,7 +19765,7 @@
       },
       "rewards:9": {}
     },
-    "376:10": {
+    "381:10": {
       "questID:3": 63,
       "preRequisites:11": [
         0
@@ -19571,7 +19825,7 @@
         }
       }
     },
-    "377:10": {
+    "382:10": {
       "questID:3": 64,
       "preRequisites:11": [
         0
@@ -19618,7 +19872,7 @@
       },
       "rewards:9": {}
     },
-    "378:10": {
+    "383:10": {
       "questID:3": 65,
       "preRequisites:11": [
         0
@@ -19665,7 +19919,7 @@
       },
       "rewards:9": {}
     },
-    "379:10": {
+    "384:10": {
       "questID:3": 66,
       "preRequisites:11": [
         0
@@ -19712,7 +19966,7 @@
       },
       "rewards:9": {}
     },
-    "380:10": {
+    "385:10": {
       "questID:3": 67,
       "preRequisites:11": [
         0
@@ -19759,7 +20013,7 @@
       },
       "rewards:9": {}
     },
-    "381:10": {
+    "386:10": {
       "questID:3": 68,
       "preRequisites:11": [
         0
@@ -19806,7 +20060,7 @@
       },
       "rewards:9": {}
     },
-    "382:10": {
+    "387:10": {
       "questID:3": 69,
       "preRequisites:11": [
         0
@@ -19853,7 +20107,7 @@
       },
       "rewards:9": {}
     },
-    "383:10": {
+    "388:10": {
       "questID:3": 70,
       "preRequisites:11": [
         3
@@ -19913,7 +20167,7 @@
         }
       }
     },
-    "384:10": {
+    "389:10": {
       "questID:3": 71,
       "preRequisites:11": [
         3
@@ -19960,7 +20214,7 @@
       },
       "rewards:9": {}
     },
-    "385:10": {
+    "390:10": {
       "questID:3": 72,
       "preRequisites:11": [
         3
@@ -20007,7 +20261,7 @@
       },
       "rewards:9": {}
     },
-    "386:10": {
+    "391:10": {
       "questID:3": 73,
       "preRequisites:11": [
         3
@@ -20054,7 +20308,7 @@
       },
       "rewards:9": {}
     },
-    "387:10": {
+    "392:10": {
       "questID:3": 74,
       "preRequisites:11": [
         3
@@ -20101,7 +20355,7 @@
       },
       "rewards:9": {}
     },
-    "388:10": {
+    "393:10": {
       "questID:3": 75,
       "preRequisites:11": [
         4
@@ -20135,7 +20389,7 @@
       },
       "rewards:9": {}
     },
-    "389:10": {
+    "394:10": {
       "questID:3": 76,
       "preRequisites:11": [
         10
@@ -20182,7 +20436,7 @@
       },
       "rewards:9": {}
     },
-    "390:10": {
+    "395:10": {
       "questID:3": 77,
       "preRequisites:11": [
         3
@@ -20229,7 +20483,7 @@
       },
       "rewards:9": {}
     },
-    "391:10": {
+    "396:10": {
       "questID:3": 78,
       "preRequisites:11": [
         3
@@ -20284,169 +20538,169 @@
       "quests:9": {
         "0:10": {
           "id:3": 0,
-          "x:3": -18,
-          "y:3": 72,
+          "x:3": 286,
+          "y:3": 163,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
         "1:10": {
           "id:3": 1,
-          "x:3": 48,
-          "y:3": 48,
+          "x:3": 368,
+          "y:3": 180,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "2:10": {
           "id:3": 305,
-          "x:3": 42,
-          "y:3": -18,
+          "x:3": 210,
+          "y:3": 163,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
         "3:10": {
           "id:3": 306,
-          "x:3": 102,
-          "y:3": -18,
+          "x:3": 134,
+          "y:3": 163,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
         "4:10": {
           "id:3": 307,
-          "x:3": 162,
-          "y:3": -18,
+          "x:3": 58,
+          "y:3": 163,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
         "5:10": {
           "id:3": 308,
-          "x:3": 228,
-          "y:3": -12,
+          "x:3": -12,
+          "y:3": 169,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "6:10": {
           "id:3": 309,
-          "x:3": 222,
-          "y:3": 142,
+          "x:3": 590,
+          "y:3": 182,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
         "7:10": {
           "id:3": 310,
-          "x:3": 282,
-          "y:3": 142,
+          "x:3": 666,
+          "y:3": 182,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
         "8:10": {
           "id:3": 2,
-          "x:3": 42,
-          "y:3": 162,
+          "x:3": 362,
+          "y:3": 111,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
         "9:10": {
           "id:3": 3,
-          "x:3": 102,
-          "y:3": 262,
+          "x:3": 438,
+          "y:3": 218,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
         "10:10": {
           "id:3": 4,
-          "x:3": 168,
-          "y:3": 328,
+          "x:3": 520,
+          "y:3": 93,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "11:10": {
           "id:3": 5,
-          "x:3": 228,
-          "y:3": 358,
+          "x:3": 596,
+          "y:3": 124,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "12:10": {
           "id:3": 6,
-          "x:3": 288,
-          "y:3": 358,
+          "x:3": 672,
+          "y:3": 124,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "13:10": {
           "id:3": 7,
-          "x:3": 162,
-          "y:3": 202,
+          "x:3": 514,
+          "y:3": 244,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
         "14:10": {
           "id:3": 11,
-          "x:3": 168,
-          "y:3": 388,
+          "x:3": 520,
+          "y:3": 314,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "15:10": {
           "id:3": 12,
-          "x:3": 162,
-          "y:3": 142,
+          "x:3": 514,
+          "y:3": 182,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
         "16:10": {
           "id:3": 13,
-          "x:3": 168,
-          "y:3": 268,
+          "x:3": 520,
+          "y:3": 356,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "17:10": {
           "id:3": 79,
-          "x:3": 42,
-          "y:3": 82,
+          "x:3": 362,
+          "y:3": 216,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
         "18:10": {
           "id:3": 80,
-          "x:3": 108,
-          "y:3": 68,
+          "x:3": 444,
+          "y:3": 9,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "19:10": {
           "id:3": 81,
-          "x:3": 222,
-          "y:3": 292,
+          "x:3": 590,
+          "y:3": 56,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
         "20:10": {
           "id:3": 82,
-          "x:3": 168,
-          "y:3": 88,
+          "x:3": 520,
+          "y:3": 30,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "21:10": {
           "id:3": 83,
-          "x:3": 288,
-          "y:3": 298,
+          "x:3": 672,
+          "y:3": 62,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "22:10": {
           "id:3": 90,
-          "x:3": 222,
-          "y:3": 202,
+          "x:3": 590,
+          "y:3": 244,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
         "23:10": {
           "id:3": 99,
-          "x:3": 168,
-          "y:3": 48,
+          "x:3": 520,
+          "y:3": -12,
           "sizeX:3": 24,
           "sizeY:3": 24
         }
@@ -20472,182 +20726,182 @@
         "0:10": {
           "id:3": 312,
           "x:3": -18,
-          "y:3": 57,
+          "y:3": 124,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
         "1:10": {
           "id:3": 331,
-          "x:3": 42,
-          "y:3": 57,
+          "x:3": 58,
+          "y:3": 124,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
         "2:10": {
           "id:3": 311,
-          "x:3": 102,
-          "y:3": 57,
+          "x:3": 134,
+          "y:3": 124,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
         "3:10": {
           "id:3": 313,
-          "x:3": 162,
-          "y:3": 27,
+          "x:3": 210,
+          "y:3": 92,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
         "4:10": {
           "id:3": 8,
-          "x:3": 162,
-          "y:3": 87,
+          "x:3": 210,
+          "y:3": 155,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
         "5:10": {
           "id:3": 9,
-          "x:3": 348,
-          "y:3": 38,
+          "x:3": 444,
+          "y:3": 40,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "6:10": {
           "id:3": 10,
-          "x:3": 162,
-          "y:3": 127,
+          "x:3": 210,
+          "y:3": 197,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
         "7:10": {
           "id:3": 14,
-          "x:3": 48,
-          "y:3": 123,
+          "x:3": 824,
+          "y:3": 141,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "8:10": {
           "id:3": 84,
-          "x:3": -18,
-          "y:3": 117,
+          "x:3": 742,
+          "y:3": 135,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
         "9:10": {
           "id:3": 85,
-          "x:3": 222,
-          "y:3": 117,
+          "x:3": 286,
+          "y:3": 124,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
         "10:10": {
           "id:3": 86,
-          "x:3": 282,
-          "y:3": 117,
+          "x:3": 362,
+          "y:3": 124,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
         "11:10": {
           "id:3": 87,
-          "x:3": 342,
-          "y:3": 142,
+          "x:3": 438,
+          "y:3": 150,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
         "12:10": {
           "id:3": 88,
-          "x:3": 348,
-          "y:3": 208,
+          "x:3": 444,
+          "y:3": 219,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "13:10": {
           "id:3": 89,
-          "x:3": 408,
-          "y:3": 148,
+          "x:3": 520,
+          "y:3": 156,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "14:10": {
           "id:3": 91,
-          "x:3": 402,
-          "y:3": 82,
+          "x:3": 514,
+          "y:3": 87,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
         "15:10": {
           "id:3": 92,
-          "x:3": 228,
-          "y:3": 63,
+          "x:3": 292,
+          "y:3": 193,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "16:10": {
           "id:3": 93,
-          "x:3": 408,
-          "y:3": 28,
+          "x:3": 520,
+          "y:3": 30,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "17:10": {
           "id:3": 94,
-          "x:3": 468,
-          "y:3": 88,
+          "x:3": 596,
+          "y:3": 93,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "18:10": {
           "id:3": 95,
-          "x:3": 528,
-          "y:3": 118,
+          "x:3": 672,
+          "y:3": 62,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "19:10": {
           "id:3": 96,
-          "x:3": 588,
-          "y:3": 98,
+          "x:3": 748,
+          "y:3": 45,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "20:10": {
           "id:3": 97,
-          "x:3": 588,
-          "y:3": 178,
+          "x:3": 786,
+          "y:3": 45,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "21:10": {
           "id:3": 98,
-          "x:3": 408,
-          "y:3": 208,
+          "x:3": 520,
+          "y:3": 219,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "22:10": {
           "id:3": 100,
-          "x:3": 408,
+          "x:3": 520,
           "y:3": -12,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "23:10": {
           "id:3": 101,
-          "x:3": 528,
-          "y:3": 58,
+          "x:3": 672,
+          "y:3": 124,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "24:10": {
           "id:3": 102,
-          "x:3": 588,
-          "y:3": 138,
+          "x:3": 748,
+          "y:3": 78,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "25:10": {
           "id:3": 103,
-          "x:3": 588,
-          "y:3": 58,
+          "x:3": 786,
+          "y:3": 78,
           "sizeX:3": 24,
           "sizeY:3": 24
         }
@@ -20673,147 +20927,147 @@
         "0:10": {
           "id:3": 15,
           "x:3": -12,
-          "y:3": 158,
+          "y:3": 166,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "1:10": {
           "id:3": 16,
-          "x:3": 48,
-          "y:3": 158,
+          "x:3": 64,
+          "y:3": 166,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "2:10": {
           "id:3": 17,
-          "x:3": 108,
-          "y:3": 18,
+          "x:3": 140,
+          "y:3": 20,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "3:10": {
           "id:3": 111,
-          "x:3": 168,
+          "x:3": 216,
           "y:3": -12,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "4:10": {
           "id:3": 280,
-          "x:3": 168,
-          "y:3": 88,
+          "x:3": 216,
+          "y:3": 93,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "5:10": {
           "id:3": 281,
-          "x:3": 162,
-          "y:3": 42,
+          "x:3": 210,
+          "y:3": 45,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
         "6:10": {
           "id:3": 282,
-          "x:3": 228,
-          "y:3": 18,
+          "x:3": 292,
+          "y:3": 20,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "7:10": {
           "id:3": 288,
-          "x:3": 222,
-          "y:3": 72,
+          "x:3": 286,
+          "y:3": 76,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
         "8:10": {
           "id:3": 18,
-          "x:3": 108,
-          "y:3": 118,
+          "x:3": 140,
+          "y:3": 124,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "9:10": {
           "id:3": 19,
-          "x:3": 282,
-          "y:3": 72,
+          "x:3": 362,
+          "y:3": 76,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
         "10:10": {
           "id:3": 20,
-          "x:3": 108,
-          "y:3": 238,
+          "x:3": 140,
+          "y:3": 250,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "11:10": {
           "id:3": 21,
-          "x:3": 108,
-          "y:3": 178,
+          "x:3": 140,
+          "y:3": 314,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "12:10": {
           "id:3": 104,
-          "x:3": 108,
-          "y:3": 78,
+          "x:3": 140,
+          "y:3": 82,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "13:10": {
           "id:3": 105,
-          "x:3": 102,
-          "y:3": 292,
+          "x:3": 134,
+          "y:3": 182,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
         "14:10": {
           "id:3": 106,
-          "x:3": 162,
-          "y:3": 292,
+          "x:3": 210,
+          "y:3": 182,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
         "15:10": {
           "id:3": 107,
-          "x:3": 222,
-          "y:3": 312,
+          "x:3": 286,
+          "y:3": 160,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
         "16:10": {
           "id:3": 108,
-          "x:3": 168,
-          "y:3": 238,
+          "x:3": 216,
+          "y:3": 250,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "17:10": {
           "id:3": 109,
-          "x:3": 168,
-          "y:3": 178,
+          "x:3": 216,
+          "y:3": 314,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "18:10": {
           "id:3": 110,
-          "x:3": 228,
-          "y:3": 178,
+          "x:3": 292,
+          "y:3": 314,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "19:10": {
           "id:3": 112,
-          "x:3": 348,
-          "y:3": 78,
+          "x:3": 444,
+          "y:3": 82,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "20:10": {
           "id:3": 113,
-          "x:3": 228,
-          "y:3": 278,
+          "x:3": 292,
+          "y:3": 208,
           "sizeX:3": 24,
           "sizeY:3": 24
         }
@@ -20838,274 +21092,281 @@
       "quests:9": {
         "0:10": {
           "id:3": 22,
-          "x:3": -18,
-          "y:3": 12,
+          "x:3": 514,
+          "y:3": 14,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
         "1:10": {
           "id:3": 23,
-          "x:3": -18,
-          "y:3": 277,
+          "x:3": 286,
+          "y:3": 148,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
         "2:10": {
           "id:3": 24,
-          "x:3": 102,
-          "y:3": 422,
+          "x:3": 134,
+          "y:3": 68,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
         "3:10": {
           "id:3": 25,
-          "x:3": 48,
-          "y:3": 138,
+          "x:3": 368,
+          "y:3": 114,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "4:10": {
           "id:3": 26,
-          "x:3": 102,
-          "y:3": 132,
+          "x:3": 438,
+          "y:3": 108,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
         "5:10": {
           "id:3": 27,
-          "x:3": 108,
-          "y:3": 488,
+          "x:3": 824,
+          "y:3": 240,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "6:10": {
           "id:3": 28,
-          "x:3": 48,
-          "y:3": 198,
+          "x:3": 368,
+          "y:3": 177,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "7:10": {
           "id:3": 29,
-          "x:3": 48,
-          "y:3": 358,
+          "x:3": 406,
+          "y:3": 177,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "8:10": {
           "id:3": 30,
-          "x:3": 42,
-          "y:3": 292,
+          "x:3": 210,
+          "y:3": 228,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
         "9:10": {
           "id:3": 292,
-          "x:3": 108,
-          "y:3": 368,
+          "x:3": 140,
+          "y:3": 257,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "10:10": {
           "id:3": 293,
-          "x:3": 102,
-          "y:3": 222,
+          "x:3": 134,
+          "y:3": 188,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
         "11:10": {
           "id:3": 294,
-          "x:3": 102,
-          "y:3": 322,
+          "x:3": 96,
+          "y:3": 251,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
         "12:10": {
           "id:3": 295,
-          "x:3": 102,
-          "y:3": 282,
+          "x:3": 134,
+          "y:3": 284,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
         "13:10": {
           "id:3": 296,
-          "x:3": 162,
-          "y:3": 222,
+          "x:3": 58,
+          "y:3": 188,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
         "14:10": {
           "id:3": 114,
-          "x:3": -18,
-          "y:3": 512,
+          "x:3": 666,
+          "y:3": 265,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
         "15:10": {
           "id:3": 115,
-          "x:3": 42,
-          "y:3": 482,
+          "x:3": 742,
+          "y:3": 234,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
         "16:10": {
           "id:3": 116,
-          "x:3": 48,
-          "y:3": 18,
+          "x:3": 596,
+          "y:3": 20,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "17:10": {
           "id:3": 117,
-          "x:3": 48,
-          "y:3": 548,
+          "x:3": 748,
+          "y:3": 303,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "18:10": {
           "id:3": 118,
-          "x:3": 102,
-          "y:3": 12,
+          "x:3": 666,
+          "y:3": 14,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
         "19:10": {
           "id:3": 119,
-          "x:3": 42,
-          "y:3": 422,
+          "x:3": 210,
+          "y:3": 68,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
         "20:10": {
           "id:3": 120,
-          "x:3": 168,
-          "y:3": 168,
+          "x:3": 520,
+          "y:3": 146,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "21:10": {
           "id:3": 121,
-          "x:3": 228,
-          "y:3": 168,
+          "x:3": 596,
+          "y:3": 146,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "22:10": {
           "id:3": 122,
-          "x:3": 168,
-          "y:3": 308,
+          "x:3": 64,
+          "y:3": 97,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "23:10": {
           "id:3": 123,
-          "x:3": 168,
-          "y:3": 368,
+          "x:3": 64,
+          "y:3": 34,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "24:10": {
           "id:3": 124,
-          "x:3": 348,
-          "y:3": 198,
+          "x:3": 748,
+          "y:3": 114,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "25:10": {
           "id:3": 283,
-          "x:3": 408,
-          "y:3": 138,
+          "x:3": 824,
+          "y:3": 177,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "26:10": {
-          "id:3": 125,
-          "x:3": 342,
-          "y:3": 132,
+          "id:3": 392,
+          "x:3": 362,
+          "y:3": 205,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
         "27:10": {
-          "id:3": 126,
-          "x:3": 228,
-          "y:3": 368,
-          "sizeX:3": 24,
-          "sizeY:3": 24
+          "id:3": 125,
+          "x:3": 742,
+          "y:3": 171,
+          "sizeX:3": 36,
+          "sizeY:3": 36
         },
         "28:10": {
-          "id:3": 127,
-          "x:3": 288,
-          "y:3": 168,
+          "id:3": 126,
+          "x:3": -12,
+          "y:3": 34,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "29:10": {
-          "id:3": 128,
-          "x:3": 168,
-          "y:3": 108,
+          "id:3": 127,
+          "x:3": 672,
+          "y:3": 146,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "30:10": {
-          "id:3": 129,
-          "x:3": 168,
-          "y:3": 48,
+          "id:3": 128,
+          "x:3": 520,
+          "y:3": 82,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "31:10": {
-          "id:3": 130,
-          "x:3": 228,
-          "y:3": 68,
+          "id:3": 129,
+          "x:3": 748,
+          "y:3": 51,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "32:10": {
-          "id:3": 131,
-          "x:3": 168,
-          "y:3": -12,
+          "id:3": 130,
+          "x:3": 824,
+          "y:3": 30,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "33:10": {
-          "id:3": 132,
-          "x:3": 228,
-          "y:3": 28,
+          "id:3": 131,
+          "x:3": 748,
+          "y:3": -12,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "34:10": {
-          "id:3": 133,
-          "x:3": 168,
-          "y:3": 508,
+          "id:3": 132,
+          "x:3": 824,
+          "y:3": 72,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "35:10": {
-          "id:3": 134,
-          "x:3": 168,
-          "y:3": 428,
+          "id:3": 133,
+          "x:3": 26,
+          "y:3": 97,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "36:10": {
-          "id:3": 135,
-          "x:3": 48,
-          "y:3": 238,
+          "id:3": 134,
+          "x:3": -12,
+          "y:3": 97,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "37:10": {
-          "id:3": 136,
-          "x:3": 168,
-          "y:3": 468,
+          "id:3": 135,
+          "x:3": 406,
+          "y:3": 211,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "38:10": {
+          "id:3": 136,
+          "x:3": 64,
+          "y:3": 131,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "39:10": {
           "id:3": 137,
-          "x:3": 168,
-          "y:3": 548,
+          "x:3": 26,
+          "y:3": 131,
           "sizeX:3": 24,
           "sizeY:3": 24
         }
@@ -21131,196 +21392,210 @@
         "0:10": {
           "id:3": 31,
           "x:3": -18,
-          "y:3": 44,
+          "y:3": 221,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
         "1:10": {
           "id:3": 32,
-          "x:3": 288,
-          "y:3": -2,
+          "x:3": 368,
+          "y:3": 282,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "2:10": {
           "id:3": 33,
-          "x:3": 102,
-          "y:3": 64,
+          "x:3": 134,
+          "y:3": 242,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
         "3:10": {
           "id:3": 34,
-          "x:3": 162,
-          "y:3": 147,
+          "x:3": 210,
+          "y:3": 155,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
         "4:10": {
           "id:3": 35,
-          "x:3": 168,
-          "y:3": -12,
+          "x:3": 216,
+          "y:3": 334,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "5:10": {
           "id:3": 40,
-          "x:3": 228,
-          "y:3": 258,
+          "x:3": 292,
+          "y:3": 51,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "6:10": {
           "id:3": 138,
-          "x:3": -18,
-          "y:3": 184,
+          "x:3": 514,
+          "y:3": 14,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
         "7:10": {
           "id:3": 139,
-          "x:3": 48,
-          "y:3": 220,
+          "x:3": 596,
+          "y:3": -12,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "8:10": {
           "id:3": 140,
-          "x:3": 48,
-          "y:3": 0,
+          "x:3": 64,
+          "y:3": 174,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "9:10": {
           "id:3": 141,
-          "x:3": 108,
-          "y:3": 220,
+          "x:3": 672,
+          "y:3": -12,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "10:10": {
           "id:3": 142,
-          "x:3": 48,
-          "y:3": 160,
+          "x:3": 596,
+          "y:3": 51,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "11:10": {
           "id:3": 143,
-          "x:3": 42,
-          "y:3": 94,
+          "x:3": 58,
+          "y:3": 273,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
         "12:10": {
           "id:3": 144,
-          "x:3": 48,
-          "y:3": 40,
+          "x:3": 64,
+          "y:3": 216,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "13:10": {
           "id:3": 145,
-          "x:3": 288,
-          "y:3": 98,
-          "sizeX:3": 24,
-          "sizeY:3": 24
+          "x:3": 362,
+          "y:3": 213,
+          "sizeX:3": 36,
+          "sizeY:3": 36
         },
         "14:10": {
           "id:3": 146,
-          "x:3": 348,
-          "y:3": 98,
-          "sizeX:3": 24,
-          "sizeY:3": 24
+          "x:3": 438,
+          "y:3": 213,
+          "sizeX:3": 36,
+          "sizeY:3": 36
         },
         "15:10": {
           "id:3": 147,
-          "x:3": 408,
-          "y:3": 98,
-          "sizeX:3": 24,
-          "sizeY:3": 24
+          "x:3": 514,
+          "y:3": 213,
+          "sizeX:3": 36,
+          "sizeY:3": 36
         },
         "16:10": {
-          "id:3": 148,
-          "x:3": 468,
-          "y:3": 98,
-          "sizeX:3": 24,
-          "sizeY:3": 24
+          "id:3": 393,
+          "x:3": 590,
+          "y:3": 244,
+          "sizeX:3": 36,
+          "sizeY:3": 36
         },
         "17:10": {
-          "id:3": 149,
-          "x:3": 228,
-          "y:3": 48,
-          "sizeX:3": 24,
-          "sizeY:3": 24
+          "id:3": 394,
+          "x:3": 666,
+          "y:3": 244,
+          "sizeX:3": 36,
+          "sizeY:3": 36
         },
         "18:10": {
-          "id:3": 150,
-          "x:3": 222,
-          "y:3": 172,
-          "sizeX:3": 36,
-          "sizeY:3": 36
+          "id:3": 148,
+          "x:3": 596,
+          "y:3": 188,
+          "sizeX:3": 24,
+          "sizeY:3": 24
         },
         "19:10": {
-          "id:3": 151,
-          "x:3": 282,
-          "y:3": 152,
+          "id:3": 149,
+          "x:3": 292,
+          "y:3": 272,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "20:10": {
+          "id:3": 150,
+          "x:3": 286,
+          "y:3": 129,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
-        "20:10": {
-          "id:3": 152,
-          "x:3": 288,
-          "y:3": 38,
-          "sizeX:3": 24,
-          "sizeY:3": 24
-        },
         "21:10": {
-          "id:3": 153,
-          "x:3": 228,
-          "y:3": -12,
-          "sizeX:3": 24,
-          "sizeY:3": 24
+          "id:3": 151,
+          "x:3": 362,
+          "y:3": 150,
+          "sizeX:3": 36,
+          "sizeY:3": 36
         },
         "22:10": {
-          "id:3": 154,
-          "x:3": 108,
-          "y:3": 130,
+          "id:3": 152,
+          "x:3": 368,
+          "y:3": 324,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "23:10": {
-          "id:3": 173,
-          "x:3": 288,
-          "y:3": 198,
+          "id:3": 153,
+          "x:3": 292,
+          "y:3": 334,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "24:10": {
-          "id:3": 174,
-          "x:3": 288,
-          "y:3": 258,
+          "id:3": 154,
+          "x:3": 140,
+          "y:3": 311,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "25:10": {
-          "id:3": 175,
-          "x:3": 348,
-          "y:3": 288,
+          "id:3": 173,
+          "x:3": 368,
+          "y:3": 114,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "26:10": {
-          "id:3": 176,
-          "x:3": 348,
-          "y:3": 228,
+          "id:3": 174,
+          "x:3": 368,
+          "y:3": 51,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "27:10": {
+          "id:3": 175,
+          "x:3": 444,
+          "y:3": 82,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "28:10": {
+          "id:3": 176,
+          "x:3": 444,
+          "y:3": 20,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "29:10": {
           "id:3": 177,
-          "x:3": 408,
-          "y:3": 288,
+          "x:3": 520,
+          "y:3": 82,
           "sizeX:3": 24,
           "sizeY:3": 24
         }
@@ -21345,218 +21620,218 @@
       "quests:9": {
         "0:10": {
           "id:3": 36,
-          "x:3": -18,
-          "y:3": 182,
+          "x:3": 96,
+          "y:3": 192,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
         "1:10": {
           "id:3": 37,
-          "x:3": 48,
-          "y:3": -12,
+          "x:3": 178,
+          "y:3": 72,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "2:10": {
           "id:3": 38,
-          "x:3": 108,
-          "y:3": -12,
+          "x:3": 254,
+          "y:3": 72,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "3:10": {
           "id:3": 39,
-          "x:3": 48,
-          "y:3": 268,
+          "x:3": 178,
+          "y:3": 324,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "4:10": {
           "id:3": 155,
-          "x:3": 42,
-          "y:3": 322,
+          "x:3": 172,
+          "y:3": 3,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
         "5:10": {
           "id:3": 156,
-          "x:3": 42,
-          "y:3": 102,
+          "x:3": 172,
+          "y:3": 192,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
         "6:10": {
           "id:3": 286,
-          "x:3": 102,
-          "y:3": 102,
+          "x:3": 248,
+          "y:3": 192,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
         "7:10": {
           "id:3": 41,
-          "x:3": 162,
-          "y:3": 102,
+          "x:3": 324,
+          "y:3": 192,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
         "8:10": {
           "id:3": 178,
-          "x:3": 222,
-          "y:3": 102,
+          "x:3": 400,
+          "y:3": 192,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
         "9:10": {
           "id:3": 297,
-          "x:3": 282,
-          "y:3": 42,
+          "x:3": 476,
+          "y:3": 129,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
         "10:10": {
           "id:3": 298,
-          "x:3": 282,
-          "y:3": 162,
+          "x:3": 476,
+          "y:3": 255,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
         "11:10": {
           "id:3": 179,
-          "x:3": 282,
-          "y:3": 102,
+          "x:3": 476,
+          "y:3": 192,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
         "12:10": {
           "id:3": 289,
-          "x:3": 342,
-          "y:3": 102,
+          "x:3": 552,
+          "y:3": 192,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
         "13:10": {
           "id:3": 290,
-          "x:3": 402,
-          "y:3": 102,
+          "x:3": 628,
+          "y:3": 192,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
         "14:10": {
           "id:3": 291,
-          "x:3": 462,
-          "y:3": 102,
+          "x:3": 704,
+          "y:3": 192,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
         "15:10": {
           "id:3": 157,
-          "x:3": 42,
-          "y:3": 42,
+          "x:3": 20,
+          "y:3": 175,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
         "16:10": {
           "id:3": 158,
-          "x:3": 168,
-          "y:3": 328,
+          "x:3": 330,
+          "y:3": 9,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "17:10": {
           "id:3": 159,
-          "x:3": 108,
-          "y:3": 328,
+          "x:3": 254,
+          "y:3": 9,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "18:10": {
           "id:3": 160,
-          "x:3": 228,
-          "y:3": 348,
+          "x:3": 406,
+          "y:3": 30,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "19:10": {
           "id:3": 161,
-          "x:3": 228,
-          "y:3": 308,
+          "x:3": 406,
+          "y:3": -12,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "20:10": {
           "id:3": 162,
-          "x:3": 48,
-          "y:3": 208,
+          "x:3": -12,
+          "y:3": 181,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "21:10": {
           "id:3": 163,
-          "x:3": 102,
-          "y:3": 42,
+          "x:3": 248,
+          "y:3": 129,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
         "22:10": {
           "id:3": 164,
-          "x:3": 168,
-          "y:3": -12,
+          "x:3": 330,
+          "y:3": 72,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "23:10": {
           "id:3": 165,
-          "x:3": 108,
-          "y:3": 268,
+          "x:3": 254,
+          "y:3": 324,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "24:10": {
           "id:3": 166,
-          "x:3": 108,
-          "y:3": 168,
+          "x:3": 254,
+          "y:3": 261,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "25:10": {
           "id:3": 167,
-          "x:3": 168,
-          "y:3": 168,
+          "x:3": 330,
+          "y:3": 261,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "26:10": {
           "id:3": 168,
-          "x:3": 228,
-          "y:3": 168,
+          "x:3": 406,
+          "y:3": 261,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "27:10": {
           "id:3": 169,
-          "x:3": 48,
-          "y:3": 168,
+          "x:3": 26,
+          "y:3": 215,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "28:10": {
           "id:3": 170,
           "x:3": -12,
-          "y:3": 448,
+          "y:3": 450,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "29:10": {
           "id:3": 171,
-          "x:3": 48,
-          "y:3": 388,
+          "x:3": 178,
+          "y:3": 387,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "30:10": {
           "id:3": 172,
-          "x:3": 108,
-          "y:3": 388,
+          "x:3": 254,
+          "y:3": 387,
           "sizeX:3": 24,
           "sizeY:3": 24
         }
@@ -21581,435 +21856,435 @@
       "quests:9": {
         "0:10": {
           "id:3": 284,
-          "x:3": -12,
+          "x:3": 900,
           "y:3": -12,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "1:10": {
           "id:3": 285,
-          "x:3": 48,
+          "x:3": 976,
           "y:3": -12,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "2:10": {
           "id:3": 42,
-          "x:3": -18,
-          "y:3": 523,
+          "x:3": 286,
+          "y:3": 285,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
         "3:10": {
           "id:3": 43,
-          "x:3": 42,
-          "y:3": 264,
+          "x:3": 362,
+          "y:3": 285,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
         "4:10": {
           "id:3": 44,
-          "x:3": 42,
-          "y:3": 782,
+          "x:3": 210,
+          "y:3": 246,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
         "5:10": {
           "id:3": 45,
-          "x:3": 102,
-          "y:3": 782,
+          "x:3": 134,
+          "y:3": 246,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
         "6:10": {
           "id:3": 46,
-          "x:3": 102,
-          "y:3": 212,
+          "x:3": 438,
+          "y:3": 171,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
         "7:10": {
           "id:3": 287,
-          "x:3": 102,
-          "y:3": 52,
+          "x:3": 438,
+          "y:3": 45,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
         "8:10": {
           "id:3": 47,
-          "x:3": 162,
-          "y:3": 52,
+          "x:3": 514,
+          "y:3": 45,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
         "9:10": {
           "id:3": 299,
-          "x:3": 222,
-          "y:3": -18,
+          "x:3": 590,
+          "y:3": 85,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
         "10:10": {
           "id:3": 300,
-          "x:3": 222,
-          "y:3": 42,
+          "x:3": 590,
+          "y:3": -12,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
         "11:10": {
           "id:3": 301,
-          "x:3": 282,
-          "y:3": -18,
+          "x:3": 666,
+          "y:3": 85,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
         "12:10": {
           "id:3": 302,
-          "x:3": 228,
-          "y:3": 128,
+          "x:3": 634,
+          "y:3": -6,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "13:10": {
           "id:3": 303,
-          "x:3": 228,
-          "y:3": 88,
+          "x:3": 596,
+          "y:3": 28,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "14:10": {
           "id:3": 48,
-          "x:3": 228,
-          "y:3": 628,
+          "x:3": 596,
+          "y:3": 511,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "15:10": {
           "id:3": 49,
-          "x:3": 222,
-          "y:3": 332,
+          "x:3": 590,
+          "y:3": 331,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
         "16:10": {
           "id:3": 50,
-          "x:3": 108,
-          "y:3": -2,
+          "x:3": 444,
+          "y:3": -12,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "17:10": {
           "id:3": 51,
           "x:3": -12,
-          "y:3": 948,
+          "y:3": 679,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "18:10": {
           "id:3": 180,
-          "x:3": 42,
-          "y:3": 404,
+          "x:3": 210,
+          "y:3": 309,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
         "19:10": {
           "id:3": 181,
-          "x:3": 42,
-          "y:3": 324,
+          "x:3": 172,
+          "y:3": 309,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
         "20:10": {
           "id:3": 182,
-          "x:3": 108,
-          "y:3": 338,
+          "x:3": 444,
+          "y:3": 240,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "21:10": {
           "id:3": 183,
-          "x:3": 102,
-          "y:3": 412,
+          "x:3": 476,
+          "y:3": 234,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
         "22:10": {
           "id:3": 184,
-          "x:3": 102,
-          "y:3": 477,
+          "x:3": 438,
+          "y:3": 418,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
         "23:10": {
           "id:3": 185,
-          "x:3": 162,
-          "y:3": 332,
+          "x:3": 514,
+          "y:3": 331,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
         "24:10": {
           "id:3": 186,
-          "x:3": 162,
-          "y:3": 212,
+          "x:3": 514,
+          "y:3": 171,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
         "25:10": {
           "id:3": 187,
-          "x:3": 108,
-          "y:3": 378,
+          "x:3": 444,
+          "y:3": 274,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "26:10": {
           "id:3": 188,
-          "x:3": 162,
-          "y:3": 562,
+          "x:3": 514,
+          "y:3": 442,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
         "27:10": {
           "id:3": 189,
-          "x:3": 108,
-          "y:3": 543,
+          "x:3": 482,
+          "y:3": 274,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "28:10": {
           "id:3": 190,
-          "x:3": 168,
-          "y:3": 768,
+          "x:3": 64,
+          "y:3": 235,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "29:10": {
           "id:3": 191,
-          "x:3": 168,
-          "y:3": 728,
+          "x:3": 26,
+          "y:3": 235,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "30:10": {
           "id:3": 341,
-          "x:3": 228,
-          "y:3": 238,
+          "x:3": 596,
+          "y:3": 198,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "31:10": {
           "id:3": 342,
-          "x:3": 168,
-          "y:3": 808,
+          "x:3": -12,
+          "y:3": 235,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "32:10": {
           "id:3": 192,
-          "x:3": 102,
-          "y:3": 272,
+          "x:3": 438,
+          "y:3": 108,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
         "33:10": {
           "id:3": 193,
-          "x:3": 168,
-          "y:3": 278,
+          "x:3": 520,
+          "y:3": 114,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "34:10": {
           "id:3": 194,
-          "x:3": 102,
-          "y:3": 132,
+          "x:3": 438,
+          "y:3": 589,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
         "35:10": {
           "id:3": 195,
-          "x:3": 168,
-          "y:3": 888,
+          "x:3": 64,
+          "y:3": 268,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "36:10": {
           "id:3": 196,
-          "x:3": 168,
-          "y:3": 158,
+          "x:3": 520,
+          "y:3": 616,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "37:10": {
           "id:3": 197,
-          "x:3": 228,
-          "y:3": 198,
+          "x:3": 596,
+          "y:3": 156,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "38:10": {
           "id:3": 198,
-          "x:3": 48,
-          "y:3": 370,
+          "x:3": 216,
+          "y:3": 348,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "39:10": {
           "id:3": 199,
-          "x:3": 168,
-          "y:3": 118,
+          "x:3": 520,
+          "y:3": 574,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "40:10": {
           "id:3": 200,
-          "x:3": 288,
-          "y:3": 268,
+          "x:3": 672,
+          "y:3": 255,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "41:10": {
           "id:3": 201,
-          "x:3": 288,
-          "y:3": 388,
+          "x:3": 710,
+          "y:3": 255,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "42:10": {
           "id:3": 202,
-          "x:3": 168,
-          "y:3": 628,
+          "x:3": 520,
+          "y:3": 511,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "43:10": {
           "id:3": 203,
-          "x:3": 288,
-          "y:3": 168,
+          "x:3": 672,
+          "y:3": 385,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "44:10": {
           "id:3": 204,
-          "x:3": 348,
-          "y:3": 168,
+          "x:3": 748,
+          "y:3": 385,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "45:10": {
           "id:3": 205,
-          "x:3": 408,
-          "y:3": 168,
+          "x:3": 824,
+          "y:3": 385,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "46:10": {
           "id:3": 206,
-          "x:3": 468,
-          "y:3": 128,
+          "x:3": 900,
+          "y:3": 368,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "47:10": {
           "id:3": 207,
-          "x:3": 162,
-          "y:3": 842,
+          "x:3": 20,
+          "y:3": 262,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
         "48:10": {
           "id:3": 370,
-          "x:3": 222,
-          "y:3": 562,
+          "x:3": 590,
+          "y:3": 442,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
         "49:10": {
           "id:3": 371,
-          "x:3": 282,
-          "y:3": 562,
+          "x:3": 666,
+          "y:3": 442,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
         "50:10": {
           "id:3": 372,
-          "x:3": 168,
-          "y:3": 688,
+          "x:3": -12,
+          "y:3": 268,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "51:10": {
           "id:3": 373,
-          "x:3": 288,
-          "y:3": 468,
+          "x:3": 748,
+          "y:3": 255,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "52:10": {
           "id:3": 374,
-          "x:3": 288,
-          "y:3": 508,
+          "x:3": 672,
+          "y:3": 288,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "53:10": {
           "id:3": 375,
-          "x:3": 288,
-          "y:3": 428,
+          "x:3": 710,
+          "y:3": 288,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "54:10": {
           "id:3": 376,
-          "x:3": 288,
-          "y:3": 308,
+          "x:3": 748,
+          "y:3": 288,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "55:10": {
           "id:3": 377,
-          "x:3": 288,
-          "y:3": 348,
+          "x:3": 672,
+          "y:3": 322,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "56:10": {
           "id:3": 378,
-          "x:3": 288,
-          "y:3": 228,
+          "x:3": 710,
+          "y:3": 322,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "57:10": {
           "id:3": 379,
-          "x:3": 348,
-          "y:3": 568,
+          "x:3": 748,
+          "y:3": 448,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "58:10": {
           "id:3": 380,
-          "x:3": 288,
-          "y:3": 628,
+          "x:3": 672,
+          "y:3": 511,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "59:10": {
           "id:3": 381,
-          "x:3": 468,
-          "y:3": 168,
+          "x:3": 938,
+          "y:3": 368,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "60:10": {
           "id:3": 382,
-          "x:3": 468,
-          "y:3": 208,
+          "x:3": 900,
+          "y:3": 402,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "61:10": {
           "id:3": 208,
-          "x:3": 168,
-          "y:3": -2,
+          "x:3": 520,
+          "y:3": -12,
           "sizeX:3": 24,
           "sizeY:3": 24
         }
@@ -22034,217 +22309,217 @@
       "quests:9": {
         "0:10": {
           "id:3": 52,
-          "x:3": -12,
-          "y:3": 98,
+          "x:3": 596,
+          "y:3": 200,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "1:10": {
           "id:3": 53,
-          "x:3": 42,
-          "y:3": 62,
+          "x:3": 666,
+          "y:3": 194,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
         "2:10": {
           "id:3": 54,
-          "x:3": 222,
-          "y:3": 212,
+          "x:3": 286,
+          "y:3": -18,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
         "3:10": {
           "id:3": 55,
-          "x:3": 222,
-          "y:3": 72,
+          "x:3": 286,
+          "y:3": 121,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
         "4:10": {
           "id:3": 56,
-          "x:3": 288,
-          "y:3": 38,
+          "x:3": 368,
+          "y:3": 169,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "5:10": {
           "id:3": 57,
-          "x:3": 348,
-          "y:3": 58,
+          "x:3": 444,
+          "y:3": 148,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "6:10": {
           "id:3": 209,
           "x:3": -18,
-          "y:3": 252,
+          "y:3": 49,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
         "7:10": {
           "id:3": 210,
-          "x:3": 42,
-          "y:3": 192,
+          "x:3": 58,
+          "y:3": 112,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
         "8:10": {
           "id:3": 211,
-          "x:3": 42,
-          "y:3": 122,
+          "x:3": 514,
+          "y:3": 194,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
         "9:10": {
           "id:3": 212,
-          "x:3": 108,
-          "y:3": 88,
+          "x:3": 748,
+          "y:3": 221,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "10:10": {
           "id:3": 213,
-          "x:3": 102,
-          "y:3": 142,
+          "x:3": 134,
+          "y:3": 60,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
         "11:10": {
           "id:3": 214,
-          "x:3": 162,
-          "y:3": 142,
+          "x:3": 210,
+          "y:3": 60,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
         "12:10": {
           "id:3": 215,
-          "x:3": 48,
-          "y:3": 318,
+          "x:3": 64,
+          "y:3": -8,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "13:10": {
           "id:3": 216,
-          "x:3": 228,
-          "y:3": 178,
+          "x:3": 330,
+          "y:3": -12,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "14:10": {
           "id:3": 217,
-          "x:3": 228,
-          "y:3": 138,
+          "x:3": 292,
+          "y:3": 22,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "15:10": {
           "id:3": 218,
-          "x:3": 108,
-          "y:3": 318,
+          "x:3": 140,
+          "y:3": -8,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "16:10": {
           "id:3": 219,
-          "x:3": 48,
-          "y:3": 258,
+          "x:3": 64,
+          "y:3": 55,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "17:10": {
           "id:3": 220,
-          "x:3": 108,
-          "y:3": 208,
+          "x:3": 140,
+          "y:3": 129,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "18:10": {
           "id:3": 221,
-          "x:3": 108,
-          "y:3": 248,
+          "x:3": 140,
+          "y:3": 171,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "19:10": {
           "id:3": 222,
-          "x:3": 108,
-          "y:3": 48,
+          "x:3": 748,
+          "y:3": 179,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "20:10": {
           "id:3": 223,
-          "x:3": 282,
-          "y:3": 112,
+          "x:3": 362,
+          "y:3": 79,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
         "21:10": {
           "id:3": 224,
-          "x:3": 342,
-          "y:3": 112,
+          "x:3": 438,
+          "y:3": 79,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
         "22:10": {
           "id:3": 279,
-          "x:3": 402,
-          "y:3": 142,
+          "x:3": 514,
+          "y:3": 110,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
         "23:10": {
           "id:3": 225,
-          "x:3": 462,
-          "y:3": 142,
+          "x:3": 590,
+          "y:3": 110,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
         "24:10": {
           "id:3": 226,
-          "x:3": 522,
-          "y:3": 142,
+          "x:3": 666,
+          "y:3": 110,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
         "25:10": {
           "id:3": 304,
-          "x:3": 582,
-          "y:3": 142,
+          "x:3": 742,
+          "y:3": 110,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
         "26:10": {
           "id:3": 227,
-          "x:3": 402,
-          "y:3": 82,
+          "x:3": 514,
+          "y:3": 47,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
         "27:10": {
           "id:3": 228,
-          "x:3": 348,
-          "y:3": 18,
+          "x:3": 444,
+          "y:3": 190,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "28:10": {
           "id:3": 229,
-          "x:3": -12,
+          "x:3": 596,
           "y:3": -12,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "29:10": {
           "id:3": 230,
-          "x:3": 48,
+          "x:3": 672,
           "y:3": -12,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "30:10": {
           "id:3": 231,
-          "x:3": 108,
+          "x:3": 748,
           "y:3": -12,
           "sizeX:3": 24,
           "sizeY:3": 24
@@ -22271,252 +22546,259 @@
         "0:10": {
           "id:3": 343,
           "x:3": -18,
-          "y:3": 167,
+          "y:3": 355,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
         "1:10": {
           "id:3": 344,
-          "x:3": 42,
-          "y:3": 137,
+          "x:3": 58,
+          "y:3": 323,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
         "2:10": {
           "id:3": 345,
-          "x:3": 108,
-          "y:3": 133,
+          "x:3": 140,
+          "y:3": 340,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "3:10": {
           "id:3": 346,
-          "x:3": 102,
-          "y:3": 187,
+          "x:3": 134,
+          "y:3": 271,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
         "4:10": {
           "id:3": 347,
-          "x:3": 168,
-          "y:3": 163,
+          "x:3": 216,
+          "y:3": 308,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "5:10": {
           "id:3": 348,
-          "x:3": 48,
-          "y:3": 203,
+          "x:3": 64,
+          "y:3": 392,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "6:10": {
           "id:3": 349,
-          "x:3": 162,
-          "y:3": 217,
+          "x:3": 210,
+          "y:3": 239,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
         "7:10": {
           "id:3": 350,
-          "x:3": 222,
-          "y:3": 52,
+          "x:3": 286,
+          "y:3": 66,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
         "8:10": {
           "id:3": 351,
-          "x:3": 222,
-          "y:3": 302,
+          "x:3": 286,
+          "y:3": 328,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
         "9:10": {
           "id:3": 352,
-          "x:3": 282,
-          "y:3": 302,
+          "x:3": 362,
+          "y:3": 328,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
         "10:10": {
           "id:3": 353,
-          "x:3": 222,
-          "y:3": 112,
+          "x:3": 286,
+          "y:3": 129,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
         "11:10": {
           "id:3": 354,
-          "x:3": 222,
-          "y:3": 242,
+          "x:3": 286,
+          "y:3": 171,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
         "12:10": {
           "id:3": 355,
-          "x:3": 222,
-          "y:3": 182,
+          "x:3": 286,
+          "y:3": 234,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
         "13:10": {
           "id:3": 356,
-          "x:3": 282,
-          "y:3": 182,
+          "x:3": 362,
+          "y:3": 234,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
         "14:10": {
           "id:3": 357,
-          "x:3": 342,
-          "y:3": 152,
+          "x:3": 438,
+          "y:3": 202,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
         "15:10": {
           "id:3": 358,
-          "x:3": 402,
-          "y:3": 202,
+          "x:3": 514,
+          "y:3": 177,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
         "16:10": {
           "id:3": 359,
-          "x:3": 408,
-          "y:3": 148,
+          "x:3": 520,
+          "y:3": 297,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "17:10": {
           "id:3": 360,
-          "x:3": 408,
-          "y:3": 268,
+          "x:3": 520,
+          "y:3": 120,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "18:10": {
           "id:3": 361,
-          "x:3": 468,
-          "y:3": 168,
+          "x:3": 596,
+          "y:3": 280,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "19:10": {
           "id:3": 362,
-          "x:3": 348,
-          "y:3": 308,
+          "x:3": 444,
+          "y:3": 334,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "20:10": {
           "id:3": 363,
-          "x:3": 288,
-          "y:3": 88,
+          "x:3": 368,
+          "y:3": 51,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "21:10": {
-          "id:3": 364,
-          "x:3": 288,
-          "y:3": -12,
+          "id:3": 395,
+          "x:3": 444,
+          "y:3": 51,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "22:10": {
-          "id:3": 365,
-          "x:3": 228,
-          "y:3": 388,
-          "sizeX:3": 24,
-          "sizeY:3": 24
-        },
-        "23:10": {
-          "id:3": 366,
-          "x:3": 288,
-          "y:3": 128,
-          "sizeX:3": 24,
-          "sizeY:3": 24
-        },
-        "24:10": {
-          "id:3": 383,
-          "x:3": 408,
-          "y:3": 88,
-          "sizeX:3": 24,
-          "sizeY:3": 24
-        },
-        "25:10": {
-          "id:3": 384,
-          "x:3": 468,
-          "y:3": 128,
-          "sizeX:3": 24,
-          "sizeY:3": 24
-        },
-        "26:10": {
-          "id:3": 385,
-          "x:3": 468,
-          "y:3": 88,
-          "sizeX:3": 24,
-          "sizeY:3": 24
-        },
-        "27:10": {
-          "id:3": 386,
-          "x:3": 468,
-          "y:3": 208,
-          "sizeX:3": 24,
-          "sizeY:3": 24
-        },
-        "28:10": {
-          "id:3": 387,
-          "x:3": 108,
-          "y:3": 93,
-          "sizeX:3": 24,
-          "sizeY:3": 24
-        },
-        "29:10": {
-          "id:3": 388,
-          "x:3": 468,
-          "y:3": 268,
-          "sizeX:3": 24,
-          "sizeY:3": 24
-        },
-        "30:10": {
-          "id:3": 389,
-          "x:3": 348,
+          "id:3": 364,
+          "x:3": 368,
           "y:3": -12,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
+        "23:10": {
+          "id:3": 365,
+          "x:3": 292,
+          "y:3": 418,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "24:10": {
+          "id:3": 366,
+          "x:3": 368,
+          "y:3": 156,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "25:10": {
+          "id:3": 383,
+          "x:3": 558,
+          "y:3": 183,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "26:10": {
+          "id:3": 384,
+          "x:3": 634,
+          "y:3": 280,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "27:10": {
+          "id:3": 385,
+          "x:3": 596,
+          "y:3": 314,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "28:10": {
+          "id:3": 386,
+          "x:3": 634,
+          "y:3": 314,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "29:10": {
+          "id:3": 387,
+          "x:3": 140,
+          "y:3": 382,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "30:10": {
+          "id:3": 388,
+          "x:3": 596,
+          "y:3": 120,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
         "31:10": {
-          "id:3": 390,
-          "x:3": 288,
-          "y:3": 408,
+          "id:3": 389,
+          "x:3": 444,
+          "y:3": -12,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "32:10": {
-          "id:3": 391,
-          "x:3": 288,
-          "y:3": 368,
+          "id:3": 390,
+          "x:3": 368,
+          "y:3": 440,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "33:10": {
-          "id:3": 367,
-          "x:3": 348,
-          "y:3": 218,
+          "id:3": 391,
+          "x:3": 368,
+          "y:3": 398,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "34:10": {
-          "id:3": 368,
-          "x:3": 408,
-          "y:3": 48,
+          "id:3": 367,
+          "x:3": 444,
+          "y:3": 272,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "35:10": {
+          "id:3": 368,
+          "x:3": 520,
+          "y:3": 217,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "36:10": {
           "id:3": 369,
-          "x:3": 288,
-          "y:3": 48,
+          "x:3": 368,
+          "y:3": 114,
           "sizeX:3": 24,
           "sizeY:3": 24
         }
@@ -22542,147 +22824,147 @@
         "0:10": {
           "id:3": 58,
           "x:3": -18,
-          "y:3": 12,
+          "y:3": 118,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
         "1:10": {
           "id:3": 59,
-          "x:3": 42,
-          "y:3": -18,
+          "x:3": 58,
+          "y:3": 150,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
         "2:10": {
           "id:3": 60,
-          "x:3": 462,
-          "y:3": 82,
+          "x:3": 590,
+          "y:3": 45,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
         "3:10": {
           "id:3": 61,
-          "x:3": 642,
-          "y:3": 22,
+          "x:3": 818,
+          "y:3": 108,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
         "4:10": {
           "id:3": 232,
           "x:3": -12,
-          "y:3": 208,
+          "y:3": 219,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "5:10": {
           "id:3": 233,
-          "x:3": 42,
-          "y:3": 42,
+          "x:3": 58,
+          "y:3": 87,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
         "6:10": {
           "id:3": 234,
-          "x:3": 102,
-          "y:3": 42,
+          "x:3": 134,
+          "y:3": 87,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
         "7:10": {
           "id:3": 235,
-          "x:3": 162,
-          "y:3": 42,
+          "x:3": 210,
+          "y:3": 87,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
         "8:10": {
           "id:3": 236,
-          "x:3": 222,
-          "y:3": 2,
+          "x:3": 286,
+          "y:3": 129,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
         "9:10": {
           "id:3": 237,
-          "x:3": 282,
-          "y:3": 2,
+          "x:3": 362,
+          "y:3": 129,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
         "10:10": {
           "id:3": 238,
-          "x:3": 348,
-          "y:3": -12,
+          "x:3": 444,
+          "y:3": 156,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "11:10": {
           "id:3": 239,
-          "x:3": 222,
-          "y:3": 82,
+          "x:3": 286,
+          "y:3": 45,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
         "12:10": {
           "id:3": 240,
-          "x:3": 282,
-          "y:3": 82,
+          "x:3": 362,
+          "y:3": 45,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
         "13:10": {
           "id:3": 241,
-          "x:3": 342,
-          "y:3": 82,
+          "x:3": 438,
+          "y:3": 45,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
         "14:10": {
           "id:3": 242,
-          "x:3": 402,
-          "y:3": 82,
+          "x:3": 514,
+          "y:3": 45,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
         "15:10": {
           "id:3": 243,
-          "x:3": 468,
-          "y:3": 148,
+          "x:3": 596,
+          "y:3": -12,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "16:10": {
           "id:3": 244,
-          "x:3": 342,
-          "y:3": 22,
+          "x:3": 438,
+          "y:3": 108,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
         "17:10": {
           "id:3": 245,
-          "x:3": 462,
-          "y:3": 22,
+          "x:3": 590,
+          "y:3": 108,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
         "18:10": {
           "id:3": 246,
-          "x:3": 522,
-          "y:3": 22,
+          "x:3": 666,
+          "y:3": 108,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
         "19:10": {
           "id:3": 247,
-          "x:3": 582,
-          "y:3": 22,
+          "x:3": 742,
+          "y:3": 108,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
         "20:10": {
           "id:3": 248,
-          "x:3": 528,
-          "y:3": 88,
+          "x:3": 672,
+          "y:3": 51,
           "sizeX:3": 24,
           "sizeY:3": 24
         }
@@ -22708,77 +22990,77 @@
         "0:10": {
           "id:3": 249,
           "x:3": -18,
-          "y:3": 32,
+          "y:3": 34,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
         "1:10": {
           "id:3": 250,
           "x:3": -18,
-          "y:3": 162,
+          "y:3": 171,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
         "2:10": {
           "id:3": 251,
-          "x:3": 48,
-          "y:3": 168,
+          "x:3": 64,
+          "y:3": 177,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "3:10": {
           "id:3": 252,
-          "x:3": 42,
-          "y:3": 32,
+          "x:3": 58,
+          "y:3": 34,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
         "4:10": {
           "id:3": 253,
-          "x:3": 108,
-          "y:3": -12,
+          "x:3": 140,
+          "y:3": 30,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "5:10": {
           "id:3": 254,
           "x:3": -12,
-          "y:3": 98,
+          "y:3": 104,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "6:10": {
           "id:3": 255,
-          "x:3": 102,
-          "y:3": 82,
+          "x:3": 134,
+          "y:3": 87,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
         "7:10": {
           "id:3": 256,
-          "x:3": 168,
-          "y:3": 108,
+          "x:3": 216,
+          "y:3": 72,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "8:10": {
           "id:3": 257,
-          "x:3": 48,
-          "y:3": 98,
+          "x:3": 64,
+          "y:3": 104,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "9:10": {
           "id:3": 258,
-          "x:3": 108,
-          "y:3": 28,
+          "x:3": 140,
+          "y:3": -12,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "10:10": {
           "id:3": 259,
-          "x:3": 162,
-          "y:3": 62,
+          "x:3": 210,
+          "y:3": 108,
           "sizeX:3": 36,
           "sizeY:3": 36
         }
@@ -22803,183 +23085,190 @@
       "quests:9": {
         "0:10": {
           "id:3": 314,
-          "x:3": -12,
-          "y:3": 48,
+          "x:3": 216,
+          "y:3": 20,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "1:10": {
           "id:3": 315,
           "x:3": -12,
-          "y:3": 198,
+          "y:3": 51,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "2:10": {
           "id:3": 316,
-          "x:3": 48,
-          "y:3": 198,
+          "x:3": 64,
+          "y:3": 51,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "3:10": {
           "id:3": 317,
-          "x:3": 48,
-          "y:3": 18,
+          "x:3": 292,
+          "y:3": 20,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "4:10": {
           "id:3": 318,
-          "x:3": 108,
-          "y:3": 48,
+          "x:3": 368,
+          "y:3": -12,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "5:10": {
           "id:3": 319,
-          "x:3": -12,
-          "y:3": 288,
+          "x:3": 140,
+          "y:3": 177,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "6:10": {
           "id:3": 320,
-          "x:3": 48,
-          "y:3": 288,
+          "x:3": 216,
+          "y:3": 177,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "7:10": {
           "id:3": 321,
-          "x:3": 108,
-          "y:3": 348,
+          "x:3": 292,
+          "y:3": 177,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "8:10": {
           "id:3": 322,
-          "x:3": 168,
-          "y:3": 348,
+          "x:3": 368,
+          "y:3": 177,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "9:10": {
           "id:3": 323,
-          "x:3": 108,
-          "y:3": 228,
+          "x:3": 292,
+          "y:3": 240,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "10:10": {
           "id:3": 324,
-          "x:3": 108,
-          "y:3": 288,
+          "x:3": 292,
+          "y:3": 114,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "11:10": {
           "id:3": 325,
-          "x:3": 168,
-          "y:3": 288,
+          "x:3": 368,
+          "y:3": 114,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "12:10": {
           "id:3": 326,
-          "x:3": -12,
-          "y:3": 138,
+          "x:3": 140,
+          "y:3": 240,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "13:10": {
           "id:3": 327,
           "x:3": -12,
-          "y:3": 408,
+          "y:3": 324,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "14:10": {
           "id:3": 328,
-          "x:3": 48,
-          "y:3": 138,
+          "x:3": 216,
+          "y:3": 240,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "15:10": {
           "id:3": 329,
-          "x:3": 48,
-          "y:3": 408,
+          "x:3": 64,
+          "y:3": 324,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "16:10": {
           "id:3": 330,
-          "x:3": 108,
-          "y:3": 408,
+          "x:3": 140,
+          "y:3": 324,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "17:10": {
           "id:3": 337,
-          "x:3": 168,
-          "y:3": 28,
+          "x:3": 444,
+          "y:3": 93,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "18:10": {
           "id:3": 338,
-          "x:3": 48,
-          "y:3": 78,
+          "x:3": 140,
+          "y:3": 20,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "19:10": {
           "id:3": 332,
-          "x:3": 168,
-          "y:3": 68,
+          "x:3": -12,
+          "y:3": -12,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "20:10": {
           "id:3": 333,
-          "x:3": 168,
-          "y:3": 108,
+          "x:3": 444,
+          "y:3": 135,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "21:10": {
           "id:3": 334,
-          "x:3": 168,
-          "y:3": 148,
+          "x:3": 444,
+          "y:3": 177,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "22:10": {
           "id:3": 335,
-          "x:3": 168,
-          "y:3": 188,
+          "x:3": 444,
+          "y:3": 219,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "23:10": {
           "id:3": 336,
-          "x:3": 168,
-          "y:3": 228,
+          "x:3": 444,
+          "y:3": 261,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "24:10": {
           "id:3": 339,
-          "x:3": 108,
-          "y:3": -12,
+          "x:3": 368,
+          "y:3": 51,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "25:10": {
+          "id:3": 396,
+          "x:3": 64,
+          "y:3": -12,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "26:10": {
           "id:3": 340,
-          "x:3": 162,
-          "y:3": -18,
+          "x:3": 438,
+          "y:3": 45,
           "sizeX:3": 36,
           "sizeY:3": 36
         }
@@ -23004,85 +23293,85 @@
       "quests:9": {
         "0:10": {
           "id:3": 260,
-          "x:3": -12,
-          "y:3": 78,
+          "x:3": 64,
+          "y:3": 20,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "1:10": {
           "id:3": 261,
-          "x:3": 48,
-          "y:3": 48,
+          "x:3": 140,
+          "y:3": -12,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "2:10": {
           "id:3": 262,
-          "x:3": 48,
-          "y:3": 108,
+          "x:3": 140,
+          "y:3": 51,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "3:10": {
           "id:3": 263,
-          "x:3": 168,
-          "y:3": 48,
+          "x:3": 292,
+          "y:3": -12,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "4:10": {
           "id:3": 264,
-          "x:3": 108,
-          "y:3": 48,
+          "x:3": 216,
+          "y:3": -12,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "5:10": {
           "id:3": 265,
           "x:3": -12,
-          "y:3": -12,
+          "y:3": 82,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "6:10": {
           "id:3": 266,
-          "x:3": 48,
-          "y:3": -12,
+          "x:3": 64,
+          "y:3": 82,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "7:10": {
           "id:3": 267,
-          "x:3": -12,
-          "y:3": 198,
+          "x:3": 140,
+          "y:3": 114,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "8:10": {
           "id:3": 268,
-          "x:3": 48,
-          "y:3": 168,
+          "x:3": 216,
+          "y:3": 82,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "9:10": {
           "id:3": 269,
-          "x:3": 48,
-          "y:3": 228,
+          "x:3": 216,
+          "y:3": 146,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "10:10": {
           "id:3": 270,
-          "x:3": 108,
-          "y:3": 228,
+          "x:3": 292,
+          "y:3": 146,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "11:10": {
           "id:3": 271,
-          "x:3": 108,
-          "y:3": 168,
+          "x:3": 292,
+          "y:3": 82,
           "sizeX:3": 24,
           "sizeY:3": 24
         }
@@ -23108,49 +23397,49 @@
         "0:10": {
           "id:3": 272,
           "x:3": -12,
-          "y:3": 48,
+          "y:3": 51,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "1:10": {
           "id:3": 273,
-          "x:3": 48,
+          "x:3": 64,
           "y:3": -12,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "2:10": {
           "id:3": 274,
-          "x:3": 48,
-          "y:3": 48,
+          "x:3": 64,
+          "y:3": 51,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "3:10": {
           "id:3": 275,
-          "x:3": 108,
-          "y:3": 18,
+          "x:3": 140,
+          "y:3": 20,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "4:10": {
           "id:3": 276,
-          "x:3": 168,
-          "y:3": 18,
+          "x:3": 216,
+          "y:3": 20,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "5:10": {
           "id:3": 277,
-          "x:3": 48,
-          "y:3": 108,
+          "x:3": 64,
+          "y:3": 114,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "6:10": {
           "id:3": 278,
-          "x:3": 108,
-          "y:3": 78,
+          "x:3": 140,
+          "y:3": 82,
           "sizeX:3": 24,
           "sizeY:3": 24
         }
@@ -23182,35 +23471,35 @@
         },
         "1:10": {
           "id:3": 63,
-          "x:3": 48,
+          "x:3": 64,
           "y:3": -12,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "2:10": {
           "id:3": 64,
-          "x:3": 108,
+          "x:3": 140,
           "y:3": -12,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "3:10": {
           "id:3": 65,
-          "x:3": 168,
+          "x:3": 216,
           "y:3": -12,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "4:10": {
           "id:3": 66,
-          "x:3": 228,
+          "x:3": 292,
           "y:3": -12,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "5:10": {
           "id:3": 67,
-          "x:3": 288,
+          "x:3": 368,
           "y:3": -12,
           "sizeX:3": 24,
           "sizeY:3": 24
@@ -23218,14 +23507,14 @@
         "6:10": {
           "id:3": 68,
           "x:3": -12,
-          "y:3": 28,
+          "y:3": 30,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "7:10": {
           "id:3": 69,
-          "x:3": 48,
-          "y:3": 28,
+          "x:3": 64,
+          "y:3": 30,
           "sizeX:3": 24,
           "sizeY:3": 24
         }
@@ -23257,35 +23546,35 @@
         },
         "1:10": {
           "id:3": 71,
-          "x:3": 48,
+          "x:3": 64,
           "y:3": -12,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "2:10": {
           "id:3": 72,
-          "x:3": 108,
+          "x:3": 140,
           "y:3": -12,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "3:10": {
           "id:3": 73,
-          "x:3": 168,
+          "x:3": 216,
           "y:3": -12,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "4:10": {
           "id:3": 74,
-          "x:3": 228,
+          "x:3": 292,
           "y:3": -12,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "5:10": {
           "id:3": 75,
-          "x:3": 288,
+          "x:3": 368,
           "y:3": -12,
           "sizeX:3": 24,
           "sizeY:3": 24
@@ -23293,21 +23582,21 @@
         "6:10": {
           "id:3": 76,
           "x:3": -12,
-          "y:3": 28,
+          "y:3": 30,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "7:10": {
           "id:3": 77,
-          "x:3": 48,
-          "y:3": 28,
+          "x:3": 64,
+          "y:3": 30,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "8:10": {
           "id:3": 78,
-          "x:3": 108,
-          "y:3": 28,
+          "x:3": 140,
+          "y:3": 30,
           "sizeX:3": 24,
           "sizeY:3": 24
         }

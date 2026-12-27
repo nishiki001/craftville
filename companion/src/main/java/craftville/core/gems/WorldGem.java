@@ -1,5 +1,12 @@
 package craftville.core.gems;
 
+import craftville.core.Tags;
+import net.minecraft.util.text.translation.I18n;
+import net.silentchaos512.gems.lib.EnumGem;
+
+import java.util.Arrays;
+import java.util.Collections;
+import java.util.Comparator;
 import java.util.Locale;
 
 /** Six gems for each world, one for every trade. Never change their order: it is their damage value. */
@@ -55,6 +62,21 @@ public enum WorldGem {
 
     public String getName() {
         return name().toLowerCase(Locale.ROOT);
+    }
+
+    @SuppressWarnings("deprecation")
+    String getDisplayName() {
+        return I18n.translateToLocal("item." + Tags.MOD_ID + ".gem." + getName() + ".name");
+    }
+
+    /** The gem of Silent's Gems that looks most like this one. Its things come in the colours of its own gems only. */
+    EnumGem getLookalike() {
+        return Collections.min(Arrays.asList(EnumGem.values()), Comparator.comparingInt(gem -> distance(gem.getColor(), color)));
+    }
+
+    private static int distance(int one, int other) {
+        int red = (one >> 16 & 255) - (other >> 16 & 255), green = (one >> 8 & 255) - (other >> 8 & 255), blue = (one & 255) - (other & 255);
+        return red * red + green * green + blue * blue;
     }
 
     /** As Silent's Gems names its own, such as gemBlackDiamond. */

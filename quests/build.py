@@ -4,7 +4,7 @@ ids.json keeps the number of every quest. Players' progress hangs on those numbe
 Raise VERSION with every change that should reach worlds that already exist."""
 import json, math, os, random
 
-VERSION = 12
+VERSION = 13
 HERE = os.path.dirname(os.path.abspath(__file__))
 BOOK = os.path.join(HERE, '../instance/.minecraft/config/betterquesting/DefaultQuests.json')
 IDS = os.path.join(HERE, 'ids.json')
@@ -40,8 +40,15 @@ def crosses(a, b, c, d):
         return (q[0] - p[0]) * (r[1] - p[1]) - (q[1] - p[1]) * (r[0] - p[0])
     return not {a, b} & {c, d} and side(a, b, c) * side(a, b, d) <= 0 and side(c, d, a) * side(c, d, b) <= 0
 
+# The rows of a block stand this far apart, in rows of the chapter.
+STEP = 0.8
+# How far apart columns and rows are, and how much wider than high a chapter wants to be, as the screen is.
+ACROSS, DOWN, SCREEN = 76, 42, 1.8
+
 def layout(keys):
-    """Every quest hangs on the last one it needs, one column further right, so those lines never cross.
+    """Every quest hangs on the last one it needs, one column further on, so those lines never cross. The first
+    quest of a chapter may have branches on both sides.
+    Three or more that end there stand together in a block, with one line to it, so a chapter is wide and not tall.
     Any other line is drawn only where it is short and in nobody's way; the book shows the rest while the mouse is on the quest.
     Returns the places and the pairs (quest, needed quest) whose line is always drawn."""
     parents = {k: [a for a in needed(k) if a in keys] for k in keys}
@@ -62,57 +69,114 @@ def layout(keys):
         below[next(k for k, a in links if a == root)].append(root)
         roots.remove(root)
     order = {None: roots, **branches}
+    for key in keys:
+        ends = [k for k in order[key] if not branches[k] and not below[k]]
+        if len(ends) >= 3:
+            block = tuple(ends)
+            order[key] = [k for k in order[key] if k not in ends] + [block]
+            order[block], below[block] = [], []
+
+    def shape(block):
+        """How many quests stand beside and below each other in a block. They stand half a column apart."""
+        across = max(2, math.ceil(math.sqrt(len(block)))) if isinstance(block, tuple) else 1
+        return across, math.ceil(len(block) / across) if isinstance(block, tuple) else 1
+
+    # Branches of a first quest that go to the left instead of the right.
+    left = set()
 
     def place():
         spots, free = {}, {}
-        def put(key, column):
+        def put(key, column, way):
             """Puts the branch with its first quest as high as it goes; returns its rows as {column: (top, bottom)}."""
-            rows, mine = {}, []
-            for n, child in enumerate(order[key]):
-                branch = put(child, column + 1)
-                # Half a row more keeps a branch apart from its neighbours; single quests stand close together.
-                gap = 1.5 if n and (order[child] or order[order[key][n - 1]]) else 1
-                down = max((rows[c][1] + gap - branch[c][0] for c in branch if c in rows), default=0)
-                move(child, down)
-                mine.append(spots[child][1])
-                for c, (top, bottom) in branch.items():
-                    rows[c] = (rows[c][0] if c in rows else top + down, bottom + down)
-            spots[key] = (column, (mine[0] + mine[-1]) / 2 if mine else 0.0)
+            sides = []
+            for side in ((1, -1) if key in roots else (way,)):
+                rows, group = {}, [child for child in order[key] if key not in roots or (child in left) == (side < 0)]
+                for n, child in enumerate(group):
+                    branch = put(child, column + side, side)
+                    # Half a row more keeps a branch apart from its neighbours; single quests stand close together.
+                    gap = 1.5 if n and (order[child] or order[group[n - 1]]) else 1
+                    down = max((rows[c][1] + gap - branch[c][0] for c in branch if c in rows), default=0)
+                    move(child, down)
+                    for c, (top, bottom) in branch.items():
+                        rows[c] = (rows[c][0] if c in rows else top + down, bottom + down)
+                if group:
+                    sides.append((group, rows, (spots[group[0]][1] + spots[group[-1]][1]) / 2))
+            middle = max((m for _, _, m in sides), default=0.0)
+            spots[key] = (column, middle, way)
+            rows = {}
+            for group, part, m in sides:
+                for child in group:
+                    move(child, middle - m)
+                rows.update({c: (top + middle - m, bottom + middle - m) for c, (top, bottom) in part.items()})
             for n, start in enumerate(below[key], 1):
-                spots[start] = (column, spots[key][1] + n)
-            rows[column] = (spots[key][1], spots[key][1] + len(below[key]))
+                spots[start] = (column, middle + n, way)
+            across, down = shape(key)
+            for c in range(0, 1 + across // 2):
+                rows[column + c * way] = (middle - (down - 1) * STEP / 2, middle + (down - 1) * STEP / 2 + len(below[key]))
             return rows
-        def move(key, down):
-            spots[key] = (spots[key][0], spots[key][1] + down)
+        def move(key, down, right=0):
+            column, row, way = spots[key]
+            spots[key] = (column + right, row + down, way)
             for other in order[key] + below[key]:
-                move(other, down)
+                move(other, down, right)
         for root in order[None]:
-            rows = put(root, 0)
-            move(root, down := max(free.get(c, 0) - top for c, (top, _) in rows.items()))
-            free.update({c: bottom + down + 1.5 for c, (_, bottom) in rows.items()})
+            rows = put(root, 0, 1)
+            # Below the others or beside them, wherever the chapter keeps the shape of a screen.
+            def fits(right):
+                down = max(free.get(c + right, 0) - top for c, (top, _) in rows.items())
+                high = max([bottom + down for _, bottom in rows.values()] + [bottom - 1.5 for bottom in free.values()])
+                wide = max([c + right for c in rows] + list(free))
+                return max(high * DOWN * SCREEN, wide * ACROSS), right, down
+            _, right, down = min(fits(right) for right in range(-min(rows), max(free, default=-1) + 2 - min(rows)))
+            move(root, down, right)
+            free.update({c + right: bottom + down + 1.5 for c, (_, bottom) in rows.items()})
         return spots
 
     def price(spots):
-        height = max((y for _, y in spots.values()), default=0)
-        return 3 * height + sum(abs(spots[k][1] - spots[a][1]) + 0.5 * (spots[k][0] - spots[a][0]) for k, a in links)
+        height = max((y + (shape(k)[1] - 1) * STEP / 2 for k, (_, y, _) in spots.items()), default=0)
+        spots = {**spots, **{k: spot for block, spot in spots.items() if isinstance(block, tuple) for k in block}}
+        wide = max((x for x, _, _ in spots.values()), default=0)
+        back = min(sum(way == side for _, _, way in spots.values()) for side in (1, -1))
+        return 3 * max(height, wide * ACROSS / DOWN / SCREEN) + back + sum(abs(spots[k][1] - spots[a][1]) + 0.5 * (spots[k][0] - spots[a][0]) for k, a in links)
 
     # Try other orders of the branches and keep what brings quests that belong together closer.
     luck, spots = random.Random(1), place()
     best, shuffled = price(spots), [k for k in order if len(order[k]) > 1]
-    for _ in range(4000 if shuffled else 0):
-        group = order[luck.choice(shuffled)]
-        before = group[:]
-        group.insert(luck.randrange(len(group)), group.pop(luck.randrange(len(group))))
+    turning = [k for root in roots for k in order[root]]
+    for _ in range(6000 if shuffled else 0):
+        if turning and luck.random() < 0.2:
+            change, undo = left.symmetric_difference_update, [luck.choice(turning)]
+            change(undo)
+        else:
+            group = order[luck.choice(shuffled)]
+            undo, change = group[:], lambda before: group.__setitem__(slice(None), before)
+            group.insert(luck.randrange(len(group)), group.pop(luck.randrange(len(group))))
         tried = place()
         if price(tried) <= best:
             spots, best = tried, price(tried)
         else:
-            group[:] = before
+            change(undo)
 
-    drawn = [(k, trunk[k]) for k in trunk] + [(k, start) for k in keys for start in below[k][:1]]
+    # People read from left to right, so the bigger half goes to the right.
+    if sum(way for _, _, way in spots.values()) < 0:
+        spots = {k: (-x, y, -way) for k, (x, y, way) in spots.items()}
+    first = min((x + way * (shape(k)[0] - 1) / 2 if way < 0 else x for k, (x, _, way) in spots.items()), default=0)
+    spots = {k: (x - first, y, way) for k, (x, y, way) in spots.items()}
+
+    inside = set()
+    for block in [b for b in spots if isinstance(b, tuple)]:
+        (column, middle, way), (across, down) = spots.pop(block), shape(block)
+        for n, k in enumerate(block):
+            spots[k] = (column + way * (n % across) / 2, middle + (n // across - (down - 1) / 2) * STEP, way)
+        # One line to the side of the block; the book shows the others under the mouse.
+        side = min(block[::across], key=lambda k: abs(spots[k][1] - spots[trunk[k]][1]))
+        inside.update(k for k in block if k != side)
+    spots = {k: (x, y) for k, (x, y, _) in spots.items()}
+
+    drawn = [(k, trunk[k]) for k in trunk if k not in inside] + [(k, start) for k in keys for start in below[k][:1]]
     def length(link):
         return math.dist(spots[link[0]], spots[link[1]])
-    for link in sorted((l for l in links if l not in drawn), key=length):
+    for link in sorted((l for l in links if l not in drawn and l[0] not in inside), key=length):
         a, b = spots[link[0]], spots[link[1]]
         blocked = any(crosses(a, b, spots[c], spots[d]) for c, d in drawn) or any(
             crosses(a, b, (x, y - 0.4), (x, y + 0.4)) for k, (x, y) in spots.items() if k not in link)
@@ -120,9 +184,10 @@ def layout(keys):
             drawn.append(link)
 
     bottom = max((y for _, y in spots.values()), default=-1.5)
+    across = max(6, math.ceil(max((x for x, _ in spots.values()), default=0)) + 1)
     for n, key in enumerate(lonely):
-        spots[key] = (n % 6, bottom + 1.5 + n // 6)
-    return {k: (x * 60, round(y * 40)) for k, (x, y) in spots.items()}, set(drawn)
+        spots[key] = (n % across, bottom + 1.5 + n // across)
+    return {k: (round(x * ACROSS), round(y * DOWN)) for k, (x, y) in spots.items()}, set(drawn)
 
 exec(open(os.path.join(HERE, 'quests.py')).read())
 for key in quests:

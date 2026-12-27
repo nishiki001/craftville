@@ -1,0 +1,161 @@
+{
+  "forge_marker": 1,
+  "defaults": {
+    "model": "cube_all",
+    "transform": "forge:default-block"
+  },
+  "variants": {
+    "gem": {
+      "libyan_glass": {
+        "textures": {
+          "all": "craftvillecore:blocks/gem_glass/libyan_glass"
+        }
+      },
+      "desert_rose": {
+        "textures": {
+          "all": "craftvillecore:blocks/gem_glass/desert_rose"
+        }
+      },
+      "sard": {
+        "textures": {
+          "all": "craftvillecore:blocks/gem_glass/sard"
+        }
+      },
+      "faience": {
+        "textures": {
+          "all": "craftvillecore:blocks/gem_glass/faience"
+        }
+      },
+      "amazonite": {
+        "textures": {
+          "all": "craftvillecore:blocks/gem_glass/amazonite"
+        }
+      },
+      "chalcedony": {
+        "textures": {
+          "all": "craftvillecore:blocks/gem_glass/chalcedony"
+        }
+      },
+      "celestine": {
+        "textures": {
+          "all": "craftvillecore:blocks/gem_glass/celestine"
+        }
+      },
+      "danburite": {
+        "textures": {
+          "all": "craftvillecore:blocks/gem_glass/danburite"
+        }
+      },
+      "aerinite": {
+        "textures": {
+          "all": "craftvillecore:blocks/gem_glass/aerinite"
+        }
+      },
+      "angelite": {
+        "textures": {
+          "all": "craftvillecore:blocks/gem_glass/angelite"
+        }
+      },
+      "seraphinite": {
+        "textures": {
+          "all": "craftvillecore:blocks/gem_glass/seraphinite"
+        }
+      },
+      "goshenite": {
+        "textures": {
+          "all": "craftvillecore:blocks/gem_glass/goshenite"
+        }
+      },
+      "larimar": {
+        "textures": {
+          "all": "craftvillecore:blocks/gem_glass/larimar"
+        }
+      },
+      "paraiba": {
+        "textures": {
+          "all": "craftvillecore:blocks/gem_glass/paraiba"
+        }
+      },
+      "fire_opal": {
+        "textures": {
+          "all": "craftvillecore:blocks/gem_glass/fire_opal"
+        }
+      },
+      "abalone": {
+        "textures": {
+          "all": "craftvillecore:blocks/gem_glass/abalone"
+        }
+      },
+      "chrysocolla": {
+        "textures": {
+          "all": "craftvillecore:blocks/gem_glass/chrysocolla"
+        }
+      },
+      "sea_glass": {
+        "textures": {
+          "all": "craftvillecore:blocks/gem_glass/sea_glass"
+        }
+      },
+      "labradorite": {
+        "textures": {
+          "all": "craftvillecore:blocks/gem_glass/labradorite"
+        }
+      },
+      "benitoite": {
+        "textures": {
+          "all": "craftvillecore:blocks/gem_glass/benitoite"
+        }
+      },
+      "nuummite": {
+        "textures": {
+          "all": "craftvillecore:blocks/gem_glass/nuummite"
+        }
+      },
+      "charoite": {
+        "textures": {
+          "all": "craftvillecore:blocks/gem_glass/charoite"
+        }
+      },
+      "astrophyllite": {
+        "textures": {
+          "all": "craftvillecore:blocks/gem_glass/astrophyllite"
+        }
+      },
+      "sugilite": {
+        "textures": {
+          "all": "craftvillecore:blocks/gem_glass/sugilite"
+        }
+      },
+      "lonsdaleite": {
+        "textures": {
+          "all": "craftvillecore:blocks/gem_glass/lonsdaleite"
+        }
+      },
+      "moissanite": {
+        "textures": {
+          "all": "craftvillecore:blocks/gem_glass/moissanite"
+        }
+      },
+      "pallasite": {
+        "textures": {
+          "all": "craftvillecore:blocks/gem_glass/pallasite"
+        }
+      },
+      "tranquillityite": {
+        "textures": {
+          "all": "craftvillecore:blocks/gem_glass/tranquillityite"
+        }
+      },
+      "armalcolite": {
+        "textures": {
+          "all": "craftvillecore:blocks/gem_glass/armalcolite"
+        }
+      },
+      "hibonite": {
+        "textures": {
+          "all": "craftvillecore:blocks/gem_glass/hibonite"
+        }
+      }
+    }
+  }
+}

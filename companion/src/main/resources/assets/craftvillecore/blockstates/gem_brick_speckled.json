@@ -1,0 +1,161 @@
+{
+  "forge_marker": 1,
+  "defaults": {
+    "model": "cube_all",
+    "transform": "forge:default-block"
+  },
+  "variants": {
+    "gem": {
+      "libyan_glass": {
+        "textures": {
+          "all": "craftvillecore:blocks/gem_brick_speckled/libyan_glass"
+        }
+      },
+      "desert_rose": {
+        "textures": {
+          "all": "craftvillecore:blocks/gem_brick_speckled/desert_rose"
+        }
+      },
+      "sard": {
+        "textures": {
+          "all": "craftvillecore:blocks/gem_brick_speckled/sard"
+        }
+      },
+      "faience": {
+        "textures": {
+          "all": "craftvillecore:blocks/gem_brick_speckled/faience"
+        }
+      },
+      "amazonite": {
+        "textures": {
+          "all": "craftvillecore:blocks/gem_brick_speckled/amazonite"
+        }
+      },
+      "chalcedony": {
+        "textures": {
+          "all": "craftvillecore:blocks/gem_brick_speckled/chalcedony"
+        }
+      },
+      "celestine": {
+        "textures": {
+          "all": "craftvillecore:blocks/gem_brick_speckled/celestine"
+        }
+      },
+      "danburite": {
+        "textures": {
+          "all": "craftvillecore:blocks/gem_brick_speckled/danburite"
+        }
+      },
+      "aerinite": {
+        "textures": {
+          "all": "craftvillecore:blocks/gem_brick_speckled/aerinite"
+        }
+      },
+      "angelite": {
+        "textures": {
+          "all": "craftvillecore:blocks/gem_brick_speckled/angelite"
+        }
+      },
+      "seraphinite": {
+        "textures": {
+          "all": "craftvillecore:blocks/gem_brick_speckled/seraphinite"
+        }
+      },
+      "goshenite": {
+        "textures": {
+          "all": "craftvillecore:blocks/gem_brick_speckled/goshenite"
+        }
+      },
+      "larimar": {
+        "textures": {
+          "all": "craftvillecore:blocks/gem_brick_speckled/larimar"
+        }
+      },
+      "paraiba": {
+        "textures": {
+          "all": "craftvillecore:blocks/gem_brick_speckled/paraiba"
+        }
+      },
+      "fire_opal": {
+        "textures": {
+          "all": "craftvillecore:blocks/gem_brick_speckled/fire_opal"
+        }
+      },
+      "abalone": {
+        "textures": {
+          "all": "craftvillecore:blocks/gem_brick_speckled/abalone"
+        }
+      },
+      "chrysocolla": {
+        "textures": {
+          "all": "craftvillecore:blocks/gem_brick_speckled/chrysocolla"
+        }
+      },
+      "sea_glass": {
+        "textures": {
+          "all": "craftvillecore:blocks/gem_brick_speckled/sea_glass"
+        }
+      },
+      "labradorite": {
+        "textures": {
+          "all": "craftvillecore:blocks/gem_brick_speckled/labradorite"
+        }
+      },
+      "benitoite": {
+        "textures": {
+          "all": "craftvillecore:blocks/gem_brick_speckled/benitoite"
+        }
+      },
+      "nuummite": {
+        "textures": {
+          "all": "craftvillecore:blocks/gem_brick_speckled/nuummite"
+        }
+      },
+      "charoite": {
+        "textures": {
+          "all": "craftvillecore:blocks/gem_brick_speckled/charoite"
+        }
+      },
+      "astrophyllite": {
+        "textures": {
+          "all": "craftvillecore:blocks/gem_brick_speckled/astrophyllite"
+        }
+      },
+      "sugilite": {
+        "textures": {
+          "all": "craftvillecore:blocks/gem_brick_speckled/sugilite"
+        }
+      },
+      "lonsdaleite": {
+        "textures": {
+          "all": "craftvillecore:blocks/gem_brick_speckled/lonsdaleite"
+        }
+      },
+      "moissanite": {
+        "textures": {
+          "all": "craftvillecore:blocks/gem_brick_speckled/moissanite"
+        }
+      },
+      "pallasite": {
+        "textures": {
+          "all": "craftvillecore:blocks/gem_brick_speckled/pallasite"
+        }
+      },
+      "tranquillityite": {
+        "textures": {
+          "all": "craftvillecore:blocks/gem_brick_speckled/tranquillityite"
+        }
+      },
+      "armalcolite": {
+        "textures": {
+          "all": "craftvillecore:blocks/gem_brick_speckled/armalcolite"
+        }
+      },
+      "hibonite": {
+        "textures": {
+          "all": "craftvillecore:blocks/gem_brick_speckled/hibonite"
+        }
+      }
+    }
+  }
+}

@@ -72,6 +72,13 @@ recipes.addShaped("steam_engine_low", <railcraft:engine_steam_low>,
     [[plateIron, plateIron, plateIron], [null, <railcraft:engine_steam_hobby>, null], [<ore:gearIron>, <minecraft:piston>, <ore:gearIron>]]);
 recipes.addShaped("steam_engine_high", <railcraft:engine_steam_high>,
     [[plateSteel, plateSteel, plateSteel], [null, <railcraft:engine_steam_low>, null], [<ore:gearSteel>, <minecraft:piston>, <ore:gearSteel>]]);
+// GATE: the jaws of the rock crusher are of jaded stone, which stands on the plains in monoliths and is nowhere else.
+val jadedStone = <railcraft:jaded_stone> | <railcraft:jaded:*>;
+recipes.remove(<railcraft:rock_crusher>);
+recipes.addShaped("rock_crusher", <railcraft:rock_crusher> * 4,
+    [[<ore:gemDiamond>, <minecraft:piston>, <ore:gemDiamond>],
+     [jadedStone, <ore:blockSteel>, jadedStone],
+     [<ore:gemDiamond>, <minecraft:piston>, <ore:gemDiamond>]]);
 // The turbine is the last of the steam engines, and the best of the others is what turns it.
 recipes.remove(<railcraft:steam_turbine>);
 recipes.addShaped("steam_turbine", <railcraft:steam_turbine> * 4,
@@ -451,13 +458,26 @@ recipes.addShaped("converter_800v", <eln:energy_converter_hv>,
 
 // ---------------------------------------------------------------- Stage 6: motors
 
+// The advanced motor has a core of the plain magnet between two advanced ones, so the magnetizer's two magnets both have a use.
+val ironMagnet = <eln:shared_item:832>;
+val alloyMagnet = <eln:shared_item:833>;
+val rareEarthMagnet = <ic2:itemmisc:263>;
+recipes.remove(<eln:shared_item:641>);
+recipes.addShaped("electrical_advanced_motor", <eln:shared_item:641>,
+    [[redstone, <eln:sixnode:2060>, redstone],
+     [alloyMagnet, ironMagnet, alloyMagnet],
+     [<eln:sixnode:2060>, redstone, <eln:sixnode:2060>]]);
+ironMagnet.addTooltip(format.gray("The core of an advanced motor (Electrical Age)."));
+alloyMagnet.addTooltip(format.gray("Two of them go around the core of an advanced motor (Electrical Age)."));
+rareEarthMagnet.addTooltip(format.gray("For the motors of Advanced Rocketry, and for IC2's own machines."));
+
 // GATE: what turns in the machines of the space age is an advanced motor of Electrical Age, between two magnets of rare earth:
 // IC2's extractor finds it in stone, the compressor presses it and the electrolyzer charges it. Each better motor contains the last.
 function motor(name as string, result as IItemStack, core as IIngredient, plate as IIngredient, coil as IIngredient, rod as IIngredient) {
     recipes.remove(result);
     recipes.addShaped(name, result, [[plate, coil, plate], [rod, core, rod], [plate, coil, plate]]);
 }
-motor("motor", <libvulpes:motor>, <eln:shared_item:641>, plateSteel, <ore:coilCopper>, <ic2:itemmisc:263>);
+motor("motor", <libvulpes:motor>, <eln:shared_item:641>, plateSteel, <ore:coilCopper>, rareEarthMagnet);
 motor("advanced_motor", <libvulpes:advancedmotor>, <libvulpes:motor>, plateSteel, <ore:coilGold>, <ore:stickSteel>);
 motor("enhanced_motor", <libvulpes:enhancedmotor>, <libvulpes:advancedmotor>, <ore:plateTitanium>, <ore:coilAluminum>, <ore:stickTitanium>);
 motor("elite_motor", <libvulpes:elitemotor>, <libvulpes:enhancedmotor>, <ore:plateIridium>, <ore:coilTitanium>, <ore:stickIridium>);

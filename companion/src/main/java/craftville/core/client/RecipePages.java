@@ -2,6 +2,7 @@ package craftville.core.client;
 
 import craftville.core.CraftvilleCore;
 import craftville.core.Tags;
+import craftville.core.gems.GemKind;
 import craftville.core.gems.WorldGem;
 import craftville.core.gems.WorldGems;
 import craftville.core.recipes.GrowthcraftMachine;
@@ -48,12 +49,12 @@ public class RecipePages implements IModPlugin {
         }
         if (Loader.isModLoaded("silentgems")) {
             describe(registry, WorldGems.STRIKER);
-            WorldGems.ORES.forEach((realm, ore) -> {
+            WorldGems.BLOCKS.get(GemKind.ORE).keySet().forEach(realm -> {
                 List<ItemStack> found = new ArrayList<>();
-                for (WorldGem gem : WorldGem.values()) {
+                for (WorldGem gem : WorldGems.gems()) {
                     if (gem.getRealm() == realm) {
                         found.add(WorldGems.GEM.stack(gem, 1));
-                        found.add(new ItemStack(ore, 1, gem.getNumber()));
+                        found.add(WorldGems.stack(GemKind.ORE, gem, 1));
                     }
                 }
                 registry.addIngredientInfo(found, VanillaTypes.ITEM, Tags.MOD_ID + ".realm." + realm.getName());

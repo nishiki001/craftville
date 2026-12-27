@@ -5,14 +5,20 @@ import craftville.core.CraftvilleCore;
 import craftville.core.Tags;
 import craftville.core.farming.ItemFarmTube;
 import craftville.core.farming.SpecialFarm;
+import craftville.core.gems.BlockWorldGem;
+import craftville.core.gems.BlockWorldGemLamp;
 import craftville.core.gems.BlockWorldGemOre;
+import craftville.core.gems.GemKind;
 import craftville.core.gems.WorldGem;
 import craftville.core.gems.WorldGems;
 import craftville.core.water.HotSpring;
 import net.minecraft.block.state.IBlockState;
 import net.minecraft.client.renderer.block.model.ModelResourceLocation;
 import net.minecraft.client.renderer.block.statemap.StateMapperBase;
+import net.minecraft.creativetab.CreativeTabs;
 import net.minecraft.item.Item;
+import net.minecraft.item.ItemStack;
+import net.minecraft.util.NonNullList;
 import net.minecraft.world.biome.BiomeColorHelper;
 import net.minecraftforge.client.event.ColorHandlerEvent;
 import net.minecraftforge.client.event.ModelRegistryEvent;
@@ -22,6 +28,8 @@ import net.minecraftforge.fml.common.Mod;
 import net.minecraftforge.fml.common.eventhandler.EventPriority;
 import net.minecraftforge.fml.common.eventhandler.SubscribeEvent;
 import net.minecraftforge.fml.relauncher.Side;
+
+import java.util.Map;
 
 /** The models of our items and blocks. The tubes use Forestry's own, tinted in the colour of their farm. */
 @Mod.EventBusSubscriber(modid = Tags.MOD_ID, value = Side.CLIENT)
@@ -62,15 +70,32 @@ public final class Models {
     }
 
     private static void registerGems() {
-        for (WorldGem gem : WorldGem.values()) {
-            for (Item item : new Item[]{WorldGems.GEM, WorldGems.SUPER_GEM}) {
+        for (WorldGem gem : WorldGems.gems()) {
+            for (Item item : new Item[]{WorldGems.GEM, WorldGems.SUPER_GEM, WorldGems.SHARD}) {
                 ModelLoader.setCustomModelResourceLocation(item, gem.ordinal(), new ModelResourceLocation(item.getRegistryName(), "gem=" + gem.getName()));
             }
-            BlockWorldGemOre ore = WorldGems.ORES.get(gem.getRealm());
-            if (ore != null) {
-                ModelLoader.setCustomModelResourceLocation(Item.getItemFromBlock(ore), gem.getNumber(), new ModelResourceLocation(ore.getRegistryName(), "gem=" + gem.getNumber()));
-            }
         }
+        // An ore has a file for each world, because of its rock. Of anything else there is one file with all the gems.
+        StateMapperBase byGem = new StateMapperBase() {
+            @Override
+            protected ModelResourceLocation getModelResourceLocation(IBlockState state) {
+                BlockWorldGem block = (BlockWorldGem) state.getBlock();
+                boolean lit = block instanceof BlockWorldGemLamp && state.getValue(BlockWorldGemLamp.LIT);
+                return block instanceof BlockWorldGemOre ? new ModelResourceLocation(block.getRegistryName(), getPropertyString(state.getProperties()))
+                        : new ModelResourceLocation(Tags.MOD_ID + ":" + (lit ? "gem_lamp_lit" : block instanceof BlockWorldGemLamp ? "gem_lamp" : block.getKind().getName()), "gem=" + block.getGem(state).getName());
+            }
+        };
+        WorldGems.BLOCKS.values().forEach(blocks -> blocks.values().forEach(block -> {
+            ModelLoader.setCustomStateMapper(block, byGem);
+            Map<IBlockState, ModelResourceLocation> models = byGem.putStateModelLocations(block);
+            NonNullList<ItemStack> items = NonNullList.create();
+            block.getSubBlocks(CreativeTabs.SEARCH, items);
+            for (ItemStack stack : items) {
+                IBlockState state = block.getStateFromMeta(stack.getItemDamage());
+                // An inverted lamp shines in the hand.
+                ModelLoader.setCustomModelResourceLocation(stack.getItem(), stack.getItemDamage(), models.get(block.getKind() == GemKind.INVERTED_LAMP ? state.withProperty(BlockWorldGemLamp.LIT, true) : state));
+            }
+        }));
         for (Item item : new Item[]{WorldGems.STRIKER, WorldGems.CHARGED_DILITHIUM}) {
             ModelLoader.setCustomModelResourceLocation(item, 0, new ModelResourceLocation(item.getRegistryName(), "inventory"));
         }

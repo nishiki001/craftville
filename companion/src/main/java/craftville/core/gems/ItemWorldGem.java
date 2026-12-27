@@ -15,7 +15,7 @@ import net.minecraftforge.fml.relauncher.SideOnly;
 import java.util.List;
 import java.util.Locale;
 
-/** All gems of the other worlds, plain or supercharged. */
+/** All gems of the other worlds: plain, supercharged or in shards. */
 public class ItemWorldGem extends Item {
 
     ItemWorldGem(String name) {
@@ -30,8 +30,9 @@ public class ItemWorldGem extends Item {
     }
 
     @Override
-    public String getTranslationKey(ItemStack stack) {
-        return super.getTranslationKey() + "." + WorldGem.byDamage(stack.getItemDamage()).getName();
+    @SuppressWarnings("deprecation")
+    public String getItemStackDisplayName(ItemStack stack) {
+        return net.minecraft.util.text.translation.I18n.translateToLocalFormatted(getTranslationKey() + ".name", WorldGem.byDamage(stack.getItemDamage()).getDisplayName());
     }
 
     @Override

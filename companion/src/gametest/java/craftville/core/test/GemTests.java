@@ -1,6 +1,8 @@
 package craftville.core.test;
 
-import craftville.core.gems.BlockWorldGemOre;
+import craftville.core.gems.BlockWorldGem;
+import craftville.core.gems.BlockWorldGemLamp;
+import craftville.core.gems.GemKind;
 import craftville.core.gems.Realm;
 import craftville.core.gems.WorldGem;
 import craftville.core.gems.WorldGems;
@@ -44,7 +46,7 @@ public class GemTests {
             return;
         }
         int plain = pickaxe(TestFarm.stack("silentgems:gem:0", 1), "minecraft:stick").getMaxDamage(), charged = pickaxe(TestFarm.stack("silentgems:gemsuper:0", 1), "silentgems:craftingmaterial:8").getMaxDamage();
-        for (Map.Entry<Realm, BlockWorldGemOre> entry : WorldGems.ORES.entrySet()) {
+        for (Map.Entry<Realm, BlockWorldGem> entry : WorldGems.BLOCKS.get(GemKind.ORE).entrySet()) {
             Realm realm = entry.getKey();
             int plainSum = 0, chargedSum = 0;
             for (int number = 0; number < 6; number++) {
@@ -64,11 +66,14 @@ public class GemTests {
         }
         portal();
         altar();
-        FarmTests.LOGGER.info("Gems: {} worlds, {} problems", WorldGems.ORES.size(), failed);
+        WorldGems.gems().forEach(this::works);
+        lamp(GemKind.LAMP);
+        lamp(GemKind.INVERTED_LAMP);
+        FarmTests.LOGGER.info("Gems: {} worlds, {} problems", WorldGems.BLOCKS.get(GemKind.ORE).size(), failed);
     }
 
     /** Every gem of a world lies in a few chunks of it. */
-    private void dig(Realm realm, BlockWorldGemOre ore) {
+    private void dig(Realm realm, BlockWorldGem ore) {
         int id = realm == Realm.SPACE ? ARConfiguration.getCurrentConfig().MoonId : findWorld(realm);
         boolean open = DimensionManager.getWorld(id) != null;
         if (!open) {
@@ -94,7 +99,7 @@ public class GemTests {
                         if (state.getBlock() == realm.getRock()) {
                             rock++;
                         } else if (state.getBlock() == ore) {
-                            found.add(state.getValue(BlockWorldGemOre.GEM));
+                            found.add(state.getValue(BlockWorldGem.GEM));
                             count++;
                         }
                     }
@@ -160,6 +165,66 @@ public class GemTests {
                 check(ItemStack.areItemStacksEqual(altar.getStackInSlot(2), catalyst), "the altar used up " + catalyst);
             }
         }
+    }
+
+    /** Whatever Silent's Gems makes of a gem of its own can be made of ours. */
+    private void works(WorldGem gem) {
+        ItemStack none = ItemStack.EMPTY, stone = WorldGems.GEM.stack(gem, 1), shard = WorldGems.SHARD.stack(gem, 1), charged = WorldGems.SUPER_GEM.stack(gem, 1), block = WorldGems.stack(GemKind.BLOCK, gem, 1);
+        ItemStack brick = new ItemStack(Blocks.STONEBRICK), glass = new ItemStack(Blocks.GLASS), redstone = new ItemStack(Items.REDSTONE), glowstone = new ItemStack(Items.GLOWSTONE_DUST), gold = new ItemStack(Items.GOLD_INGOT);
+        ItemStack enriched = TestFarm.stack("silentgems:craftingmaterial:1", 1), ender = TestFarm.stack("silentgems:craftingmaterial:4", 1), string = TestFarm.stack("silentgems:craftingmaterial:21", 1);
+        makes(block, stone, stone, stone, stone, stone, stone, stone, stone, stone);
+        makes(WorldGems.GEM.stack(gem, 9), block);
+        makes(WorldGems.SHARD.stack(gem, 9), stone);
+        makes(stone, shard, shard, shard, shard, shard, shard, shard, shard, shard);
+        makes(WorldGems.stack(GemKind.SUPER_BLOCK, gem, 1), none, charged, none, charged, new ItemStack(Blocks.OBSIDIAN), charged, none, charged, none);
+        makes(WorldGems.stack(GemKind.GLASS, gem, 8), glass, glass, glass, glass, shard, glass, glass, glass, glass);
+        makes(WorldGems.stack(GemKind.COATED_BRICK, gem, 8), brick, brick, brick, brick, stone, brick, brick, brick, brick);
+        makes(WorldGems.stack(GemKind.SPECKLED_BRICK, gem, 8), brick, brick, brick, brick, shard, brick, brick, brick, brick);
+        makes(WorldGems.stack(GemKind.LAMP, gem, 1), redstone, glowstone, redstone, glowstone, stone, glowstone, redstone, glowstone, redstone);
+        makes(WorldGems.stack(GemKind.INVERTED_LAMP, gem, 1), WorldGems.stack(GemKind.LAMP, gem, 1), new ItemStack(Blocks.REDSTONE_TORCH));
+        makes("silentgems:chaosgem", 1, enriched, enriched, enriched, enriched, block, enriched, enriched, enriched, enriched);
+        makes("silentgems:returnhomecharm", 1, none, string, none, string, stone, string, gold, TestFarm.stack("silentgems:chaosorb:1", 1), gold);
+        makes("silentgems:holdinggem", 1, gold, enriched, gold, stone, none, stone, gold, enriched, gold);
+        makes("silentgems:teleporter", 2, enriched, ender, enriched, none, block, none, enriched, ender, enriched);
+        for (Map<Realm, BlockWorldGem> blocks : WorldGems.BLOCKS.values()) {
+            BlockWorldGem kind = blocks.get(gem.getRealm());
+            IBlockState state = kind.getStateFromMeta(gem.getNumber());
+            check(kind.getGem(state) == gem && kind.getStateFromMeta(kind.getMetaFromState(state)) == state, kind + " forgets that it is of " + gem);
+            check(kind.getKind() == GemKind.ORE || kind.damageDropped(state) == gem.getNumber(), kind + " of " + gem + " drops another gem's");
+        }
+    }
+
+    private void makes(ItemStack wanted, ItemStack... parts) {
+        ItemStack made = craft(parts);
+        check(ItemStack.areItemStacksEqual(made, wanted), "instead of " + wanted + " comes " + made);
+    }
+
+    private void makes(String wanted, int count, ItemStack... parts) {
+        ItemStack made = craft(parts);
+        check(!made.isEmpty() && made.getItem().getRegistryName().toString().startsWith(wanted) && made.getCount() == count, "instead of " + wanted + " comes " + made);
+    }
+
+    /** Both lamps follow the redstone, also after their chunk was saved and loaded. */
+    private void lamp(GemKind kind) {
+        WorldServer world = DimensionManager.getWorld(0);
+        BlockPos pos = new BlockPos(520, 200, 520);
+        BlockWorldGem lamp = WorldGems.BLOCKS.get(kind).get(Realm.SPACE);
+        for (boolean powered : new boolean[]{false, true, false, true}) {
+            world.setBlockState(pos.up(), (powered ? Blocks.REDSTONE_BLOCK : Blocks.AIR).getDefaultState());
+            IBlockState state = world.getBlockState(pos);
+            if (state.getBlock() != lamp) {
+                world.setBlockState(pos, lamp.getStateForPlacement(world, pos, EnumFacing.UP, 0, 0, 0, 5, null, EnumHand.MAIN_HAND));
+            } else {
+                // What the delayed tick does.
+                lamp.updateTick(world, pos, state, world.rand);
+            }
+            state = world.getBlockState(pos);
+            boolean lit = powered == (kind == GemKind.LAMP);
+            check(state.getValue(BlockWorldGemLamp.LIT) == lit && state.getLightValue(world, pos) == (lit ? 15 : 0), kind + (powered ? " with" : " without") + " power is " + state);
+            check(lamp.getGem(state) == WorldGem.HIBONITE && lamp.damageDropped(state) == 5 && lamp.getStateFromMeta(lamp.getMetaFromState(state)) == state, kind + " became " + state);
+        }
+        world.setBlockToAir(pos.up());
+        world.setBlockToAir(pos);
     }
 
     private static void strike(WorldServer world, BlockPos inside, Item lighter) {
