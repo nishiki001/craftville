@@ -22,6 +22,7 @@ import net.minecraft.item.ItemFood;
 import net.minecraft.item.crafting.IRecipe;
 import net.minecraftforge.common.MinecraftForge;
 import net.minecraftforge.event.RegistryEvent;
+import craftville.core.recipes.ChestFinds;
 import net.minecraftforge.fml.common.Loader;
 import net.minecraftforge.fml.common.Mod;
 import net.minecraftforge.fml.common.ModContainer;
@@ -105,6 +106,9 @@ public class CraftvilleCore {
             MinecraftForge.EVENT_BUS.register(ItemChaosStriker.class);
         }
         MinecraftForge.EVENT_BUS.register(WorldBosses.class);
+        if (Loader.isModLoaded("railcraft")) {
+            MinecraftForge.EVENT_BUS.register(ChestFinds.class);
+        }
         if (Loader.isModLoaded("aether_legacy")) {
             MinecraftForge.EVENT_BUS.register(MoaDown.class);
         }

@@ -12,19 +12,40 @@ import net.minecraft.item.Item;
 import net.minecraft.item.ItemStack;
 import net.minecraft.item.crafting.FurnaceRecipes;
 import net.minecraft.item.crafting.IRecipe;
+import net.minecraft.entity.monster.EntityZombie;
+import net.minecraft.entity.passive.EntityVillager;
+import net.minecraft.util.DamageSource;
 import net.minecraft.util.NonNullList;
+import net.minecraft.util.ResourceLocation;
+import net.minecraft.village.MerchantRecipeList;
+import net.minecraft.world.WorldServer;
+import net.minecraft.world.storage.loot.LootContext;
+import net.minecraft.world.storage.loot.LootEntry;
+import net.minecraft.world.storage.loot.LootEntryTable;
+import net.minecraft.world.storage.loot.LootPool;
+import net.minecraft.world.storage.loot.LootTable;
+import net.minecraft.world.storage.loot.LootTableList;
 import net.minecraft.block.Block;
 import net.minecraft.creativetab.CreativeTabs;
+import net.minecraftforge.common.DimensionManager;
 import net.minecraftforge.common.crafting.IShapedRecipe;
+import net.minecraftforge.common.util.FakePlayer;
+import net.minecraftforge.common.util.FakePlayerFactory;
 import net.minecraftforge.fml.common.Loader;
 import net.minecraftforge.fml.common.Mod;
 import net.minecraftforge.fml.common.event.FMLServerStartedEvent;
 import net.minecraftforge.fml.common.registry.ForgeRegistries;
+import net.minecraftforge.fml.common.registry.VillagerRegistry;
+import net.minecraftforge.fml.common.ObfuscationReflectionHelper;
 import net.minecraftforge.oredict.OreDictionary;
 
+import java.io.BufferedReader;
 import java.io.File;
 import java.io.IOException;
+import java.io.InputStreamReader;
 import java.io.Reader;
+import java.io.UncheckedIOException;
+import java.nio.charset.StandardCharsets;
 import java.nio.file.Files;
 import java.util.ArrayList;
 import java.util.Arrays;
@@ -33,8 +54,13 @@ import java.util.Collections;
 import java.util.HashMap;
 import java.util.HashSet;
 import java.util.List;
+import java.util.Locale;
 import java.util.Map;
+import java.util.Random;
 import java.util.Set;
+import java.util.TreeMap;
+import java.util.TreeSet;
+import java.util.stream.Collectors;
 
 /**
  * Walks every recipe in the running pack to check the way through it: each stage can be reached, and cannot be reached
@@ -178,10 +204,94 @@ public class ProgressionTests {
         for (String fertilizer : new String[]{"forestry:fertilizer_compound", "betterwithmods:fertilizer", "ic2:itemmisc:151", "tropicraft:fertilizer"}) {
             check(ForestryAPI.farmRegistry.getFertilizeValue(TestFarm.stack(fertilizer, 1)) > 0, "farms refuse " + fertilizer);
         }
+        found(all);
         digging();
         questItems(all.keySet());
         mirrored();
         FarmTests.LOGGER.info("Progression: {} of {} passed", passed, passed + failed);
+    }
+
+    /** Everything that lies in a chest, falls from a mob or is for sale, and where. */
+    private static Map<String, Set<String>> finds() {
+        Map<String, Set<String>> finds = new TreeMap<>();
+        WorldServer world = DimensionManager.getWorld(0);
+        FakePlayer player = FakePlayerFactory.getMinecraft(world);
+        Random random = new Random(1);
+        for (ResourceLocation place : LootTableList.getAll()) {
+            LootContext context = new LootContext(5, world, world.getLootTableManager(), new EntityZombie(world), player, DamageSource.causePlayerDamage(player));
+            for (LootPool pool : ObfuscationReflectionHelper.<List<LootPool>, LootTable>getPrivateValue(LootTable.class, world.getLootTableManager().getLootTableFromLocation(place), "field_186466_c")) {
+                for (LootEntry entry : ObfuscationReflectionHelper.<List<LootEntry>, LootPool>getPrivateValue(LootPool.class, pool, "field_186453_a")) {
+                    List<ItemStack> stacks = new ArrayList<>();
+                    // A table inside another one is in the list itself.
+                    for (int i = 0; i < 40 && !(entry instanceof LootEntryTable); i++) {
+                        entry.addLoot(stacks, random, context);
+                    }
+                    stacks.forEach(stack -> finds.computeIfAbsent(name(stack), k -> new TreeSet<>()).add(place.toString()));
+                }
+            }
+        }
+        for (VillagerRegistry.VillagerProfession profession : ForgeRegistries.VILLAGER_PROFESSIONS) {
+            EntityVillager villager = new EntityVillager(world);
+            villager.setProfession(profession);
+            List<VillagerRegistry.VillagerCareer> careers = ObfuscationReflectionHelper.getPrivateValue(VillagerRegistry.VillagerProfession.class, profession, "careers");
+            for (VillagerRegistry.VillagerCareer career : careers) {
+                for (int level = 0; career.getTrades(level) != null; level++) {
+                    MerchantRecipeList offers = new MerchantRecipeList();
+                    for (EntityVillager.ITradeList trade : career.getTrades(level)) {
+                        for (int i = 0; i < 20; i++) {
+                            trade.addMerchantRecipe(villager, offers, random);
+                        }
+                    }
+                    offers.forEach(offer -> finds.computeIfAbsent(name(offer.getItemToSell()), k -> new TreeSet<>()).add("villager " + profession.getRegistryName() + " " + career.getName()));
+                }
+            }
+        }
+        return finds;
+    }
+
+    /** What the villages of Millénaire sell, from the lists they come with. */
+    private static Set<String> villages() {
+        Map<String, String> names = new HashMap<>();
+        lines("itemlist.txt").forEach(line -> names.put(line[0].toLowerCase(Locale.ROOT), line[1] + ":" + line[2].trim()));
+        Set<String> goods = new TreeSet<>();
+        for (String culture : new String[]{"byzantines", "indian", "inuits", "japanese", "mayan", "norman", "seljuk"}) {
+            for (String[] line : lines("cultures/" + culture + "/traded_goods.txt")) {
+                String item = names.get(line[0].toLowerCase(Locale.ROOT));
+                if (!line[1].trim().equals("0") && item != null) {
+                    goods.add(item);
+                }
+            }
+        }
+        return goods;
+    }
+
+    private static List<String[]> lines(String file) {
+        try (BufferedReader in = new BufferedReader(new InputStreamReader(ProgressionTests.class.getResourceAsStream("/todeploy/millenaire/" + file), StandardCharsets.UTF_8))) {
+            return in.lines().filter(line -> !line.startsWith("//")).map(line -> line.split("[;,]")).filter(line -> line.length > 2).collect(Collectors.toList());
+        } catch (IOException e) {
+            throw new UncheckedIOException(e);
+        }
+    }
+
+    /** Nothing in a chest, on a mob or for sale at home opens a gate. What another world holds is behind the key to it. */
+    private void found(Map<String, Way> all) {
+        Map<String, Set<String>> finds = finds();
+        villages().forEach(item -> finds.computeIfAbsent(item, k -> new TreeSet<>()).add("villages"));
+        finds.values().forEach(places -> places.removeIf(place -> !place.matches("(villager |villages|(minecraft:chests/(?!nether|end_)|minecraft:entities/(?!blaze|wither|ghast|magma|ender|shulker)|minecraft:gameplay|railcraft|forestry|ic2|openblocks)).*")));
+        finds.values().removeIf(Set::isEmpty);
+        check(finds.size() > 300, "the chests are nearly empty: " + finds.size());
+        String[] stages = {STRIKER, "betterwithaddons:japanmat:11", ROLLING_MACHINE, BLAST_FURNACE, "craftvillecore:eye_of_ra:0", LASER, "buildcraftsilicon:redstone_chipset:0", "forestry:sturdy_machine:0",
+                "craftvillecore:gyroscope:0", "ic2:blockmachinelv:0", "ic2:itemmisc:451", "craftvillecore:tidal_pearl:0", "ic2:blockmachinemv:0", "theaurorian:aurorianportalframebricks:0",
+                "craftvillecore:moon_core:0", ELECTRIC_BLOCK, MOTOR, "libvulpes:structuremachine:0", ASSEMBLER, "advancedrocketry:rocketmotor:0"};
+        for (String key : stages) {
+            Set<String> without = reach(key).keySet();
+            Map<String, Way> lucky = reach(finds.keySet(), key);
+            // Vanilla's things have sources that no recipe tells of, and a gem in a dungeon is a treasure. Below they still have to open nothing.
+            finds.forEach((item, places) -> check(item.matches("(minecraft|silentgems:gem):.*") || !all.containsKey(item) || without.contains(item), item + " is found without " + key + " in " + places));
+            for (String stage : stages) {
+                check(without.contains(stage) || !lucky.containsKey(stage), stage + " needs no " + key + " with what is found: " + (lucky.containsKey(stage) ? route(lucky, stage) : ""));
+            }
+        }
     }
 
     /** The tools really dig what the way through the pack says, and nothing else gets there first. */
@@ -540,10 +650,15 @@ public class ProgressionTests {
      * counts as found in the world and has no way.
      */
     private Map<String, Way> reach(String... banned) {
+        return reach(Collections.emptySet(), banned);
+    }
+
+    private Map<String, Way> reach(Set<String> given, String... banned) {
         Set<String> without = new HashSet<>(unavailable);
         without.addAll(Arrays.asList(banned));
         Map<String, Way> have = new HashMap<>();
         FOUND.forEach(item -> have.put(item, null));
+        given.forEach(item -> have.put(item, null));
         for (Way way : ways) {
             for (Set<String> need : way.needs) {
                 for (String choice : need) {
