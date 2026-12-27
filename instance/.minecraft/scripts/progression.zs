@@ -2,6 +2,7 @@
 // one job on the way. When a gate changes, change ProgressionTests in Craftville Core with it.
 // Every shaped recipe here is a mirror image, either left to right or top to bottom. The tests check that too.
 import crafttweaker.item.IIngredient;
+import crafttweaker.item.IItemStack;
 
 val plank = <ore:plankWood>;
 val cobble = <ore:cobblestone>;
@@ -214,11 +215,22 @@ recipes.addShaped("architect_table", <buildcraftbuilders:architect>,
      [<ore:dyeYellow>, <betterwithaddons:block_matcher>, <ore:dyeYellow>],
      [<ore:gearDiamond>, <buildcraftbuilders:snapshot:2>, <ore:gearDiamond>]]);
 
-// BuildCraft 8 has a builder and a filler but forgot their recipes. These are the ones they had before.
+// The villages of Millenaire build whole towns from plans. BuildCraft's builder learns it from a tool of theirs, whatever the people.
+// BuildCraft 8 has no recipe for it at all.
+val villageTool = <ore:toolVillage>;
+for tool in [
+    <millenaire:normanpickaxe>, <millenaire:normanaxe>, <millenaire:normanshovel>, <millenaire:normanhoe>,
+    <millenaire:byzantinepickaxe>, <millenaire:byzantineaxe>, <millenaire:byzantineshovel>, <millenaire:byzantinehoe>,
+    <millenaire:mayanpickaxe>, <millenaire:mayanaxe>, <millenaire:mayanshovel>, <millenaire:mayanhoe>,
+    <millenaire:brickmould>, <millenaire:ulu>, <millenaire:yumibow>
+] as IItemStack[] {
+    villageTool.add(tool);
+}
 recipes.addShaped("builder", <buildcraftbuilders:builder>,
     [[<ore:dyeBlack>, <buildcraftcore:marker_volume>, <ore:dyeBlack>],
-     [<ore:dyeYellow>, <ore:workbench>, <ore:dyeYellow>],
+     [<ore:dyeYellow>, villageTool, <ore:dyeYellow>],
      [<ore:gearDiamond>, <ore:chestWood>, <ore:gearDiamond>]]);
+// BuildCraft 8 also forgot the recipe of its filler. This is the one it had before.
 recipes.addShaped("filler", <buildcraftbuilders:filler>,
     [[<ore:dyeBlack>, <buildcraftcore:marker_volume>, <ore:dyeBlack>],
      [<ore:dyeYellow>, <ore:workbench>, <ore:dyeYellow>],

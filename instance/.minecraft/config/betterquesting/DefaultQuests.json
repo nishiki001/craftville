@@ -3,7 +3,7 @@
   "questSettings:10": {
     "betterquesting:10": {
       "pack_name:8": "",
-      "pack_version:3": 8,
+      "pack_version:3": 9,
       "editmode:1": 0,
       "hardcore:1": 0,
       "party_enable:1": 1
@@ -124,7 +124,7 @@
       "properties:10": {
         "betterquesting:10": {
           "name:8": "Flint First",
-          "desc:8": "Stone, iron, gold and diamonds make no tools in this world. Flint does, and later on gems. The shapes are the old ones: three flints over two sticks are a pickaxe. Two blocks of gravel make a flint.\n\nA wooden pickaxe gets you your first cobblestone, and that is all it is good for. Flint digs iron.\n\nShovels, axes, swords and hoes work the same way.",
+          "desc:8": "Tools of stone, iron, gold and diamond break right away in this world. They are parts for other things and nothing more. Good tools are made of flint, and later on of gems. The shapes are the old ones: three flints over two sticks are a pickaxe. Two blocks of gravel make a flint.\n\nA wooden pickaxe gets you your first cobblestone, and that is all it is good for. Flint digs iron.\n\nShovels, axes, swords and hoes work the same way.",
           "icon:10": {
             "id:8": "silentgems:pickaxe",
             "Count:3": 1,
@@ -380,7 +380,7 @@
       "properties:10": {
         "betterquesting:10": {
           "name:8": "Obsidian",
-          "desc:8": "Where water runs over a lake of lava. Your diamond tip digs it, and nothing else you have does. Take fourteen blocks for a portal, or ten if you leave out the corners.",
+          "desc:8": "Where water runs over a lake of lava. Your diamond tip digs it. Take fourteen blocks for a portal, or ten if you leave out the corners.",
           "icon:10": {
             "id:8": "minecraft:obsidian",
             "Count:3": 1,
@@ -1297,7 +1297,7 @@
       "rewards:9": {}
     },
     "24:10": {
-      "questID:3": 311,
+      "questID:3": 312,
       "preRequisites:11": [
         310
       ],
@@ -1306,8 +1306,102 @@
       ],
       "properties:10": {
         "betterquesting:10": {
+          "name:8": "Chaos",
+          "desc:8": "Chaos ore lies within twenty blocks of the bottom of the world, and only a diamond tip digs it. What falls out hums a little. It is the power in everything your gems will do from here on.",
+          "icon:10": {
+            "id:8": "silentgems:craftingmaterial",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          },
+          "ismain:1": 1,
+          "visibility:8": "ALWAYS",
+          "autoclaim:1": 0,
+          "questlogic:8": "AND",
+          "tasklogic:8": "AND",
+          "lockedprogress:1": 0
+        }
+      },
+      "tasks:9": {
+        "0:10": {
+          "taskID:8": "bq_standard:retrieval",
+          "index:3": 0,
+          "partialMatch:1": 1,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 0,
+          "autoConsume:1": 0,
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "silentgems:craftingmaterial",
+              "Count:3": 6,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {}
+    },
+    "25:10": {
+      "questID:3": 331,
+      "preRequisites:11": [
+        312
+      ],
+      "preRequisiteTypes:7": [
+        0
+      ],
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "The Chaos Striker",
+          "desc:8": "A flint and steel only makes a fire in a portal frame here. The way to the Nether opens to chaos: four pieces of it around a flint and steel.",
+          "icon:10": {
+            "id:8": "craftvillecore:chaos_striker",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          },
+          "ismain:1": 1,
+          "visibility:8": "ALWAYS",
+          "autoclaim:1": 0,
+          "questlogic:8": "AND",
+          "tasklogic:8": "AND",
+          "lockedprogress:1": 0
+        }
+      },
+      "tasks:9": {
+        "0:10": {
+          "taskID:8": "bq_standard:retrieval",
+          "index:3": 0,
+          "partialMatch:1": 1,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 0,
+          "autoConsume:1": 0,
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "craftvillecore:chaos_striker",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {}
+    },
+    "26:10": {
+      "questID:3": 311,
+      "preRequisites:11": [
+        331
+      ],
+      "preRequisiteTypes:7": [
+        0
+      ],
+      "properties:10": {
+        "betterquesting:10": {
           "name:8": "Into the Nether",
-          "desc:8": "A frame of obsidian, four wide and five high. Light it, step in, and do not look down.\n\nBring back netherrack to grind, soul sand for your filters, and the glowstone that hangs from the ceiling. Look closely at the walls: there are gems in them that you have not seen before.",
+          "desc:8": "A frame of obsidian, four wide and five high. Light it with your striker, step in, and do not look down.\n\nBring back netherrack to grind, soul sand for your filters, and the glowstone that hangs from the ceiling. Look closely at the walls: there are gems in them that you have not seen before.",
           "icon:10": {
             "id:8": "minecraft:netherrack",
             "Count:3": 1,
@@ -1355,8 +1449,8 @@
       },
       "rewards:9": {}
     },
-    "25:10": {
-      "questID:3": 312,
+    "27:10": {
+      "questID:3": 313,
       "preRequisites:11": [
         311
       ],
@@ -1365,55 +1459,8 @@
       ],
       "properties:10": {
         "betterquesting:10": {
-          "name:8": "Chaos",
-          "desc:8": "Chaos ore lies within twenty blocks of the bottom of the world, and only a diamond tip digs it. What falls out hums a little. It is the power in everything your gems will do from here on.",
-          "icon:10": {
-            "id:8": "silentgems:craftingmaterial",
-            "Count:3": 1,
-            "Damage:2": 0,
-            "OreDict:8": ""
-          },
-          "ismain:1": 1,
-          "visibility:8": "ALWAYS",
-          "autoclaim:1": 0,
-          "questlogic:8": "AND",
-          "tasklogic:8": "AND",
-          "lockedprogress:1": 0
-        }
-      },
-      "tasks:9": {
-        "0:10": {
-          "taskID:8": "bq_standard:retrieval",
-          "index:3": 0,
-          "partialMatch:1": 1,
-          "ignoreNBT:1": 1,
-          "consume:1": 0,
-          "groupDetect:1": 0,
-          "autoConsume:1": 0,
-          "requiredItems:9": {
-            "0:10": {
-              "id:8": "silentgems:craftingmaterial",
-              "Count:3": 6,
-              "Damage:2": 0,
-              "OreDict:8": ""
-            }
-          }
-        }
-      },
-      "rewards:9": {}
-    },
-    "26:10": {
-      "questID:3": 313,
-      "preRequisites:11": [
-        312
-      ],
-      "preRequisiteTypes:7": [
-        0
-      ],
-      "properties:10": {
-        "betterquesting:10": {
           "name:8": "A Storm in a Ruby",
-          "desc:8": "Two rubies with glowstone between them, and chaos all around: a supercharged gem. All forty-eight kinds can be charged like that.\n\nMake this one a ruby. The first laser anyone ever built had a ruby inside, and so will yours.",
+          "desc:8": "Two rubies with glowstone between them, and chaos all around: a supercharged gem. Every other gem can be charged like that.\n\nMake this one a ruby. The first laser anyone ever built had a ruby inside, and so will yours.",
           "icon:10": {
             "id:8": "silentgems:gemsuper",
             "Count:3": 1,
@@ -1449,7 +1496,7 @@
       },
       "rewards:9": {}
     },
-    "27:10": {
+    "28:10": {
       "questID:3": 8,
       "preRequisites:11": [
         311,
@@ -1457,9 +1504,9 @@
         84
       ],
       "preRequisiteTypes:7": [
-        1,
         0,
-        0
+        0,
+        1
       ],
       "properties:10": {
         "betterquesting:10": {
@@ -1500,7 +1547,7 @@
       },
       "rewards:9": {}
     },
-    "28:10": {
+    "29:10": {
       "questID:3": 9,
       "preRequisites:11": [
         86
@@ -1553,7 +1600,7 @@
       },
       "rewards:9": {}
     },
-    "29:10": {
+    "30:10": {
       "questID:3": 10,
       "preRequisites:11": [
         3
@@ -1600,7 +1647,7 @@
       },
       "rewards:9": {}
     },
-    "30:10": {
+    "31:10": {
       "questID:3": 14,
       "preRequisites:11": [
         84
@@ -1647,7 +1694,7 @@
       },
       "rewards:9": {}
     },
-    "31:10": {
+    "32:10": {
       "questID:3": 84,
       "preRequisites:11": [
         2
@@ -1694,7 +1741,7 @@
       },
       "rewards:9": {}
     },
-    "32:10": {
+    "33:10": {
       "questID:3": 85,
       "preRequisites:11": [
         8
@@ -1741,7 +1788,7 @@
       },
       "rewards:9": {}
     },
-    "33:10": {
+    "34:10": {
       "questID:3": 86,
       "preRequisites:11": [
         85,
@@ -1790,7 +1837,7 @@
       },
       "rewards:9": {}
     },
-    "34:10": {
+    "35:10": {
       "questID:3": 87,
       "preRequisites:11": [
         86
@@ -1837,7 +1884,7 @@
       },
       "rewards:9": {}
     },
-    "35:10": {
+    "36:10": {
       "questID:3": 88,
       "preRequisites:11": [
         86
@@ -1884,7 +1931,7 @@
       },
       "rewards:9": {}
     },
-    "36:10": {
+    "37:10": {
       "questID:3": 89,
       "preRequisites:11": [
         87
@@ -1937,7 +1984,7 @@
       },
       "rewards:9": {}
     },
-    "37:10": {
+    "38:10": {
       "questID:3": 91,
       "preRequisites:11": [
         9
@@ -1984,7 +2031,7 @@
       },
       "rewards:9": {}
     },
-    "38:10": {
+    "39:10": {
       "questID:3": 92,
       "preRequisites:11": [
         8
@@ -2031,7 +2078,7 @@
       },
       "rewards:9": {}
     },
-    "39:10": {
+    "40:10": {
       "questID:3": 93,
       "preRequisites:11": [
         9
@@ -2078,7 +2125,7 @@
       },
       "rewards:9": {}
     },
-    "40:10": {
+    "41:10": {
       "questID:3": 94,
       "preRequisites:11": [
         91,
@@ -2140,7 +2187,7 @@
         }
       }
     },
-    "41:10": {
+    "42:10": {
       "questID:3": 95,
       "preRequisites:11": [
         94
@@ -2187,7 +2234,7 @@
       },
       "rewards:9": {}
     },
-    "42:10": {
+    "43:10": {
       "questID:3": 96,
       "preRequisites:11": [
         95
@@ -2234,7 +2281,7 @@
       },
       "rewards:9": {}
     },
-    "43:10": {
+    "44:10": {
       "questID:3": 97,
       "preRequisites:11": [
         95
@@ -2281,7 +2328,7 @@
       },
       "rewards:9": {}
     },
-    "44:10": {
+    "45:10": {
       "questID:3": 98,
       "preRequisites:11": [
         88
@@ -2328,7 +2375,7 @@
       },
       "rewards:9": {}
     },
-    "45:10": {
+    "46:10": {
       "questID:3": 100,
       "preRequisites:11": [
         9
@@ -2375,7 +2422,7 @@
       },
       "rewards:9": {}
     },
-    "46:10": {
+    "47:10": {
       "questID:3": 101,
       "preRequisites:11": [
         94
@@ -2422,7 +2469,7 @@
       },
       "rewards:9": {}
     },
-    "47:10": {
+    "48:10": {
       "questID:3": 102,
       "preRequisites:11": [
         95
@@ -2469,7 +2516,7 @@
       },
       "rewards:9": {}
     },
-    "48:10": {
+    "49:10": {
       "questID:3": 103,
       "preRequisites:11": [
         95
@@ -2522,7 +2569,7 @@
       },
       "rewards:9": {}
     },
-    "49:10": {
+    "50:10": {
       "questID:3": 15,
       "preRequisites:11": [
         8
@@ -2569,7 +2616,7 @@
       },
       "rewards:9": {}
     },
-    "50:10": {
+    "51:10": {
       "questID:3": 16,
       "preRequisites:11": [
         15
@@ -2616,7 +2663,7 @@
       },
       "rewards:9": {}
     },
-    "51:10": {
+    "52:10": {
       "questID:3": 17,
       "preRequisites:11": [
         16
@@ -2663,7 +2710,7 @@
       },
       "rewards:9": {}
     },
-    "52:10": {
+    "53:10": {
       "questID:3": 111,
       "preRequisites:11": [
         17
@@ -2716,7 +2763,7 @@
       },
       "rewards:9": {}
     },
-    "53:10": {
+    "54:10": {
       "questID:3": 280,
       "preRequisites:11": [
         11
@@ -2750,7 +2797,7 @@
       },
       "rewards:9": {}
     },
-    "54:10": {
+    "55:10": {
       "questID:3": 281,
       "preRequisites:11": [
         17,
@@ -2799,7 +2846,7 @@
       },
       "rewards:9": {}
     },
-    "55:10": {
+    "56:10": {
       "questID:3": 282,
       "preRequisites:11": [
         281
@@ -2859,7 +2906,7 @@
         }
       }
     },
-    "56:10": {
+    "57:10": {
       "questID:3": 288,
       "preRequisites:11": [
         281
@@ -2906,7 +2953,7 @@
       },
       "rewards:9": {}
     },
-    "57:10": {
+    "58:10": {
       "questID:3": 18,
       "preRequisites:11": [
         16
@@ -2953,7 +3000,7 @@
       },
       "rewards:9": {}
     },
-    "58:10": {
+    "59:10": {
       "questID:3": 19,
       "preRequisites:11": [
         18,
@@ -3002,7 +3049,7 @@
       },
       "rewards:9": {}
     },
-    "59:10": {
+    "60:10": {
       "questID:3": 20,
       "preRequisites:11": [
         16
@@ -3049,7 +3096,7 @@
       },
       "rewards:9": {}
     },
-    "60:10": {
+    "61:10": {
       "questID:3": 21,
       "preRequisites:11": [
         16
@@ -3102,7 +3149,7 @@
       },
       "rewards:9": {}
     },
-    "61:10": {
+    "62:10": {
       "questID:3": 104,
       "preRequisites:11": [
         16
@@ -3155,7 +3202,7 @@
       },
       "rewards:9": {}
     },
-    "62:10": {
+    "63:10": {
       "questID:3": 105,
       "preRequisites:11": [
         16
@@ -3208,7 +3255,7 @@
       },
       "rewards:9": {}
     },
-    "63:10": {
+    "64:10": {
       "questID:3": 106,
       "preRequisites:11": [
         105
@@ -3255,7 +3302,7 @@
       },
       "rewards:9": {}
     },
-    "64:10": {
+    "65:10": {
       "questID:3": 107,
       "preRequisites:11": [
         106
@@ -3302,7 +3349,7 @@
       },
       "rewards:9": {}
     },
-    "65:10": {
+    "66:10": {
       "questID:3": 108,
       "preRequisites:11": [
         20
@@ -3349,7 +3396,7 @@
       },
       "rewards:9": {}
     },
-    "66:10": {
+    "67:10": {
       "questID:3": 109,
       "preRequisites:11": [
         21
@@ -3402,7 +3449,7 @@
       },
       "rewards:9": {}
     },
-    "67:10": {
+    "68:10": {
       "questID:3": 110,
       "preRequisites:11": [
         109
@@ -3462,7 +3509,7 @@
         }
       }
     },
-    "68:10": {
+    "69:10": {
       "questID:3": 112,
       "preRequisites:11": [
         19,
@@ -3523,7 +3570,7 @@
       },
       "rewards:9": {}
     },
-    "69:10": {
+    "70:10": {
       "questID:3": 113,
       "preRequisites:11": [
         106
@@ -3570,7 +3617,7 @@
       },
       "rewards:9": {}
     },
-    "70:10": {
+    "71:10": {
       "questID:3": 22,
       "preRequisites:11": [
         87
@@ -3617,7 +3664,7 @@
       },
       "rewards:9": {}
     },
-    "71:10": {
+    "72:10": {
       "questID:3": 23,
       "preRequisites:11": [
         7
@@ -3670,7 +3717,7 @@
       },
       "rewards:9": {}
     },
-    "72:10": {
+    "73:10": {
       "questID:3": 24,
       "preRequisites:11": [
         22,
@@ -3725,7 +3772,7 @@
       },
       "rewards:9": {}
     },
-    "73:10": {
+    "74:10": {
       "questID:3": 25,
       "preRequisites:11": [
         23,
@@ -3774,7 +3821,7 @@
       },
       "rewards:9": {}
     },
-    "74:10": {
+    "75:10": {
       "questID:3": 26,
       "preRequisites:11": [
         25
@@ -3827,7 +3874,7 @@
       },
       "rewards:9": {}
     },
-    "75:10": {
+    "76:10": {
       "questID:3": 27,
       "preRequisites:11": [
         115
@@ -3887,7 +3934,7 @@
         }
       }
     },
-    "76:10": {
+    "77:10": {
       "questID:3": 28,
       "preRequisites:11": [
         23,
@@ -3942,7 +3989,7 @@
       },
       "rewards:9": {}
     },
-    "77:10": {
+    "78:10": {
       "questID:3": 29,
       "preRequisites:11": [
         23
@@ -3989,7 +4036,7 @@
       },
       "rewards:9": {}
     },
-    "78:10": {
+    "79:10": {
       "questID:3": 30,
       "preRequisites:11": [
         23
@@ -4042,7 +4089,97 @@
       },
       "rewards:9": {}
     },
-    "79:10": {
+    "80:10": {
+      "questID:3": 332,
+      "preRequisites:11": [
+        30
+      ],
+      "preRequisiteTypes:7": [
+        0
+      ],
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "Gems of the Sands",
+          "desc:8": "Six gems lie in the limestone of Atum, and any of them beats what you dug up at home. Libyan glass lasts longest, desert rose digs fastest, sard hits hardest. Bring one of each.",
+          "icon:10": {
+            "id:8": "craftvillecore:gem",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          },
+          "ismain:1": 0,
+          "visibility:8": "ALWAYS",
+          "autoclaim:1": 0,
+          "questlogic:8": "AND",
+          "tasklogic:8": "AND",
+          "lockedprogress:1": 0
+        }
+      },
+      "tasks:9": {
+        "0:10": {
+          "taskID:8": "bq_standard:retrieval",
+          "index:3": 0,
+          "partialMatch:1": 1,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 0,
+          "autoConsume:1": 0,
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "craftvillecore:gem",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            },
+            "1:10": {
+              "id:8": "craftvillecore:gem",
+              "Count:3": 1,
+              "Damage:2": 1,
+              "OreDict:8": ""
+            },
+            "2:10": {
+              "id:8": "craftvillecore:gem",
+              "Count:3": 1,
+              "Damage:2": 2,
+              "OreDict:8": ""
+            },
+            "3:10": {
+              "id:8": "craftvillecore:gem",
+              "Count:3": 1,
+              "Damage:2": 3,
+              "OreDict:8": ""
+            },
+            "4:10": {
+              "id:8": "craftvillecore:gem",
+              "Count:3": 1,
+              "Damage:2": 4,
+              "OreDict:8": ""
+            },
+            "5:10": {
+              "id:8": "craftvillecore:gem",
+              "Count:3": 1,
+              "Damage:2": 5,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {
+        "0:10": {
+          "rewardID:8": "bq_standard:item",
+          "index:3": 0,
+          "rewards:9": {
+            "0:10": {
+              "id:8": "silentgems:craftingmaterial",
+              "Count:3": 4,
+              "Damage:2": 1,
+              "OreDict:8": ""
+            }
+          }
+        }
+      }
+    },
+    "81:10": {
       "questID:3": 292,
       "preRequisites:11": [
         30
@@ -4089,7 +4226,7 @@
       },
       "rewards:9": {}
     },
-    "80:10": {
+    "82:10": {
       "questID:3": 293,
       "preRequisites:11": [
         30
@@ -4142,7 +4279,7 @@
       },
       "rewards:9": {}
     },
-    "81:10": {
+    "83:10": {
       "questID:3": 294,
       "preRequisites:11": [
         30
@@ -4195,7 +4332,7 @@
       },
       "rewards:9": {}
     },
-    "82:10": {
+    "84:10": {
       "questID:3": 295,
       "preRequisites:11": [
         30
@@ -4242,7 +4379,7 @@
       },
       "rewards:9": {}
     },
-    "83:10": {
+    "85:10": {
       "questID:3": 296,
       "preRequisites:11": [
         293,
@@ -4293,7 +4430,7 @@
       },
       "rewards:9": {}
     },
-    "84:10": {
+    "86:10": {
       "questID:3": 114,
       "preRequisites:11": [
         0
@@ -4346,7 +4483,7 @@
       },
       "rewards:9": {}
     },
-    "85:10": {
+    "87:10": {
       "questID:3": 115,
       "preRequisites:11": [
         114
@@ -4399,7 +4536,7 @@
       },
       "rewards:9": {}
     },
-    "86:10": {
+    "88:10": {
       "questID:3": 116,
       "preRequisites:11": [
         22
@@ -4446,7 +4583,7 @@
       },
       "rewards:9": {}
     },
-    "87:10": {
+    "89:10": {
       "questID:3": 117,
       "preRequisites:11": [
         114
@@ -4493,7 +4630,7 @@
       },
       "rewards:9": {}
     },
-    "88:10": {
+    "90:10": {
       "questID:3": 118,
       "preRequisites:11": [
         116,
@@ -4548,7 +4685,7 @@
       },
       "rewards:9": {}
     },
-    "89:10": {
+    "91:10": {
       "questID:3": 119,
       "preRequisites:11": [
         23,
@@ -4603,7 +4740,7 @@
       },
       "rewards:9": {}
     },
-    "90:10": {
+    "92:10": {
       "questID:3": 120,
       "preRequisites:11": [
         26,
@@ -4654,7 +4791,7 @@
       },
       "rewards:9": {}
     },
-    "91:10": {
+    "93:10": {
       "questID:3": 121,
       "preRequisites:11": [
         120,
@@ -4703,7 +4840,7 @@
       },
       "rewards:9": {}
     },
-    "92:10": {
+    "94:10": {
       "questID:3": 122,
       "preRequisites:11": [
         26,
@@ -4752,7 +4889,7 @@
       },
       "rewards:9": {}
     },
-    "93:10": {
+    "95:10": {
       "questID:3": 123,
       "preRequisites:11": [
         24
@@ -4805,7 +4942,7 @@
       },
       "rewards:9": {}
     },
-    "94:10": {
+    "96:10": {
       "questID:3": 124,
       "preRequisites:11": [
         127
@@ -4852,7 +4989,7 @@
       },
       "rewards:9": {}
     },
-    "95:10": {
+    "97:10": {
       "questID:3": 283,
       "preRequisites:11": [
         124,
@@ -4901,7 +5038,7 @@
       },
       "rewards:9": {}
     },
-    "96:10": {
+    "98:10": {
       "questID:3": 125,
       "preRequisites:11": [
         127
@@ -4967,7 +5104,7 @@
         }
       }
     },
-    "97:10": {
+    "99:10": {
       "questID:3": 126,
       "preRequisites:11": [
         123
@@ -5014,7 +5151,7 @@
       },
       "rewards:9": {}
     },
-    "98:10": {
+    "100:10": {
       "questID:3": 127,
       "preRequisites:11": [
         122,
@@ -5023,7 +5160,7 @@
       ],
       "preRequisiteTypes:7": [
         1,
-        1,
+        0,
         0
       ],
       "properties:10": {
@@ -5071,7 +5208,7 @@
       },
       "rewards:9": {}
     },
-    "99:10": {
+    "101:10": {
       "questID:3": 128,
       "preRequisites:11": [
         26,
@@ -5120,7 +5257,7 @@
       },
       "rewards:9": {}
     },
-    "100:10": {
+    "102:10": {
       "questID:3": 129,
       "preRequisites:11": [
         118,
@@ -5128,7 +5265,7 @@
       ],
       "preRequisiteTypes:7": [
         0,
-        0
+        1
       ],
       "properties:10": {
         "betterquesting:10": {
@@ -5182,7 +5319,7 @@
         }
       }
     },
-    "101:10": {
+    "103:10": {
       "questID:3": 130,
       "preRequisites:11": [
         129,
@@ -5231,7 +5368,7 @@
       },
       "rewards:9": {}
     },
-    "102:10": {
+    "104:10": {
       "questID:3": 131,
       "preRequisites:11": [
         118,
@@ -5286,7 +5423,7 @@
       },
       "rewards:9": {}
     },
-    "103:10": {
+    "105:10": {
       "questID:3": 132,
       "preRequisites:11": [
         129
@@ -5339,7 +5476,7 @@
       },
       "rewards:9": {}
     },
-    "104:10": {
+    "106:10": {
       "questID:3": 133,
       "preRequisites:11": [
         24
@@ -5392,7 +5529,7 @@
       },
       "rewards:9": {}
     },
-    "105:10": {
+    "107:10": {
       "questID:3": 134,
       "preRequisites:11": [
         24
@@ -5445,7 +5582,7 @@
       },
       "rewards:9": {}
     },
-    "106:10": {
+    "108:10": {
       "questID:3": 135,
       "preRequisites:11": [
         23
@@ -5492,7 +5629,7 @@
       },
       "rewards:9": {}
     },
-    "107:10": {
+    "109:10": {
       "questID:3": 136,
       "preRequisites:11": [
         24
@@ -5539,7 +5676,7 @@
       },
       "rewards:9": {}
     },
-    "108:10": {
+    "110:10": {
       "questID:3": 137,
       "preRequisites:11": [
         24
@@ -5586,7 +5723,7 @@
       },
       "rewards:9": {}
     },
-    "109:10": {
+    "111:10": {
       "questID:3": 31,
       "preRequisites:11": [
         23
@@ -5633,7 +5770,7 @@
       },
       "rewards:9": {}
     },
-    "110:10": {
+    "112:10": {
       "questID:3": 32,
       "preRequisites:11": [
         149,
@@ -5697,7 +5834,7 @@
         }
       }
     },
-    "111:10": {
+    "113:10": {
       "questID:3": 33,
       "preRequisites:11": [
         143,
@@ -5754,7 +5891,7 @@
       },
       "rewards:9": {}
     },
-    "112:10": {
+    "114:10": {
       "questID:3": 34,
       "preRequisites:11": [
         33
@@ -5801,7 +5938,7 @@
       },
       "rewards:9": {}
     },
-    "113:10": {
+    "115:10": {
       "questID:3": 35,
       "preRequisites:11": [
         33,
@@ -5850,7 +5987,7 @@
       },
       "rewards:9": {}
     },
-    "114:10": {
+    "116:10": {
       "questID:3": 40,
       "preRequisites:11": [
         34
@@ -5897,7 +6034,7 @@
       },
       "rewards:9": {}
     },
-    "115:10": {
+    "117:10": {
       "questID:3": 138,
       "preRequisites:11": [
         2
@@ -5944,7 +6081,7 @@
       },
       "rewards:9": {}
     },
-    "116:10": {
+    "118:10": {
       "questID:3": 139,
       "preRequisites:11": [
         138
@@ -6010,7 +6147,7 @@
         }
       }
     },
-    "117:10": {
+    "119:10": {
       "questID:3": 140,
       "preRequisites:11": [
         31,
@@ -6059,7 +6196,7 @@
       },
       "rewards:9": {}
     },
-    "118:10": {
+    "120:10": {
       "questID:3": 141,
       "preRequisites:11": [
         139
@@ -6106,7 +6243,7 @@
       },
       "rewards:9": {}
     },
-    "119:10": {
+    "121:10": {
       "questID:3": 142,
       "preRequisites:11": [
         138
@@ -6153,7 +6290,7 @@
       },
       "rewards:9": {}
     },
-    "120:10": {
+    "122:10": {
       "questID:3": 143,
       "preRequisites:11": [
         31
@@ -6206,7 +6343,7 @@
       },
       "rewards:9": {}
     },
-    "121:10": {
+    "123:10": {
       "questID:3": 144,
       "preRequisites:11": [
         31,
@@ -6255,7 +6392,7 @@
       },
       "rewards:9": {}
     },
-    "122:10": {
+    "124:10": {
       "questID:3": 145,
       "preRequisites:11": [
         24,
@@ -6304,7 +6441,7 @@
       },
       "rewards:9": {}
     },
-    "123:10": {
+    "125:10": {
       "questID:3": 146,
       "preRequisites:11": [
         145
@@ -6351,7 +6488,7 @@
       },
       "rewards:9": {}
     },
-    "124:10": {
+    "126:10": {
       "questID:3": 147,
       "preRequisites:11": [
         146,
@@ -6406,7 +6543,7 @@
       },
       "rewards:9": {}
     },
-    "125:10": {
+    "127:10": {
       "questID:3": 148,
       "preRequisites:11": [
         147
@@ -6453,7 +6590,7 @@
       },
       "rewards:9": {}
     },
-    "126:10": {
+    "128:10": {
       "questID:3": 149,
       "preRequisites:11": [
         34
@@ -6500,7 +6637,7 @@
       },
       "rewards:9": {}
     },
-    "127:10": {
+    "129:10": {
       "questID:3": 150,
       "preRequisites:11": [
         34
@@ -6547,7 +6684,7 @@
       },
       "rewards:9": {}
     },
-    "128:10": {
+    "130:10": {
       "questID:3": 151,
       "preRequisites:11": [
         150
@@ -6594,7 +6731,7 @@
       },
       "rewards:9": {}
     },
-    "129:10": {
+    "131:10": {
       "questID:3": 152,
       "preRequisites:11": [
         149
@@ -6641,18 +6778,20 @@
       },
       "rewards:9": {}
     },
-    "130:10": {
+    "132:10": {
       "questID:3": 153,
       "preRequisites:11": [
-        35
+        35,
+        51
       ],
       "preRequisiteTypes:7": [
-        0
+        0,
+        1
       ],
       "properties:10": {
         "betterquesting:10": {
           "name:8": "The Builder",
-          "desc:8": "It reads the blueprint and builds the house. Bring the bricks.",
+          "desc:8": "It reads the blueprint and builds the house. Bring the bricks.\n\nNobody builds like the villagers of Mill\u00e9naire, so there is one of their tools inside. Any people's will do: a Norman, Byzantine or Mayan tool, an Indian or Seljuk brick mould, a Japanese bow or an Inuit ulu.",
           "icon:10": {
             "id:8": "buildcraftbuilders:builder",
             "Count:3": 1,
@@ -6688,7 +6827,7 @@
       },
       "rewards:9": {}
     },
-    "131:10": {
+    "133:10": {
       "questID:3": 154,
       "preRequisites:11": [
         143
@@ -6735,7 +6874,7 @@
       },
       "rewards:9": {}
     },
-    "132:10": {
+    "134:10": {
       "questID:3": 173,
       "preRequisites:11": [
         150
@@ -6782,7 +6921,7 @@
       },
       "rewards:9": {}
     },
-    "133:10": {
+    "135:10": {
       "questID:3": 174,
       "preRequisites:11": [
         40
@@ -6841,7 +6980,7 @@
       },
       "rewards:9": {}
     },
-    "134:10": {
+    "136:10": {
       "questID:3": 175,
       "preRequisites:11": [
         174
@@ -6888,7 +7027,7 @@
       },
       "rewards:9": {}
     },
-    "135:10": {
+    "137:10": {
       "questID:3": 176,
       "preRequisites:11": [
         174
@@ -6941,7 +7080,7 @@
       },
       "rewards:9": {}
     },
-    "136:10": {
+    "138:10": {
       "questID:3": 177,
       "preRequisites:11": [
         175,
@@ -6990,7 +7129,7 @@
       },
       "rewards:9": {}
     },
-    "137:10": {
+    "139:10": {
       "questID:3": 36,
       "preRequisites:11": [
         23
@@ -7037,7 +7176,7 @@
       },
       "rewards:9": {}
     },
-    "138:10": {
+    "140:10": {
       "questID:3": 37,
       "preRequisites:11": [
         36
@@ -7090,7 +7229,7 @@
       },
       "rewards:9": {}
     },
-    "139:10": {
+    "141:10": {
       "questID:3": 38,
       "preRequisites:11": [
         37,
@@ -7152,7 +7291,7 @@
         }
       }
     },
-    "140:10": {
+    "142:10": {
       "questID:3": 39,
       "preRequisites:11": [
         36
@@ -7199,7 +7338,7 @@
       },
       "rewards:9": {}
     },
-    "141:10": {
+    "143:10": {
       "questID:3": 155,
       "preRequisites:11": [
         36
@@ -7246,7 +7385,7 @@
       },
       "rewards:9": {}
     },
-    "142:10": {
+    "144:10": {
       "questID:3": 156,
       "preRequisites:11": [
         36
@@ -7293,7 +7432,7 @@
       },
       "rewards:9": {}
     },
-    "143:10": {
+    "145:10": {
       "questID:3": 286,
       "preRequisites:11": [
         156,
@@ -7301,7 +7440,7 @@
       ],
       "preRequisiteTypes:7": [
         0,
-        1
+        0
       ],
       "properties:10": {
         "betterquesting:10": {
@@ -7348,7 +7487,7 @@
       },
       "rewards:9": {}
     },
-    "144:10": {
+    "146:10": {
       "questID:3": 41,
       "preRequisites:11": [
         286
@@ -7401,7 +7540,97 @@
       },
       "rewards:9": {}
     },
-    "145:10": {
+    "147:10": {
+      "questID:3": 333,
+      "preRequisites:11": [
+        41
+      ],
+      "preRequisiteTypes:7": [
+        0
+      ],
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "Gems of the Sky",
+          "desc:8": "Six more, in the holystone of the Aether, and better again. Celestine lasts, danburite digs, and seraphinite makes fine armor.",
+          "icon:10": {
+            "id:8": "craftvillecore:gem",
+            "Count:3": 1,
+            "Damage:2": 6,
+            "OreDict:8": ""
+          },
+          "ismain:1": 0,
+          "visibility:8": "ALWAYS",
+          "autoclaim:1": 0,
+          "questlogic:8": "AND",
+          "tasklogic:8": "AND",
+          "lockedprogress:1": 0
+        }
+      },
+      "tasks:9": {
+        "0:10": {
+          "taskID:8": "bq_standard:retrieval",
+          "index:3": 0,
+          "partialMatch:1": 1,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 0,
+          "autoConsume:1": 0,
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "craftvillecore:gem",
+              "Count:3": 1,
+              "Damage:2": 6,
+              "OreDict:8": ""
+            },
+            "1:10": {
+              "id:8": "craftvillecore:gem",
+              "Count:3": 1,
+              "Damage:2": 7,
+              "OreDict:8": ""
+            },
+            "2:10": {
+              "id:8": "craftvillecore:gem",
+              "Count:3": 1,
+              "Damage:2": 8,
+              "OreDict:8": ""
+            },
+            "3:10": {
+              "id:8": "craftvillecore:gem",
+              "Count:3": 1,
+              "Damage:2": 9,
+              "OreDict:8": ""
+            },
+            "4:10": {
+              "id:8": "craftvillecore:gem",
+              "Count:3": 1,
+              "Damage:2": 10,
+              "OreDict:8": ""
+            },
+            "5:10": {
+              "id:8": "craftvillecore:gem",
+              "Count:3": 1,
+              "Damage:2": 11,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {
+        "0:10": {
+          "rewardID:8": "bq_standard:item",
+          "index:3": 0,
+          "rewards:9": {
+            "0:10": {
+              "id:8": "silentgems:craftingmaterial",
+              "Count:3": 4,
+              "Damage:2": 1,
+              "OreDict:8": ""
+            }
+          }
+        }
+      }
+    },
+    "148:10": {
       "questID:3": 178,
       "preRequisites:11": [
         41
@@ -7454,7 +7683,7 @@
       },
       "rewards:9": {}
     },
-    "146:10": {
+    "149:10": {
       "questID:3": 297,
       "preRequisites:11": [
         178
@@ -7507,7 +7736,7 @@
       },
       "rewards:9": {}
     },
-    "147:10": {
+    "150:10": {
       "questID:3": 298,
       "preRequisites:11": [
         178
@@ -7560,7 +7789,7 @@
       },
       "rewards:9": {}
     },
-    "148:10": {
+    "151:10": {
       "questID:3": 179,
       "preRequisites:11": [
         178
@@ -7607,7 +7836,7 @@
       },
       "rewards:9": {}
     },
-    "149:10": {
+    "152:10": {
       "questID:3": 289,
       "preRequisites:11": [
         179
@@ -7654,7 +7883,7 @@
       },
       "rewards:9": {}
     },
-    "150:10": {
+    "153:10": {
       "questID:3": 290,
       "preRequisites:11": [
         289
@@ -7701,7 +7930,7 @@
       },
       "rewards:9": {}
     },
-    "151:10": {
+    "154:10": {
       "questID:3": 291,
       "preRequisites:11": [
         290,
@@ -7752,7 +7981,7 @@
       },
       "rewards:9": {}
     },
-    "152:10": {
+    "155:10": {
       "questID:3": 157,
       "preRequisites:11": [
         36
@@ -7799,7 +8028,7 @@
       },
       "rewards:9": {}
     },
-    "153:10": {
+    "156:10": {
       "questID:3": 158,
       "preRequisites:11": [
         159
@@ -7846,7 +8075,7 @@
       },
       "rewards:9": {}
     },
-    "154:10": {
+    "157:10": {
       "questID:3": 159,
       "preRequisites:11": [
         155
@@ -7893,7 +8122,7 @@
       },
       "rewards:9": {}
     },
-    "155:10": {
+    "158:10": {
       "questID:3": 160,
       "preRequisites:11": [
         158
@@ -7940,7 +8169,7 @@
       },
       "rewards:9": {}
     },
-    "156:10": {
+    "159:10": {
       "questID:3": 161,
       "preRequisites:11": [
         158
@@ -7987,7 +8216,7 @@
       },
       "rewards:9": {}
     },
-    "157:10": {
+    "160:10": {
       "questID:3": 162,
       "preRequisites:11": [
         36
@@ -8040,14 +8269,14 @@
       },
       "rewards:9": {}
     },
-    "158:10": {
+    "161:10": {
       "questID:3": 163,
       "preRequisites:11": [
         37,
         156
       ],
       "preRequisiteTypes:7": [
-        0,
+        1,
         0
       ],
       "properties:10": {
@@ -8095,7 +8324,7 @@
       },
       "rewards:9": {}
     },
-    "159:10": {
+    "162:10": {
       "questID:3": 164,
       "preRequisites:11": [
         38
@@ -8154,7 +8383,7 @@
       },
       "rewards:9": {}
     },
-    "160:10": {
+    "163:10": {
       "questID:3": 165,
       "preRequisites:11": [
         39
@@ -8201,14 +8430,14 @@
       },
       "rewards:9": {}
     },
-    "161:10": {
+    "164:10": {
       "questID:3": 166,
       "preRequisites:11": [
         39,
         156
       ],
       "preRequisiteTypes:7": [
-        1,
+        0,
         0
       ],
       "properties:10": {
@@ -8250,7 +8479,7 @@
       },
       "rewards:9": {}
     },
-    "162:10": {
+    "165:10": {
       "questID:3": 167,
       "preRequisites:11": [
         166
@@ -8297,7 +8526,7 @@
       },
       "rewards:9": {}
     },
-    "163:10": {
+    "166:10": {
       "questID:3": 168,
       "preRequisites:11": [
         167
@@ -8344,7 +8573,7 @@
       },
       "rewards:9": {}
     },
-    "164:10": {
+    "167:10": {
       "questID:3": 169,
       "preRequisites:11": [
         36
@@ -8391,7 +8620,7 @@
       },
       "rewards:9": {}
     },
-    "165:10": {
+    "168:10": {
       "questID:3": 170,
       "preRequisites:11": [
         0
@@ -8438,7 +8667,7 @@
       },
       "rewards:9": {}
     },
-    "166:10": {
+    "169:10": {
       "questID:3": 171,
       "preRequisites:11": [
         36
@@ -8485,7 +8714,7 @@
       },
       "rewards:9": {}
     },
-    "167:10": {
+    "170:10": {
       "questID:3": 172,
       "preRequisites:11": [
         171
@@ -8532,7 +8761,7 @@
       },
       "rewards:9": {}
     },
-    "168:10": {
+    "171:10": {
       "questID:3": 284,
       "preRequisites:11": [
         172
@@ -8579,7 +8808,7 @@
       },
       "rewards:9": {}
     },
-    "169:10": {
+    "172:10": {
       "questID:3": 285,
       "preRequisites:11": [
         284
@@ -8626,7 +8855,7 @@
       },
       "rewards:9": {}
     },
-    "170:10": {
+    "173:10": {
       "questID:3": 42,
       "preRequisites:11": [
         34
@@ -8673,7 +8902,7 @@
       },
       "rewards:9": {}
     },
-    "171:10": {
+    "174:10": {
       "questID:3": 43,
       "preRequisites:11": [
         42
@@ -8720,7 +8949,7 @@
       },
       "rewards:9": {}
     },
-    "172:10": {
+    "175:10": {
       "questID:3": 44,
       "preRequisites:11": [
         42,
@@ -8769,7 +8998,7 @@
       },
       "rewards:9": {}
     },
-    "173:10": {
+    "176:10": {
       "questID:3": 45,
       "preRequisites:11": [
         44,
@@ -8826,7 +9055,7 @@
       },
       "rewards:9": {}
     },
-    "174:10": {
+    "177:10": {
       "questID:3": 46,
       "preRequisites:11": [
         43,
@@ -8875,7 +9104,7 @@
       },
       "rewards:9": {}
     },
-    "175:10": {
+    "178:10": {
       "questID:3": 287,
       "preRequisites:11": [
         43,
@@ -8930,7 +9159,7 @@
       },
       "rewards:9": {}
     },
-    "176:10": {
+    "179:10": {
       "questID:3": 47,
       "preRequisites:11": [
         287,
@@ -8981,7 +9210,97 @@
       },
       "rewards:9": {}
     },
-    "177:10": {
+    "180:10": {
+      "questID:3": 334,
+      "preRequisites:11": [
+        47
+      ],
+      "preRequisiteTypes:7": [
+        0
+      ],
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "Gems of the Sea",
+          "desc:8": "The Tropics have six of their own in the stone under the beaches. Larimar lasts, paraiba digs, and a blade of fire opal ends most arguments.",
+          "icon:10": {
+            "id:8": "craftvillecore:gem",
+            "Count:3": 1,
+            "Damage:2": 12,
+            "OreDict:8": ""
+          },
+          "ismain:1": 0,
+          "visibility:8": "ALWAYS",
+          "autoclaim:1": 0,
+          "questlogic:8": "AND",
+          "tasklogic:8": "AND",
+          "lockedprogress:1": 0
+        }
+      },
+      "tasks:9": {
+        "0:10": {
+          "taskID:8": "bq_standard:retrieval",
+          "index:3": 0,
+          "partialMatch:1": 1,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 0,
+          "autoConsume:1": 0,
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "craftvillecore:gem",
+              "Count:3": 1,
+              "Damage:2": 12,
+              "OreDict:8": ""
+            },
+            "1:10": {
+              "id:8": "craftvillecore:gem",
+              "Count:3": 1,
+              "Damage:2": 13,
+              "OreDict:8": ""
+            },
+            "2:10": {
+              "id:8": "craftvillecore:gem",
+              "Count:3": 1,
+              "Damage:2": 14,
+              "OreDict:8": ""
+            },
+            "3:10": {
+              "id:8": "craftvillecore:gem",
+              "Count:3": 1,
+              "Damage:2": 15,
+              "OreDict:8": ""
+            },
+            "4:10": {
+              "id:8": "craftvillecore:gem",
+              "Count:3": 1,
+              "Damage:2": 16,
+              "OreDict:8": ""
+            },
+            "5:10": {
+              "id:8": "craftvillecore:gem",
+              "Count:3": 1,
+              "Damage:2": 17,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {
+        "0:10": {
+          "rewardID:8": "bq_standard:item",
+          "index:3": 0,
+          "rewards:9": {
+            "0:10": {
+              "id:8": "silentgems:craftingmaterial",
+              "Count:3": 4,
+              "Damage:2": 1,
+              "OreDict:8": ""
+            }
+          }
+        }
+      }
+    },
+    "181:10": {
       "questID:3": 299,
       "preRequisites:11": [
         47
@@ -9034,7 +9353,7 @@
       },
       "rewards:9": {}
     },
-    "178:10": {
+    "182:10": {
       "questID:3": 300,
       "preRequisites:11": [
         47
@@ -9081,7 +9400,7 @@
       },
       "rewards:9": {}
     },
-    "179:10": {
+    "183:10": {
       "questID:3": 301,
       "preRequisites:11": [
         299,
@@ -9130,7 +9449,7 @@
       },
       "rewards:9": {}
     },
-    "180:10": {
+    "184:10": {
       "questID:3": 302,
       "preRequisites:11": [
         47
@@ -9177,7 +9496,7 @@
       },
       "rewards:9": {}
     },
-    "181:10": {
+    "185:10": {
       "questID:3": 303,
       "preRequisites:11": [
         47
@@ -9224,7 +9543,7 @@
       },
       "rewards:9": {}
     },
-    "182:10": {
+    "186:10": {
       "questID:3": 48,
       "preRequisites:11": [
         47,
@@ -9275,7 +9594,7 @@
       },
       "rewards:9": {}
     },
-    "183:10": {
+    "187:10": {
       "questID:3": 49,
       "preRequisites:11": [
         185,
@@ -9284,7 +9603,7 @@
       ],
       "preRequisiteTypes:7": [
         0,
-        1,
+        0,
         1
       ],
       "properties:10": {
@@ -9326,7 +9645,7 @@
       },
       "rewards:9": {}
     },
-    "184:10": {
+    "188:10": {
       "questID:3": 50,
       "preRequisites:11": [
         43,
@@ -9375,7 +9694,7 @@
       },
       "rewards:9": {}
     },
-    "185:10": {
+    "189:10": {
       "questID:3": 51,
       "preRequisites:11": [
         0
@@ -9386,7 +9705,7 @@
       "properties:10": {
         "betterquesting:10": {
           "name:8": "Friends in Far Places",
-          "desc:8": "Mill\u00e9naire's villages buy and sell, and grow when you help them. If you find one, its people will tell you what they need.",
+          "desc:8": "Mill\u00e9naire's villages buy and sell, and grow when you help them. If you find one, its people will tell you what they need. Sell them wood, stone or food for coins, and buy one of their tools. You will want it later.",
           "icon:10": {
             "id:8": "millenaire:denier",
             "Count:3": 1,
@@ -9409,7 +9728,7 @@
       },
       "rewards:9": {}
     },
-    "186:10": {
+    "190:10": {
       "questID:3": 180,
       "preRequisites:11": [
         42
@@ -9456,7 +9775,7 @@
       },
       "rewards:9": {}
     },
-    "187:10": {
+    "191:10": {
       "questID:3": 181,
       "preRequisites:11": [
         42
@@ -9503,7 +9822,7 @@
       },
       "rewards:9": {}
     },
-    "188:10": {
+    "192:10": {
       "questID:3": 182,
       "preRequisites:11": [
         43,
@@ -9552,7 +9871,7 @@
       },
       "rewards:9": {}
     },
-    "189:10": {
+    "193:10": {
       "questID:3": 183,
       "preRequisites:11": [
         43,
@@ -9601,7 +9920,7 @@
       },
       "rewards:9": {}
     },
-    "190:10": {
+    "194:10": {
       "questID:3": 184,
       "preRequisites:11": [
         43,
@@ -9652,7 +9971,7 @@
       },
       "rewards:9": {}
     },
-    "191:10": {
+    "195:10": {
       "questID:3": 185,
       "preRequisites:11": [
         184
@@ -9699,7 +10018,7 @@
       },
       "rewards:9": {}
     },
-    "192:10": {
+    "196:10": {
       "questID:3": 186,
       "preRequisites:11": [
         184,
@@ -9748,7 +10067,7 @@
       },
       "rewards:9": {}
     },
-    "193:10": {
+    "197:10": {
       "questID:3": 187,
       "preRequisites:11": [
         43,
@@ -9797,7 +10116,7 @@
       },
       "rewards:9": {}
     },
-    "194:10": {
+    "198:10": {
       "questID:3": 188,
       "preRequisites:11": [
         184
@@ -9844,7 +10163,7 @@
       },
       "rewards:9": {}
     },
-    "195:10": {
+    "199:10": {
       "questID:3": 189,
       "preRequisites:11": [
         43,
@@ -9893,7 +10212,7 @@
       },
       "rewards:9": {}
     },
-    "196:10": {
+    "200:10": {
       "questID:3": 190,
       "preRequisites:11": [
         45
@@ -9952,7 +10271,7 @@
       },
       "rewards:9": {}
     },
-    "197:10": {
+    "201:10": {
       "questID:3": 191,
       "preRequisites:11": [
         45
@@ -9999,7 +10318,7 @@
       },
       "rewards:9": {}
     },
-    "198:10": {
+    "202:10": {
       "questID:3": 192,
       "preRequisites:11": [
         43
@@ -10046,7 +10365,7 @@
       },
       "rewards:9": {}
     },
-    "199:10": {
+    "203:10": {
       "questID:3": 193,
       "preRequisites:11": [
         192,
@@ -10101,7 +10420,7 @@
       },
       "rewards:9": {}
     },
-    "200:10": {
+    "204:10": {
       "questID:3": 194,
       "preRequisites:11": [
         43,
@@ -10150,7 +10469,7 @@
       },
       "rewards:9": {}
     },
-    "201:10": {
+    "205:10": {
       "questID:3": 195,
       "preRequisites:11": [
         45
@@ -10203,7 +10522,7 @@
       },
       "rewards:9": {}
     },
-    "202:10": {
+    "206:10": {
       "questID:3": 196,
       "preRequisites:11": [
         194,
@@ -10252,7 +10571,7 @@
       },
       "rewards:9": {}
     },
-    "203:10": {
+    "207:10": {
       "questID:3": 197,
       "preRequisites:11": [
         186,
@@ -10260,7 +10579,7 @@
       ],
       "preRequisiteTypes:7": [
         0,
-        0
+        1
       ],
       "properties:10": {
         "betterquesting:10": {
@@ -10301,7 +10620,7 @@
       },
       "rewards:9": {}
     },
-    "204:10": {
+    "208:10": {
       "questID:3": 198,
       "preRequisites:11": [
         42
@@ -10348,7 +10667,7 @@
       },
       "rewards:9": {}
     },
-    "205:10": {
+    "209:10": {
       "questID:3": 199,
       "preRequisites:11": [
         194
@@ -10395,7 +10714,7 @@
       },
       "rewards:9": {}
     },
-    "206:10": {
+    "210:10": {
       "questID:3": 200,
       "preRequisites:11": [
         49,
@@ -10444,7 +10763,7 @@
       },
       "rewards:9": {}
     },
-    "207:10": {
+    "211:10": {
       "questID:3": 201,
       "preRequisites:11": [
         49,
@@ -10505,7 +10824,7 @@
       },
       "rewards:9": {}
     },
-    "208:10": {
+    "212:10": {
       "questID:3": 202,
       "preRequisites:11": [
         184
@@ -10558,7 +10877,7 @@
       },
       "rewards:9": {}
     },
-    "209:10": {
+    "213:10": {
       "questID:3": 203,
       "preRequisites:11": [
         193,
@@ -10609,7 +10928,7 @@
       },
       "rewards:9": {}
     },
-    "210:10": {
+    "214:10": {
       "questID:3": 204,
       "preRequisites:11": [
         203,
@@ -10664,7 +10983,7 @@
       },
       "rewards:9": {}
     },
-    "211:10": {
+    "215:10": {
       "questID:3": 205,
       "preRequisites:11": [
         204
@@ -10711,7 +11030,7 @@
       },
       "rewards:9": {}
     },
-    "212:10": {
+    "216:10": {
       "questID:3": 206,
       "preRequisites:11": [
         205,
@@ -10760,7 +11079,7 @@
       },
       "rewards:9": {}
     },
-    "213:10": {
+    "217:10": {
       "questID:3": 207,
       "preRequisites:11": [
         45
@@ -10807,7 +11126,7 @@
       },
       "rewards:9": {}
     },
-    "214:10": {
+    "218:10": {
       "questID:3": 208,
       "preRequisites:11": [
         50
@@ -10866,7 +11185,7 @@
       },
       "rewards:9": {}
     },
-    "215:10": {
+    "219:10": {
       "questID:3": 52,
       "preRequisites:11": [
         0
@@ -10919,7 +11238,7 @@
       },
       "rewards:9": {}
     },
-    "216:10": {
+    "220:10": {
       "questID:3": 53,
       "preRequisites:11": [
         52,
@@ -10972,7 +11291,7 @@
       },
       "rewards:9": {}
     },
-    "217:10": {
+    "221:10": {
       "questID:3": 54,
       "preRequisites:11": [
         214
@@ -11019,7 +11338,7 @@
       },
       "rewards:9": {}
     },
-    "218:10": {
+    "222:10": {
       "questID:3": 55,
       "preRequisites:11": [
         214
@@ -11066,7 +11385,97 @@
       },
       "rewards:9": {}
     },
-    "219:10": {
+    "223:10": {
+      "questID:3": 335,
+      "preRequisites:11": [
+        55
+      ],
+      "preRequisiteTypes:7": [
+        0
+      ],
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "Gems of the Night",
+          "desc:8": "The rock of the Aurorian lets go of its gems only for a supercharged pickaxe. Labradorite lasts, benitoite digs, and charoite is the one for magic.",
+          "icon:10": {
+            "id:8": "craftvillecore:gem",
+            "Count:3": 1,
+            "Damage:2": 18,
+            "OreDict:8": ""
+          },
+          "ismain:1": 0,
+          "visibility:8": "ALWAYS",
+          "autoclaim:1": 0,
+          "questlogic:8": "AND",
+          "tasklogic:8": "AND",
+          "lockedprogress:1": 0
+        }
+      },
+      "tasks:9": {
+        "0:10": {
+          "taskID:8": "bq_standard:retrieval",
+          "index:3": 0,
+          "partialMatch:1": 1,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 0,
+          "autoConsume:1": 0,
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "craftvillecore:gem",
+              "Count:3": 1,
+              "Damage:2": 18,
+              "OreDict:8": ""
+            },
+            "1:10": {
+              "id:8": "craftvillecore:gem",
+              "Count:3": 1,
+              "Damage:2": 19,
+              "OreDict:8": ""
+            },
+            "2:10": {
+              "id:8": "craftvillecore:gem",
+              "Count:3": 1,
+              "Damage:2": 20,
+              "OreDict:8": ""
+            },
+            "3:10": {
+              "id:8": "craftvillecore:gem",
+              "Count:3": 1,
+              "Damage:2": 21,
+              "OreDict:8": ""
+            },
+            "4:10": {
+              "id:8": "craftvillecore:gem",
+              "Count:3": 1,
+              "Damage:2": 22,
+              "OreDict:8": ""
+            },
+            "5:10": {
+              "id:8": "craftvillecore:gem",
+              "Count:3": 1,
+              "Damage:2": 23,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {
+        "0:10": {
+          "rewardID:8": "bq_standard:item",
+          "index:3": 0,
+          "rewards:9": {
+            "0:10": {
+              "id:8": "silentgems:craftingmaterial",
+              "Count:3": 4,
+              "Damage:2": 1,
+              "OreDict:8": ""
+            }
+          }
+        }
+      }
+    },
+    "224:10": {
       "questID:3": 56,
       "preRequisites:11": [
         55,
@@ -11115,7 +11524,7 @@
       },
       "rewards:9": {}
     },
-    "220:10": {
+    "225:10": {
       "questID:3": 57,
       "preRequisites:11": [
         56
@@ -11162,7 +11571,7 @@
       },
       "rewards:9": {}
     },
-    "221:10": {
+    "226:10": {
       "questID:3": 209,
       "preRequisites:11": [
         0
@@ -11221,7 +11630,7 @@
       },
       "rewards:9": {}
     },
-    "222:10": {
+    "227:10": {
       "questID:3": 210,
       "preRequisites:11": [
         209
@@ -11268,7 +11677,7 @@
       },
       "rewards:9": {}
     },
-    "223:10": {
+    "228:10": {
       "questID:3": 211,
       "preRequisites:11": [
         52
@@ -11321,7 +11730,7 @@
       },
       "rewards:9": {}
     },
-    "224:10": {
+    "229:10": {
       "questID:3": 212,
       "preRequisites:11": [
         53,
@@ -11370,7 +11779,7 @@
       },
       "rewards:9": {}
     },
-    "225:10": {
+    "230:10": {
       "questID:3": 213,
       "preRequisites:11": [
         210
@@ -11417,7 +11826,7 @@
       },
       "rewards:9": {}
     },
-    "226:10": {
+    "231:10": {
       "questID:3": 214,
       "preRequisites:11": [
         49,
@@ -11474,7 +11883,7 @@
       },
       "rewards:9": {}
     },
-    "227:10": {
+    "232:10": {
       "questID:3": 215,
       "preRequisites:11": [
         209
@@ -11521,7 +11930,7 @@
       },
       "rewards:9": {}
     },
-    "228:10": {
+    "233:10": {
       "questID:3": 216,
       "preRequisites:11": [
         214
@@ -11586,7 +11995,7 @@
       },
       "rewards:9": {}
     },
-    "229:10": {
+    "234:10": {
       "questID:3": 217,
       "preRequisites:11": [
         214
@@ -11639,7 +12048,7 @@
       },
       "rewards:9": {}
     },
-    "230:10": {
+    "235:10": {
       "questID:3": 218,
       "preRequisites:11": [
         215
@@ -11686,7 +12095,7 @@
       },
       "rewards:9": {}
     },
-    "231:10": {
+    "236:10": {
       "questID:3": 219,
       "preRequisites:11": [
         209
@@ -11739,7 +12148,7 @@
       },
       "rewards:9": {}
     },
-    "232:10": {
+    "237:10": {
       "questID:3": 220,
       "preRequisites:11": [
         210
@@ -11786,7 +12195,7 @@
       },
       "rewards:9": {}
     },
-    "233:10": {
+    "238:10": {
       "questID:3": 221,
       "preRequisites:11": [
         210
@@ -11833,7 +12242,7 @@
       },
       "rewards:9": {}
     },
-    "234:10": {
+    "239:10": {
       "questID:3": 222,
       "preRequisites:11": [
         53
@@ -11880,7 +12289,7 @@
       },
       "rewards:9": {}
     },
-    "235:10": {
+    "240:10": {
       "questID:3": 223,
       "preRequisites:11": [
         55
@@ -11933,7 +12342,7 @@
       },
       "rewards:9": {}
     },
-    "236:10": {
+    "241:10": {
       "questID:3": 224,
       "preRequisites:11": [
         223
@@ -11986,7 +12395,7 @@
       },
       "rewards:9": {}
     },
-    "237:10": {
+    "242:10": {
       "questID:3": 279,
       "preRequisites:11": [
         224
@@ -12033,7 +12442,7 @@
       },
       "rewards:9": {}
     },
-    "238:10": {
+    "243:10": {
       "questID:3": 225,
       "preRequisites:11": [
         279
@@ -12086,7 +12495,7 @@
       },
       "rewards:9": {}
     },
-    "239:10": {
+    "244:10": {
       "questID:3": 226,
       "preRequisites:11": [
         225
@@ -12133,7 +12542,7 @@
       },
       "rewards:9": {}
     },
-    "240:10": {
+    "245:10": {
       "questID:3": 304,
       "preRequisites:11": [
         226,
@@ -12182,7 +12591,7 @@
       },
       "rewards:9": {}
     },
-    "241:10": {
+    "246:10": {
       "questID:3": 227,
       "preRequisites:11": [
         224
@@ -12235,7 +12644,7 @@
       },
       "rewards:9": {}
     },
-    "242:10": {
+    "247:10": {
       "questID:3": 228,
       "preRequisites:11": [
         56
@@ -12282,7 +12691,7 @@
       },
       "rewards:9": {}
     },
-    "243:10": {
+    "248:10": {
       "questID:3": 229,
       "preRequisites:11": [
         49
@@ -12329,7 +12738,7 @@
       },
       "rewards:9": {}
     },
-    "244:10": {
+    "249:10": {
       "questID:3": 230,
       "preRequisites:11": [
         229
@@ -12376,7 +12785,7 @@
       },
       "rewards:9": {}
     },
-    "245:10": {
+    "250:10": {
       "questID:3": 231,
       "preRequisites:11": [
         230
@@ -12423,7 +12832,7 @@
       },
       "rewards:9": {}
     },
-    "246:10": {
+    "251:10": {
       "questID:3": 58,
       "preRequisites:11": [
         49
@@ -12470,7 +12879,7 @@
       },
       "rewards:9": {}
     },
-    "247:10": {
+    "252:10": {
       "questID:3": 59,
       "preRequisites:11": [
         58,
@@ -12525,7 +12934,7 @@
       },
       "rewards:9": {}
     },
-    "248:10": {
+    "253:10": {
       "questID:3": 60,
       "preRequisites:11": [
         242,
@@ -12586,7 +12995,7 @@
       },
       "rewards:9": {}
     },
-    "249:10": {
+    "254:10": {
       "questID:3": 61,
       "preRequisites:11": [
         59,
@@ -12639,7 +13048,7 @@
         }
       }
     },
-    "250:10": {
+    "255:10": {
       "questID:3": 232,
       "preRequisites:11": [
         125
@@ -12686,7 +13095,7 @@
       },
       "rewards:9": {}
     },
-    "251:10": {
+    "256:10": {
       "questID:3": 233,
       "preRequisites:11": [
         58
@@ -12745,7 +13154,7 @@
       },
       "rewards:9": {}
     },
-    "252:10": {
+    "257:10": {
       "questID:3": 234,
       "preRequisites:11": [
         233,
@@ -12806,7 +13215,7 @@
       },
       "rewards:9": {}
     },
-    "253:10": {
+    "258:10": {
       "questID:3": 235,
       "preRequisites:11": [
         234,
@@ -12861,7 +13270,7 @@
       },
       "rewards:9": {}
     },
-    "254:10": {
+    "259:10": {
       "questID:3": 236,
       "preRequisites:11": [
         235
@@ -12908,7 +13317,7 @@
       },
       "rewards:9": {}
     },
-    "255:10": {
+    "260:10": {
       "questID:3": 237,
       "preRequisites:11": [
         236
@@ -12961,7 +13370,7 @@
       },
       "rewards:9": {}
     },
-    "256:10": {
+    "261:10": {
       "questID:3": 238,
       "preRequisites:11": [
         237
@@ -13008,7 +13417,7 @@
       },
       "rewards:9": {}
     },
-    "257:10": {
+    "262:10": {
       "questID:3": 239,
       "preRequisites:11": [
         235
@@ -13055,7 +13464,7 @@
       },
       "rewards:9": {}
     },
-    "258:10": {
+    "263:10": {
       "questID:3": 240,
       "preRequisites:11": [
         239
@@ -13102,7 +13511,7 @@
       },
       "rewards:9": {}
     },
-    "259:10": {
+    "264:10": {
       "questID:3": 241,
       "preRequisites:11": [
         240
@@ -13155,7 +13564,7 @@
       },
       "rewards:9": {}
     },
-    "260:10": {
+    "265:10": {
       "questID:3": 242,
       "preRequisites:11": [
         241
@@ -13208,7 +13617,7 @@
       },
       "rewards:9": {}
     },
-    "261:10": {
+    "266:10": {
       "questID:3": 243,
       "preRequisites:11": [
         242
@@ -13255,7 +13664,7 @@
       },
       "rewards:9": {}
     },
-    "262:10": {
+    "267:10": {
       "questID:3": 244,
       "preRequisites:11": [
         237,
@@ -13316,7 +13725,7 @@
       },
       "rewards:9": {}
     },
-    "263:10": {
+    "268:10": {
       "questID:3": 245,
       "preRequisites:11": [
         242
@@ -13363,7 +13772,7 @@
       },
       "rewards:9": {}
     },
-    "264:10": {
+    "269:10": {
       "questID:3": 246,
       "preRequisites:11": [
         245,
@@ -13424,7 +13833,7 @@
       },
       "rewards:9": {}
     },
-    "265:10": {
+    "270:10": {
       "questID:3": 247,
       "preRequisites:11": [
         237,
@@ -13499,7 +13908,7 @@
       },
       "rewards:9": {}
     },
-    "266:10": {
+    "271:10": {
       "questID:3": 248,
       "preRequisites:11": [
         60
@@ -13546,7 +13955,7 @@
       },
       "rewards:9": {}
     },
-    "267:10": {
+    "272:10": {
       "questID:3": 249,
       "preRequisites:11": [
         61
@@ -13593,7 +14002,7 @@
         }
       }
     },
-    "268:10": {
+    "273:10": {
       "questID:3": 250,
       "preRequisites:11": [
         61
@@ -13646,7 +14055,7 @@
       },
       "rewards:9": {}
     },
-    "269:10": {
+    "274:10": {
       "questID:3": 251,
       "preRequisites:11": [
         61
@@ -13693,7 +14102,7 @@
       },
       "rewards:9": {}
     },
-    "270:10": {
+    "275:10": {
       "questID:3": 252,
       "preRequisites:11": [
         249,
@@ -13742,7 +14151,7 @@
       },
       "rewards:9": {}
     },
-    "271:10": {
+    "276:10": {
       "questID:3": 253,
       "preRequisites:11": [
         252
@@ -13801,7 +14210,7 @@
       },
       "rewards:9": {}
     },
-    "272:10": {
+    "277:10": {
       "questID:3": 254,
       "preRequisites:11": [
         61
@@ -13848,7 +14257,97 @@
       },
       "rewards:9": {}
     },
-    "273:10": {
+    "278:10": {
+      "questID:3": 336,
+      "preRequisites:11": [
+        249
+      ],
+      "preRequisiteTypes:7": [
+        0
+      ],
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "Gems from Beyond",
+          "desc:8": "The Moon and other planets hold the best gems there are. Moissanite was first found in a meteorite, and tranquillityite is named after the sea where people first landed. You need a supercharged pickaxe.",
+          "icon:10": {
+            "id:8": "craftvillecore:gem",
+            "Count:3": 1,
+            "Damage:2": 24,
+            "OreDict:8": ""
+          },
+          "ismain:1": 0,
+          "visibility:8": "ALWAYS",
+          "autoclaim:1": 0,
+          "questlogic:8": "AND",
+          "tasklogic:8": "AND",
+          "lockedprogress:1": 0
+        }
+      },
+      "tasks:9": {
+        "0:10": {
+          "taskID:8": "bq_standard:retrieval",
+          "index:3": 0,
+          "partialMatch:1": 1,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 0,
+          "autoConsume:1": 0,
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "craftvillecore:gem",
+              "Count:3": 1,
+              "Damage:2": 24,
+              "OreDict:8": ""
+            },
+            "1:10": {
+              "id:8": "craftvillecore:gem",
+              "Count:3": 1,
+              "Damage:2": 25,
+              "OreDict:8": ""
+            },
+            "2:10": {
+              "id:8": "craftvillecore:gem",
+              "Count:3": 1,
+              "Damage:2": 26,
+              "OreDict:8": ""
+            },
+            "3:10": {
+              "id:8": "craftvillecore:gem",
+              "Count:3": 1,
+              "Damage:2": 27,
+              "OreDict:8": ""
+            },
+            "4:10": {
+              "id:8": "craftvillecore:gem",
+              "Count:3": 1,
+              "Damage:2": 28,
+              "OreDict:8": ""
+            },
+            "5:10": {
+              "id:8": "craftvillecore:gem",
+              "Count:3": 1,
+              "Damage:2": 29,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {
+        "0:10": {
+          "rewardID:8": "bq_standard:item",
+          "index:3": 0,
+          "rewards:9": {
+            "0:10": {
+              "id:8": "silentgems:craftingmaterial",
+              "Count:3": 4,
+              "Damage:2": 1,
+              "OreDict:8": ""
+            }
+          }
+        }
+      }
+    },
+    "279:10": {
       "questID:3": 255,
       "preRequisites:11": [
         252
@@ -13901,7 +14400,7 @@
       },
       "rewards:9": {}
     },
-    "274:10": {
+    "280:10": {
       "questID:3": 256,
       "preRequisites:11": [
         255
@@ -13948,7 +14447,7 @@
       },
       "rewards:9": {}
     },
-    "275:10": {
+    "281:10": {
       "questID:3": 257,
       "preRequisites:11": [
         254
@@ -13995,7 +14494,7 @@
       },
       "rewards:9": {}
     },
-    "276:10": {
+    "282:10": {
       "questID:3": 258,
       "preRequisites:11": [
         252
@@ -14042,7 +14541,7 @@
       },
       "rewards:9": {}
     },
-    "277:10": {
+    "283:10": {
       "questID:3": 259,
       "preRequisites:11": [
         255
@@ -14089,7 +14588,7 @@
         }
       }
     },
-    "278:10": {
+    "284:10": {
       "questID:3": 314,
       "preRequisites:11": [
         311
@@ -14136,7 +14635,7 @@
       },
       "rewards:9": {}
     },
-    "279:10": {
+    "285:10": {
       "questID:3": 315,
       "preRequisites:11": [
         313
@@ -14189,7 +14688,7 @@
       },
       "rewards:9": {}
     },
-    "280:10": {
+    "286:10": {
       "questID:3": 316,
       "preRequisites:11": [
         315
@@ -14236,14 +14735,14 @@
       },
       "rewards:9": {}
     },
-    "281:10": {
+    "287:10": {
       "questID:3": 317,
       "preRequisites:11": [
         315,
         314
       ],
       "preRequisiteTypes:7": [
-        0,
+        1,
         0
       ],
       "properties:10": {
@@ -14291,7 +14790,7 @@
       },
       "rewards:9": {}
     },
-    "282:10": {
+    "288:10": {
       "questID:3": 318,
       "preRequisites:11": [
         317
@@ -14344,7 +14843,7 @@
       },
       "rewards:9": {}
     },
-    "283:10": {
+    "289:10": {
       "questID:3": 319,
       "preRequisites:11": [
         312
@@ -14378,7 +14877,7 @@
       },
       "rewards:9": {}
     },
-    "284:10": {
+    "290:10": {
       "questID:3": 320,
       "preRequisites:11": [
         319
@@ -14425,7 +14924,7 @@
       },
       "rewards:9": {}
     },
-    "285:10": {
+    "291:10": {
       "questID:3": 321,
       "preRequisites:11": [
         320
@@ -14472,7 +14971,7 @@
       },
       "rewards:9": {}
     },
-    "286:10": {
+    "292:10": {
       "questID:3": 322,
       "preRequisites:11": [
         321
@@ -14519,7 +15018,7 @@
       },
       "rewards:9": {}
     },
-    "287:10": {
+    "293:10": {
       "questID:3": 323,
       "preRequisites:11": [
         320
@@ -14566,7 +15065,7 @@
       },
       "rewards:9": {}
     },
-    "288:10": {
+    "294:10": {
       "questID:3": 324,
       "preRequisites:11": [
         320
@@ -14613,7 +15112,7 @@
       },
       "rewards:9": {}
     },
-    "289:10": {
+    "295:10": {
       "questID:3": 325,
       "preRequisites:11": [
         324,
@@ -14662,7 +15161,7 @@
       },
       "rewards:9": {}
     },
-    "290:10": {
+    "296:10": {
       "questID:3": 326,
       "preRequisites:11": [
         312
@@ -14709,7 +15208,7 @@
       },
       "rewards:9": {}
     },
-    "291:10": {
+    "297:10": {
       "questID:3": 327,
       "preRequisites:11": [
         312
@@ -14756,7 +15255,7 @@
       },
       "rewards:9": {}
     },
-    "292:10": {
+    "298:10": {
       "questID:3": 328,
       "preRequisites:11": [
         326
@@ -14803,7 +15302,7 @@
       },
       "rewards:9": {}
     },
-    "293:10": {
+    "299:10": {
       "questID:3": 329,
       "preRequisites:11": [
         312
@@ -14850,7 +15349,7 @@
       },
       "rewards:9": {}
     },
-    "294:10": {
+    "300:10": {
       "questID:3": 330,
       "preRequisites:11": [
         0
@@ -14897,7 +15396,518 @@
       },
       "rewards:9": {}
     },
-    "295:10": {
+    "301:10": {
+      "questID:3": 337,
+      "preRequisites:11": [
+        307
+      ],
+      "preRequisiteTypes:7": [
+        1
+      ],
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "The Overworld Collection",
+          "desc:8": "All sixteen gems of the Overworld, one of each. Every region has its favourites, so travel.",
+          "icon:10": {
+            "id:8": "silentgems:gem",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          },
+          "ismain:1": 0,
+          "visibility:8": "ALWAYS",
+          "autoclaim:1": 0,
+          "questlogic:8": "AND",
+          "tasklogic:8": "AND",
+          "lockedprogress:1": 0
+        }
+      },
+      "tasks:9": {
+        "0:10": {
+          "taskID:8": "bq_standard:retrieval",
+          "index:3": 0,
+          "partialMatch:1": 1,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 0,
+          "autoConsume:1": 0,
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "silentgems:gem",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            },
+            "1:10": {
+              "id:8": "silentgems:gem",
+              "Count:3": 1,
+              "Damage:2": 1,
+              "OreDict:8": ""
+            },
+            "2:10": {
+              "id:8": "silentgems:gem",
+              "Count:3": 1,
+              "Damage:2": 2,
+              "OreDict:8": ""
+            },
+            "3:10": {
+              "id:8": "silentgems:gem",
+              "Count:3": 1,
+              "Damage:2": 3,
+              "OreDict:8": ""
+            },
+            "4:10": {
+              "id:8": "silentgems:gem",
+              "Count:3": 1,
+              "Damage:2": 4,
+              "OreDict:8": ""
+            },
+            "5:10": {
+              "id:8": "silentgems:gem",
+              "Count:3": 1,
+              "Damage:2": 5,
+              "OreDict:8": ""
+            },
+            "6:10": {
+              "id:8": "silentgems:gem",
+              "Count:3": 1,
+              "Damage:2": 6,
+              "OreDict:8": ""
+            },
+            "7:10": {
+              "id:8": "silentgems:gem",
+              "Count:3": 1,
+              "Damage:2": 7,
+              "OreDict:8": ""
+            },
+            "8:10": {
+              "id:8": "silentgems:gem",
+              "Count:3": 1,
+              "Damage:2": 8,
+              "OreDict:8": ""
+            },
+            "9:10": {
+              "id:8": "silentgems:gem",
+              "Count:3": 1,
+              "Damage:2": 9,
+              "OreDict:8": ""
+            },
+            "10:10": {
+              "id:8": "silentgems:gem",
+              "Count:3": 1,
+              "Damage:2": 10,
+              "OreDict:8": ""
+            },
+            "11:10": {
+              "id:8": "silentgems:gem",
+              "Count:3": 1,
+              "Damage:2": 11,
+              "OreDict:8": ""
+            },
+            "12:10": {
+              "id:8": "silentgems:gem",
+              "Count:3": 1,
+              "Damage:2": 12,
+              "OreDict:8": ""
+            },
+            "13:10": {
+              "id:8": "silentgems:gem",
+              "Count:3": 1,
+              "Damage:2": 13,
+              "OreDict:8": ""
+            },
+            "14:10": {
+              "id:8": "silentgems:gem",
+              "Count:3": 1,
+              "Damage:2": 14,
+              "OreDict:8": ""
+            },
+            "15:10": {
+              "id:8": "silentgems:gem",
+              "Count:3": 1,
+              "Damage:2": 15,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {
+        "0:10": {
+          "rewardID:8": "bq_standard:item",
+          "index:3": 0,
+          "rewards:9": {
+            "0:10": {
+              "id:8": "silentgems:craftingmaterial",
+              "Count:3": 4,
+              "Damage:2": 1,
+              "OreDict:8": ""
+            }
+          }
+        }
+      }
+    },
+    "302:10": {
+      "questID:3": 338,
+      "preRequisites:11": [
+        314
+      ],
+      "preRequisiteTypes:7": [
+        0
+      ],
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "The Nether Collection",
+          "desc:8": "All sixteen gems of the Nether, from carnelian to cat's eye.",
+          "icon:10": {
+            "id:8": "silentgems:gem",
+            "Count:3": 1,
+            "Damage:2": 16,
+            "OreDict:8": ""
+          },
+          "ismain:1": 0,
+          "visibility:8": "ALWAYS",
+          "autoclaim:1": 0,
+          "questlogic:8": "AND",
+          "tasklogic:8": "AND",
+          "lockedprogress:1": 0
+        }
+      },
+      "tasks:9": {
+        "0:10": {
+          "taskID:8": "bq_standard:retrieval",
+          "index:3": 0,
+          "partialMatch:1": 1,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 0,
+          "autoConsume:1": 0,
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "silentgems:gem",
+              "Count:3": 1,
+              "Damage:2": 16,
+              "OreDict:8": ""
+            },
+            "1:10": {
+              "id:8": "silentgems:gem",
+              "Count:3": 1,
+              "Damage:2": 17,
+              "OreDict:8": ""
+            },
+            "2:10": {
+              "id:8": "silentgems:gem",
+              "Count:3": 1,
+              "Damage:2": 18,
+              "OreDict:8": ""
+            },
+            "3:10": {
+              "id:8": "silentgems:gem",
+              "Count:3": 1,
+              "Damage:2": 19,
+              "OreDict:8": ""
+            },
+            "4:10": {
+              "id:8": "silentgems:gem",
+              "Count:3": 1,
+              "Damage:2": 20,
+              "OreDict:8": ""
+            },
+            "5:10": {
+              "id:8": "silentgems:gem",
+              "Count:3": 1,
+              "Damage:2": 21,
+              "OreDict:8": ""
+            },
+            "6:10": {
+              "id:8": "silentgems:gem",
+              "Count:3": 1,
+              "Damage:2": 22,
+              "OreDict:8": ""
+            },
+            "7:10": {
+              "id:8": "silentgems:gem",
+              "Count:3": 1,
+              "Damage:2": 23,
+              "OreDict:8": ""
+            },
+            "8:10": {
+              "id:8": "silentgems:gem",
+              "Count:3": 1,
+              "Damage:2": 24,
+              "OreDict:8": ""
+            },
+            "9:10": {
+              "id:8": "silentgems:gem",
+              "Count:3": 1,
+              "Damage:2": 25,
+              "OreDict:8": ""
+            },
+            "10:10": {
+              "id:8": "silentgems:gem",
+              "Count:3": 1,
+              "Damage:2": 26,
+              "OreDict:8": ""
+            },
+            "11:10": {
+              "id:8": "silentgems:gem",
+              "Count:3": 1,
+              "Damage:2": 27,
+              "OreDict:8": ""
+            },
+            "12:10": {
+              "id:8": "silentgems:gem",
+              "Count:3": 1,
+              "Damage:2": 28,
+              "OreDict:8": ""
+            },
+            "13:10": {
+              "id:8": "silentgems:gem",
+              "Count:3": 1,
+              "Damage:2": 29,
+              "OreDict:8": ""
+            },
+            "14:10": {
+              "id:8": "silentgems:gem",
+              "Count:3": 1,
+              "Damage:2": 30,
+              "OreDict:8": ""
+            },
+            "15:10": {
+              "id:8": "silentgems:gem",
+              "Count:3": 1,
+              "Damage:2": 31,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {
+        "0:10": {
+          "rewardID:8": "bq_standard:item",
+          "index:3": 0,
+          "rewards:9": {
+            "0:10": {
+              "id:8": "silentgems:craftingmaterial",
+              "Count:3": 4,
+              "Damage:2": 1,
+              "OreDict:8": ""
+            }
+          }
+        }
+      }
+    },
+    "303:10": {
+      "questID:3": 339,
+      "preRequisites:11": [
+        317
+      ],
+      "preRequisiteTypes:7": [
+        0
+      ],
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "The End Collection",
+          "desc:8": "All sixteen gems of the End, from zircon to pearl.",
+          "icon:10": {
+            "id:8": "silentgems:gem",
+            "Count:3": 1,
+            "Damage:2": 32,
+            "OreDict:8": ""
+          },
+          "ismain:1": 0,
+          "visibility:8": "ALWAYS",
+          "autoclaim:1": 0,
+          "questlogic:8": "AND",
+          "tasklogic:8": "AND",
+          "lockedprogress:1": 0
+        }
+      },
+      "tasks:9": {
+        "0:10": {
+          "taskID:8": "bq_standard:retrieval",
+          "index:3": 0,
+          "partialMatch:1": 1,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 0,
+          "autoConsume:1": 0,
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "silentgems:gem",
+              "Count:3": 1,
+              "Damage:2": 32,
+              "OreDict:8": ""
+            },
+            "1:10": {
+              "id:8": "silentgems:gem",
+              "Count:3": 1,
+              "Damage:2": 33,
+              "OreDict:8": ""
+            },
+            "2:10": {
+              "id:8": "silentgems:gem",
+              "Count:3": 1,
+              "Damage:2": 34,
+              "OreDict:8": ""
+            },
+            "3:10": {
+              "id:8": "silentgems:gem",
+              "Count:3": 1,
+              "Damage:2": 35,
+              "OreDict:8": ""
+            },
+            "4:10": {
+              "id:8": "silentgems:gem",
+              "Count:3": 1,
+              "Damage:2": 36,
+              "OreDict:8": ""
+            },
+            "5:10": {
+              "id:8": "silentgems:gem",
+              "Count:3": 1,
+              "Damage:2": 37,
+              "OreDict:8": ""
+            },
+            "6:10": {
+              "id:8": "silentgems:gem",
+              "Count:3": 1,
+              "Damage:2": 38,
+              "OreDict:8": ""
+            },
+            "7:10": {
+              "id:8": "silentgems:gem",
+              "Count:3": 1,
+              "Damage:2": 39,
+              "OreDict:8": ""
+            },
+            "8:10": {
+              "id:8": "silentgems:gem",
+              "Count:3": 1,
+              "Damage:2": 40,
+              "OreDict:8": ""
+            },
+            "9:10": {
+              "id:8": "silentgems:gem",
+              "Count:3": 1,
+              "Damage:2": 41,
+              "OreDict:8": ""
+            },
+            "10:10": {
+              "id:8": "silentgems:gem",
+              "Count:3": 1,
+              "Damage:2": 42,
+              "OreDict:8": ""
+            },
+            "11:10": {
+              "id:8": "silentgems:gem",
+              "Count:3": 1,
+              "Damage:2": 43,
+              "OreDict:8": ""
+            },
+            "12:10": {
+              "id:8": "silentgems:gem",
+              "Count:3": 1,
+              "Damage:2": 44,
+              "OreDict:8": ""
+            },
+            "13:10": {
+              "id:8": "silentgems:gem",
+              "Count:3": 1,
+              "Damage:2": 45,
+              "OreDict:8": ""
+            },
+            "14:10": {
+              "id:8": "silentgems:gem",
+              "Count:3": 1,
+              "Damage:2": 46,
+              "OreDict:8": ""
+            },
+            "15:10": {
+              "id:8": "silentgems:gem",
+              "Count:3": 1,
+              "Damage:2": 47,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {
+        "0:10": {
+          "rewardID:8": "bq_standard:item",
+          "index:3": 0,
+          "rewards:9": {
+            "0:10": {
+              "id:8": "silentgems:craftingmaterial",
+              "Count:3": 4,
+              "Damage:2": 1,
+              "OreDict:8": ""
+            }
+          }
+        }
+      }
+    },
+    "304:10": {
+      "questID:3": 340,
+      "preRequisites:11": [
+        337,
+        338,
+        339,
+        332,
+        333,
+        334,
+        335,
+        336
+      ],
+      "preRequisiteTypes:7": [
+        0,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "Seventy-Eight Colours",
+          "desc:8": "You have held every gem of every world. For that you get a chaos gem that never runs dry.",
+          "icon:10": {
+            "id:8": "craftvillecore:gem_super",
+            "Count:3": 1,
+            "Damage:2": 24,
+            "OreDict:8": ""
+          },
+          "ismain:1": 1,
+          "visibility:8": "ALWAYS",
+          "autoclaim:1": 0,
+          "questlogic:8": "AND",
+          "tasklogic:8": "AND",
+          "lockedprogress:1": 0
+        }
+      },
+      "tasks:9": {
+        "0:10": {
+          "taskID:8": "bq_standard:checkbox",
+          "index:3": 0
+        }
+      },
+      "rewards:9": {
+        "0:10": {
+          "rewardID:8": "bq_standard:item",
+          "index:3": 0,
+          "rewards:9": {
+            "0:10": {
+              "id:8": "silentgems:chaosgem",
+              "Count:3": 1,
+              "Damage:2": 48,
+              "OreDict:8": ""
+            }
+          }
+        }
+      }
+    },
+    "305:10": {
       "questID:3": 260,
       "preRequisites:11": [
         0
@@ -14944,7 +15954,7 @@
       },
       "rewards:9": {}
     },
-    "296:10": {
+    "306:10": {
       "questID:3": 261,
       "preRequisites:11": [
         260
@@ -14991,7 +16001,7 @@
       },
       "rewards:9": {}
     },
-    "297:10": {
+    "307:10": {
       "questID:3": 262,
       "preRequisites:11": [
         260
@@ -15038,7 +16048,7 @@
       },
       "rewards:9": {}
     },
-    "298:10": {
+    "308:10": {
       "questID:3": 263,
       "preRequisites:11": [
         264
@@ -15085,7 +16095,7 @@
       },
       "rewards:9": {}
     },
-    "299:10": {
+    "309:10": {
       "questID:3": 264,
       "preRequisites:11": [
         261,
@@ -15140,7 +16150,7 @@
       },
       "rewards:9": {}
     },
-    "300:10": {
+    "310:10": {
       "questID:3": 265,
       "preRequisites:11": [
         0
@@ -15187,7 +16197,7 @@
       },
       "rewards:9": {}
     },
-    "301:10": {
+    "311:10": {
       "questID:3": 266,
       "preRequisites:11": [
         265
@@ -15234,7 +16244,7 @@
       },
       "rewards:9": {}
     },
-    "302:10": {
+    "312:10": {
       "questID:3": 267,
       "preRequisites:11": [
         0
@@ -15281,7 +16291,7 @@
       },
       "rewards:9": {}
     },
-    "303:10": {
+    "313:10": {
       "questID:3": 268,
       "preRequisites:11": [
         267
@@ -15334,7 +16344,7 @@
       },
       "rewards:9": {}
     },
-    "304:10": {
+    "314:10": {
       "questID:3": 269,
       "preRequisites:11": [
         267
@@ -15381,7 +16391,7 @@
       },
       "rewards:9": {}
     },
-    "305:10": {
+    "315:10": {
       "questID:3": 270,
       "preRequisites:11": [
         269
@@ -15434,7 +16444,7 @@
       },
       "rewards:9": {}
     },
-    "306:10": {
+    "316:10": {
       "questID:3": 271,
       "preRequisites:11": [
         268
@@ -15481,7 +16491,7 @@
       },
       "rewards:9": {}
     },
-    "307:10": {
+    "317:10": {
       "questID:3": 272,
       "preRequisites:11": [
         0
@@ -15528,7 +16538,7 @@
       },
       "rewards:9": {}
     },
-    "308:10": {
+    "318:10": {
       "questID:3": 273,
       "preRequisites:11": [
         272
@@ -15581,7 +16591,7 @@
       },
       "rewards:9": {}
     },
-    "309:10": {
+    "319:10": {
       "questID:3": 274,
       "preRequisites:11": [
         272
@@ -15647,7 +16657,7 @@
         }
       }
     },
-    "310:10": {
+    "320:10": {
       "questID:3": 275,
       "preRequisites:11": [
         274
@@ -15700,7 +16710,7 @@
       },
       "rewards:9": {}
     },
-    "311:10": {
+    "321:10": {
       "questID:3": 276,
       "preRequisites:11": [
         275
@@ -15747,7 +16757,7 @@
       },
       "rewards:9": {}
     },
-    "312:10": {
+    "322:10": {
       "questID:3": 277,
       "preRequisites:11": [
         272
@@ -15794,7 +16804,7 @@
       },
       "rewards:9": {}
     },
-    "313:10": {
+    "323:10": {
       "questID:3": 278,
       "preRequisites:11": [
         274
@@ -15841,7 +16851,7 @@
       },
       "rewards:9": {}
     },
-    "314:10": {
+    "324:10": {
       "questID:3": 62,
       "preRequisites:11": [
         0
@@ -15888,7 +16898,7 @@
       },
       "rewards:9": {}
     },
-    "315:10": {
+    "325:10": {
       "questID:3": 63,
       "preRequisites:11": [
         0
@@ -15948,7 +16958,7 @@
         }
       }
     },
-    "316:10": {
+    "326:10": {
       "questID:3": 64,
       "preRequisites:11": [
         0
@@ -15995,7 +17005,7 @@
       },
       "rewards:9": {}
     },
-    "317:10": {
+    "327:10": {
       "questID:3": 65,
       "preRequisites:11": [
         0
@@ -16042,7 +17052,7 @@
       },
       "rewards:9": {}
     },
-    "318:10": {
+    "328:10": {
       "questID:3": 66,
       "preRequisites:11": [
         0
@@ -16089,7 +17099,7 @@
       },
       "rewards:9": {}
     },
-    "319:10": {
+    "329:10": {
       "questID:3": 67,
       "preRequisites:11": [
         0
@@ -16136,7 +17146,7 @@
       },
       "rewards:9": {}
     },
-    "320:10": {
+    "330:10": {
       "questID:3": 68,
       "preRequisites:11": [
         0
@@ -16183,7 +17193,7 @@
       },
       "rewards:9": {}
     },
-    "321:10": {
+    "331:10": {
       "questID:3": 69,
       "preRequisites:11": [
         0
@@ -16230,7 +17240,7 @@
       },
       "rewards:9": {}
     },
-    "322:10": {
+    "332:10": {
       "questID:3": 70,
       "preRequisites:11": [
         3
@@ -16290,7 +17300,7 @@
         }
       }
     },
-    "323:10": {
+    "333:10": {
       "questID:3": 71,
       "preRequisites:11": [
         3
@@ -16337,7 +17347,7 @@
       },
       "rewards:9": {}
     },
-    "324:10": {
+    "334:10": {
       "questID:3": 72,
       "preRequisites:11": [
         3
@@ -16384,7 +17394,7 @@
       },
       "rewards:9": {}
     },
-    "325:10": {
+    "335:10": {
       "questID:3": 73,
       "preRequisites:11": [
         3
@@ -16431,7 +17441,7 @@
       },
       "rewards:9": {}
     },
-    "326:10": {
+    "336:10": {
       "questID:3": 74,
       "preRequisites:11": [
         3
@@ -16478,7 +17488,7 @@
       },
       "rewards:9": {}
     },
-    "327:10": {
+    "337:10": {
       "questID:3": 75,
       "preRequisites:11": [
         4
@@ -16512,7 +17522,7 @@
       },
       "rewards:9": {}
     },
-    "328:10": {
+    "338:10": {
       "questID:3": 76,
       "preRequisites:11": [
         10
@@ -16559,7 +17569,7 @@
       },
       "rewards:9": {}
     },
-    "329:10": {
+    "339:10": {
       "questID:3": 77,
       "preRequisites:11": [
         3
@@ -16606,7 +17616,7 @@
       },
       "rewards:9": {}
     },
-    "330:10": {
+    "340:10": {
       "questID:3": 78,
       "preRequisites:11": [
         3
@@ -16847,177 +17857,184 @@
       "order:3": 1,
       "quests:9": {
         "0:10": {
-          "id:3": 311,
+          "id:3": 312,
           "x:3": -18,
-          "y:3": -18,
+          "y:3": 57,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
         "1:10": {
-          "id:3": 312,
+          "id:3": 331,
           "x:3": 42,
-          "y:3": -18,
+          "y:3": 57,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
         "2:10": {
-          "id:3": 313,
+          "id:3": 311,
           "x:3": 102,
-          "y:3": -18,
+          "y:3": 57,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
         "3:10": {
-          "id:3": 8,
-          "x:3": 42,
-          "y:3": 87,
+          "id:3": 313,
+          "x:3": 162,
+          "y:3": 27,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
         "4:10": {
-          "id:3": 9,
-          "x:3": 228,
-          "y:3": 38,
-          "sizeX:3": 24,
-          "sizeY:3": 24
-        },
-        "5:10": {
-          "id:3": 10,
-          "x:3": -18,
+          "id:3": 8,
+          "x:3": 162,
           "y:3": 87,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
-        "6:10": {
-          "id:3": 14,
-          "x:3": 48,
-          "y:3": 153,
+        "5:10": {
+          "id:3": 9,
+          "x:3": 348,
+          "y:3": 38,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
-        "7:10": {
-          "id:3": 84,
-          "x:3": -18,
-          "y:3": 147,
+        "6:10": {
+          "id:3": 10,
+          "x:3": 162,
+          "y:3": 127,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
+        "7:10": {
+          "id:3": 14,
+          "x:3": 48,
+          "y:3": 123,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
         "8:10": {
-          "id:3": 85,
-          "x:3": 102,
+          "id:3": 84,
+          "x:3": -18,
           "y:3": 117,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
         "9:10": {
-          "id:3": 86,
-          "x:3": 162,
+          "id:3": 85,
+          "x:3": 222,
           "y:3": 117,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
         "10:10": {
-          "id:3": 87,
-          "x:3": 222,
-          "y:3": 142,
+          "id:3": 86,
+          "x:3": 282,
+          "y:3": 117,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
         "11:10": {
-          "id:3": 88,
-          "x:3": 228,
-          "y:3": 208,
-          "sizeX:3": 24,
-          "sizeY:3": 24
+          "id:3": 87,
+          "x:3": 342,
+          "y:3": 142,
+          "sizeX:3": 36,
+          "sizeY:3": 36
         },
         "12:10": {
-          "id:3": 89,
-          "x:3": 288,
-          "y:3": 148,
+          "id:3": 88,
+          "x:3": 348,
+          "y:3": 208,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "13:10": {
+          "id:3": 89,
+          "x:3": 408,
+          "y:3": 148,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "14:10": {
           "id:3": 91,
-          "x:3": 282,
+          "x:3": 402,
           "y:3": 82,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
-        "14:10": {
+        "15:10": {
           "id:3": 92,
-          "x:3": 108,
+          "x:3": 228,
           "y:3": 63,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
-        "15:10": {
+        "16:10": {
           "id:3": 93,
-          "x:3": 288,
+          "x:3": 408,
           "y:3": 28,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
-        "16:10": {
+        "17:10": {
           "id:3": 94,
-          "x:3": 348,
+          "x:3": 468,
           "y:3": 88,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
-        "17:10": {
+        "18:10": {
           "id:3": 95,
-          "x:3": 408,
+          "x:3": 528,
           "y:3": 118,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
-        "18:10": {
-          "id:3": 96,
-          "x:3": 468,
-          "y:3": 58,
-          "sizeX:3": 24,
-          "sizeY:3": 24
-        },
         "19:10": {
-          "id:3": 97,
-          "x:3": 468,
-          "y:3": 178,
+          "id:3": 96,
+          "x:3": 588,
+          "y:3": 98,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "20:10": {
-          "id:3": 98,
-          "x:3": 288,
-          "y:3": 208,
+          "id:3": 97,
+          "x:3": 588,
+          "y:3": 178,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "21:10": {
-          "id:3": 100,
-          "x:3": 288,
-          "y:3": -12,
+          "id:3": 98,
+          "x:3": 408,
+          "y:3": 208,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "22:10": {
-          "id:3": 101,
+          "id:3": 100,
           "x:3": 408,
-          "y:3": 58,
+          "y:3": -12,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "23:10": {
-          "id:3": 102,
-          "x:3": 468,
-          "y:3": 138,
+          "id:3": 101,
+          "x:3": 528,
+          "y:3": 58,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "24:10": {
+          "id:3": 102,
+          "x:3": 588,
+          "y:3": 138,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "25:10": {
           "id:3": 103,
-          "x:3": 468,
-          "y:3": 98,
+          "x:3": 588,
+          "y:3": 58,
           "sizeX:3": 24,
           "sizeY:3": 24
         }
@@ -17209,14 +18226,14 @@
         "0:10": {
           "id:3": 22,
           "x:3": -18,
-          "y:3": 12,
+          "y:3": 622,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
         "1:10": {
           "id:3": 23,
           "x:3": -18,
-          "y:3": 277,
+          "y:3": 247,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
@@ -17230,14 +18247,14 @@
         "3:10": {
           "id:3": 25,
           "x:3": 48,
-          "y:3": 138,
+          "y:3": 228,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "4:10": {
           "id:3": 26,
           "x:3": 102,
-          "y:3": 132,
+          "y:3": 222,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
@@ -17251,231 +18268,238 @@
         "6:10": {
           "id:3": 28,
           "x:3": 48,
-          "y:3": 198,
+          "y:3": 288,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "7:10": {
           "id:3": 29,
           "x:3": 48,
-          "y:3": 358,
+          "y:3": 328,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "8:10": {
           "id:3": 30,
           "x:3": 42,
-          "y:3": 292,
+          "y:3": 72,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
         "9:10": {
-          "id:3": 292,
+          "id:3": 332,
           "x:3": 108,
-          "y:3": 368,
+          "y:3": 128,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "10:10": {
-          "id:3": 293,
-          "x:3": 102,
-          "y:3": 222,
-          "sizeX:3": 36,
-          "sizeY:3": 36
+          "id:3": 292,
+          "x:3": 108,
+          "y:3": 168,
+          "sizeX:3": 24,
+          "sizeY:3": 24
         },
         "11:10": {
-          "id:3": 294,
+          "id:3": 293,
           "x:3": 102,
-          "y:3": 322,
+          "y:3": -18,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
         "12:10": {
-          "id:3": 295,
+          "id:3": 294,
           "x:3": 102,
-          "y:3": 282,
+          "y:3": 82,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
         "13:10": {
-          "id:3": 296,
-          "x:3": 162,
-          "y:3": 222,
+          "id:3": 295,
+          "x:3": 102,
+          "y:3": 42,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
         "14:10": {
+          "id:3": 296,
+          "x:3": 162,
+          "y:3": -18,
+          "sizeX:3": 36,
+          "sizeY:3": 36
+        },
+        "15:10": {
           "id:3": 114,
           "x:3": -18,
           "y:3": 512,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
-        "15:10": {
+        "16:10": {
           "id:3": 115,
           "x:3": 42,
           "y:3": 482,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
-        "16:10": {
+        "17:10": {
           "id:3": 116,
           "x:3": 48,
-          "y:3": 18,
+          "y:3": 628,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
-        "17:10": {
+        "18:10": {
           "id:3": 117,
           "x:3": 48,
           "y:3": 548,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
-        "18:10": {
+        "19:10": {
           "id:3": 118,
           "x:3": 102,
-          "y:3": 12,
+          "y:3": 622,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
-        "19:10": {
+        "20:10": {
           "id:3": 119,
           "x:3": 42,
           "y:3": 422,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
-        "20:10": {
+        "21:10": {
           "id:3": 120,
           "x:3": 168,
-          "y:3": 168,
-          "sizeX:3": 24,
-          "sizeY:3": 24
-        },
-        "21:10": {
-          "id:3": 121,
-          "x:3": 228,
-          "y:3": 168,
+          "y:3": 258,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "22:10": {
-          "id:3": 122,
-          "x:3": 168,
-          "y:3": 308,
+          "id:3": 121,
+          "x:3": 228,
+          "y:3": 258,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "23:10": {
-          "id:3": 123,
+          "id:3": 122,
           "x:3": 168,
-          "y:3": 368,
+          "y:3": 378,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "24:10": {
-          "id:3": 124,
-          "x:3": 348,
-          "y:3": 198,
+          "id:3": 123,
+          "x:3": 168,
+          "y:3": 318,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "25:10": {
-          "id:3": 283,
-          "x:3": 408,
-          "y:3": 198,
+          "id:3": 124,
+          "x:3": 348,
+          "y:3": 288,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "26:10": {
-          "id:3": 125,
-          "x:3": 348,
-          "y:3": 138,
+          "id:3": 283,
+          "x:3": 408,
+          "y:3": 288,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "27:10": {
-          "id:3": 126,
-          "x:3": 228,
-          "y:3": 368,
+          "id:3": 125,
+          "x:3": 348,
+          "y:3": 228,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "28:10": {
-          "id:3": 127,
-          "x:3": 288,
-          "y:3": 168,
+          "id:3": 126,
+          "x:3": 228,
+          "y:3": 318,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "29:10": {
-          "id:3": 128,
-          "x:3": 168,
-          "y:3": 108,
+          "id:3": 127,
+          "x:3": 288,
+          "y:3": 258,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "30:10": {
-          "id:3": 129,
+          "id:3": 128,
           "x:3": 168,
-          "y:3": 48,
+          "y:3": 198,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "31:10": {
-          "id:3": 130,
-          "x:3": 228,
-          "y:3": 68,
+          "id:3": 129,
+          "x:3": 168,
+          "y:3": 598,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "32:10": {
-          "id:3": 131,
-          "x:3": 168,
-          "y:3": -12,
+          "id:3": 130,
+          "x:3": 228,
+          "y:3": 578,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "33:10": {
-          "id:3": 132,
-          "x:3": 228,
-          "y:3": 28,
+          "id:3": 131,
+          "x:3": 168,
+          "y:3": 658,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "34:10": {
-          "id:3": 133,
-          "x:3": 168,
-          "y:3": 508,
+          "id:3": 132,
+          "x:3": 228,
+          "y:3": 618,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "35:10": {
-          "id:3": 134,
+          "id:3": 133,
           "x:3": 168,
-          "y:3": 428,
+          "y:3": 498,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "36:10": {
-          "id:3": 135,
-          "x:3": 48,
-          "y:3": 238,
+          "id:3": 134,
+          "x:3": 168,
+          "y:3": 458,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "37:10": {
-          "id:3": 136,
-          "x:3": 168,
-          "y:3": 468,
+          "id:3": 135,
+          "x:3": 48,
+          "y:3": 368,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "38:10": {
+          "id:3": 136,
+          "x:3": 168,
+          "y:3": 418,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "39:10": {
           "id:3": 137,
           "x:3": 168,
-          "y:3": 548,
+          "y:3": 538,
           "sizeX:3": 24,
           "sizeY:3": 24
         }
@@ -17723,21 +18747,21 @@
         "1:10": {
           "id:3": 37,
           "x:3": 48,
-          "y:3": -12,
+          "y:3": 268,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "2:10": {
           "id:3": 38,
           "x:3": 108,
-          "y:3": -12,
+          "y:3": 268,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "3:10": {
           "id:3": 39,
           "x:3": 48,
-          "y:3": 268,
+          "y:3": -12,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
@@ -17758,172 +18782,179 @@
         "6:10": {
           "id:3": 286,
           "x:3": 102,
-          "y:3": 102,
+          "y:3": 162,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
         "7:10": {
           "id:3": 41,
           "x:3": 162,
-          "y:3": 102,
-          "sizeX:3": 36,
-          "sizeY:3": 36
-        },
-        "8:10": {
-          "id:3": 178,
-          "x:3": 222,
-          "y:3": 102,
-          "sizeX:3": 36,
-          "sizeY:3": 36
-        },
-        "9:10": {
-          "id:3": 297,
-          "x:3": 282,
-          "y:3": 42,
-          "sizeX:3": 36,
-          "sizeY:3": 36
-        },
-        "10:10": {
-          "id:3": 298,
-          "x:3": 282,
           "y:3": 162,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
-        "11:10": {
-          "id:3": 179,
+        "8:10": {
+          "id:3": 333,
+          "x:3": 228,
+          "y:3": 138,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "9:10": {
+          "id:3": 178,
+          "x:3": 222,
+          "y:3": 192,
+          "sizeX:3": 36,
+          "sizeY:3": 36
+        },
+        "10:10": {
+          "id:3": 297,
           "x:3": 282,
-          "y:3": 102,
+          "y:3": 132,
+          "sizeX:3": 36,
+          "sizeY:3": 36
+        },
+        "11:10": {
+          "id:3": 298,
+          "x:3": 282,
+          "y:3": 252,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
         "12:10": {
-          "id:3": 289,
-          "x:3": 342,
-          "y:3": 102,
+          "id:3": 179,
+          "x:3": 282,
+          "y:3": 192,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
         "13:10": {
-          "id:3": 290,
-          "x:3": 402,
-          "y:3": 102,
+          "id:3": 289,
+          "x:3": 342,
+          "y:3": 192,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
         "14:10": {
-          "id:3": 291,
-          "x:3": 462,
-          "y:3": 102,
+          "id:3": 290,
+          "x:3": 402,
+          "y:3": 192,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
         "15:10": {
-          "id:3": 157,
-          "x:3": 42,
-          "y:3": 42,
+          "id:3": 291,
+          "x:3": 462,
+          "y:3": 192,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
         "16:10": {
+          "id:3": 157,
+          "x:3": 42,
+          "y:3": 162,
+          "sizeX:3": 36,
+          "sizeY:3": 36
+        },
+        "17:10": {
           "id:3": 158,
           "x:3": 168,
           "y:3": 328,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
-        "17:10": {
+        "18:10": {
           "id:3": 159,
           "x:3": 108,
           "y:3": 328,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
-        "18:10": {
+        "19:10": {
           "id:3": 160,
           "x:3": 228,
           "y:3": 348,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
-        "19:10": {
+        "20:10": {
           "id:3": 161,
           "x:3": 228,
           "y:3": 308,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
-        "20:10": {
+        "21:10": {
           "id:3": 162,
           "x:3": 48,
           "y:3": 208,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
-        "21:10": {
+        "22:10": {
           "id:3": 163,
           "x:3": 102,
-          "y:3": 42,
+          "y:3": 102,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
-        "22:10": {
+        "23:10": {
           "id:3": 164,
           "x:3": 168,
-          "y:3": -12,
-          "sizeX:3": 24,
-          "sizeY:3": 24
-        },
-        "23:10": {
-          "id:3": 165,
-          "x:3": 108,
           "y:3": 268,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "24:10": {
-          "id:3": 166,
+          "id:3": 165,
           "x:3": 108,
-          "y:3": 168,
+          "y:3": -12,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "25:10": {
-          "id:3": 167,
-          "x:3": 168,
-          "y:3": 168,
+          "id:3": 166,
+          "x:3": 108,
+          "y:3": 48,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "26:10": {
-          "id:3": 168,
-          "x:3": 228,
-          "y:3": 168,
+          "id:3": 167,
+          "x:3": 168,
+          "y:3": 48,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "27:10": {
-          "id:3": 169,
-          "x:3": 48,
-          "y:3": 168,
+          "id:3": 168,
+          "x:3": 228,
+          "y:3": 48,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "28:10": {
+          "id:3": 169,
+          "x:3": 48,
+          "y:3": 48,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "29:10": {
           "id:3": 170,
           "x:3": -12,
           "y:3": 448,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
-        "29:10": {
+        "30:10": {
           "id:3": 171,
           "x:3": 48,
           "y:3": 388,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
-        "30:10": {
+        "31:10": {
           "id:3": 172,
           "x:3": 108,
           "y:3": 388,
@@ -17952,326 +18983,333 @@
         "0:10": {
           "id:3": 284,
           "x:3": -12,
-          "y:3": 658,
+          "y:3": 668,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "1:10": {
           "id:3": 285,
           "x:3": 48,
-          "y:3": 658,
+          "y:3": 668,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "2:10": {
           "id:3": 42,
           "x:3": -18,
-          "y:3": 424,
+          "y:3": 432,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
         "3:10": {
           "id:3": 43,
           "x:3": 42,
-          "y:3": 257,
+          "y:3": 262,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
         "4:10": {
           "id:3": 44,
           "x:3": 42,
-          "y:3": 592,
+          "y:3": 602,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
         "5:10": {
           "id:3": 45,
           "x:3": 102,
-          "y:3": 592,
+          "y:3": 602,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
         "6:10": {
           "id:3": 46,
           "x:3": 102,
-          "y:3": 342,
+          "y:3": 182,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
         "7:10": {
           "id:3": 287,
           "x:3": 102,
-          "y:3": 472,
+          "y:3": 482,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
         "8:10": {
           "id:3": 47,
           "x:3": 162,
-          "y:3": 472,
+          "y:3": 482,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
         "9:10": {
-          "id:3": 299,
-          "x:3": 222,
-          "y:3": 402,
-          "sizeX:3": 36,
-          "sizeY:3": 36
+          "id:3": 334,
+          "x:3": 228,
+          "y:3": 398,
+          "sizeX:3": 24,
+          "sizeY:3": 24
         },
         "10:10": {
-          "id:3": 300,
+          "id:3": 299,
           "x:3": 222,
-          "y:3": 462,
+          "y:3": 572,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
         "11:10": {
-          "id:3": 301,
-          "x:3": 282,
-          "y:3": 402,
+          "id:3": 300,
+          "x:3": 222,
+          "y:3": 512,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
         "12:10": {
-          "id:3": 302,
-          "x:3": 228,
-          "y:3": 548,
-          "sizeX:3": 24,
-          "sizeY:3": 24
+          "id:3": 301,
+          "x:3": 282,
+          "y:3": 572,
+          "sizeX:3": 36,
+          "sizeY:3": 36
         },
         "13:10": {
-          "id:3": 303,
+          "id:3": 302,
           "x:3": 228,
-          "y:3": 508,
+          "y:3": 438,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "14:10": {
-          "id:3": 48,
+          "id:3": 303,
           "x:3": 228,
-          "y:3": 168,
+          "y:3": 478,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "15:10": {
+          "id:3": 48,
+          "x:3": 228,
+          "y:3": 308,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "16:10": {
           "id:3": 49,
           "x:3": 222,
-          "y:3": 222,
+          "y:3": 242,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
-        "16:10": {
+        "17:10": {
           "id:3": 50,
           "x:3": 108,
           "y:3": -12,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
-        "17:10": {
+        "18:10": {
           "id:3": 51,
           "x:3": -12,
-          "y:3": 718,
+          "y:3": 728,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
-        "18:10": {
+        "19:10": {
           "id:3": 180,
           "x:3": 42,
-          "y:3": 397,
-          "sizeX:3": 36,
-          "sizeY:3": 36
-        },
-        "19:10": {
-          "id:3": 181,
-          "x:3": 42,
-          "y:3": 357,
+          "y:3": 322,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
         "20:10": {
-          "id:3": 182,
-          "x:3": 108,
-          "y:3": 168,
-          "sizeX:3": 24,
-          "sizeY:3": 24
-        },
-        "21:10": {
-          "id:3": 183,
-          "x:3": 102,
-          "y:3": 122,
+          "id:3": 181,
+          "x:3": 42,
+          "y:3": 362,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
+        "21:10": {
+          "id:3": 182,
+          "x:3": 108,
+          "y:3": 128,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
         "22:10": {
-          "id:3": 184,
+          "id:3": 183,
           "x:3": 102,
-          "y:3": 222,
+          "y:3": 242,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
         "23:10": {
-          "id:3": 185,
-          "x:3": 162,
-          "y:3": 222,
+          "id:3": 184,
+          "x:3": 102,
+          "y:3": 302,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
         "24:10": {
-          "id:3": 186,
+          "id:3": 185,
           "x:3": 162,
-          "y:3": 342,
+          "y:3": 242,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
         "25:10": {
-          "id:3": 187,
-          "x:3": 108,
-          "y:3": 288,
-          "sizeX:3": 24,
-          "sizeY:3": 24
+          "id:3": 186,
+          "x:3": 162,
+          "y:3": 182,
+          "sizeX:3": 36,
+          "sizeY:3": 36
         },
         "26:10": {
-          "id:3": 188,
-          "x:3": 168,
-          "y:3": 288,
+          "id:3": 187,
+          "x:3": 108,
+          "y:3": 368,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "27:10": {
-          "id:3": 189,
-          "x:3": 108,
-          "y:3": 538,
+          "id:3": 188,
+          "x:3": 168,
+          "y:3": 368,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "28:10": {
-          "id:3": 190,
-          "x:3": 168,
-          "y:3": 538,
+          "id:3": 189,
+          "x:3": 108,
+          "y:3": 548,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "29:10": {
-          "id:3": 191,
+          "id:3": 190,
           "x:3": 168,
-          "y:3": 578,
+          "y:3": 548,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "30:10": {
-          "id:3": 192,
-          "x:3": 102,
-          "y:3": 402,
-          "sizeX:3": 36,
-          "sizeY:3": 36
-        },
-        "31:10": {
-          "id:3": 193,
+          "id:3": 191,
           "x:3": 168,
-          "y:3": 408,
+          "y:3": 588,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
+        "31:10": {
+          "id:3": 192,
+          "x:3": 102,
+          "y:3": 422,
+          "sizeX:3": 36,
+          "sizeY:3": 36
+        },
         "32:10": {
+          "id:3": 193,
+          "x:3": 168,
+          "y:3": 428,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "33:10": {
           "id:3": 194,
           "x:3": 102,
           "y:3": 62,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
-        "33:10": {
+        "34:10": {
           "id:3": 195,
           "x:3": 168,
-          "y:3": 658,
+          "y:3": 628,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
-        "34:10": {
+        "35:10": {
           "id:3": 196,
           "x:3": 168,
           "y:3": 88,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
-        "35:10": {
+        "36:10": {
           "id:3": 197,
           "x:3": 228,
-          "y:3": 348,
-          "sizeX:3": 24,
-          "sizeY:3": 24
-        },
-        "36:10": {
-          "id:3": 198,
-          "x:3": 48,
-          "y:3": 323,
+          "y:3": 188,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "37:10": {
+          "id:3": 198,
+          "x:3": 48,
+          "y:3": 408,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "38:10": {
           "id:3": 199,
           "x:3": 168,
           "y:3": 48,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
-        "38:10": {
+        "39:10": {
           "id:3": 200,
           "x:3": 288,
-          "y:3": 218,
-          "sizeX:3": 24,
-          "sizeY:3": 24
-        },
-        "39:10": {
-          "id:3": 201,
-          "x:3": 288,
-          "y:3": 178,
+          "y:3": 198,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "40:10": {
-          "id:3": 202,
-          "x:3": 168,
-          "y:3": 168,
+          "id:3": 201,
+          "x:3": 288,
+          "y:3": 238,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "41:10": {
-          "id:3": 203,
-          "x:3": 288,
-          "y:3": 278,
+          "id:3": 202,
+          "x:3": 168,
+          "y:3": 308,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "42:10": {
-          "id:3": 204,
-          "x:3": 348,
-          "y:3": 278,
+          "id:3": 203,
+          "x:3": 288,
+          "y:3": 298,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "43:10": {
-          "id:3": 205,
-          "x:3": 408,
-          "y:3": 278,
+          "id:3": 204,
+          "x:3": 348,
+          "y:3": 298,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "44:10": {
-          "id:3": 206,
-          "x:3": 468,
-          "y:3": 278,
+          "id:3": 205,
+          "x:3": 408,
+          "y:3": 298,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "45:10": {
+          "id:3": 206,
+          "x:3": 468,
+          "y:3": 298,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "46:10": {
           "id:3": 207,
           "x:3": 162,
-          "y:3": 612,
+          "y:3": 662,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
-        "46:10": {
+        "47:10": {
           "id:3": 208,
           "x:3": 168,
           "y:3": -12,
@@ -18300,214 +19338,221 @@
         "0:10": {
           "id:3": 52,
           "x:3": -12,
-          "y:3": 98,
+          "y:3": 268,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "1:10": {
           "id:3": 53,
           "x:3": 42,
-          "y:3": 62,
+          "y:3": 292,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
         "2:10": {
           "id:3": 54,
           "x:3": 222,
-          "y:3": 212,
+          "y:3": 122,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
         "3:10": {
           "id:3": 55,
           "x:3": 222,
-          "y:3": 72,
+          "y:3": 182,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
         "4:10": {
-          "id:3": 56,
+          "id:3": 335,
           "x:3": 288,
-          "y:3": 38,
+          "y:3": 188,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "5:10": {
-          "id:3": 57,
-          "x:3": 348,
-          "y:3": 58,
+          "id:3": 56,
+          "x:3": 288,
+          "y:3": 128,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "6:10": {
-          "id:3": 209,
-          "x:3": -18,
-          "y:3": 252,
-          "sizeX:3": 36,
-          "sizeY:3": 36
+          "id:3": 57,
+          "x:3": 348,
+          "y:3": 148,
+          "sizeX:3": 24,
+          "sizeY:3": 24
         },
         "7:10": {
-          "id:3": 210,
-          "x:3": 42,
-          "y:3": 192,
+          "id:3": 209,
+          "x:3": -18,
+          "y:3": 102,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
         "8:10": {
-          "id:3": 211,
+          "id:3": 210,
           "x:3": 42,
-          "y:3": 122,
+          "y:3": 162,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
         "9:10": {
-          "id:3": 212,
-          "x:3": 108,
-          "y:3": 88,
-          "sizeX:3": 24,
-          "sizeY:3": 24
-        },
-        "10:10": {
-          "id:3": 213,
-          "x:3": 102,
-          "y:3": 142,
+          "id:3": 211,
+          "x:3": 42,
+          "y:3": 232,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
+        "10:10": {
+          "id:3": 212,
+          "x:3": 108,
+          "y:3": 278,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
         "11:10": {
-          "id:3": 214,
-          "x:3": 162,
-          "y:3": 142,
+          "id:3": 213,
+          "x:3": 102,
+          "y:3": 112,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
         "12:10": {
-          "id:3": 215,
-          "x:3": 48,
-          "y:3": 318,
-          "sizeX:3": 24,
-          "sizeY:3": 24
+          "id:3": 214,
+          "x:3": 162,
+          "y:3": 112,
+          "sizeX:3": 36,
+          "sizeY:3": 36
         },
         "13:10": {
-          "id:3": 216,
-          "x:3": 228,
-          "y:3": 178,
+          "id:3": 215,
+          "x:3": 48,
+          "y:3": 48,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "14:10": {
-          "id:3": 217,
+          "id:3": 216,
           "x:3": 228,
-          "y:3": 138,
+          "y:3": 48,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "15:10": {
-          "id:3": 218,
-          "x:3": 108,
-          "y:3": 318,
+          "id:3": 217,
+          "x:3": 228,
+          "y:3": 88,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "16:10": {
-          "id:3": 219,
-          "x:3": 48,
-          "y:3": 258,
-          "sizeX:3": 24,
-          "sizeY:3": 24
-        },
-        "17:10": {
-          "id:3": 220,
-          "x:3": 108,
-          "y:3": 208,
-          "sizeX:3": 24,
-          "sizeY:3": 24
-        },
-        "18:10": {
-          "id:3": 221,
-          "x:3": 108,
-          "y:3": 248,
-          "sizeX:3": 24,
-          "sizeY:3": 24
-        },
-        "19:10": {
-          "id:3": 222,
+          "id:3": 218,
           "x:3": 108,
           "y:3": 48,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
+        "17:10": {
+          "id:3": 219,
+          "x:3": 48,
+          "y:3": 108,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "18:10": {
+          "id:3": 220,
+          "x:3": 108,
+          "y:3": 218,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "19:10": {
+          "id:3": 221,
+          "x:3": 108,
+          "y:3": 178,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
         "20:10": {
-          "id:3": 223,
-          "x:3": 282,
-          "y:3": 112,
-          "sizeX:3": 36,
-          "sizeY:3": 36
+          "id:3": 222,
+          "x:3": 108,
+          "y:3": 318,
+          "sizeX:3": 24,
+          "sizeY:3": 24
         },
         "21:10": {
-          "id:3": 224,
-          "x:3": 342,
-          "y:3": 112,
+          "id:3": 223,
+          "x:3": 282,
+          "y:3": 242,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
         "22:10": {
-          "id:3": 279,
-          "x:3": 402,
-          "y:3": 142,
+          "id:3": 224,
+          "x:3": 342,
+          "y:3": 242,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
         "23:10": {
-          "id:3": 225,
-          "x:3": 462,
-          "y:3": 142,
+          "id:3": 279,
+          "x:3": 402,
+          "y:3": 272,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
         "24:10": {
-          "id:3": 226,
-          "x:3": 522,
-          "y:3": 142,
+          "id:3": 225,
+          "x:3": 462,
+          "y:3": 272,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
         "25:10": {
-          "id:3": 304,
-          "x:3": 582,
-          "y:3": 142,
+          "id:3": 226,
+          "x:3": 522,
+          "y:3": 272,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
         "26:10": {
-          "id:3": 227,
-          "x:3": 402,
-          "y:3": 82,
+          "id:3": 304,
+          "x:3": 582,
+          "y:3": 272,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
         "27:10": {
+          "id:3": 227,
+          "x:3": 402,
+          "y:3": 212,
+          "sizeX:3": 36,
+          "sizeY:3": 36
+        },
+        "28:10": {
           "id:3": 228,
           "x:3": 348,
-          "y:3": 18,
+          "y:3": 108,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
-        "28:10": {
+        "29:10": {
           "id:3": 229,
           "x:3": -12,
           "y:3": -12,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
-        "29:10": {
+        "30:10": {
           "id:3": 230,
           "x:3": 48,
           "y:3": -12,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
-        "30:10": {
+        "31:10": {
           "id:3": 231,
           "x:3": 108,
           "y:3": -12,
@@ -18702,7 +19747,7 @@
         "0:10": {
           "id:3": 249,
           "x:3": -18,
-          "y:3": 32,
+          "y:3": 12,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
@@ -18723,7 +19768,7 @@
         "3:10": {
           "id:3": 252,
           "x:3": 42,
-          "y:3": 32,
+          "y:3": 42,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
@@ -18737,39 +19782,46 @@
         "5:10": {
           "id:3": 254,
           "x:3": -12,
-          "y:3": 98,
-          "sizeX:3": 24,
-          "sizeY:3": 24
-        },
-        "6:10": {
-          "id:3": 255,
-          "x:3": 102,
-          "y:3": 82,
-          "sizeX:3": 36,
-          "sizeY:3": 36
-        },
-        "7:10": {
-          "id:3": 256,
-          "x:3": 168,
           "y:3": 108,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
-        "8:10": {
-          "id:3": 257,
+        "6:10": {
+          "id:3": 336,
           "x:3": 48,
-          "y:3": 98,
+          "y:3": -12,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
-        "9:10": {
-          "id:3": 258,
-          "x:3": 108,
+        "7:10": {
+          "id:3": 255,
+          "x:3": 102,
+          "y:3": 42,
+          "sizeX:3": 36,
+          "sizeY:3": 36
+        },
+        "8:10": {
+          "id:3": 256,
+          "x:3": 168,
           "y:3": 28,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
+        "9:10": {
+          "id:3": 257,
+          "x:3": 48,
+          "y:3": 108,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
         "10:10": {
+          "id:3": 258,
+          "x:3": 108,
+          "y:3": 108,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "11:10": {
           "id:3": 259,
           "x:3": 162,
           "y:3": 62,
@@ -18798,28 +19850,28 @@
         "0:10": {
           "id:3": 314,
           "x:3": -12,
-          "y:3": -12,
+          "y:3": 48,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "1:10": {
           "id:3": 315,
           "x:3": -12,
-          "y:3": 48,
+          "y:3": 138,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "2:10": {
           "id:3": 316,
           "x:3": 48,
-          "y:3": 48,
+          "y:3": 138,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "3:10": {
           "id:3": 317,
           "x:3": 48,
-          "y:3": -12,
+          "y:3": 18,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
@@ -18833,92 +19885,120 @@
         "5:10": {
           "id:3": 319,
           "x:3": -12,
-          "y:3": 108,
+          "y:3": 208,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "6:10": {
           "id:3": 320,
           "x:3": 48,
-          "y:3": 108,
+          "y:3": 208,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "7:10": {
           "id:3": 321,
           "x:3": 108,
-          "y:3": 168,
+          "y:3": 208,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "8:10": {
           "id:3": 322,
           "x:3": 168,
-          "y:3": 168,
+          "y:3": 208,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "9:10": {
           "id:3": 323,
           "x:3": 108,
-          "y:3": 108,
+          "y:3": 268,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "10:10": {
           "id:3": 324,
           "x:3": 108,
-          "y:3": 48,
+          "y:3": 148,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "11:10": {
           "id:3": 325,
           "x:3": 168,
-          "y:3": 48,
+          "y:3": 148,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "12:10": {
           "id:3": 326,
           "x:3": -12,
-          "y:3": 168,
+          "y:3": 268,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "13:10": {
           "id:3": 327,
           "x:3": -12,
-          "y:3": 228,
+          "y:3": 328,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "14:10": {
           "id:3": 328,
           "x:3": 48,
-          "y:3": 168,
+          "y:3": 268,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "15:10": {
           "id:3": 329,
           "x:3": 48,
-          "y:3": 228,
+          "y:3": 328,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "16:10": {
           "id:3": 330,
           "x:3": 108,
-          "y:3": 228,
+          "y:3": 328,
           "sizeX:3": 24,
           "sizeY:3": 24
+        },
+        "17:10": {
+          "id:3": 337,
+          "x:3": 168,
+          "y:3": 88,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "18:10": {
+          "id:3": 338,
+          "x:3": 48,
+          "y:3": 78,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "19:10": {
+          "id:3": 339,
+          "x:3": 108,
+          "y:3": 48,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "20:10": {
+          "id:3": 340,
+          "x:3": 162,
+          "y:3": 42,
+          "sizeX:3": 36,
+          "sizeY:3": 36
         }
       },
       "properties:10": {
         "betterquesting:10": {
           "name:8": "Gems and Chaos",
-          "desc:8": "Silent's Gems: what else forty-eight colours can do. Your guide book knows the rest.",
+          "desc:8": "Silent's Gems: what else its colours can do. Your guide book knows the rest.",
           "icon:10": {
             "id:8": "silentgems:gemsuper",
             "Count:3": 1,

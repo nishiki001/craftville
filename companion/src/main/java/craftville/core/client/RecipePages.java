@@ -1,6 +1,9 @@
 package craftville.core.client;
 
 import craftville.core.CraftvilleCore;
+import craftville.core.Tags;
+import craftville.core.gems.WorldGem;
+import craftville.core.gems.WorldGems;
 import craftville.core.recipes.GrowthcraftMachine;
 import craftville.core.recipes.Machine;
 import craftville.core.recipes.PackMachine;
@@ -42,6 +45,19 @@ public class RecipePages implements IModPlugin {
         WorldBosses.parts().values().forEach(part -> describe(registry, part));
         if (Loader.isModLoaded("aether_legacy")) {
             describe(registry, CraftvilleCore.MOA_DOWN);
+        }
+        if (Loader.isModLoaded("silentgems")) {
+            describe(registry, WorldGems.STRIKER);
+            WorldGems.ORES.forEach((realm, ore) -> {
+                List<ItemStack> found = new ArrayList<>();
+                for (WorldGem gem : WorldGem.values()) {
+                    if (gem.getRealm() == realm) {
+                        found.add(WorldGems.GEM.stack(gem, 1));
+                        found.add(new ItemStack(ore, 1, gem.getNumber()));
+                    }
+                }
+                registry.addIngredientInfo(found, VanillaTypes.ITEM, Tags.MOD_ID + ".realm." + realm.getName());
+            });
         }
     }
 

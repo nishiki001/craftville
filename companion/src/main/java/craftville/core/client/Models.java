@@ -5,6 +5,9 @@ import craftville.core.CraftvilleCore;
 import craftville.core.Tags;
 import craftville.core.farming.ItemFarmTube;
 import craftville.core.farming.SpecialFarm;
+import craftville.core.gems.BlockWorldGemOre;
+import craftville.core.gems.WorldGem;
+import craftville.core.gems.WorldGems;
 import craftville.core.water.HotSpring;
 import net.minecraft.block.state.IBlockState;
 import net.minecraft.client.renderer.block.model.ModelResourceLocation;
@@ -42,6 +45,9 @@ public final class Models {
                 CraftvilleCore.MOA_DOWN, CraftvilleCore.EYE_OF_RA, CraftvilleCore.GYROSCOPE, CraftvilleCore.TIDAL_PEARL, CraftvilleCore.MOON_CORE}) {
             ModelLoader.setCustomModelResourceLocation(item, 0, new ModelResourceLocation(item.getRegistryName(), "inventory"));
         }
+        if (Loader.isModLoaded("silentgems")) {
+            registerGems();
+        }
         ModelResourceLocation water = new ModelResourceLocation(CraftvilleCore.HOT_SPRING.getRegistryName(), "normal");
         StateMapperBase asWater = new StateMapperBase() {
             @Override
@@ -53,6 +59,19 @@ public final class Models {
         if (Loader.isModLoaded("betterwithaddons")) {
             ModelLoader.setCustomStateMapper(ModBlocks.AQUEDUCT_WATER, asWater);
         }
+    }
+
+    private static void registerGems() {
+        for (WorldGem gem : WorldGem.values()) {
+            for (Item item : new Item[]{WorldGems.GEM, WorldGems.SUPER_GEM}) {
+                ModelLoader.setCustomModelResourceLocation(item, gem.ordinal(), new ModelResourceLocation(item.getRegistryName(), "gem=" + gem.getName()));
+            }
+            BlockWorldGemOre ore = WorldGems.ORES.get(gem.getRealm());
+            if (ore != null) {
+                ModelLoader.setCustomModelResourceLocation(Item.getItemFromBlock(ore), gem.getNumber(), new ModelResourceLocation(ore.getRegistryName(), "gem=" + gem.getNumber()));
+            }
+        }
+        ModelLoader.setCustomModelResourceLocation(WorldGems.STRIKER, 0, new ModelResourceLocation(WorldGems.STRIKER.getRegistryName(), "inventory"));
     }
 
     /** Water in an aqueduct shows whether it is hot. */

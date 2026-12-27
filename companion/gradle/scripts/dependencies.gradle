@@ -44,6 +44,8 @@ dependencies {
     compileOnly rfg.deobf("curse.maven:tropicraft-legacy-1481734:7910811")
     // The pack runs ARLib, which no Maven serves; the original it grew out of has the same recipe API.
     compileOnly rfg.deobf("curse.maven:libvulpes-236541:3801015")
+    compileOnly rfg.deobf("curse.maven:silents-gems-220311:2804966")
+    compileOnly rfg.deobf("curse.maven:silent-lib-242998:2851111")
     compileOnly rfg.deobf("curse.maven:had-enough-items-557549:10362240")
 
     // Include StripLatestForgeRequirements by default for the dev env, saves everyone a hassle

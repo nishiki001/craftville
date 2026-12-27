@@ -1,0 +1,161 @@
+{
+  "forge_marker": 1,
+  "defaults": {
+    "model": "builtin/generated",
+    "transform": "forge:default-item"
+  },
+  "variants": {
+    "gem": {
+      "libyan_glass": {
+        "textures": {
+          "layer0": "craftvillecore:items/gems/libyan_glass_super"
+        }
+      },
+      "desert_rose": {
+        "textures": {
+          "layer0": "craftvillecore:items/gems/desert_rose_super"
+        }
+      },
+      "sard": {
+        "textures": {
+          "layer0": "craftvillecore:items/gems/sard_super"
+        }
+      },
+      "faience": {
+        "textures": {
+          "layer0": "craftvillecore:items/gems/faience_super"
+        }
+      },
+      "amazonite": {
+        "textures": {
+          "layer0": "craftvillecore:items/gems/amazonite_super"
+        }
+      },
+      "chalcedony": {
+        "textures": {
+          "layer0": "craftvillecore:items/gems/chalcedony_super"
+        }
+      },
+      "celestine": {
+        "textures": {
+          "layer0": "craftvillecore:items/gems/celestine_super"
+        }
+      },
+      "danburite": {
+        "textures": {
+          "layer0": "craftvillecore:items/gems/danburite_super"
+        }
+      },
+      "aerinite": {
+        "textures": {
+          "layer0": "craftvillecore:items/gems/aerinite_super"
+        }
+      },
+      "angelite": {
+        "textures": {
+          "layer0": "craftvillecore:items/gems/angelite_super"
+        }
+      },
+      "seraphinite": {
+        "textures": {
+          "layer0": "craftvillecore:items/gems/seraphinite_super"
+        }
+      },
+      "goshenite": {
+        "textures": {
+          "layer0": "craftvillecore:items/gems/goshenite_super"
+        }
+      },
+      "larimar": {
+        "textures": {
+          "layer0": "craftvillecore:items/gems/larimar_super"
+        }
+      },
+      "paraiba": {
+        "textures": {
+          "layer0": "craftvillecore:items/gems/paraiba_super"
+        }
+      },
+      "fire_opal": {
+        "textures": {
+          "layer0": "craftvillecore:items/gems/fire_opal_super"
+        }
+      },
+      "abalone": {
+        "textures": {
+          "layer0": "craftvillecore:items/gems/abalone_super"
+        }
+      },
+      "chrysocolla": {
+        "textures": {
+          "layer0": "craftvillecore:items/gems/chrysocolla_super"
+        }
+      },
+      "sea_glass": {
+        "textures": {
+          "layer0": "craftvillecore:items/gems/sea_glass_super"
+        }
+      },
+      "labradorite": {
+        "textures": {
+          "layer0": "craftvillecore:items/gems/labradorite_super"
+        }
+      },
+      "benitoite": {
+        "textures": {
+          "layer0": "craftvillecore:items/gems/benitoite_super"
+        }
+      },
+      "nuummite": {
+        "textures": {
+          "layer0": "craftvillecore:items/gems/nuummite_super"
+        }
+      },
+      "charoite": {
+        "textures": {
+          "layer0": "craftvillecore:items/gems/charoite_super"
+        }
+      },
+      "astrophyllite": {
+        "textures": {
+          "layer0": "craftvillecore:items/gems/astrophyllite_super"
+        }
+      },
+      "sugilite": {
+        "textures": {
+          "layer0": "craftvillecore:items/gems/sugilite_super"
+        }
+      },
+      "lonsdaleite": {
+        "textures": {
+          "layer0": "craftvillecore:items/gems/lonsdaleite_super"
+        }
+      },
+      "moissanite": {
+        "textures": {
+          "layer0": "craftvillecore:items/gems/moissanite_super"
+        }
+      },
+      "pallasite": {
+        "textures": {
+          "layer0": "craftvillecore:items/gems/pallasite_super"
+        }
+      },
+      "tranquillityite": {
+        "textures": {
+          "layer0": "craftvillecore:items/gems/tranquillityite_super"
+        }
+      },
+      "armalcolite": {
+        "textures": {
+          "layer0": "craftvillecore:items/gems/armalcolite_super"
+        }
+      },
+      "hibonite": {
+        "textures": {
+          "layer0": "craftvillecore:items/gems/hibonite_super"
+        }
+      }
+    }
+  }
+}

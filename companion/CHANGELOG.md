@@ -10,6 +10,8 @@
 - Hot springs, whose water only an aqueduct can carry; spring salt and hot spring eggs, and recipe pages for them.
 - Water in an aqueduct is teal and steams while it comes from a hot spring.
 - A treasure for each of Atum, the Aether, the Tropics and the Aurorian, and parts for them from the pharaohs, the bosses of the Aether and hatching moas.
+- Thirty gems for Silent's Gems in Atum, the Aether, the Tropics, the Aurorian and on the planets, better from world to world.
+- The Chaos Striker. With Silent's Gems installed, nothing else lights a portal to the Nether.
 - Aqueducts fill Railcraft's water tanks.
 
 ### Changed

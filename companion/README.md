@@ -26,6 +26,12 @@ A farm plants in its owner's name. Millénaire crops and saplings are only plant
 
 Forestry plants in the wrong dimension when one player owns farms in several; this mod fixes that.
 
+## Gems
+
+With Silent's Gems, five more worlds have six gems each: Atum, the Aether, the Tropics, the Aurorian, and the Moon and planets of Advanced Rocketry. They make tools and armor, better from world to world, and can be supercharged. Only newly explored land has them.
+
+The Chaos Striker, made of chaos essence, is then the only thing that lights a portal to the Nether.
+
 ## Hot springs
 
 With Better With Addons installed, hot springs rise on open, level ground. Bathing in one heals. No bucket or pump can carry the water, but an aqueduct can, as long as its channel runs all the way from the spring. On the way it stays teal and steams. A soaking unit with such water on all four sides needs no pool and no ice on top. It turns clay into spring salt, which counts as saltpeter, and eggs into hot spring eggs.

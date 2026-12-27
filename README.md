@@ -12,13 +12,13 @@ By nishiki001 and Claude. Work in progress.
 
 ## The road
 
-1. Better With Mods: wood, wind and water, and Silent's Gems, whose tools take the place of vanilla's
+1. Better With Mods: wood, wind and water, and Silent's Gems, whose tools take over from vanilla's
 2. Railcraft: steam and steel
 3. BuildCraft and Forestry: pipes and farms
 4. IndustrialCraft 2 Classic: electricity
 5. Ars Magica 2 and Advanced Solars
 6. Advanced Rocketry: lift-off
 
-Each stage opens with one part from the stage before, and every dimension gives one thing the road needs. `instance/.minecraft/scripts/progression.zs` has all of it, stage by stage, and `gems.zs` next to it has the tools: flint, an iron tip, gems, a diamond tip for obsidian and the Nether, and supercharged gems. Every recipe of our own is a mirror image of itself.
+Each stage opens with one part from the stage before, and every dimension gives one thing the road needs. `instance/.minecraft/scripts/progression.zs` has all of it, stage by stage, and `gems.zs` next to it has the tools: flint, an iron tip, gems, a diamond tip for obsidian and chaos, the Chaos Striker that lights the Nether portal, and supercharged gems. Vanilla's tools can be made for recipes but break right away. Atum, the Aether, the Tropics, the Aurorian and the planets have better gems each. Every recipe of our own is a mirror image of itself.
 
 Runs on Cleanroom 0.7.21-alpha with Java 25; the mods are listed in `instance/mods.txt`.

@@ -2,6 +2,9 @@ package craftville.core;
 
 import craftville.core.farming.FarmCrops;
 import craftville.core.farming.ItemFarmTube;
+import craftville.core.gems.GemGenerator;
+import craftville.core.gems.ItemChaosStriker;
+import craftville.core.gems.WorldGems;
 import craftville.core.recipes.MoaDown;
 import craftville.core.recipes.OreCrushing;
 import craftville.core.recipes.PinaColada;
@@ -17,6 +20,7 @@ import net.minecraft.block.Block;
 import net.minecraft.creativetab.CreativeTabs;
 import net.minecraft.item.Item;
 import net.minecraft.item.ItemFood;
+import net.minecraft.item.crafting.IRecipe;
 import net.minecraftforge.common.MinecraftForge;
 import net.minecraftforge.event.RegistryEvent;
 import net.minecraftforge.fml.common.Loader;
@@ -32,7 +36,7 @@ import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
 
 @Mod(modid = Tags.MOD_ID, name = Tags.MOD_NAME, version = Tags.VERSION, 
-        dependencies = "required-after:forestry@[5.8.2.387,);after:ic2;after:railcraft;after:betterwithaddons;after:advancedrocketry;after:extratrees;after:tropicraft")
+        dependencies = "required-after:forestry@[5.8.2.387,);after:ic2;after:railcraft;after:betterwithaddons;after:advancedrocketry;after:extratrees;after:tropicraft;after:silentgems;after:atum;after:aether_legacy;after:theaurorian")
 @Mod.EventBusSubscriber(modid = Tags.MOD_ID)
 public class CraftvilleCore {
 
@@ -61,6 +65,9 @@ public class CraftvilleCore {
     @SubscribeEvent
     public static void registerBlocks(RegistryEvent.Register<Block> event) {
         event.getRegistry().registerAll(HOT_SPRING, SPRING_VENT);
+        if (Loader.isModLoaded("silentgems")) {
+            WorldGems.registerBlocks(event.getRegistry());
+        }
     }
 
     @SubscribeEvent
@@ -68,6 +75,16 @@ public class CraftvilleCore {
         event.getRegistry().registerAll(TUBE, SPRING_SALT, SPRING_EGG, SUN_DISC, SLIDER_HEART, QUEEN_FEATHER, SUN_EMBER, MOA_DOWN, EYE_OF_RA, GYROSCOPE, TIDAL_PEARL, MOON_CORE);
         // What a spring leaves behind is mostly saltpeter.
         OreDictionary.registerOre("dustSaltpeter", SPRING_SALT);
+        if (Loader.isModLoaded("silentgems")) {
+            WorldGems.registerItems(event.getRegistry());
+        }
+    }
+
+    @SubscribeEvent
+    public static void registerRecipes(RegistryEvent.Register<IRecipe> event) {
+        if (Loader.isModLoaded("silentgems")) {
+            WorldGems.registerRecipes(event.getRegistry());
+        }
     }
 
     /** Its sister is called Better With Mods, and lists of mods sort by the letter. */
@@ -83,6 +100,10 @@ public class CraftvilleCore {
     public void init(FMLInitializationEvent event) {
         if (Loader.isModLoaded("betterwithaddons")) {
             GameRegistry.registerWorldGenerator(new SpringGenerator(), 0);
+        }
+        if (Loader.isModLoaded("silentgems")) {
+            GameRegistry.registerWorldGenerator(new GemGenerator(), 0);
+            MinecraftForge.EVENT_BUS.register(ItemChaosStriker.class);
         }
         MinecraftForge.EVENT_BUS.register(WorldBosses.class);
         if (Loader.isModLoaded("aether_legacy")) {
