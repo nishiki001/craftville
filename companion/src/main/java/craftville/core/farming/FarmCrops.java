@@ -67,6 +67,7 @@ public final class FarmCrops {
         crop("betterwithaddons:crop_rush", "betterwithaddons:crop_rush", 2);
         // Tea only gets its flavour in the step from 7 to 8.
         crop("betterwithaddons:crop_tea", "betterwithaddons:crop_tea", 8);
+        crop("silentgems:fluffyplant", "silentgems:fluffypuffseeds", 7);
         crop("millenaire:crop_rice", "millenaire:rice", 7);
         crop("millenaire:crop_turmeric", "millenaire:turmeric", 7);
         crop("millenaire:crop_maize", "millenaire:maize", 7);

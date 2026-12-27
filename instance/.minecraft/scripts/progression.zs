@@ -144,7 +144,7 @@ recipes.remove(<buildcraftfactory:mining_well>);
 recipes.addShaped("mining_well", <buildcraftfactory:mining_well>,
     [[plateSteel, redstone, plateSteel],
      [plateSteel, <ore:gearIron>, plateSteel],
-     [plateSteel, <minecraft:iron_pickaxe>, plateSteel]]);
+     [plateSteel, <silentgems:pickaxe:*>, plateSteel]]);
 
 // Oil is work of its own: a pump of steel that a chipset watches over, and a distiller that a better one does.
 val oilTank = <buildcraftfactory:tank>;
@@ -176,11 +176,11 @@ recipes.addShaped("eye_of_ra", eyeOfRa,
      [<ore:ingotKhnumite>, <craftvillecore:sun_disc>, <ore:ingotKhnumite>],
      [ceramic, linen, ceramic]]);
 
-// A laser is a lens and a diamond ingot; the table it shines on is set with khnumite, and the Eye of Ra lines the beam up.
+// A laser is a lens and a ruby full of energy, like the very first one; the table it shines on is set with khnumite, and the Eye of Ra lines the beam up.
 recipes.remove(<buildcraftsilicon:laser>);
 recipes.addShaped("laser", <buildcraftsilicon:laser>,
     [[redstone, redstone, obsidian],
-     [redstone, diamondIngot, <betterwithmods:lens>],
+     [redstone, <silentgems:gemsuper:0>, <betterwithmods:lens>],
      [redstone, redstone, obsidian]]);
 
 recipes.remove(<buildcraftsilicon:assembly_table>);

@@ -3,7 +3,7 @@
   "questSettings:10": {
     "betterquesting:10": {
       "pack_name:8": "",
-      "pack_version:3": 7,
+      "pack_version:3": 8,
       "editmode:1": 0,
       "hardcore:1": 0,
       "party_enable:1": 1
@@ -114,6 +114,322 @@
       }
     },
     "2:10": {
+      "questID:3": 305,
+      "preRequisites:11": [
+        0
+      ],
+      "preRequisiteTypes:7": [
+        0
+      ],
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "Flint First",
+          "desc:8": "Stone, iron, gold and diamonds make no tools in this world. Flint does, and later on gems. The shapes are the old ones: three flints over two sticks are a pickaxe. Two blocks of gravel make a flint.\n\nA wooden pickaxe gets you your first cobblestone, and that is all it is good for. Flint digs iron.\n\nShovels, axes, swords and hoes work the same way.",
+          "icon:10": {
+            "id:8": "silentgems:pickaxe",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          },
+          "ismain:1": 1,
+          "visibility:8": "ALWAYS",
+          "autoclaim:1": 0,
+          "questlogic:8": "AND",
+          "tasklogic:8": "AND",
+          "lockedprogress:1": 0
+        }
+      },
+      "tasks:9": {
+        "0:10": {
+          "taskID:8": "bq_standard:retrieval",
+          "index:3": 0,
+          "partialMatch:1": 1,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 0,
+          "autoConsume:1": 0,
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "silentgems:pickaxe",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {
+        "0:10": {
+          "rewardID:8": "bq_standard:item",
+          "index:3": 0,
+          "rewards:9": {
+            "0:10": {
+              "id:8": "silentgems:guide_book",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      }
+    },
+    "3:10": {
+      "questID:3": 306,
+      "preRequisites:11": [
+        305
+      ],
+      "preRequisiteTypes:7": [
+        0
+      ],
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "An Iron Tip",
+          "desc:8": "Flint does not even scratch a gem. Two flints, a plank and a stick make upgrade bases, and a base with an iron ingot is an iron tip. Craft it together with your pickaxe to put it on.\n\nNow you can dig gold, redstone, diamonds, and every gem there is up here. A new tip takes the place of the old one.",
+          "icon:10": {
+            "id:8": "silentgems:tipupgrade",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          },
+          "ismain:1": 1,
+          "visibility:8": "ALWAYS",
+          "autoclaim:1": 0,
+          "questlogic:8": "AND",
+          "tasklogic:8": "AND",
+          "lockedprogress:1": 0
+        }
+      },
+      "tasks:9": {
+        "0:10": {
+          "taskID:8": "bq_standard:retrieval",
+          "index:3": 0,
+          "partialMatch:1": 1,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 0,
+          "autoConsume:1": 0,
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "silentgems:tipupgrade",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {}
+    },
+    "4:10": {
+      "questID:3": 307,
+      "preRequisites:11": [
+        306
+      ],
+      "preRequisiteTypes:7": [
+        0
+      ],
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "Sixteen Colours",
+          "desc:8": "Sixteen kinds of gem lie in the stone, up to forty-five blocks above the bottom of the world. Each makes different tools. Heliodor digs fastest, onyx hits hardest, ruby and sapphire last longest. Put different gems into one tool and it gets better than with any of them alone.\n\nA gem tool never breaks for good. When it is worn out, craft it with a gem or two beside it.",
+          "icon:10": {
+            "id:8": "silentgems:gem",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          },
+          "ismain:1": 1,
+          "visibility:8": "ALWAYS",
+          "autoclaim:1": 0,
+          "questlogic:8": "AND",
+          "tasklogic:8": "AND",
+          "lockedprogress:1": 0
+        }
+      },
+      "tasks:9": {
+        "0:10": {
+          "taskID:8": "bq_standard:retrieval",
+          "index:3": 0,
+          "partialMatch:1": 1,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 0,
+          "autoConsume:1": 0,
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "silentgems:gem",
+              "Count:3": 6,
+              "Damage:2": 32767,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {}
+    },
+    "5:10": {
+      "questID:3": 308,
+      "preRequisites:11": [
+        307
+      ],
+      "preRequisiteTypes:7": [
+        0
+      ],
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "Strange Shapes",
+          "desc:8": "The same gems make tools nobody else has. A sickle mows a field, a machete cuts leaves and zombies, a tomahawk comes flying, and a paxel is a pickaxe, an axe and a shovel in one. Your item list knows the shapes.",
+          "icon:10": {
+            "id:8": "silentgems:sickle",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          },
+          "ismain:1": 0,
+          "visibility:8": "ALWAYS",
+          "autoclaim:1": 0,
+          "questlogic:8": "AND",
+          "tasklogic:8": "AND",
+          "lockedprogress:1": 0
+        }
+      },
+      "tasks:9": {
+        "0:10": {
+          "taskID:8": "bq_standard:retrieval",
+          "index:3": 0,
+          "partialMatch:1": 1,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 0,
+          "autoConsume:1": 0,
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "silentgems:sickle",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            },
+            "1:10": {
+              "id:8": "silentgems:machete",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {}
+    },
+    "6:10": {
+      "questID:3": 309,
+      "preRequisites:11": [
+        307,
+        12
+      ],
+      "preRequisiteTypes:7": [
+        1,
+        0
+      ],
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "A Diamond Tip",
+          "desc:8": "Obsidian laughs at gems. A diamond ingot on an upgrade base, with a gem on either side, makes a tip that digs it.",
+          "icon:10": {
+            "id:8": "silentgems:tipupgrade",
+            "Count:3": 1,
+            "Damage:2": 2,
+            "OreDict:8": ""
+          },
+          "ismain:1": 1,
+          "visibility:8": "ALWAYS",
+          "autoclaim:1": 0,
+          "questlogic:8": "AND",
+          "tasklogic:8": "AND",
+          "lockedprogress:1": 0
+        }
+      },
+      "tasks:9": {
+        "0:10": {
+          "taskID:8": "bq_standard:retrieval",
+          "index:3": 0,
+          "partialMatch:1": 1,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 0,
+          "autoConsume:1": 0,
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "silentgems:tipupgrade",
+              "Count:3": 1,
+              "Damage:2": 2,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {}
+    },
+    "7:10": {
+      "questID:3": 310,
+      "preRequisites:11": [
+        309
+      ],
+      "preRequisiteTypes:7": [
+        0
+      ],
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "Obsidian",
+          "desc:8": "Where water runs over a lake of lava. Your diamond tip digs it, and nothing else you have does. Take fourteen blocks for a portal, or ten if you leave out the corners.",
+          "icon:10": {
+            "id:8": "minecraft:obsidian",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          },
+          "ismain:1": 1,
+          "visibility:8": "ALWAYS",
+          "autoclaim:1": 0,
+          "questlogic:8": "AND",
+          "tasklogic:8": "AND",
+          "lockedprogress:1": 0
+        }
+      },
+      "tasks:9": {
+        "0:10": {
+          "taskID:8": "bq_standard:retrieval",
+          "index:3": 0,
+          "partialMatch:1": 1,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 0,
+          "autoConsume:1": 0,
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "minecraft:obsidian",
+              "Count:3": 10,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {
+        "0:10": {
+          "rewardID:8": "bq_standard:item",
+          "index:3": 0,
+          "rewards:9": {
+            "0:10": {
+              "id:8": "minecraft:flint_and_steel",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      }
+    },
+    "8:10": {
       "questID:3": 2,
       "preRequisites:11": [
         0
@@ -160,7 +476,7 @@
       },
       "rewards:9": {}
     },
-    "3:10": {
+    "9:10": {
       "questID:3": 3,
       "preRequisites:11": [
         2
@@ -226,7 +542,7 @@
         }
       }
     },
-    "4:10": {
+    "10:10": {
       "questID:3": 4,
       "preRequisites:11": [
         3
@@ -273,7 +589,7 @@
       },
       "rewards:9": {}
     },
-    "5:10": {
+    "11:10": {
       "questID:3": 5,
       "preRequisites:11": [
         4
@@ -326,7 +642,7 @@
       },
       "rewards:9": {}
     },
-    "6:10": {
+    "12:10": {
       "questID:3": 6,
       "preRequisites:11": [
         5
@@ -392,7 +708,7 @@
         }
       }
     },
-    "7:10": {
+    "13:10": {
       "questID:3": 7,
       "preRequisites:11": [
         3
@@ -439,7 +755,7 @@
       },
       "rewards:9": {}
     },
-    "8:10": {
+    "14:10": {
       "questID:3": 11,
       "preRequisites:11": [
         3
@@ -499,18 +815,20 @@
         }
       }
     },
-    "9:10": {
+    "15:10": {
       "questID:3": 12,
       "preRequisites:11": [
-        3
+        3,
+        306
       ],
       "preRequisiteTypes:7": [
-        0
+        0,
+        1
       ],
       "properties:10": {
         "betterquesting:10": {
           "name:8": "Diamond Ingots",
-          "desc:8": "Shear a creeper and you get an oyster. With an iron ingot and a diamond it makes a diamond ingot, the heart of every laser later on.",
+          "desc:8": "Shear a creeper and you get an oyster. With an iron ingot and a diamond it makes a diamond ingot, and that is hard enough for the tip of a pickaxe. Mill stones and macerators have teeth of it later on.",
           "icon:10": {
             "id:8": "betterwithmods:material",
             "Count:3": 1,
@@ -546,7 +864,7 @@
       },
       "rewards:9": {}
     },
-    "10:10": {
+    "16:10": {
       "questID:3": 13,
       "preRequisites:11": [
         3
@@ -599,7 +917,7 @@
       },
       "rewards:9": {}
     },
-    "11:10": {
+    "17:10": {
       "questID:3": 79,
       "preRequisites:11": [
         0
@@ -659,7 +977,7 @@
         }
       }
     },
-    "12:10": {
+    "18:10": {
       "questID:3": 80,
       "preRequisites:11": [
         2
@@ -712,7 +1030,7 @@
       },
       "rewards:9": {}
     },
-    "13:10": {
+    "19:10": {
       "questID:3": 81,
       "preRequisites:11": [
         80,
@@ -774,7 +1092,7 @@
         }
       }
     },
-    "14:10": {
+    "20:10": {
       "questID:3": 82,
       "preRequisites:11": [
         80,
@@ -823,7 +1141,7 @@
       },
       "rewards:9": {}
     },
-    "15:10": {
+    "21:10": {
       "questID:3": 83,
       "preRequisites:11": [
         81
@@ -870,7 +1188,7 @@
       },
       "rewards:9": {}
     },
-    "16:10": {
+    "22:10": {
       "questID:3": 90,
       "preRequisites:11": [
         80,
@@ -919,7 +1237,7 @@
       },
       "rewards:9": {}
     },
-    "17:10": {
+    "23:10": {
       "questID:3": 99,
       "preRequisites:11": [
         80
@@ -978,13 +1296,168 @@
       },
       "rewards:9": {}
     },
-    "18:10": {
+    "24:10": {
+      "questID:3": 311,
+      "preRequisites:11": [
+        310
+      ],
+      "preRequisiteTypes:7": [
+        1
+      ],
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "Into the Nether",
+          "desc:8": "A frame of obsidian, four wide and five high. Light it, step in, and do not look down.\n\nBring back netherrack to grind, soul sand for your filters, and the glowstone that hangs from the ceiling. Look closely at the walls: there are gems in them that you have not seen before.",
+          "icon:10": {
+            "id:8": "minecraft:netherrack",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          },
+          "ismain:1": 1,
+          "visibility:8": "ALWAYS",
+          "autoclaim:1": 0,
+          "questlogic:8": "AND",
+          "tasklogic:8": "AND",
+          "lockedprogress:1": 0
+        }
+      },
+      "tasks:9": {
+        "0:10": {
+          "taskID:8": "bq_standard:retrieval",
+          "index:3": 0,
+          "partialMatch:1": 1,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 0,
+          "autoConsume:1": 0,
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "minecraft:netherrack",
+              "Count:3": 32,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            },
+            "1:10": {
+              "id:8": "minecraft:soul_sand",
+              "Count:3": 8,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            },
+            "2:10": {
+              "id:8": "minecraft:glowstone_dust",
+              "Count:3": 8,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {}
+    },
+    "25:10": {
+      "questID:3": 312,
+      "preRequisites:11": [
+        311
+      ],
+      "preRequisiteTypes:7": [
+        0
+      ],
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "Chaos",
+          "desc:8": "Chaos ore lies within twenty blocks of the bottom of the world, and only a diamond tip digs it. What falls out hums a little. It is the power in everything your gems will do from here on.",
+          "icon:10": {
+            "id:8": "silentgems:craftingmaterial",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          },
+          "ismain:1": 1,
+          "visibility:8": "ALWAYS",
+          "autoclaim:1": 0,
+          "questlogic:8": "AND",
+          "tasklogic:8": "AND",
+          "lockedprogress:1": 0
+        }
+      },
+      "tasks:9": {
+        "0:10": {
+          "taskID:8": "bq_standard:retrieval",
+          "index:3": 0,
+          "partialMatch:1": 1,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 0,
+          "autoConsume:1": 0,
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "silentgems:craftingmaterial",
+              "Count:3": 6,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {}
+    },
+    "26:10": {
+      "questID:3": 313,
+      "preRequisites:11": [
+        312
+      ],
+      "preRequisiteTypes:7": [
+        0
+      ],
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "A Storm in a Ruby",
+          "desc:8": "Two rubies with glowstone between them, and chaos all around: a supercharged gem. All forty-eight kinds can be charged like that.\n\nMake this one a ruby. The first laser anyone ever built had a ruby inside, and so will yours.",
+          "icon:10": {
+            "id:8": "silentgems:gemsuper",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          },
+          "ismain:1": 1,
+          "visibility:8": "ALWAYS",
+          "autoclaim:1": 0,
+          "questlogic:8": "AND",
+          "tasklogic:8": "AND",
+          "lockedprogress:1": 0
+        }
+      },
+      "tasks:9": {
+        "0:10": {
+          "taskID:8": "bq_standard:retrieval",
+          "index:3": 0,
+          "partialMatch:1": 1,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 0,
+          "autoConsume:1": 0,
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "silentgems:gemsuper",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {}
+    },
+    "27:10": {
       "questID:3": 8,
       "preRequisites:11": [
+        311,
         10,
         84
       ],
       "preRequisiteTypes:7": [
+        1,
         0,
         0
       ],
@@ -1027,7 +1500,7 @@
       },
       "rewards:9": {}
     },
-    "19:10": {
+    "28:10": {
       "questID:3": 9,
       "preRequisites:11": [
         86
@@ -1080,7 +1553,7 @@
       },
       "rewards:9": {}
     },
-    "20:10": {
+    "29:10": {
       "questID:3": 10,
       "preRequisites:11": [
         3
@@ -1127,7 +1600,7 @@
       },
       "rewards:9": {}
     },
-    "21:10": {
+    "30:10": {
       "questID:3": 14,
       "preRequisites:11": [
         84
@@ -1174,7 +1647,7 @@
       },
       "rewards:9": {}
     },
-    "22:10": {
+    "31:10": {
       "questID:3": 84,
       "preRequisites:11": [
         2
@@ -1221,7 +1694,7 @@
       },
       "rewards:9": {}
     },
-    "23:10": {
+    "32:10": {
       "questID:3": 85,
       "preRequisites:11": [
         8
@@ -1268,7 +1741,7 @@
       },
       "rewards:9": {}
     },
-    "24:10": {
+    "33:10": {
       "questID:3": 86,
       "preRequisites:11": [
         85,
@@ -1317,7 +1790,7 @@
       },
       "rewards:9": {}
     },
-    "25:10": {
+    "34:10": {
       "questID:3": 87,
       "preRequisites:11": [
         86
@@ -1364,7 +1837,7 @@
       },
       "rewards:9": {}
     },
-    "26:10": {
+    "35:10": {
       "questID:3": 88,
       "preRequisites:11": [
         86
@@ -1411,7 +1884,7 @@
       },
       "rewards:9": {}
     },
-    "27:10": {
+    "36:10": {
       "questID:3": 89,
       "preRequisites:11": [
         87
@@ -1464,7 +1937,7 @@
       },
       "rewards:9": {}
     },
-    "28:10": {
+    "37:10": {
       "questID:3": 91,
       "preRequisites:11": [
         9
@@ -1511,7 +1984,7 @@
       },
       "rewards:9": {}
     },
-    "29:10": {
+    "38:10": {
       "questID:3": 92,
       "preRequisites:11": [
         8
@@ -1558,7 +2031,7 @@
       },
       "rewards:9": {}
     },
-    "30:10": {
+    "39:10": {
       "questID:3": 93,
       "preRequisites:11": [
         9
@@ -1605,7 +2078,7 @@
       },
       "rewards:9": {}
     },
-    "31:10": {
+    "40:10": {
       "questID:3": 94,
       "preRequisites:11": [
         91,
@@ -1667,7 +2140,7 @@
         }
       }
     },
-    "32:10": {
+    "41:10": {
       "questID:3": 95,
       "preRequisites:11": [
         94
@@ -1714,7 +2187,7 @@
       },
       "rewards:9": {}
     },
-    "33:10": {
+    "42:10": {
       "questID:3": 96,
       "preRequisites:11": [
         95
@@ -1761,7 +2234,7 @@
       },
       "rewards:9": {}
     },
-    "34:10": {
+    "43:10": {
       "questID:3": 97,
       "preRequisites:11": [
         95
@@ -1808,7 +2281,7 @@
       },
       "rewards:9": {}
     },
-    "35:10": {
+    "44:10": {
       "questID:3": 98,
       "preRequisites:11": [
         88
@@ -1855,7 +2328,7 @@
       },
       "rewards:9": {}
     },
-    "36:10": {
+    "45:10": {
       "questID:3": 100,
       "preRequisites:11": [
         9
@@ -1902,7 +2375,7 @@
       },
       "rewards:9": {}
     },
-    "37:10": {
+    "46:10": {
       "questID:3": 101,
       "preRequisites:11": [
         94
@@ -1949,7 +2422,7 @@
       },
       "rewards:9": {}
     },
-    "38:10": {
+    "47:10": {
       "questID:3": 102,
       "preRequisites:11": [
         95
@@ -1996,7 +2469,7 @@
       },
       "rewards:9": {}
     },
-    "39:10": {
+    "48:10": {
       "questID:3": 103,
       "preRequisites:11": [
         95
@@ -2049,7 +2522,7 @@
       },
       "rewards:9": {}
     },
-    "40:10": {
+    "49:10": {
       "questID:3": 15,
       "preRequisites:11": [
         8
@@ -2096,7 +2569,7 @@
       },
       "rewards:9": {}
     },
-    "41:10": {
+    "50:10": {
       "questID:3": 16,
       "preRequisites:11": [
         15
@@ -2143,7 +2616,7 @@
       },
       "rewards:9": {}
     },
-    "42:10": {
+    "51:10": {
       "questID:3": 17,
       "preRequisites:11": [
         16
@@ -2190,7 +2663,7 @@
       },
       "rewards:9": {}
     },
-    "43:10": {
+    "52:10": {
       "questID:3": 111,
       "preRequisites:11": [
         17
@@ -2243,7 +2716,7 @@
       },
       "rewards:9": {}
     },
-    "44:10": {
+    "53:10": {
       "questID:3": 280,
       "preRequisites:11": [
         11
@@ -2277,7 +2750,7 @@
       },
       "rewards:9": {}
     },
-    "45:10": {
+    "54:10": {
       "questID:3": 281,
       "preRequisites:11": [
         17,
@@ -2326,7 +2799,7 @@
       },
       "rewards:9": {}
     },
-    "46:10": {
+    "55:10": {
       "questID:3": 282,
       "preRequisites:11": [
         281
@@ -2386,7 +2859,7 @@
         }
       }
     },
-    "47:10": {
+    "56:10": {
       "questID:3": 288,
       "preRequisites:11": [
         281
@@ -2433,7 +2906,7 @@
       },
       "rewards:9": {}
     },
-    "48:10": {
+    "57:10": {
       "questID:3": 18,
       "preRequisites:11": [
         16
@@ -2480,7 +2953,7 @@
       },
       "rewards:9": {}
     },
-    "49:10": {
+    "58:10": {
       "questID:3": 19,
       "preRequisites:11": [
         18,
@@ -2529,7 +3002,7 @@
       },
       "rewards:9": {}
     },
-    "50:10": {
+    "59:10": {
       "questID:3": 20,
       "preRequisites:11": [
         16
@@ -2576,7 +3049,7 @@
       },
       "rewards:9": {}
     },
-    "51:10": {
+    "60:10": {
       "questID:3": 21,
       "preRequisites:11": [
         16
@@ -2629,7 +3102,7 @@
       },
       "rewards:9": {}
     },
-    "52:10": {
+    "61:10": {
       "questID:3": 104,
       "preRequisites:11": [
         16
@@ -2682,7 +3155,7 @@
       },
       "rewards:9": {}
     },
-    "53:10": {
+    "62:10": {
       "questID:3": 105,
       "preRequisites:11": [
         16
@@ -2735,7 +3208,7 @@
       },
       "rewards:9": {}
     },
-    "54:10": {
+    "63:10": {
       "questID:3": 106,
       "preRequisites:11": [
         105
@@ -2782,7 +3255,7 @@
       },
       "rewards:9": {}
     },
-    "55:10": {
+    "64:10": {
       "questID:3": 107,
       "preRequisites:11": [
         106
@@ -2829,7 +3302,7 @@
       },
       "rewards:9": {}
     },
-    "56:10": {
+    "65:10": {
       "questID:3": 108,
       "preRequisites:11": [
         20
@@ -2876,7 +3349,7 @@
       },
       "rewards:9": {}
     },
-    "57:10": {
+    "66:10": {
       "questID:3": 109,
       "preRequisites:11": [
         21
@@ -2929,7 +3402,7 @@
       },
       "rewards:9": {}
     },
-    "58:10": {
+    "67:10": {
       "questID:3": 110,
       "preRequisites:11": [
         109
@@ -2989,7 +3462,7 @@
         }
       }
     },
-    "59:10": {
+    "68:10": {
       "questID:3": 112,
       "preRequisites:11": [
         19,
@@ -3050,7 +3523,7 @@
       },
       "rewards:9": {}
     },
-    "60:10": {
+    "69:10": {
       "questID:3": 113,
       "preRequisites:11": [
         106
@@ -3097,7 +3570,7 @@
       },
       "rewards:9": {}
     },
-    "61:10": {
+    "70:10": {
       "questID:3": 22,
       "preRequisites:11": [
         87
@@ -3144,7 +3617,7 @@
       },
       "rewards:9": {}
     },
-    "62:10": {
+    "71:10": {
       "questID:3": 23,
       "preRequisites:11": [
         7
@@ -3197,7 +3670,7 @@
       },
       "rewards:9": {}
     },
-    "63:10": {
+    "72:10": {
       "questID:3": 24,
       "preRequisites:11": [
         22,
@@ -3252,7 +3725,7 @@
       },
       "rewards:9": {}
     },
-    "64:10": {
+    "73:10": {
       "questID:3": 25,
       "preRequisites:11": [
         23,
@@ -3301,7 +3774,7 @@
       },
       "rewards:9": {}
     },
-    "65:10": {
+    "74:10": {
       "questID:3": 26,
       "preRequisites:11": [
         25
@@ -3354,7 +3827,7 @@
       },
       "rewards:9": {}
     },
-    "66:10": {
+    "75:10": {
       "questID:3": 27,
       "preRequisites:11": [
         115
@@ -3414,7 +3887,7 @@
         }
       }
     },
-    "67:10": {
+    "76:10": {
       "questID:3": 28,
       "preRequisites:11": [
         23,
@@ -3469,7 +3942,7 @@
       },
       "rewards:9": {}
     },
-    "68:10": {
+    "77:10": {
       "questID:3": 29,
       "preRequisites:11": [
         23
@@ -3516,7 +3989,7 @@
       },
       "rewards:9": {}
     },
-    "69:10": {
+    "78:10": {
       "questID:3": 30,
       "preRequisites:11": [
         23
@@ -3569,7 +4042,7 @@
       },
       "rewards:9": {}
     },
-    "70:10": {
+    "79:10": {
       "questID:3": 292,
       "preRequisites:11": [
         30
@@ -3616,7 +4089,7 @@
       },
       "rewards:9": {}
     },
-    "71:10": {
+    "80:10": {
       "questID:3": 293,
       "preRequisites:11": [
         30
@@ -3669,7 +4142,7 @@
       },
       "rewards:9": {}
     },
-    "72:10": {
+    "81:10": {
       "questID:3": 294,
       "preRequisites:11": [
         30
@@ -3722,7 +4195,7 @@
       },
       "rewards:9": {}
     },
-    "73:10": {
+    "82:10": {
       "questID:3": 295,
       "preRequisites:11": [
         30
@@ -3769,7 +4242,7 @@
       },
       "rewards:9": {}
     },
-    "74:10": {
+    "83:10": {
       "questID:3": 296,
       "preRequisites:11": [
         293,
@@ -3820,7 +4293,7 @@
       },
       "rewards:9": {}
     },
-    "75:10": {
+    "84:10": {
       "questID:3": 114,
       "preRequisites:11": [
         0
@@ -3873,7 +4346,7 @@
       },
       "rewards:9": {}
     },
-    "76:10": {
+    "85:10": {
       "questID:3": 115,
       "preRequisites:11": [
         114
@@ -3926,7 +4399,7 @@
       },
       "rewards:9": {}
     },
-    "77:10": {
+    "86:10": {
       "questID:3": 116,
       "preRequisites:11": [
         22
@@ -3973,7 +4446,7 @@
       },
       "rewards:9": {}
     },
-    "78:10": {
+    "87:10": {
       "questID:3": 117,
       "preRequisites:11": [
         114
@@ -4020,7 +4493,7 @@
       },
       "rewards:9": {}
     },
-    "79:10": {
+    "88:10": {
       "questID:3": 118,
       "preRequisites:11": [
         116,
@@ -4075,7 +4548,7 @@
       },
       "rewards:9": {}
     },
-    "80:10": {
+    "89:10": {
       "questID:3": 119,
       "preRequisites:11": [
         23,
@@ -4130,7 +4603,7 @@
       },
       "rewards:9": {}
     },
-    "81:10": {
+    "90:10": {
       "questID:3": 120,
       "preRequisites:11": [
         26,
@@ -4181,7 +4654,7 @@
       },
       "rewards:9": {}
     },
-    "82:10": {
+    "91:10": {
       "questID:3": 121,
       "preRequisites:11": [
         120,
@@ -4230,7 +4703,7 @@
       },
       "rewards:9": {}
     },
-    "83:10": {
+    "92:10": {
       "questID:3": 122,
       "preRequisites:11": [
         26,
@@ -4279,7 +4752,7 @@
       },
       "rewards:9": {}
     },
-    "84:10": {
+    "93:10": {
       "questID:3": 123,
       "preRequisites:11": [
         24
@@ -4332,7 +4805,7 @@
       },
       "rewards:9": {}
     },
-    "85:10": {
+    "94:10": {
       "questID:3": 124,
       "preRequisites:11": [
         127
@@ -4379,7 +4852,7 @@
       },
       "rewards:9": {}
     },
-    "86:10": {
+    "95:10": {
       "questID:3": 283,
       "preRequisites:11": [
         124,
@@ -4428,7 +4901,7 @@
       },
       "rewards:9": {}
     },
-    "87:10": {
+    "96:10": {
       "questID:3": 125,
       "preRequisites:11": [
         127
@@ -4494,7 +4967,7 @@
         }
       }
     },
-    "88:10": {
+    "97:10": {
       "questID:3": 126,
       "preRequisites:11": [
         123
@@ -4541,7 +5014,7 @@
       },
       "rewards:9": {}
     },
-    "89:10": {
+    "98:10": {
       "questID:3": 127,
       "preRequisites:11": [
         122,
@@ -4598,7 +5071,7 @@
       },
       "rewards:9": {}
     },
-    "90:10": {
+    "99:10": {
       "questID:3": 128,
       "preRequisites:11": [
         26,
@@ -4647,7 +5120,7 @@
       },
       "rewards:9": {}
     },
-    "91:10": {
+    "100:10": {
       "questID:3": 129,
       "preRequisites:11": [
         118,
@@ -4709,7 +5182,7 @@
         }
       }
     },
-    "92:10": {
+    "101:10": {
       "questID:3": 130,
       "preRequisites:11": [
         129,
@@ -4758,7 +5231,7 @@
       },
       "rewards:9": {}
     },
-    "93:10": {
+    "102:10": {
       "questID:3": 131,
       "preRequisites:11": [
         118,
@@ -4813,7 +5286,7 @@
       },
       "rewards:9": {}
     },
-    "94:10": {
+    "103:10": {
       "questID:3": 132,
       "preRequisites:11": [
         129
@@ -4866,7 +5339,7 @@
       },
       "rewards:9": {}
     },
-    "95:10": {
+    "104:10": {
       "questID:3": 133,
       "preRequisites:11": [
         24
@@ -4919,7 +5392,7 @@
       },
       "rewards:9": {}
     },
-    "96:10": {
+    "105:10": {
       "questID:3": 134,
       "preRequisites:11": [
         24
@@ -4972,7 +5445,7 @@
       },
       "rewards:9": {}
     },
-    "97:10": {
+    "106:10": {
       "questID:3": 135,
       "preRequisites:11": [
         23
@@ -5019,7 +5492,7 @@
       },
       "rewards:9": {}
     },
-    "98:10": {
+    "107:10": {
       "questID:3": 136,
       "preRequisites:11": [
         24
@@ -5066,7 +5539,7 @@
       },
       "rewards:9": {}
     },
-    "99:10": {
+    "108:10": {
       "questID:3": 137,
       "preRequisites:11": [
         24
@@ -5113,7 +5586,7 @@
       },
       "rewards:9": {}
     },
-    "100:10": {
+    "109:10": {
       "questID:3": 31,
       "preRequisites:11": [
         23
@@ -5160,7 +5633,7 @@
       },
       "rewards:9": {}
     },
-    "101:10": {
+    "110:10": {
       "questID:3": 32,
       "preRequisites:11": [
         149,
@@ -5224,12 +5697,12 @@
         }
       }
     },
-    "102:10": {
+    "111:10": {
       "questID:3": 33,
       "preRequisites:11": [
         143,
         296,
-        12
+        313
       ],
       "preRequisiteTypes:7": [
         0,
@@ -5239,7 +5712,7 @@
       "properties:10": {
         "betterquesting:10": {
           "name:8": "Lasers",
-          "desc:8": "A diamond ingot behind a lens. The assembly table sits in its beam, set with khnumite and lined up with the Eye of Ra. Lasers add up, so build a few, and give them good engines.",
+          "desc:8": "A supercharged ruby behind a lens. The assembly table sits in its beam, set with khnumite and lined up with the Eye of Ra. Lasers add up, so build a few, and give them good engines.",
           "icon:10": {
             "id:8": "buildcraftsilicon:laser",
             "Count:3": 1,
@@ -5281,7 +5754,7 @@
       },
       "rewards:9": {}
     },
-    "103:10": {
+    "112:10": {
       "questID:3": 34,
       "preRequisites:11": [
         33
@@ -5328,7 +5801,7 @@
       },
       "rewards:9": {}
     },
-    "104:10": {
+    "113:10": {
       "questID:3": 35,
       "preRequisites:11": [
         33,
@@ -5377,7 +5850,7 @@
       },
       "rewards:9": {}
     },
-    "105:10": {
+    "114:10": {
       "questID:3": 40,
       "preRequisites:11": [
         34
@@ -5424,7 +5897,7 @@
       },
       "rewards:9": {}
     },
-    "106:10": {
+    "115:10": {
       "questID:3": 138,
       "preRequisites:11": [
         2
@@ -5471,7 +5944,7 @@
       },
       "rewards:9": {}
     },
-    "107:10": {
+    "116:10": {
       "questID:3": 139,
       "preRequisites:11": [
         138
@@ -5537,7 +6010,7 @@
         }
       }
     },
-    "108:10": {
+    "117:10": {
       "questID:3": 140,
       "preRequisites:11": [
         31,
@@ -5586,7 +6059,7 @@
       },
       "rewards:9": {}
     },
-    "109:10": {
+    "118:10": {
       "questID:3": 141,
       "preRequisites:11": [
         139
@@ -5633,7 +6106,7 @@
       },
       "rewards:9": {}
     },
-    "110:10": {
+    "119:10": {
       "questID:3": 142,
       "preRequisites:11": [
         138
@@ -5680,7 +6153,7 @@
       },
       "rewards:9": {}
     },
-    "111:10": {
+    "120:10": {
       "questID:3": 143,
       "preRequisites:11": [
         31
@@ -5733,7 +6206,7 @@
       },
       "rewards:9": {}
     },
-    "112:10": {
+    "121:10": {
       "questID:3": 144,
       "preRequisites:11": [
         31,
@@ -5746,7 +6219,7 @@
       "properties:10": {
         "betterquesting:10": {
           "name:8": "The Mining Well",
-          "desc:8": "It digs one hole straight down and brings up what was in it. Its body is steel plate.",
+          "desc:8": "It digs one hole straight down and brings up what was in it. Its body is steel plate, and the pickaxe inside is one of yours, of flint or of any gem.",
           "icon:10": {
             "id:8": "buildcraftfactory:mining_well",
             "Count:3": 1,
@@ -5782,7 +6255,7 @@
       },
       "rewards:9": {}
     },
-    "113:10": {
+    "122:10": {
       "questID:3": 145,
       "preRequisites:11": [
         24,
@@ -5831,7 +6304,7 @@
       },
       "rewards:9": {}
     },
-    "114:10": {
+    "123:10": {
       "questID:3": 146,
       "preRequisites:11": [
         145
@@ -5878,7 +6351,7 @@
       },
       "rewards:9": {}
     },
-    "115:10": {
+    "124:10": {
       "questID:3": 147,
       "preRequisites:11": [
         146,
@@ -5933,7 +6406,7 @@
       },
       "rewards:9": {}
     },
-    "116:10": {
+    "125:10": {
       "questID:3": 148,
       "preRequisites:11": [
         147
@@ -5980,7 +6453,7 @@
       },
       "rewards:9": {}
     },
-    "117:10": {
+    "126:10": {
       "questID:3": 149,
       "preRequisites:11": [
         34
@@ -6027,7 +6500,7 @@
       },
       "rewards:9": {}
     },
-    "118:10": {
+    "127:10": {
       "questID:3": 150,
       "preRequisites:11": [
         34
@@ -6074,7 +6547,7 @@
       },
       "rewards:9": {}
     },
-    "119:10": {
+    "128:10": {
       "questID:3": 151,
       "preRequisites:11": [
         150
@@ -6121,7 +6594,7 @@
       },
       "rewards:9": {}
     },
-    "120:10": {
+    "129:10": {
       "questID:3": 152,
       "preRequisites:11": [
         149
@@ -6168,7 +6641,7 @@
       },
       "rewards:9": {}
     },
-    "121:10": {
+    "130:10": {
       "questID:3": 153,
       "preRequisites:11": [
         35
@@ -6215,7 +6688,7 @@
       },
       "rewards:9": {}
     },
-    "122:10": {
+    "131:10": {
       "questID:3": 154,
       "preRequisites:11": [
         143
@@ -6262,7 +6735,7 @@
       },
       "rewards:9": {}
     },
-    "123:10": {
+    "132:10": {
       "questID:3": 173,
       "preRequisites:11": [
         150
@@ -6309,7 +6782,7 @@
       },
       "rewards:9": {}
     },
-    "124:10": {
+    "133:10": {
       "questID:3": 174,
       "preRequisites:11": [
         40
@@ -6368,7 +6841,7 @@
       },
       "rewards:9": {}
     },
-    "125:10": {
+    "134:10": {
       "questID:3": 175,
       "preRequisites:11": [
         174
@@ -6415,7 +6888,7 @@
       },
       "rewards:9": {}
     },
-    "126:10": {
+    "135:10": {
       "questID:3": 176,
       "preRequisites:11": [
         174
@@ -6468,7 +6941,7 @@
       },
       "rewards:9": {}
     },
-    "127:10": {
+    "136:10": {
       "questID:3": 177,
       "preRequisites:11": [
         175,
@@ -6517,7 +6990,7 @@
       },
       "rewards:9": {}
     },
-    "128:10": {
+    "137:10": {
       "questID:3": 36,
       "preRequisites:11": [
         23
@@ -6564,7 +7037,7 @@
       },
       "rewards:9": {}
     },
-    "129:10": {
+    "138:10": {
       "questID:3": 37,
       "preRequisites:11": [
         36
@@ -6617,7 +7090,7 @@
       },
       "rewards:9": {}
     },
-    "130:10": {
+    "139:10": {
       "questID:3": 38,
       "preRequisites:11": [
         37,
@@ -6679,7 +7152,7 @@
         }
       }
     },
-    "131:10": {
+    "140:10": {
       "questID:3": 39,
       "preRequisites:11": [
         36
@@ -6726,7 +7199,7 @@
       },
       "rewards:9": {}
     },
-    "132:10": {
+    "141:10": {
       "questID:3": 155,
       "preRequisites:11": [
         36
@@ -6773,7 +7246,7 @@
       },
       "rewards:9": {}
     },
-    "133:10": {
+    "142:10": {
       "questID:3": 156,
       "preRequisites:11": [
         36
@@ -6820,7 +7293,7 @@
       },
       "rewards:9": {}
     },
-    "134:10": {
+    "143:10": {
       "questID:3": 286,
       "preRequisites:11": [
         156,
@@ -6875,7 +7348,7 @@
       },
       "rewards:9": {}
     },
-    "135:10": {
+    "144:10": {
       "questID:3": 41,
       "preRequisites:11": [
         286
@@ -6928,7 +7401,7 @@
       },
       "rewards:9": {}
     },
-    "136:10": {
+    "145:10": {
       "questID:3": 178,
       "preRequisites:11": [
         41
@@ -6981,7 +7454,7 @@
       },
       "rewards:9": {}
     },
-    "137:10": {
+    "146:10": {
       "questID:3": 297,
       "preRequisites:11": [
         178
@@ -7034,7 +7507,7 @@
       },
       "rewards:9": {}
     },
-    "138:10": {
+    "147:10": {
       "questID:3": 298,
       "preRequisites:11": [
         178
@@ -7087,7 +7560,7 @@
       },
       "rewards:9": {}
     },
-    "139:10": {
+    "148:10": {
       "questID:3": 179,
       "preRequisites:11": [
         178
@@ -7134,7 +7607,7 @@
       },
       "rewards:9": {}
     },
-    "140:10": {
+    "149:10": {
       "questID:3": 289,
       "preRequisites:11": [
         179
@@ -7181,7 +7654,7 @@
       },
       "rewards:9": {}
     },
-    "141:10": {
+    "150:10": {
       "questID:3": 290,
       "preRequisites:11": [
         289
@@ -7228,7 +7701,7 @@
       },
       "rewards:9": {}
     },
-    "142:10": {
+    "151:10": {
       "questID:3": 291,
       "preRequisites:11": [
         290,
@@ -7279,7 +7752,7 @@
       },
       "rewards:9": {}
     },
-    "143:10": {
+    "152:10": {
       "questID:3": 157,
       "preRequisites:11": [
         36
@@ -7326,7 +7799,7 @@
       },
       "rewards:9": {}
     },
-    "144:10": {
+    "153:10": {
       "questID:3": 158,
       "preRequisites:11": [
         159
@@ -7373,7 +7846,7 @@
       },
       "rewards:9": {}
     },
-    "145:10": {
+    "154:10": {
       "questID:3": 159,
       "preRequisites:11": [
         155
@@ -7420,7 +7893,7 @@
       },
       "rewards:9": {}
     },
-    "146:10": {
+    "155:10": {
       "questID:3": 160,
       "preRequisites:11": [
         158
@@ -7467,7 +7940,7 @@
       },
       "rewards:9": {}
     },
-    "147:10": {
+    "156:10": {
       "questID:3": 161,
       "preRequisites:11": [
         158
@@ -7514,7 +7987,7 @@
       },
       "rewards:9": {}
     },
-    "148:10": {
+    "157:10": {
       "questID:3": 162,
       "preRequisites:11": [
         36
@@ -7567,7 +8040,7 @@
       },
       "rewards:9": {}
     },
-    "149:10": {
+    "158:10": {
       "questID:3": 163,
       "preRequisites:11": [
         37,
@@ -7622,7 +8095,7 @@
       },
       "rewards:9": {}
     },
-    "150:10": {
+    "159:10": {
       "questID:3": 164,
       "preRequisites:11": [
         38
@@ -7681,7 +8154,7 @@
       },
       "rewards:9": {}
     },
-    "151:10": {
+    "160:10": {
       "questID:3": 165,
       "preRequisites:11": [
         39
@@ -7728,7 +8201,7 @@
       },
       "rewards:9": {}
     },
-    "152:10": {
+    "161:10": {
       "questID:3": 166,
       "preRequisites:11": [
         39,
@@ -7777,7 +8250,7 @@
       },
       "rewards:9": {}
     },
-    "153:10": {
+    "162:10": {
       "questID:3": 167,
       "preRequisites:11": [
         166
@@ -7824,7 +8297,7 @@
       },
       "rewards:9": {}
     },
-    "154:10": {
+    "163:10": {
       "questID:3": 168,
       "preRequisites:11": [
         167
@@ -7871,7 +8344,7 @@
       },
       "rewards:9": {}
     },
-    "155:10": {
+    "164:10": {
       "questID:3": 169,
       "preRequisites:11": [
         36
@@ -7918,7 +8391,7 @@
       },
       "rewards:9": {}
     },
-    "156:10": {
+    "165:10": {
       "questID:3": 170,
       "preRequisites:11": [
         0
@@ -7965,7 +8438,7 @@
       },
       "rewards:9": {}
     },
-    "157:10": {
+    "166:10": {
       "questID:3": 171,
       "preRequisites:11": [
         36
@@ -8012,7 +8485,7 @@
       },
       "rewards:9": {}
     },
-    "158:10": {
+    "167:10": {
       "questID:3": 172,
       "preRequisites:11": [
         171
@@ -8059,7 +8532,7 @@
       },
       "rewards:9": {}
     },
-    "159:10": {
+    "168:10": {
       "questID:3": 284,
       "preRequisites:11": [
         172
@@ -8106,7 +8579,7 @@
       },
       "rewards:9": {}
     },
-    "160:10": {
+    "169:10": {
       "questID:3": 285,
       "preRequisites:11": [
         284
@@ -8153,7 +8626,7 @@
       },
       "rewards:9": {}
     },
-    "161:10": {
+    "170:10": {
       "questID:3": 42,
       "preRequisites:11": [
         34
@@ -8200,7 +8673,7 @@
       },
       "rewards:9": {}
     },
-    "162:10": {
+    "171:10": {
       "questID:3": 43,
       "preRequisites:11": [
         42
@@ -8247,7 +8720,7 @@
       },
       "rewards:9": {}
     },
-    "163:10": {
+    "172:10": {
       "questID:3": 44,
       "preRequisites:11": [
         42,
@@ -8296,7 +8769,7 @@
       },
       "rewards:9": {}
     },
-    "164:10": {
+    "173:10": {
       "questID:3": 45,
       "preRequisites:11": [
         44,
@@ -8353,7 +8826,7 @@
       },
       "rewards:9": {}
     },
-    "165:10": {
+    "174:10": {
       "questID:3": 46,
       "preRequisites:11": [
         43,
@@ -8402,7 +8875,7 @@
       },
       "rewards:9": {}
     },
-    "166:10": {
+    "175:10": {
       "questID:3": 287,
       "preRequisites:11": [
         43,
@@ -8457,7 +8930,7 @@
       },
       "rewards:9": {}
     },
-    "167:10": {
+    "176:10": {
       "questID:3": 47,
       "preRequisites:11": [
         287,
@@ -8508,7 +8981,7 @@
       },
       "rewards:9": {}
     },
-    "168:10": {
+    "177:10": {
       "questID:3": 299,
       "preRequisites:11": [
         47
@@ -8561,7 +9034,7 @@
       },
       "rewards:9": {}
     },
-    "169:10": {
+    "178:10": {
       "questID:3": 300,
       "preRequisites:11": [
         47
@@ -8608,7 +9081,7 @@
       },
       "rewards:9": {}
     },
-    "170:10": {
+    "179:10": {
       "questID:3": 301,
       "preRequisites:11": [
         299,
@@ -8657,7 +9130,7 @@
       },
       "rewards:9": {}
     },
-    "171:10": {
+    "180:10": {
       "questID:3": 302,
       "preRequisites:11": [
         47
@@ -8704,7 +9177,7 @@
       },
       "rewards:9": {}
     },
-    "172:10": {
+    "181:10": {
       "questID:3": 303,
       "preRequisites:11": [
         47
@@ -8751,7 +9224,7 @@
       },
       "rewards:9": {}
     },
-    "173:10": {
+    "182:10": {
       "questID:3": 48,
       "preRequisites:11": [
         47,
@@ -8802,7 +9275,7 @@
       },
       "rewards:9": {}
     },
-    "174:10": {
+    "183:10": {
       "questID:3": 49,
       "preRequisites:11": [
         185,
@@ -8853,7 +9326,7 @@
       },
       "rewards:9": {}
     },
-    "175:10": {
+    "184:10": {
       "questID:3": 50,
       "preRequisites:11": [
         43,
@@ -8902,7 +9375,7 @@
       },
       "rewards:9": {}
     },
-    "176:10": {
+    "185:10": {
       "questID:3": 51,
       "preRequisites:11": [
         0
@@ -8936,7 +9409,7 @@
       },
       "rewards:9": {}
     },
-    "177:10": {
+    "186:10": {
       "questID:3": 180,
       "preRequisites:11": [
         42
@@ -8983,7 +9456,7 @@
       },
       "rewards:9": {}
     },
-    "178:10": {
+    "187:10": {
       "questID:3": 181,
       "preRequisites:11": [
         42
@@ -9030,7 +9503,7 @@
       },
       "rewards:9": {}
     },
-    "179:10": {
+    "188:10": {
       "questID:3": 182,
       "preRequisites:11": [
         43,
@@ -9079,7 +9552,7 @@
       },
       "rewards:9": {}
     },
-    "180:10": {
+    "189:10": {
       "questID:3": 183,
       "preRequisites:11": [
         43,
@@ -9128,7 +9601,7 @@
       },
       "rewards:9": {}
     },
-    "181:10": {
+    "190:10": {
       "questID:3": 184,
       "preRequisites:11": [
         43,
@@ -9179,7 +9652,7 @@
       },
       "rewards:9": {}
     },
-    "182:10": {
+    "191:10": {
       "questID:3": 185,
       "preRequisites:11": [
         184
@@ -9226,7 +9699,7 @@
       },
       "rewards:9": {}
     },
-    "183:10": {
+    "192:10": {
       "questID:3": 186,
       "preRequisites:11": [
         184,
@@ -9275,7 +9748,7 @@
       },
       "rewards:9": {}
     },
-    "184:10": {
+    "193:10": {
       "questID:3": 187,
       "preRequisites:11": [
         43,
@@ -9324,7 +9797,7 @@
       },
       "rewards:9": {}
     },
-    "185:10": {
+    "194:10": {
       "questID:3": 188,
       "preRequisites:11": [
         184
@@ -9371,7 +9844,7 @@
       },
       "rewards:9": {}
     },
-    "186:10": {
+    "195:10": {
       "questID:3": 189,
       "preRequisites:11": [
         43,
@@ -9420,7 +9893,7 @@
       },
       "rewards:9": {}
     },
-    "187:10": {
+    "196:10": {
       "questID:3": 190,
       "preRequisites:11": [
         45
@@ -9479,7 +9952,7 @@
       },
       "rewards:9": {}
     },
-    "188:10": {
+    "197:10": {
       "questID:3": 191,
       "preRequisites:11": [
         45
@@ -9526,7 +9999,7 @@
       },
       "rewards:9": {}
     },
-    "189:10": {
+    "198:10": {
       "questID:3": 192,
       "preRequisites:11": [
         43
@@ -9573,7 +10046,7 @@
       },
       "rewards:9": {}
     },
-    "190:10": {
+    "199:10": {
       "questID:3": 193,
       "preRequisites:11": [
         192,
@@ -9628,7 +10101,7 @@
       },
       "rewards:9": {}
     },
-    "191:10": {
+    "200:10": {
       "questID:3": 194,
       "preRequisites:11": [
         43,
@@ -9677,7 +10150,7 @@
       },
       "rewards:9": {}
     },
-    "192:10": {
+    "201:10": {
       "questID:3": 195,
       "preRequisites:11": [
         45
@@ -9730,7 +10203,7 @@
       },
       "rewards:9": {}
     },
-    "193:10": {
+    "202:10": {
       "questID:3": 196,
       "preRequisites:11": [
         194,
@@ -9779,7 +10252,7 @@
       },
       "rewards:9": {}
     },
-    "194:10": {
+    "203:10": {
       "questID:3": 197,
       "preRequisites:11": [
         186,
@@ -9828,7 +10301,7 @@
       },
       "rewards:9": {}
     },
-    "195:10": {
+    "204:10": {
       "questID:3": 198,
       "preRequisites:11": [
         42
@@ -9875,7 +10348,7 @@
       },
       "rewards:9": {}
     },
-    "196:10": {
+    "205:10": {
       "questID:3": 199,
       "preRequisites:11": [
         194
@@ -9922,7 +10395,7 @@
       },
       "rewards:9": {}
     },
-    "197:10": {
+    "206:10": {
       "questID:3": 200,
       "preRequisites:11": [
         49,
@@ -9971,7 +10444,7 @@
       },
       "rewards:9": {}
     },
-    "198:10": {
+    "207:10": {
       "questID:3": 201,
       "preRequisites:11": [
         49,
@@ -10032,7 +10505,7 @@
       },
       "rewards:9": {}
     },
-    "199:10": {
+    "208:10": {
       "questID:3": 202,
       "preRequisites:11": [
         184
@@ -10085,7 +10558,7 @@
       },
       "rewards:9": {}
     },
-    "200:10": {
+    "209:10": {
       "questID:3": 203,
       "preRequisites:11": [
         193,
@@ -10136,7 +10609,7 @@
       },
       "rewards:9": {}
     },
-    "201:10": {
+    "210:10": {
       "questID:3": 204,
       "preRequisites:11": [
         203,
@@ -10191,7 +10664,7 @@
       },
       "rewards:9": {}
     },
-    "202:10": {
+    "211:10": {
       "questID:3": 205,
       "preRequisites:11": [
         204
@@ -10238,7 +10711,7 @@
       },
       "rewards:9": {}
     },
-    "203:10": {
+    "212:10": {
       "questID:3": 206,
       "preRequisites:11": [
         205,
@@ -10287,7 +10760,7 @@
       },
       "rewards:9": {}
     },
-    "204:10": {
+    "213:10": {
       "questID:3": 207,
       "preRequisites:11": [
         45
@@ -10334,7 +10807,7 @@
       },
       "rewards:9": {}
     },
-    "205:10": {
+    "214:10": {
       "questID:3": 208,
       "preRequisites:11": [
         50
@@ -10393,7 +10866,7 @@
       },
       "rewards:9": {}
     },
-    "206:10": {
+    "215:10": {
       "questID:3": 52,
       "preRequisites:11": [
         0
@@ -10446,7 +10919,7 @@
       },
       "rewards:9": {}
     },
-    "207:10": {
+    "216:10": {
       "questID:3": 53,
       "preRequisites:11": [
         52,
@@ -10499,7 +10972,7 @@
       },
       "rewards:9": {}
     },
-    "208:10": {
+    "217:10": {
       "questID:3": 54,
       "preRequisites:11": [
         214
@@ -10546,7 +11019,7 @@
       },
       "rewards:9": {}
     },
-    "209:10": {
+    "218:10": {
       "questID:3": 55,
       "preRequisites:11": [
         214
@@ -10593,7 +11066,7 @@
       },
       "rewards:9": {}
     },
-    "210:10": {
+    "219:10": {
       "questID:3": 56,
       "preRequisites:11": [
         55,
@@ -10642,7 +11115,7 @@
       },
       "rewards:9": {}
     },
-    "211:10": {
+    "220:10": {
       "questID:3": 57,
       "preRequisites:11": [
         56
@@ -10689,7 +11162,7 @@
       },
       "rewards:9": {}
     },
-    "212:10": {
+    "221:10": {
       "questID:3": 209,
       "preRequisites:11": [
         0
@@ -10748,7 +11221,7 @@
       },
       "rewards:9": {}
     },
-    "213:10": {
+    "222:10": {
       "questID:3": 210,
       "preRequisites:11": [
         209
@@ -10795,7 +11268,7 @@
       },
       "rewards:9": {}
     },
-    "214:10": {
+    "223:10": {
       "questID:3": 211,
       "preRequisites:11": [
         52
@@ -10848,7 +11321,7 @@
       },
       "rewards:9": {}
     },
-    "215:10": {
+    "224:10": {
       "questID:3": 212,
       "preRequisites:11": [
         53,
@@ -10897,7 +11370,7 @@
       },
       "rewards:9": {}
     },
-    "216:10": {
+    "225:10": {
       "questID:3": 213,
       "preRequisites:11": [
         210
@@ -10944,7 +11417,7 @@
       },
       "rewards:9": {}
     },
-    "217:10": {
+    "226:10": {
       "questID:3": 214,
       "preRequisites:11": [
         49,
@@ -11001,7 +11474,7 @@
       },
       "rewards:9": {}
     },
-    "218:10": {
+    "227:10": {
       "questID:3": 215,
       "preRequisites:11": [
         209
@@ -11048,7 +11521,7 @@
       },
       "rewards:9": {}
     },
-    "219:10": {
+    "228:10": {
       "questID:3": 216,
       "preRequisites:11": [
         214
@@ -11113,7 +11586,7 @@
       },
       "rewards:9": {}
     },
-    "220:10": {
+    "229:10": {
       "questID:3": 217,
       "preRequisites:11": [
         214
@@ -11166,7 +11639,7 @@
       },
       "rewards:9": {}
     },
-    "221:10": {
+    "230:10": {
       "questID:3": 218,
       "preRequisites:11": [
         215
@@ -11213,7 +11686,7 @@
       },
       "rewards:9": {}
     },
-    "222:10": {
+    "231:10": {
       "questID:3": 219,
       "preRequisites:11": [
         209
@@ -11266,7 +11739,7 @@
       },
       "rewards:9": {}
     },
-    "223:10": {
+    "232:10": {
       "questID:3": 220,
       "preRequisites:11": [
         210
@@ -11313,7 +11786,7 @@
       },
       "rewards:9": {}
     },
-    "224:10": {
+    "233:10": {
       "questID:3": 221,
       "preRequisites:11": [
         210
@@ -11360,7 +11833,7 @@
       },
       "rewards:9": {}
     },
-    "225:10": {
+    "234:10": {
       "questID:3": 222,
       "preRequisites:11": [
         53
@@ -11407,7 +11880,7 @@
       },
       "rewards:9": {}
     },
-    "226:10": {
+    "235:10": {
       "questID:3": 223,
       "preRequisites:11": [
         55
@@ -11460,7 +11933,7 @@
       },
       "rewards:9": {}
     },
-    "227:10": {
+    "236:10": {
       "questID:3": 224,
       "preRequisites:11": [
         223
@@ -11513,7 +11986,7 @@
       },
       "rewards:9": {}
     },
-    "228:10": {
+    "237:10": {
       "questID:3": 279,
       "preRequisites:11": [
         224
@@ -11560,7 +12033,7 @@
       },
       "rewards:9": {}
     },
-    "229:10": {
+    "238:10": {
       "questID:3": 225,
       "preRequisites:11": [
         279
@@ -11613,7 +12086,7 @@
       },
       "rewards:9": {}
     },
-    "230:10": {
+    "239:10": {
       "questID:3": 226,
       "preRequisites:11": [
         225
@@ -11660,7 +12133,7 @@
       },
       "rewards:9": {}
     },
-    "231:10": {
+    "240:10": {
       "questID:3": 304,
       "preRequisites:11": [
         226,
@@ -11709,7 +12182,7 @@
       },
       "rewards:9": {}
     },
-    "232:10": {
+    "241:10": {
       "questID:3": 227,
       "preRequisites:11": [
         224
@@ -11762,7 +12235,7 @@
       },
       "rewards:9": {}
     },
-    "233:10": {
+    "242:10": {
       "questID:3": 228,
       "preRequisites:11": [
         56
@@ -11809,7 +12282,7 @@
       },
       "rewards:9": {}
     },
-    "234:10": {
+    "243:10": {
       "questID:3": 229,
       "preRequisites:11": [
         49
@@ -11856,7 +12329,7 @@
       },
       "rewards:9": {}
     },
-    "235:10": {
+    "244:10": {
       "questID:3": 230,
       "preRequisites:11": [
         229
@@ -11903,7 +12376,7 @@
       },
       "rewards:9": {}
     },
-    "236:10": {
+    "245:10": {
       "questID:3": 231,
       "preRequisites:11": [
         230
@@ -11950,7 +12423,7 @@
       },
       "rewards:9": {}
     },
-    "237:10": {
+    "246:10": {
       "questID:3": 58,
       "preRequisites:11": [
         49
@@ -11997,7 +12470,7 @@
       },
       "rewards:9": {}
     },
-    "238:10": {
+    "247:10": {
       "questID:3": 59,
       "preRequisites:11": [
         58,
@@ -12052,7 +12525,7 @@
       },
       "rewards:9": {}
     },
-    "239:10": {
+    "248:10": {
       "questID:3": 60,
       "preRequisites:11": [
         242,
@@ -12113,7 +12586,7 @@
       },
       "rewards:9": {}
     },
-    "240:10": {
+    "249:10": {
       "questID:3": 61,
       "preRequisites:11": [
         59,
@@ -12166,7 +12639,7 @@
         }
       }
     },
-    "241:10": {
+    "250:10": {
       "questID:3": 232,
       "preRequisites:11": [
         125
@@ -12213,7 +12686,7 @@
       },
       "rewards:9": {}
     },
-    "242:10": {
+    "251:10": {
       "questID:3": 233,
       "preRequisites:11": [
         58
@@ -12272,7 +12745,7 @@
       },
       "rewards:9": {}
     },
-    "243:10": {
+    "252:10": {
       "questID:3": 234,
       "preRequisites:11": [
         233,
@@ -12333,7 +12806,7 @@
       },
       "rewards:9": {}
     },
-    "244:10": {
+    "253:10": {
       "questID:3": 235,
       "preRequisites:11": [
         234,
@@ -12388,7 +12861,7 @@
       },
       "rewards:9": {}
     },
-    "245:10": {
+    "254:10": {
       "questID:3": 236,
       "preRequisites:11": [
         235
@@ -12435,7 +12908,7 @@
       },
       "rewards:9": {}
     },
-    "246:10": {
+    "255:10": {
       "questID:3": 237,
       "preRequisites:11": [
         236
@@ -12488,7 +12961,7 @@
       },
       "rewards:9": {}
     },
-    "247:10": {
+    "256:10": {
       "questID:3": 238,
       "preRequisites:11": [
         237
@@ -12535,7 +13008,7 @@
       },
       "rewards:9": {}
     },
-    "248:10": {
+    "257:10": {
       "questID:3": 239,
       "preRequisites:11": [
         235
@@ -12582,7 +13055,7 @@
       },
       "rewards:9": {}
     },
-    "249:10": {
+    "258:10": {
       "questID:3": 240,
       "preRequisites:11": [
         239
@@ -12629,7 +13102,7 @@
       },
       "rewards:9": {}
     },
-    "250:10": {
+    "259:10": {
       "questID:3": 241,
       "preRequisites:11": [
         240
@@ -12682,7 +13155,7 @@
       },
       "rewards:9": {}
     },
-    "251:10": {
+    "260:10": {
       "questID:3": 242,
       "preRequisites:11": [
         241
@@ -12735,7 +13208,7 @@
       },
       "rewards:9": {}
     },
-    "252:10": {
+    "261:10": {
       "questID:3": 243,
       "preRequisites:11": [
         242
@@ -12782,7 +13255,7 @@
       },
       "rewards:9": {}
     },
-    "253:10": {
+    "262:10": {
       "questID:3": 244,
       "preRequisites:11": [
         237,
@@ -12843,7 +13316,7 @@
       },
       "rewards:9": {}
     },
-    "254:10": {
+    "263:10": {
       "questID:3": 245,
       "preRequisites:11": [
         242
@@ -12890,7 +13363,7 @@
       },
       "rewards:9": {}
     },
-    "255:10": {
+    "264:10": {
       "questID:3": 246,
       "preRequisites:11": [
         245,
@@ -12951,7 +13424,7 @@
       },
       "rewards:9": {}
     },
-    "256:10": {
+    "265:10": {
       "questID:3": 247,
       "preRequisites:11": [
         237,
@@ -13026,7 +13499,7 @@
       },
       "rewards:9": {}
     },
-    "257:10": {
+    "266:10": {
       "questID:3": 248,
       "preRequisites:11": [
         60
@@ -13073,7 +13546,7 @@
       },
       "rewards:9": {}
     },
-    "258:10": {
+    "267:10": {
       "questID:3": 249,
       "preRequisites:11": [
         61
@@ -13120,7 +13593,7 @@
         }
       }
     },
-    "259:10": {
+    "268:10": {
       "questID:3": 250,
       "preRequisites:11": [
         61
@@ -13173,7 +13646,7 @@
       },
       "rewards:9": {}
     },
-    "260:10": {
+    "269:10": {
       "questID:3": 251,
       "preRequisites:11": [
         61
@@ -13220,7 +13693,7 @@
       },
       "rewards:9": {}
     },
-    "261:10": {
+    "270:10": {
       "questID:3": 252,
       "preRequisites:11": [
         249,
@@ -13269,7 +13742,7 @@
       },
       "rewards:9": {}
     },
-    "262:10": {
+    "271:10": {
       "questID:3": 253,
       "preRequisites:11": [
         252
@@ -13328,7 +13801,7 @@
       },
       "rewards:9": {}
     },
-    "263:10": {
+    "272:10": {
       "questID:3": 254,
       "preRequisites:11": [
         61
@@ -13375,7 +13848,7 @@
       },
       "rewards:9": {}
     },
-    "264:10": {
+    "273:10": {
       "questID:3": 255,
       "preRequisites:11": [
         252
@@ -13428,7 +13901,7 @@
       },
       "rewards:9": {}
     },
-    "265:10": {
+    "274:10": {
       "questID:3": 256,
       "preRequisites:11": [
         255
@@ -13475,7 +13948,7 @@
       },
       "rewards:9": {}
     },
-    "266:10": {
+    "275:10": {
       "questID:3": 257,
       "preRequisites:11": [
         254
@@ -13522,7 +13995,7 @@
       },
       "rewards:9": {}
     },
-    "267:10": {
+    "276:10": {
       "questID:3": 258,
       "preRequisites:11": [
         252
@@ -13569,7 +14042,7 @@
       },
       "rewards:9": {}
     },
-    "268:10": {
+    "277:10": {
       "questID:3": 259,
       "preRequisites:11": [
         255
@@ -13616,7 +14089,815 @@
         }
       }
     },
-    "269:10": {
+    "278:10": {
+      "questID:3": 314,
+      "preRequisites:11": [
+        311
+      ],
+      "preRequisiteTypes:7": [
+        1
+      ],
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "Dark Gems",
+          "desc:8": "Sixteen more colours, in the walls of the Nether. Black diamond lasts longer than anything you can find up here.",
+          "icon:10": {
+            "id:8": "silentgems:gem",
+            "Count:3": 1,
+            "Damage:2": 30,
+            "OreDict:8": ""
+          },
+          "ismain:1": 0,
+          "visibility:8": "ALWAYS",
+          "autoclaim:1": 0,
+          "questlogic:8": "AND",
+          "tasklogic:8": "AND",
+          "lockedprogress:1": 0
+        }
+      },
+      "tasks:9": {
+        "0:10": {
+          "taskID:8": "bq_standard:retrieval",
+          "index:3": 0,
+          "partialMatch:1": 1,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 0,
+          "autoConsume:1": 0,
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "silentgems:gem",
+              "Count:3": 3,
+              "Damage:2": 30,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {}
+    },
+    "279:10": {
+      "questID:3": 315,
+      "preRequisites:11": [
+        313
+      ],
+      "preRequisiteTypes:7": [
+        1
+      ],
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "Supercharged Tools",
+          "desc:8": "Three supercharged gems on two ornate rods. They last four times as long, dig faster, and get through anything a diamond tip does. Weapons of this kind also shoot magic, as long as you carry chaos.",
+          "icon:10": {
+            "id:8": "silentgems:craftingmaterial",
+            "Count:3": 1,
+            "Damage:2": 8,
+            "OreDict:8": ""
+          },
+          "ismain:1": 0,
+          "visibility:8": "ALWAYS",
+          "autoclaim:1": 0,
+          "questlogic:8": "AND",
+          "tasklogic:8": "AND",
+          "lockedprogress:1": 0
+        }
+      },
+      "tasks:9": {
+        "0:10": {
+          "taskID:8": "bq_standard:retrieval",
+          "index:3": 0,
+          "partialMatch:1": 1,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 0,
+          "autoConsume:1": 0,
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "silentgems:craftingmaterial",
+              "Count:3": 2,
+              "Damage:2": 8,
+              "OreDict:8": ""
+            },
+            "1:10": {
+              "id:8": "silentgems:gemsuper",
+              "Count:3": 3,
+              "Damage:2": 32767,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {}
+    },
+    "280:10": {
+      "questID:3": 316,
+      "preRequisites:11": [
+        315
+      ],
+      "preRequisiteTypes:7": [
+        0
+      ],
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "A Blade of Gems",
+          "desc:8": "Quicker than a sword, and it hits harder, with magic most of all. It also wears out sooner. Any gem will do, but three supercharged ones are what it was made for.",
+          "icon:10": {
+            "id:8": "silentgems:katana",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          },
+          "ismain:1": 0,
+          "visibility:8": "ALWAYS",
+          "autoclaim:1": 0,
+          "questlogic:8": "AND",
+          "tasklogic:8": "AND",
+          "lockedprogress:1": 0
+        }
+      },
+      "tasks:9": {
+        "0:10": {
+          "taskID:8": "bq_standard:retrieval",
+          "index:3": 0,
+          "partialMatch:1": 1,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 0,
+          "autoConsume:1": 0,
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "silentgems:katana",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {}
+    },
+    "281:10": {
+      "questID:3": 317,
+      "preRequisites:11": [
+        315,
+        314
+      ],
+      "preRequisiteTypes:7": [
+        0,
+        0
+      ],
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "The End",
+          "desc:8": "Eyes of ender show the way, and somewhere below ground is a room with a portal. You know who is waiting.\n\nNothing on the road to the rocket needs this trip. But the last sixteen gems are there, and nowhere else.",
+          "icon:10": {
+            "id:8": "minecraft:end_stone",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          },
+          "ismain:1": 0,
+          "visibility:8": "ALWAYS",
+          "autoclaim:1": 0,
+          "questlogic:8": "AND",
+          "tasklogic:8": "AND",
+          "lockedprogress:1": 0
+        }
+      },
+      "tasks:9": {
+        "0:10": {
+          "taskID:8": "bq_standard:retrieval",
+          "index:3": 0,
+          "partialMatch:1": 1,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 0,
+          "autoConsume:1": 0,
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "minecraft:end_stone",
+              "Count:3": 16,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            },
+            "1:10": {
+              "id:8": "silentgems:gem",
+              "Count:3": 3,
+              "Damage:2": 41,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {}
+    },
+    "282:10": {
+      "questID:3": 318,
+      "preRequisites:11": [
+        317
+      ],
+      "preRequisiteTypes:7": [
+        0
+      ],
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "Gem Teleporters",
+          "desc:8": "They come in pairs. Link two with the linker, feed them chaos, and step on. Ender essence only gives way to a supercharged pickaxe.",
+          "icon:10": {
+            "id:8": "silentgems:teleporter",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          },
+          "ismain:1": 0,
+          "visibility:8": "ALWAYS",
+          "autoclaim:1": 0,
+          "questlogic:8": "AND",
+          "tasklogic:8": "AND",
+          "lockedprogress:1": 0
+        }
+      },
+      "tasks:9": {
+        "0:10": {
+          "taskID:8": "bq_standard:retrieval",
+          "index:3": 0,
+          "partialMatch:1": 1,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 0,
+          "autoConsume:1": 0,
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "silentgems:teleporter",
+              "Count:3": 2,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            },
+            "1:10": {
+              "id:8": "silentgems:teleporter_linker",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {}
+    },
+    "283:10": {
+      "questID:3": 319,
+      "preRequisites:11": [
+        312
+      ],
+      "preRequisiteTypes:7": [
+        1
+      ],
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "Chaos Nodes",
+          "desc:8": "A light that floats above the ground and hums. It feeds chaos to whatever stands within six blocks and in plain sight of it. It also mends your tools, heals you, and throws monsters into the air.\n\nTick this off when you have found one. It is a good place to build.",
+          "icon:10": {
+            "id:8": "silentgems:chaosnode",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          },
+          "ismain:1": 0,
+          "visibility:8": "ALWAYS",
+          "autoclaim:1": 0,
+          "questlogic:8": "AND",
+          "tasklogic:8": "AND",
+          "lockedprogress:1": 0
+        }
+      },
+      "tasks:9": {
+        "0:10": {
+          "taskID:8": "bq_standard:checkbox",
+          "index:3": 0
+        }
+      },
+      "rewards:9": {}
+    },
+    "284:10": {
+      "questID:3": 320,
+      "preRequisites:11": [
+        319
+      ],
+      "preRequisiteTypes:7": [
+        0
+      ],
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "The Chaos Altar",
+          "desc:8": "It charges what runs on chaos. It also turns a gem into its cousin from another world, with a slime ball, magma cream or an ender slime ball beside it.",
+          "icon:10": {
+            "id:8": "silentgems:chaosaltar",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          },
+          "ismain:1": 0,
+          "visibility:8": "ALWAYS",
+          "autoclaim:1": 0,
+          "questlogic:8": "AND",
+          "tasklogic:8": "AND",
+          "lockedprogress:1": 0
+        }
+      },
+      "tasks:9": {
+        "0:10": {
+          "taskID:8": "bq_standard:retrieval",
+          "index:3": 0,
+          "partialMatch:1": 1,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 0,
+          "autoConsume:1": 0,
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "silentgems:chaosaltar",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {}
+    },
+    "285:10": {
+      "questID:3": 321,
+      "preRequisites:11": [
+        320
+      ],
+      "preRequisiteTypes:7": [
+        0
+      ],
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "Chaos Orbs",
+          "desc:8": "A battery for chaos. Carry one, and your charms and weapons draw on it.",
+          "icon:10": {
+            "id:8": "silentgems:chaosorb",
+            "Count:3": 1,
+            "Damage:2": 1,
+            "OreDict:8": ""
+          },
+          "ismain:1": 0,
+          "visibility:8": "ALWAYS",
+          "autoclaim:1": 0,
+          "questlogic:8": "AND",
+          "tasklogic:8": "AND",
+          "lockedprogress:1": 0
+        }
+      },
+      "tasks:9": {
+        "0:10": {
+          "taskID:8": "bq_standard:retrieval",
+          "index:3": 0,
+          "partialMatch:1": 1,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 0,
+          "autoConsume:1": 0,
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "silentgems:chaosorb",
+              "Count:3": 1,
+              "Damage:2": 1,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {}
+    },
+    "286:10": {
+      "questID:3": 322,
+      "preRequisites:11": [
+        321
+      ],
+      "preRequisiteTypes:7": [
+        0
+      ],
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "There's No Place",
+          "desc:8": "Tell this charm where home is. Then hold it up wherever you are, and count to three.",
+          "icon:10": {
+            "id:8": "silentgems:returnhomecharm",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          },
+          "ismain:1": 0,
+          "visibility:8": "ALWAYS",
+          "autoclaim:1": 0,
+          "questlogic:8": "AND",
+          "tasklogic:8": "AND",
+          "lockedprogress:1": 0
+        }
+      },
+      "tasks:9": {
+        "0:10": {
+          "taskID:8": "bq_standard:retrieval",
+          "index:3": 0,
+          "partialMatch:1": 1,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 0,
+          "autoConsume:1": 0,
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "silentgems:returnhomecharm",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {}
+    },
+    "287:10": {
+      "questID:3": 323,
+      "preRequisites:11": [
+        320
+      ],
+      "preRequisiteTypes:7": [
+        0
+      ],
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "Potions without Bottles",
+          "desc:8": "A chaos gem holds runes, and each rune is an effect you can switch on and off. It drinks chaos while it is on.",
+          "icon:10": {
+            "id:8": "silentgems:chaosgem",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          },
+          "ismain:1": 0,
+          "visibility:8": "ALWAYS",
+          "autoclaim:1": 0,
+          "questlogic:8": "AND",
+          "tasklogic:8": "AND",
+          "lockedprogress:1": 0
+        }
+      },
+      "tasks:9": {
+        "0:10": {
+          "taskID:8": "bq_standard:retrieval",
+          "index:3": 0,
+          "partialMatch:1": 1,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 0,
+          "autoConsume:1": 0,
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "silentgems:chaosgem",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {}
+    },
+    "288:10": {
+      "questID:3": 324,
+      "preRequisites:11": [
+        320
+      ],
+      "preRequisiteTypes:7": [
+        0
+      ],
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "The Material Grader",
+          "desc:8": "No two gems are the same. The grader looks at each and gives it a mark from E to SSS. The better the mark, the better the tool.",
+          "icon:10": {
+            "id:8": "silentgems:materialgrader",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          },
+          "ismain:1": 0,
+          "visibility:8": "ALWAYS",
+          "autoclaim:1": 0,
+          "questlogic:8": "AND",
+          "tasklogic:8": "AND",
+          "lockedprogress:1": 0
+        }
+      },
+      "tasks:9": {
+        "0:10": {
+          "taskID:8": "bq_standard:retrieval",
+          "index:3": 0,
+          "partialMatch:1": 1,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 0,
+          "autoConsume:1": 0,
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "silentgems:materialgrader",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {}
+    },
+    "289:10": {
+      "questID:3": 325,
+      "preRequisites:11": [
+        324,
+        315
+      ],
+      "preRequisiteTypes:7": [
+        0,
+        1
+      ],
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "The Supercharger",
+          "desc:8": "Four pillars, three blocks out at the corners, with a charging agent for a spark. It puts an enchantment of its own on supercharged tools and armor. Higher pillars charge higher.",
+          "icon:10": {
+            "id:8": "silentgems:supercharger",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          },
+          "ismain:1": 0,
+          "visibility:8": "ALWAYS",
+          "autoclaim:1": 0,
+          "questlogic:8": "AND",
+          "tasklogic:8": "AND",
+          "lockedprogress:1": 0
+        }
+      },
+      "tasks:9": {
+        "0:10": {
+          "taskID:8": "bq_standard:retrieval",
+          "index:3": 0,
+          "partialMatch:1": 1,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 0,
+          "autoConsume:1": 0,
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "silentgems:supercharger",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {}
+    },
+    "290:10": {
+      "questID:3": 326,
+      "preRequisites:11": [
+        312
+      ],
+      "preRequisiteTypes:7": [
+        1
+      ],
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "A Tool with a Soul",
+          "desc:8": "Monsters and animals sometimes leave a soul gem. Two or more of them in a soul shell wake up when you craft them with a tool. It learns while you work, and it has opinions.",
+          "icon:10": {
+            "id:8": "silentgems:craftingmaterial",
+            "Count:3": 1,
+            "Damage:2": 32,
+            "OreDict:8": ""
+          },
+          "ismain:1": 0,
+          "visibility:8": "ALWAYS",
+          "autoclaim:1": 0,
+          "questlogic:8": "AND",
+          "tasklogic:8": "AND",
+          "lockedprogress:1": 0
+        }
+      },
+      "tasks:9": {
+        "0:10": {
+          "taskID:8": "bq_standard:retrieval",
+          "index:3": 0,
+          "partialMatch:1": 1,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 0,
+          "autoConsume:1": 0,
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "silentgems:craftingmaterial",
+              "Count:3": 1,
+              "Damage:2": 32,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {}
+    },
+    "291:10": {
+      "questID:3": 327,
+      "preRequisites:11": [
+        312
+      ],
+      "preRequisiteTypes:7": [
+        1
+      ],
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "Enchanting without Luck",
+          "desc:8": "A blank token, two gems and something that fits make a token for exactly one enchantment. Craft it with whatever you want enchanted.",
+          "icon:10": {
+            "id:8": "silentgems:enchantmenttoken",
+            "Count:3": 1,
+            "Damage:2": 256,
+            "OreDict:8": ""
+          },
+          "ismain:1": 0,
+          "visibility:8": "ALWAYS",
+          "autoclaim:1": 0,
+          "questlogic:8": "AND",
+          "tasklogic:8": "AND",
+          "lockedprogress:1": 0
+        }
+      },
+      "tasks:9": {
+        "0:10": {
+          "taskID:8": "bq_standard:retrieval",
+          "index:3": 0,
+          "partialMatch:1": 1,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 0,
+          "autoConsume:1": 0,
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "silentgems:enchantmenttoken",
+              "Count:3": 4,
+              "Damage:2": 256,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {}
+    },
+    "292:10": {
+      "questID:3": 328,
+      "preRequisites:11": [
+        326
+      ],
+      "preRequisiteTypes:7": [
+        0
+      ],
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "The Soul Urn",
+          "desc:8": "A box that keeps what is inside when you pick it up. It takes upgrades: more room, or a pull on everything that lies around.",
+          "icon:10": {
+            "id:8": "silentgems:soul_urn",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          },
+          "ismain:1": 0,
+          "visibility:8": "ALWAYS",
+          "autoclaim:1": 0,
+          "questlogic:8": "AND",
+          "tasklogic:8": "AND",
+          "lockedprogress:1": 0
+        }
+      },
+      "tasks:9": {
+        "0:10": {
+          "taskID:8": "bq_standard:retrieval",
+          "index:3": 0,
+          "partialMatch:1": 1,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 0,
+          "autoConsume:1": 0,
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "silentgems:soul_urn",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {}
+    },
+    "293:10": {
+      "questID:3": 329,
+      "preRequisites:11": [
+        312
+      ],
+      "preRequisiteTypes:7": [
+        1
+      ],
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "Glow Roses",
+          "desc:8": "They light up the grass at night. Plant one in a chaos flower pot and it lights the whole garden, with lamps you cannot see.",
+          "icon:10": {
+            "id:8": "silentgems:chaosflowerpot",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          },
+          "ismain:1": 0,
+          "visibility:8": "ALWAYS",
+          "autoclaim:1": 0,
+          "questlogic:8": "AND",
+          "tasklogic:8": "AND",
+          "lockedprogress:1": 0
+        }
+      },
+      "tasks:9": {
+        "0:10": {
+          "taskID:8": "bq_standard:retrieval",
+          "index:3": 0,
+          "partialMatch:1": 1,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 0,
+          "autoConsume:1": 0,
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "silentgems:chaosflowerpot",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {}
+    },
+    "294:10": {
+      "questID:3": 330,
+      "preRequisites:11": [
+        0
+      ],
+      "preRequisiteTypes:7": [
+        1
+      ],
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "Fluffy Puffs",
+          "desc:8": "Their seeds fall out of tall grass. Puffs make string, wool and feathers without a single animal, and a multi-farm grows them.",
+          "icon:10": {
+            "id:8": "silentgems:fluffypuff",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          },
+          "ismain:1": 0,
+          "visibility:8": "ALWAYS",
+          "autoclaim:1": 0,
+          "questlogic:8": "AND",
+          "tasklogic:8": "AND",
+          "lockedprogress:1": 0
+        }
+      },
+      "tasks:9": {
+        "0:10": {
+          "taskID:8": "bq_standard:retrieval",
+          "index:3": 0,
+          "partialMatch:1": 1,
+          "ignoreNBT:1": 1,
+          "consume:1": 0,
+          "groupDetect:1": 0,
+          "autoConsume:1": 0,
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "silentgems:fluffypuff",
+              "Count:3": 8,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      },
+      "rewards:9": {}
+    },
+    "295:10": {
       "questID:3": 260,
       "preRequisites:11": [
         0
@@ -13663,7 +14944,7 @@
       },
       "rewards:9": {}
     },
-    "270:10": {
+    "296:10": {
       "questID:3": 261,
       "preRequisites:11": [
         260
@@ -13710,7 +14991,7 @@
       },
       "rewards:9": {}
     },
-    "271:10": {
+    "297:10": {
       "questID:3": 262,
       "preRequisites:11": [
         260
@@ -13757,7 +15038,7 @@
       },
       "rewards:9": {}
     },
-    "272:10": {
+    "298:10": {
       "questID:3": 263,
       "preRequisites:11": [
         264
@@ -13804,7 +15085,7 @@
       },
       "rewards:9": {}
     },
-    "273:10": {
+    "299:10": {
       "questID:3": 264,
       "preRequisites:11": [
         261,
@@ -13859,7 +15140,7 @@
       },
       "rewards:9": {}
     },
-    "274:10": {
+    "300:10": {
       "questID:3": 265,
       "preRequisites:11": [
         0
@@ -13906,7 +15187,7 @@
       },
       "rewards:9": {}
     },
-    "275:10": {
+    "301:10": {
       "questID:3": 266,
       "preRequisites:11": [
         265
@@ -13953,7 +15234,7 @@
       },
       "rewards:9": {}
     },
-    "276:10": {
+    "302:10": {
       "questID:3": 267,
       "preRequisites:11": [
         0
@@ -14000,7 +15281,7 @@
       },
       "rewards:9": {}
     },
-    "277:10": {
+    "303:10": {
       "questID:3": 268,
       "preRequisites:11": [
         267
@@ -14053,7 +15334,7 @@
       },
       "rewards:9": {}
     },
-    "278:10": {
+    "304:10": {
       "questID:3": 269,
       "preRequisites:11": [
         267
@@ -14100,7 +15381,7 @@
       },
       "rewards:9": {}
     },
-    "279:10": {
+    "305:10": {
       "questID:3": 270,
       "preRequisites:11": [
         269
@@ -14153,7 +15434,7 @@
       },
       "rewards:9": {}
     },
-    "280:10": {
+    "306:10": {
       "questID:3": 271,
       "preRequisites:11": [
         268
@@ -14200,7 +15481,7 @@
       },
       "rewards:9": {}
     },
-    "281:10": {
+    "307:10": {
       "questID:3": 272,
       "preRequisites:11": [
         0
@@ -14247,7 +15528,7 @@
       },
       "rewards:9": {}
     },
-    "282:10": {
+    "308:10": {
       "questID:3": 273,
       "preRequisites:11": [
         272
@@ -14300,7 +15581,7 @@
       },
       "rewards:9": {}
     },
-    "283:10": {
+    "309:10": {
       "questID:3": 274,
       "preRequisites:11": [
         272
@@ -14366,7 +15647,7 @@
         }
       }
     },
-    "284:10": {
+    "310:10": {
       "questID:3": 275,
       "preRequisites:11": [
         274
@@ -14419,7 +15700,7 @@
       },
       "rewards:9": {}
     },
-    "285:10": {
+    "311:10": {
       "questID:3": 276,
       "preRequisites:11": [
         275
@@ -14466,7 +15747,7 @@
       },
       "rewards:9": {}
     },
-    "286:10": {
+    "312:10": {
       "questID:3": 277,
       "preRequisites:11": [
         272
@@ -14513,7 +15794,7 @@
       },
       "rewards:9": {}
     },
-    "287:10": {
+    "313:10": {
       "questID:3": 278,
       "preRequisites:11": [
         274
@@ -14560,7 +15841,7 @@
       },
       "rewards:9": {}
     },
-    "288:10": {
+    "314:10": {
       "questID:3": 62,
       "preRequisites:11": [
         0
@@ -14607,7 +15888,7 @@
       },
       "rewards:9": {}
     },
-    "289:10": {
+    "315:10": {
       "questID:3": 63,
       "preRequisites:11": [
         0
@@ -14667,7 +15948,7 @@
         }
       }
     },
-    "290:10": {
+    "316:10": {
       "questID:3": 64,
       "preRequisites:11": [
         0
@@ -14714,7 +15995,7 @@
       },
       "rewards:9": {}
     },
-    "291:10": {
+    "317:10": {
       "questID:3": 65,
       "preRequisites:11": [
         0
@@ -14761,7 +16042,7 @@
       },
       "rewards:9": {}
     },
-    "292:10": {
+    "318:10": {
       "questID:3": 66,
       "preRequisites:11": [
         0
@@ -14808,7 +16089,7 @@
       },
       "rewards:9": {}
     },
-    "293:10": {
+    "319:10": {
       "questID:3": 67,
       "preRequisites:11": [
         0
@@ -14855,7 +16136,7 @@
       },
       "rewards:9": {}
     },
-    "294:10": {
+    "320:10": {
       "questID:3": 68,
       "preRequisites:11": [
         0
@@ -14902,7 +16183,7 @@
       },
       "rewards:9": {}
     },
-    "295:10": {
+    "321:10": {
       "questID:3": 69,
       "preRequisites:11": [
         0
@@ -14949,7 +16230,7 @@
       },
       "rewards:9": {}
     },
-    "296:10": {
+    "322:10": {
       "questID:3": 70,
       "preRequisites:11": [
         3
@@ -15009,7 +16290,7 @@
         }
       }
     },
-    "297:10": {
+    "323:10": {
       "questID:3": 71,
       "preRequisites:11": [
         3
@@ -15056,7 +16337,7 @@
       },
       "rewards:9": {}
     },
-    "298:10": {
+    "324:10": {
       "questID:3": 72,
       "preRequisites:11": [
         3
@@ -15103,7 +16384,7 @@
       },
       "rewards:9": {}
     },
-    "299:10": {
+    "325:10": {
       "questID:3": 73,
       "preRequisites:11": [
         3
@@ -15150,7 +16431,7 @@
       },
       "rewards:9": {}
     },
-    "300:10": {
+    "326:10": {
       "questID:3": 74,
       "preRequisites:11": [
         3
@@ -15197,7 +16478,7 @@
       },
       "rewards:9": {}
     },
-    "301:10": {
+    "327:10": {
       "questID:3": 75,
       "preRequisites:11": [
         4
@@ -15231,7 +16512,7 @@
       },
       "rewards:9": {}
     },
-    "302:10": {
+    "328:10": {
       "questID:3": 76,
       "preRequisites:11": [
         10
@@ -15278,7 +16559,7 @@
       },
       "rewards:9": {}
     },
-    "303:10": {
+    "329:10": {
       "questID:3": 77,
       "preRequisites:11": [
         3
@@ -15325,7 +16606,7 @@
       },
       "rewards:9": {}
     },
-    "304:10": {
+    "330:10": {
       "questID:3": 78,
       "preRequisites:11": [
         3
@@ -15381,126 +16662,168 @@
         "0:10": {
           "id:3": 0,
           "x:3": -18,
-          "y:3": 147,
+          "y:3": 72,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
         "1:10": {
           "id:3": 1,
           "x:3": 48,
-          "y:3": 163,
+          "y:3": 48,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "2:10": {
-          "id:3": 2,
+          "id:3": 305,
           "x:3": 42,
-          "y:3": 97,
+          "y:3": -18,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
         "3:10": {
-          "id:3": 3,
+          "id:3": 306,
           "x:3": 102,
-          "y:3": 192,
+          "y:3": -18,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
         "4:10": {
-          "id:3": 4,
-          "x:3": 168,
-          "y:3": 208,
-          "sizeX:3": 24,
-          "sizeY:3": 24
+          "id:3": 307,
+          "x:3": 162,
+          "y:3": -18,
+          "sizeX:3": 36,
+          "sizeY:3": 36
         },
         "5:10": {
-          "id:3": 5,
+          "id:3": 308,
           "x:3": 228,
-          "y:3": 238,
+          "y:3": -12,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "6:10": {
-          "id:3": 6,
-          "x:3": 288,
-          "y:3": 238,
-          "sizeX:3": 24,
-          "sizeY:3": 24
+          "id:3": 309,
+          "x:3": 222,
+          "y:3": 142,
+          "sizeX:3": 36,
+          "sizeY:3": 36
         },
         "7:10": {
-          "id:3": 7,
-          "x:3": 162,
-          "y:3": 82,
+          "id:3": 310,
+          "x:3": 282,
+          "y:3": 142,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
         "8:10": {
-          "id:3": 11,
-          "x:3": 168,
-          "y:3": 308,
-          "sizeX:3": 24,
-          "sizeY:3": 24
+          "id:3": 2,
+          "x:3": 42,
+          "y:3": 162,
+          "sizeX:3": 36,
+          "sizeY:3": 36
         },
         "9:10": {
-          "id:3": 12,
-          "x:3": 162,
+          "id:3": 3,
+          "x:3": 102,
           "y:3": 262,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
         "10:10": {
-          "id:3": 13,
+          "id:3": 4,
           "x:3": 168,
-          "y:3": 148,
+          "y:3": 328,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "11:10": {
-          "id:3": 79,
-          "x:3": 42,
-          "y:3": 197,
-          "sizeX:3": 36,
-          "sizeY:3": 36
+          "id:3": 5,
+          "x:3": 228,
+          "y:3": 358,
+          "sizeX:3": 24,
+          "sizeY:3": 24
         },
         "12:10": {
-          "id:3": 80,
-          "x:3": 108,
-          "y:3": 8,
+          "id:3": 6,
+          "x:3": 288,
+          "y:3": 358,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "13:10": {
-          "id:3": 81,
-          "x:3": 222,
-          "y:3": 172,
+          "id:3": 7,
+          "x:3": 162,
+          "y:3": 202,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
         "14:10": {
-          "id:3": 82,
+          "id:3": 11,
           "x:3": 168,
-          "y:3": 28,
+          "y:3": 388,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
         "15:10": {
-          "id:3": 83,
-          "x:3": 288,
-          "y:3": 178,
+          "id:3": 12,
+          "x:3": 162,
+          "y:3": 142,
+          "sizeX:3": 36,
+          "sizeY:3": 36
+        },
+        "16:10": {
+          "id:3": 13,
+          "x:3": 168,
+          "y:3": 268,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
-        "16:10": {
-          "id:3": 90,
-          "x:3": 222,
+        "17:10": {
+          "id:3": 79,
+          "x:3": 42,
           "y:3": 82,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
-        "17:10": {
+        "18:10": {
+          "id:3": 80,
+          "x:3": 108,
+          "y:3": 68,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "19:10": {
+          "id:3": 81,
+          "x:3": 222,
+          "y:3": 292,
+          "sizeX:3": 36,
+          "sizeY:3": 36
+        },
+        "20:10": {
+          "id:3": 82,
+          "x:3": 168,
+          "y:3": 88,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "21:10": {
+          "id:3": 83,
+          "x:3": 288,
+          "y:3": 298,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "22:10": {
+          "id:3": 90,
+          "x:3": 222,
+          "y:3": 202,
+          "sizeX:3": 36,
+          "sizeY:3": 36
+        },
+        "23:10": {
           "id:3": 99,
           "x:3": 168,
-          "y:3": -12,
+          "y:3": 48,
           "sizeX:3": 24,
           "sizeY:3": 24
         }
@@ -15524,153 +16847,174 @@
       "order:3": 1,
       "quests:9": {
         "0:10": {
+          "id:3": 311,
+          "x:3": -18,
+          "y:3": -18,
+          "sizeX:3": 36,
+          "sizeY:3": 36
+        },
+        "1:10": {
+          "id:3": 312,
+          "x:3": 42,
+          "y:3": -18,
+          "sizeX:3": 36,
+          "sizeY:3": 36
+        },
+        "2:10": {
+          "id:3": 313,
+          "x:3": 102,
+          "y:3": -18,
+          "sizeX:3": 36,
+          "sizeY:3": 36
+        },
+        "3:10": {
           "id:3": 8,
           "x:3": 42,
           "y:3": 87,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
-        "1:10": {
+        "4:10": {
           "id:3": 9,
           "x:3": 228,
           "y:3": 38,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
-        "2:10": {
+        "5:10": {
           "id:3": 10,
           "x:3": -18,
           "y:3": 87,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
-        "3:10": {
+        "6:10": {
           "id:3": 14,
           "x:3": 48,
           "y:3": 153,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
-        "4:10": {
+        "7:10": {
           "id:3": 84,
           "x:3": -18,
           "y:3": 147,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
-        "5:10": {
+        "8:10": {
           "id:3": 85,
           "x:3": 102,
           "y:3": 117,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
-        "6:10": {
+        "9:10": {
           "id:3": 86,
           "x:3": 162,
           "y:3": 117,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
-        "7:10": {
+        "10:10": {
           "id:3": 87,
           "x:3": 222,
           "y:3": 142,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
-        "8:10": {
+        "11:10": {
           "id:3": 88,
           "x:3": 228,
           "y:3": 208,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
-        "9:10": {
+        "12:10": {
           "id:3": 89,
           "x:3": 288,
           "y:3": 148,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
-        "10:10": {
+        "13:10": {
           "id:3": 91,
           "x:3": 282,
           "y:3": 82,
           "sizeX:3": 36,
           "sizeY:3": 36
         },
-        "11:10": {
+        "14:10": {
           "id:3": 92,
           "x:3": 108,
           "y:3": 63,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
-        "12:10": {
+        "15:10": {
           "id:3": 93,
           "x:3": 288,
           "y:3": 28,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
-        "13:10": {
+        "16:10": {
           "id:3": 94,
           "x:3": 348,
           "y:3": 88,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
-        "14:10": {
+        "17:10": {
           "id:3": 95,
           "x:3": 408,
           "y:3": 118,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
-        "15:10": {
+        "18:10": {
           "id:3": 96,
           "x:3": 468,
           "y:3": 58,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
-        "16:10": {
+        "19:10": {
           "id:3": 97,
           "x:3": 468,
           "y:3": 178,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
-        "17:10": {
+        "20:10": {
           "id:3": 98,
           "x:3": 288,
           "y:3": 208,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
-        "18:10": {
+        "21:10": {
           "id:3": 100,
           "x:3": 288,
           "y:3": -12,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
-        "19:10": {
+        "22:10": {
           "id:3": 101,
           "x:3": 408,
           "y:3": 58,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
-        "20:10": {
+        "23:10": {
           "id:3": 102,
           "x:3": 468,
           "y:3": 138,
           "sizeX:3": 24,
           "sizeY:3": 24
         },
-        "21:10": {
+        "24:10": {
           "id:3": 103,
           "x:3": 468,
           "y:3": 98,
@@ -17452,6 +18796,144 @@
       "order:3": 10,
       "quests:9": {
         "0:10": {
+          "id:3": 314,
+          "x:3": -12,
+          "y:3": -12,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "1:10": {
+          "id:3": 315,
+          "x:3": -12,
+          "y:3": 48,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "2:10": {
+          "id:3": 316,
+          "x:3": 48,
+          "y:3": 48,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "3:10": {
+          "id:3": 317,
+          "x:3": 48,
+          "y:3": -12,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "4:10": {
+          "id:3": 318,
+          "x:3": 108,
+          "y:3": -12,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "5:10": {
+          "id:3": 319,
+          "x:3": -12,
+          "y:3": 108,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "6:10": {
+          "id:3": 320,
+          "x:3": 48,
+          "y:3": 108,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "7:10": {
+          "id:3": 321,
+          "x:3": 108,
+          "y:3": 168,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "8:10": {
+          "id:3": 322,
+          "x:3": 168,
+          "y:3": 168,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "9:10": {
+          "id:3": 323,
+          "x:3": 108,
+          "y:3": 108,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "10:10": {
+          "id:3": 324,
+          "x:3": 108,
+          "y:3": 48,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "11:10": {
+          "id:3": 325,
+          "x:3": 168,
+          "y:3": 48,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "12:10": {
+          "id:3": 326,
+          "x:3": -12,
+          "y:3": 168,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "13:10": {
+          "id:3": 327,
+          "x:3": -12,
+          "y:3": 228,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "14:10": {
+          "id:3": 328,
+          "x:3": 48,
+          "y:3": 168,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "15:10": {
+          "id:3": 329,
+          "x:3": 48,
+          "y:3": 228,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        },
+        "16:10": {
+          "id:3": 330,
+          "x:3": 108,
+          "y:3": 228,
+          "sizeX:3": 24,
+          "sizeY:3": 24
+        }
+      },
+      "properties:10": {
+        "betterquesting:10": {
+          "name:8": "Gems and Chaos",
+          "desc:8": "Silent's Gems: what else forty-eight colours can do. Your guide book knows the rest.",
+          "icon:10": {
+            "id:8": "silentgems:gemsuper",
+            "Count:3": 1,
+            "Damage:2": 30,
+            "OreDict:8": ""
+          },
+          "visibility:8": "NORMAL"
+        }
+      }
+    },
+    "11:10": {
+      "lineID:3": 11,
+      "order:3": 11,
+      "quests:9": {
+        "0:10": {
           "id:3": 260,
           "x:3": -12,
           "y:3": 78,
@@ -17550,9 +19032,9 @@
         }
       }
     },
-    "11:10": {
-      "lineID:3": 11,
-      "order:3": 11,
+    "12:10": {
+      "lineID:3": 12,
+      "order:3": 12,
       "quests:9": {
         "0:10": {
           "id:3": 272,
@@ -17618,9 +19100,9 @@
         }
       }
     },
-    "12:10": {
-      "lineID:3": 12,
-      "order:3": 12,
+    "13:10": {
+      "lineID:3": 13,
+      "order:3": 13,
       "quests:9": {
         "0:10": {
           "id:3": 62,
@@ -17693,9 +19175,9 @@
         }
       }
     },
-    "13:10": {
-      "lineID:3": 13,
-      "order:3": 13,
+    "14:10": {
+      "lineID:3": 14,
+      "order:3": 14,
       "quests:9": {
         "0:10": {
           "id:3": 70,

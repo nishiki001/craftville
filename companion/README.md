@@ -8,7 +8,7 @@ Lets Forestry's multi-farms grow the crops, fruit and trees of other mods. All o
 
 | Farm | Soil to supply | Plants |
 | --- | --- | --- |
-| Crops | Dirt | Atum emmer and flax; Aurorian lavender and silkberry; Better With Addons rice, rush and tea; Millénaire rice, turmeric, maize, cotton and grapes; Extra Trees hops; Tropicraft pineapple |
+| Crops | Dirt | Atum emmer and flax; Aurorian lavender and silkberry; Better With Addons rice, rush and tea; Millénaire rice, turmeric, maize, cotton and grapes; Extra Trees hops; Silent's Gems fluffy puffs; Tropicraft pineapple |
 | Crops | Clay (becomes rice paddies) | Growthcraft rice |
 | Orchard | planted by hand | Growthcraft hops, grapes and apples; Atum dates; Aether blue berries; the apples, olives, pistachios, cherries and blossoms of Millénaire's trees |
 | Arboretum | Coarse dirt (most also take dirt) | Trees of Growthcraft, Better With Addons and Millénaire, Aurorian silentwood; Growthcraft bamboo; Atum palm and Tropicraft mahogany and fruit trees need coarse dirt |

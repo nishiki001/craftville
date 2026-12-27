@@ -8,13 +8,17 @@ import forestry.api.core.ForestryAPI;
 import net.minecraft.entity.player.EntityPlayer;
 import net.minecraft.inventory.Container;
 import net.minecraft.inventory.InventoryCrafting;
+import net.minecraft.init.Blocks;
 import net.minecraft.item.Item;
 import net.minecraft.item.ItemStack;
+import net.minecraft.item.crafting.CraftingManager;
 import net.minecraft.item.crafting.FurnaceRecipes;
 import net.minecraft.item.crafting.IRecipe;
 import net.minecraft.util.NonNullList;
+import net.minecraft.block.Block;
 import net.minecraft.creativetab.CreativeTabs;
 import net.minecraftforge.common.crafting.IShapedRecipe;
+import net.minecraftforge.fml.common.FMLCommonHandler;
 import net.minecraftforge.fml.common.Loader;
 import net.minecraftforge.fml.common.Mod;
 import net.minecraftforge.fml.common.event.FMLServerStartedEvent;
@@ -57,6 +61,8 @@ public class ProgressionTests {
     private static final String LASER = "buildcraftsilicon:laser:0", ASSEMBLY_TABLE = "buildcraftsilicon:assembly_table:0";
     private static final String ARC_FURNACE = "advancedrocketry:arcfurnace:0", ASSEMBLER = "advancedrocketry:precisionassemblingmachine:0";
 
+    private static final String IRON_TIP = "silentgems:tipupgrade:0", DIAMOND_TIP = "silentgems:tipupgrade:2", RUBY = "silentgems:gemsuper:0", UU_MATTER = "ic2:itemmisc:202";
+
     private final List<Way> ways = new ArrayList<>();
     private final Set<String> made = new HashSet<>();
     private final Set<String> items = new HashSet<>();
@@ -80,9 +86,29 @@ public class ProgressionTests {
                 "ic2:blockmetal:7", "ic2:blockmetal:8", "ic2:blockmetal:9", "ic2:blockmetal:11",
                 "forestry:resource_storage:1", "forestry:resource_storage:2", "forestry:resource_storage:3",
                 "libvulpes:metal0:4", "libvulpes:metal0:5", "libvulpes:metal0:6", "railcraft:gear:1", "buildcraftcore:gear_wood:0");
+        List<String> tools = new ArrayList<>();
+        for (String tool : new String[]{"pickaxe", "shovel", "axe", "sword", "hoe"}) {
+            for (String material : new String[]{"stone", "iron", "golden", "diamond"}) {
+                tools.add("minecraft:" + material + "_" + tool + ":0");
+            }
+            for (String gem : new String[]{"ruby", "sapphire", "peridot"}) {
+                tools.add("projectred-exploration:" + gem + "_" + tool + ":0");
+            }
+        }
+        tools.addAll(Arrays.asList("ic2:itemtoolbronzepickaxe:0", "forestry:bronze_pickaxe:0", "forestry:kit_pickaxe:0"));
+        retired(tools.toArray(new String[0]));
+        unavailable.addAll(Arrays.asList("projectred-exploration:ore:0", "projectred-exploration:ore:1", "projectred-exploration:ore:2"));
+        retired("projectred-core:resource_item:200", "projectred-core:resource_item:201", "projectred-core:resource_item:202");
         machines();
 
         Map<String, Way> all = reach();
+        // Every tool digs what the next one is made of, and the first big step is the Nether.
+        gate(all, IRON_TIP, "minecraft:diamond:0", "silentgems:gem:0", DIAMOND_TIP);
+        gate(all, "betterwithmods:material:45", DIAMOND_TIP);
+        gate(all, DIAMOND_TIP, "minecraft:obsidian:0", "silentgems:craftingmaterial:0");
+        gate(all, "minecraft:obsidian:0", "betterwithmods:material:14", "minecraft:netherrack:0", "minecraft:glowstone_dust:0", "betterwithmods:material:17", BLAST_FURNACE, RUBY);
+        gate(all, "silentgems:craftingmaterial:0", RUBY);
+        gate(all, RUBY, LASER);
         gate(all, "betterwithmods:material:9", ROLLING_MACHINE, "railcraft:plate:0", "railcraft:plate:1", "railcraft:plate:6",
                 "libvulpes:productplate:1", "ic2:blockmachinelv:15", "railcraft:boiler_firebox_solid:0", "atum:scarab:0",
                 "buildcraftcore:gear_iron:0", "railcraft:engine_steam_low:0", "railcraft:engine_steam_high:0", "forestry:sturdy_machine:0", "ic2:blockmachinelv:0", "libvulpes:structuremachine:0");
@@ -91,7 +117,7 @@ public class ProgressionTests {
         gate(all, "betterwithmods:steel_pickaxe:0", "buildcraftbuilders:quarry:0");
         gate(all, "betterwithaddons:aqueduct:3", "betterwithaddons:aqueduct:3");
         gate(all, "betterwithaddons:bolt:0", "growthcraft_cellar:fruit_press:0");
-        gate(all, "betterwithmods:material:45", LASER, "buildcraftsilicon:redstone_chipset:0", "ic2:itemmisc:451");
+        gate(all, "betterwithmods:material:45", "buildcraftsilicon:redstone_chipset:0", "ic2:itemmisc:451");
         gate(all, "betterwithmods:lens:0", LASER);
         gate(all, "atum:khnumite:0", ASSEMBLY_TABLE, "ic2:itemmisc:451");
         gate(all, "betterwithaddons:block_matcher:0", "buildcraftbuilders:architect:0");
@@ -141,9 +167,62 @@ public class ProgressionTests {
         for (String fertilizer : new String[]{"forestry:fertilizer_compound", "betterwithmods:fertilizer", "ic2:itemmisc:151", "tropicraft:fertilizer"}) {
             check(ForestryAPI.farmRegistry.getFertilizeValue(TestFarm.stack(fertilizer, 1)) > 0, "farms refuse " + fertilizer);
         }
+        digging();
         questItems(all.keySet());
         mirrored();
         FarmTests.LOGGER.info("Progression: {} of {} passed", passed, passed + failed);
+    }
+
+    /** The tools really dig what the way through the pack says, and nothing else gets there first. */
+    private void digging() {
+        ItemStack flint = pickaxe("minecraft:flint", "minecraft:stick"), gem = pickaxe("silentgems:gem:0", "minecraft:stick");
+        ItemStack charged = pickaxe(RUBY, "silentgems:craftingmaterial:8");
+        digs("flint", flint, 1);
+        digs("flint with an iron tip", craft(flint, TestFarm.stack(IRON_TIP, 1)), 2);
+        digs("gems", gem, 2);
+        digs("gems with a diamond tip", craft(gem, TestFarm.stack(DIAMOND_TIP, 1)), 3);
+        digs("supercharged gems", charged, 4);
+        String[] blocks = {"minecraft:iron_ore", "minecraft:diamond_ore", "silentgems:gemore", "minecraft:obsidian", "silentgems:essenceore"};
+        int[] levels = {1, 2, 2, 3, 3};
+        for (int i = 0; i < blocks.length; i++) {
+            Block block = Block.getBlockFromName(blocks[i]);
+            check(block != null && block != Blocks.AIR && block.getHarvestLevel(block.getDefaultState()) == levels[i], blocks[i] + " does not take a pickaxe of level " + levels[i]);
+        }
+        Map<String, Way> withoutIron = reach(IRON_TIP), withoutDiamond = reach(DIAMOND_TIP);
+        for (Item item : ForgeRegistries.ITEMS) {
+            ItemStack stack = new ItemStack(item);
+            int level = item.getHarvestLevel(stack, "pickaxe", null, null);
+            check(level < 2 || !withoutIron.containsKey(name(stack)), name(stack) + " digs gems before the iron tip: " + route(withoutIron, name(stack)));
+            // Atum's artifacts are the prize for a boss, and a prize may be good.
+            check(level < 3 || item.getRegistryName().getNamespace().equals("atum") || !withoutDiamond.containsKey(name(stack)), name(stack) + " digs obsidian before the diamond tip: " + route(withoutDiamond, name(stack)));
+        }
+    }
+
+    private void digs(String what, ItemStack pickaxe, int level) {
+        int real = pickaxe.isEmpty() ? -1 : pickaxe.getItem().getHarvestLevel(pickaxe, "pickaxe", null, null);
+        check(real == level, "a pickaxe of " + what + " digs level " + real + ", not " + level);
+    }
+
+    private static ItemStack pickaxe(String head, String rod) {
+        ItemStack none = ItemStack.EMPTY;
+        return craft(TestFarm.stack(head, 1), TestFarm.stack(head, 1), TestFarm.stack(head, 1), none, TestFarm.stack(rod, 1), none, none, TestFarm.stack(rod, 1), none);
+    }
+
+    private static ItemStack craft(ItemStack... parts) {
+        InventoryCrafting grid = grid();
+        for (int slot = 0; slot < parts.length; slot++) {
+            grid.setInventorySlotContents(slot, parts[slot].copy());
+        }
+        return CraftingManager.findMatchingResult(grid, FMLCommonHandler.instance().getMinecraftServerInstance().getWorld(0));
+    }
+
+    private static InventoryCrafting grid() {
+        return new InventoryCrafting(new Container() {
+            @Override
+            public boolean canInteractWith(EntityPlayer player) {
+                return true;
+            }
+        }, 3, 3);
     }
 
     /** Whatever the quest book asks for exists and can be had. */
@@ -159,7 +238,8 @@ public class ProgressionTests {
                     if (wanted != null) {
                         wanted.entrySet().forEach(entry -> {
                             JsonObject stack = entry.getValue().getAsJsonObject();
-                            String item = stack.get("id:8").getAsString() + ":" + stack.get("Damage:2").getAsInt();
+                            int meta = stack.get("Damage:2").getAsInt();
+                            String item = stack.get("id:8").getAsString() + ":" + (meta == OreDictionary.WILDCARD_VALUE ? 0 : meta);
                             check(reachable.contains(item), "a quest asks for " + item + ", which cannot be had: " + missing(reachable, item));
                         });
                     }
@@ -170,10 +250,10 @@ public class ProgressionTests {
         }
     }
 
-    /** The pack's own shaped recipes look the same from both sides, either left to right or top to bottom. */
+    /** The pack's own shaped recipes look the same from both sides, either left to right or top to bottom. Other mods' recipes that it only modifies keep their shape. */
     private void mirrored() {
         for (IRecipe recipe : ForgeRegistries.RECIPES) {
-            if (recipe instanceof IShapedRecipe && recipe.getRegistryName().getNamespace().equals("crafttweaker")) {
+            if (recipe instanceof IShapedRecipe && recipe.getRegistryName().getNamespace().equals("crafttweaker") && !recipe.getRegistryName().getPath().endsWith("_modified")) {
                 int width = ((IShapedRecipe) recipe).getRecipeWidth(), height = ((IShapedRecipe) recipe).getRecipeHeight();
                 boolean sides = true, ends = true;
                 for (int y = 0; y < height; y++) {
@@ -219,7 +299,9 @@ public class ProgressionTests {
         }
         for (Way way : ways) {
             for (Set<String> need : way.needs) {
-                check(!gone.containsAll(need), way.result + " needs the retired " + need);
+                // An old tool from a chest may still be melted down, or go where one of the pack's own does as well.
+                check(!gone.containsAll(need) || way.result.endsWith("_nugget:0") || ways.stream().anyMatch(other -> other.result.equals(way.result)
+                        && other.needs.stream().noneMatch(gone::containsAll)), way.result + " needs the retired " + need);
             }
         }
     }
@@ -247,7 +329,8 @@ public class ProgressionTests {
                     needs.add(choices);
                 }
             }
-            if (!needs.isEmpty() && !recipe.getRecipeOutput().isEmpty()) {
+            // UU matter makes bones and cobblestone as well, but nobody starts with that.
+            if (!needs.isEmpty() && !needs.contains(Collections.singleton(UU_MATTER)) && !recipe.getRecipeOutput().isEmpty()) {
                 way(name(recipe.getRecipeOutput()), needs);
             }
         }
@@ -306,6 +389,10 @@ public class ProgressionTests {
         }
         // These only lie around in Atum, and the scarab is the way there.
         unavailable.addAll(Arrays.asList("atum:crunchy_golden_scarab:0", "atum:crunchy_scarab:0"));
+        machine("betterwithmods:urn:8", "betterwithmods:urn:0", "betterwithmods:single_machine:2", "minecraft:netherrack:0", "minecraft:soul_sand:0");
+        machine("betterwithmods:material:14", "betterwithmods:cooking_pot:0", "betterwithmods:urn:8", "minecraft:iron_ingot:0");
+        machine("betterwithmods:material:30", "betterwithmods:material:14");
+        machine("betterwithmods:steel_block:0", "betterwithmods:material:14");
         machine("betterwithmods:steel_pickaxe:0", "betterwithmods:steel_anvil:0", "betterwithmods:material:14");
         machine("betterwithaddons:japanmat:11", "betterwithaddons:japanmat:10", "betterwithaddons:cherrybox:0", "minecraft:ice:0");
         for (String item : new String[]{"cherrybox:0", "cherrybox:1", "nabe:0", "tatara:0", "netted_screen:0", "crop_rice:0", "crop_rush:0", "crop_tea:0",
@@ -340,12 +427,7 @@ public class ProgressionTests {
         gate(all, treasure, machine);
         for (IRecipe recipe : ForgeRegistries.RECIPES) {
             if (name(recipe.getRecipeOutput()).equals(machine)) {
-                InventoryCrafting grid = new InventoryCrafting(new Container() {
-                    @Override
-                    public boolean canInteractWith(EntityPlayer player) {
-                        return true;
-                    }
-                }, 3, 3);
+                InventoryCrafting grid = grid();
                 for (int slot = 0; slot < recipe.getIngredients().size(); slot++) {
                     ItemStack[] choices = recipe.getIngredients().get(slot).getMatchingStacks();
                     grid.setInventorySlotContents(slot, choices.length == 0 ? ItemStack.EMPTY : choices[0].copy());
@@ -357,6 +439,33 @@ public class ProgressionTests {
 
     /** What comes from another dimension needs the key to it. */
     private void realms() {
+        for (String ore : new String[]{"minecraft:diamond_ore:0", "railcraft:ore:2"}) {
+            machine(ore, IRON_TIP);
+        }
+        for (int gem = 0; gem < 16; gem++) {
+            machine("silentgems:gemore:" + gem, IRON_TIP);
+            machine("silentgems:gem:" + gem, "silentgems:gemore:" + gem);
+            machine("silentgems:gemoredark:" + gem, "minecraft:obsidian:0");
+            machine("silentgems:gem:" + (gem + 16), "silentgems:gemoredark:" + gem);
+        }
+        machine("minecraft:diamond:0", "minecraft:diamond_ore:0");
+        machine("minecraft:obsidian:0", DIAMOND_TIP);
+        machine("silentgems:essenceore:0", DIAMOND_TIP);
+        machine("silentgems:craftingmaterial:0", "silentgems:essenceore:0");
+        machine("atum:diamond_ore:0", "atum:scarab:0");
+        for (String tool : new String[]{"pickaxe", "sickle", "machete", "katana"}) {
+            // Silent's Gems keeps to itself what its tools are made of.
+            machine("silentgems:" + tool + ":0", "minecraft:flint:0", "minecraft:stick:0");
+        }
+        machine("silentgems:fluffypuff:0", "silentgems:fluffypuffseeds:0");
+        machine("minecraft:coal:1", "forestry:wood_pile:0", "minecraft:dirt:0");
+        machine("extrabees:misc:1", "forestry:centrifuge:0");
+        machine(UU_MATTER, "ic2:blockmachinemv:0");
+        machine("ic2:itemmisc:253", "ic2:blockmachinelv:5");
+        for (String good : new String[]{"netherrack", "soul_sand", "glowstone_dust", "quartz", "blaze_rod", "nether_wart"}) {
+            machine("minecraft:" + good + ":0", "minecraft:obsidian:0");
+        }
+        machine("betterwithmods:material:17", "betterwithmods:cooking_pot:1", "betterwithmods:single_machine:2", "minecraft:netherrack:0", "minecraft:soul_sand:0");
         machine("atum:ceramic_white:0", "atum:kiln:0", "atum:marl:0");
         machine("atum:linen_thread:0", "atum:spinning_wheel:0", "atum:flax:0");
         machine("aether_legacy:ice_ring:0", "aether_legacy:freezer:0", "aether_legacy:iron_ring:0");
@@ -419,6 +528,8 @@ public class ProgressionTests {
                 }
             }
         }
+        // A chiselled or sawn block starts as the plain one, which is always among the choices as well.
+        have.keySet().removeIf(item -> item.startsWith("chisel:") || item.startsWith("microblockcbe:"));
         have.keySet().removeAll(without);
         boolean grew = true;
         while (grew) {
@@ -449,12 +560,13 @@ public class ProgressionTests {
         while (!open.isEmpty() && why.size() < 12) {
             String next = open.remove(0);
             for (Way way : ways) {
-                if (way.result.equals(next) && !why.containsKey(next)) {
+                if (way.result.equals(next)) {
                     for (Set<String> need : way.needs) {
                         if (Collections.disjoint(have, need)) {
                             String lacking = need.iterator().next();
-                            why.put(next, next + " <- " + lacking);
-                            open.add(lacking);
+                            if (why.merge(next, next + " <- " + lacking, (known, other) -> known.contains(lacking) ? known : known + " or " + lacking).endsWith(lacking) && !why.containsKey(lacking)) {
+                                open.add(lacking);
+                            }
                             break;
                         }
                     }
@@ -497,7 +609,8 @@ public class ProgressionTests {
     private static final Collection<String> AT_HOME = Arrays.asList("tropicraft:bamboo_shoot:0", "tropicraft:pineapple:0", "tropicraft:coconut:0", "tropicraft:flower:0");
 
     /** Drops, world finds and Better With Mods machine products that also have a recipe, such as unpacking a block of them. */
-    private static final Collection<String> FOUND = Arrays.asList("minecraft:leather:0", "minecraft:string:0", "minecraft:soul_sand:0",
-            "minecraft:wheat:0", "betterwithmods:material:3", "betterwithmods:material:6", "betterwithmods:material:17", "betterwithmods:material:21", "minecraft:gravel:0", "minecraft:sand:1",
-            "minecraft:milk_bucket:0", "minecraft:egg:0", "betterwithmods:material:2");
+    private static final Collection<String> FOUND = Arrays.asList("minecraft:leather:0", "minecraft:bone:0", "minecraft:string:0", "minecraft:nether_star:0",
+            "minecraft:wheat:0", "betterwithmods:material:3", "betterwithmods:material:6", "betterwithmods:material:21", "minecraft:gravel:0", "minecraft:sand:1",
+            "minecraft:milk_bucket:0", "minecraft:egg:0", "betterwithmods:material:2", "minecraft:dirt:0", "minecraft:reeds:0", "minecraft:cactus:0",
+            "minecraft:ender_pearl:0", "minecraft:feather:0", "silentgems:fluffypuffseeds:0");
 }
