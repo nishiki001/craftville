@@ -3,6 +3,7 @@ package craftville.core;
 import craftville.core.farming.FarmCrops;
 import craftville.core.farming.ItemFarmTube;
 import craftville.core.recipes.OreCrushing;
+import craftville.core.recipes.PinaColada;
 import craftville.core.recipes.RocketFuel;
 import craftville.core.recipes.StoneMacerator;
 import craftville.core.water.BlockHotSpring;
@@ -14,6 +15,7 @@ import net.minecraft.block.Block;
 import net.minecraft.creativetab.CreativeTabs;
 import net.minecraft.item.Item;
 import net.minecraft.item.ItemFood;
+import net.minecraftforge.common.MinecraftForge;
 import net.minecraftforge.event.RegistryEvent;
 import net.minecraftforge.fml.common.Loader;
 import net.minecraftforge.fml.common.Mod;
@@ -28,7 +30,7 @@ import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
 
 @Mod(modid = Tags.MOD_ID, name = Tags.MOD_NAME, version = Tags.VERSION, 
-        dependencies = "required-after:forestry@[5.8.2.387,);after:ic2;after:railcraft;after:betterwithaddons;after:advancedrocketry;after:extratrees")
+        dependencies = "required-after:forestry@[5.8.2.387,);after:ic2;after:railcraft;after:betterwithaddons;after:advancedrocketry;after:extratrees;after:tropicraft")
 @Mod.EventBusSubscriber(modid = Tags.MOD_ID)
 public class CraftvilleCore {
 
@@ -77,6 +79,13 @@ public class CraftvilleCore {
             StoneMacerator.register();
             if (Loader.isModLoaded("railcraft")) {
                 OreCrushing.register();
+            }
+        }
+        if (Loader.isModLoaded("tropicraft")) {
+            MinecraftForge.EVENT_BUS.register(PinaColada.class);
+            PinaColada.registerDrink();
+            if (Loader.isModLoaded("ic2")) {
+                PinaColada.registerMug();
             }
         }
         if (Loader.isModLoaded("advancedrocketry")) {

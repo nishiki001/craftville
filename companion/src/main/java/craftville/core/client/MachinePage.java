@@ -1,6 +1,9 @@
 package craftville.core.client;
 
+import craftville.core.recipes.Machine;
 import craftville.core.recipes.MachineRecipe;
+import craftville.core.recipes.Screen;
+import mezz.jei.api.IGuiHelper;
 import mezz.jei.api.gui.IDrawable;
 import mezz.jei.api.ingredients.IIngredients;
 import mezz.jei.api.ingredients.VanillaTypes;
@@ -10,17 +13,25 @@ import net.minecraft.client.resources.I18n;
 
 import java.util.Arrays;
 
-/** One recipe of a machine as a page: inputs on the left, outputs on the right, notes below. */
+/** One recipe of a machine as a page: the machine's screen, and notes below it. */
 public class MachinePage implements IRecipeWrapper {
 
-    static final int SLOT = 18, IN_COLUMNS = 3, OUT_COLUMNS = 2, OUT_X = 90, TEXT_Y = 2 * SLOT + 4, LINE = 10, TEXT_COLOR = 0x505050;
+    static final int TEXT_Y = Screen.HEIGHT + 4, LINE = 10;
+    private static final int TEXT_COLOR = 0x505050;
 
     final MachineRecipe recipe;
-    private final IDrawable slot;
+    final Screen screen;
+    private final ScreenPicture picture;
 
-    MachinePage(MachineRecipe recipe, IDrawable slot) {
+    MachinePage(Machine machine, MachineRecipe recipe, IDrawable machineIcon, IGuiHelper gui) {
         this.recipe = recipe;
-        this.slot = slot;
+        this.screen = machine.screen(recipe);
+        this.picture = new ScreenPicture(screen, machineIcon, gui);
+    }
+
+    /** Screens stand in the middle of the page. */
+    int left() {
+        return (Screen.MAX_WIDTH - screen.width()) / 2;
     }
 
     @Override
@@ -33,33 +44,12 @@ public class MachinePage implements IRecipeWrapper {
 
     @Override
     public void drawInfo(Minecraft minecraft, int width, int height, int mouseX, int mouseY) {
-        for (int i = 0; i < recipe.fluidsIn.size() + recipe.itemsIn.size(); i++) {
-            slot.draw(minecraft, inX(i), inY(i));
-        }
-        for (int i = 0; i < recipe.fluidsOut.size() + recipe.itemsOut.size(); i++) {
-            slot.draw(minecraft, outX(i), outY(i));
-        }
+        picture.draw(minecraft, left(), recipe.isHeated());
         int y = TEXT_Y;
         for (Object[] note : recipe.notes) {
             String text = I18n.format((String) note[0], Arrays.copyOfRange(note, 1, note.length));
-            minecraft.fontRenderer.drawString(text, 0, y, TEXT_COLOR);
+            minecraft.fontRenderer.drawString(text, (width - minecraft.fontRenderer.getStringWidth(text)) / 2, y, TEXT_COLOR);
             y += LINE;
         }
-    }
-
-    static int inX(int index) {
-        return index % IN_COLUMNS * SLOT;
-    }
-
-    static int inY(int index) {
-        return index / IN_COLUMNS * SLOT;
-    }
-
-    static int outX(int index) {
-        return OUT_X + index % OUT_COLUMNS * SLOT;
-    }
-
-    static int outY(int index) {
-        return index / OUT_COLUMNS * SLOT;
     }
 }

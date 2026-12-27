@@ -6,7 +6,7 @@
 - Multi-farm support for plants of Aether, Atum 2, The Aurorian, Better With Addons, Growthcraft, Millénaire and Tropicraft.
 - Three special farms with their own electron tubes: witchwood, Advanced Rocketry's lightwood and ecksie saplings.
 - Bloodwood in tree farms in the Nether.
-- Recipe pages for all of Growthcraft's machines in Just Enough Items and Had Enough Items.
+- Recipe pages for all of Growthcraft's machines in Just Enough Items and Had Enough Items, drawn like the machines' own windows.
 - Hot springs, whose water only an aqueduct can carry; spring salt and hot spring eggs, and recipe pages for them.
 - Aqueducts fill Railcraft's water tanks.
 
@@ -14,7 +14,8 @@
 - IC2 Classic's stone macerator has its own recipes, with a page: a second dust every other time, and clay dust, which no other machine makes.
 - Railcraft's rock crusher turns ores into IC2 Classic's dusts and nuggets.
 - Railcraft's battery blocks hold ten times as much and give it out five times as fast.
-- Rocket fuel is made of oxygen and BuildCraft's light fuel or Extra Trees' neutral spirit.
+- Rocket fuel is made of oxygen and BuildCraft's light fuel.
+- Only a piña colada takes a player on a beach chair to the Tropics. The sawmill cuts mugs for it, and Forestry's carpenter mixes it with neutral spirit.
 
 ### Fixed
 - Forestry farms and planters planting into another dimension when their owner has farms in several.

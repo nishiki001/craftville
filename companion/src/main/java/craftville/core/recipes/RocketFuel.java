@@ -6,32 +6,23 @@ import zmaster587.advancedRocketry.tile.multiblock.machine.TileChemicalReactor;
 import zmaster587.libVulpes.recipe.RecipesMachine;
 
 /**
- * Rocket fuel is made of oxygen and either light fuel from BuildCraft's distiller or neutral spirit from Extra Trees', no
- * longer of hydrogen, which leads the way to space through a refinery or an orchard. Needs Advanced Rocketry; its recipe
- * stays where there is neither.
+ * Rocket fuel is made of light fuel from BuildCraft's distiller and oxygen, no longer of hydrogen, which leads the way to
+ * space through an oil refinery. Needs Advanced Rocketry; its recipe stays where there is no such fuel.
  */
 public final class RocketFuel {
 
-    private static final String FUEL = "rocketfuel", OXYGEN = "oxygen", HYDROGEN = "hydrogen", LIGHT_FUEL = "fuel_light", SPIRIT = "binnie.spirit.neutral";
+    private static final String FUEL = "rocketfuel", OXYGEN = "oxygen", HYDROGEN = "hydrogen", LIGHT_FUEL = "fuel_light";
     private static final int PART = 10, TIME = 100, POWER = 10;
 
     private RocketFuel() {
     }
 
     public static void register() {
-        boolean kerosene = add(LIGHT_FUEL), alcohol = add(SPIRIT);
-        if (kerosene || alcohol) {
-            RecipesMachine.getInstance().getRecipes(TileChemicalReactor.class)
-                    .removeIf(recipe -> isAbout(FUEL, recipe.getFluidOutputs()) && isAbout(HYDROGEN, recipe.getFluidIngredients()));
+        if (FluidRegistry.isFluidRegistered(LIGHT_FUEL)) {
+            RecipesMachine machines = RecipesMachine.getInstance();
+            machines.getRecipes(TileChemicalReactor.class).removeIf(recipe -> isAbout(FUEL, recipe.getFluidOutputs()) && isAbout(HYDROGEN, recipe.getFluidIngredients()));
+            machines.addRecipe(TileChemicalReactor.class, (Object) fluid(FUEL, 2 * PART), TIME, POWER, fluid(OXYGEN, PART), fluid(LIGHT_FUEL, PART));
         }
-    }
-
-    private static boolean add(String burns) {
-        if (!FluidRegistry.isFluidRegistered(burns)) {
-            return false;
-        }
-        RecipesMachine.getInstance().addRecipe(TileChemicalReactor.class, (Object) fluid(FUEL, 2 * PART), TIME, POWER, fluid(OXYGEN, PART), fluid(burns, PART));
-        return true;
     }
 
     private static boolean isAbout(String name, Iterable<FluidStack> fluids) {

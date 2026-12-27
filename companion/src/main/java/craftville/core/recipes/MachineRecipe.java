@@ -16,8 +16,11 @@ public class MachineRecipe {
     public final List<List<FluidStack>> fluidsIn = new ArrayList<>();
     public final List<ItemStack> itemsOut = new ArrayList<>();
     public final List<FluidStack> fluidsOut = new ArrayList<>();
+    /** What has to be in the machine as well, such as fuel or a lid. */
+    public final List<List<ItemStack>> tools = new ArrayList<>();
     /** Translation keys, each with its arguments. */
     public final List<Object[]> notes = new ArrayList<>();
+    private boolean heated;
 
     MachineRecipe in(List<ItemStack> alternatives) {
         itemsIn.add(alternatives);
@@ -62,6 +65,21 @@ public class MachineRecipe {
         System.arraycopy(args, 0, note, 1, args.length);
         notes.add(note);
         return this;
+    }
+
+    /** Needs a fire below, which the note tells more about. */
+    MachineRecipe heated(String key) {
+        heated = true;
+        return note(key);
+    }
+
+    MachineRecipe with(ItemStack... alternatives) {
+        tools.add(Arrays.asList(alternatives));
+        return this;
+    }
+
+    public boolean isHeated() {
+        return heated;
     }
 
     boolean hasIngredients() {

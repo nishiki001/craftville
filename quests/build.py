@@ -4,7 +4,7 @@ ids.json keeps the number of every quest. Players' progress hangs on those numbe
 Raise VERSION with every change that should reach worlds that already exist."""
 import json, math, os, random
 
-VERSION = 4
+VERSION = 5
 HERE = os.path.dirname(os.path.abspath(__file__))
 BOOK = os.path.join(HERE, '../instance/.minecraft/config/betterquesting/DefaultQuests.json')
 IDS = os.path.join(HERE, 'ids.json')

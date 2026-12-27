@@ -40,13 +40,18 @@ import java.util.List;
 import java.util.Map;
 import java.util.function.Consumer;
 
-/** Growthcraft's machines and their recipes, read from its own registries. Growthcraft must be installed. */
+/** Growthcraft's machines, their windows and their recipes, read from its own registries. Growthcraft must be installed. */
 public enum GrowthcraftMachine implements Machine {
 
-    FRUIT_PRESS("growthcraft_cellar", "fruit_press", GrowthcraftMachine::pressing),
-    BREW_KETTLE("growthcraft_cellar", "brew_kettle", GrowthcraftMachine::brewing),
-    CULTURE_JAR("growthcraft_cellar", "culture_jar", GrowthcraftMachine::culturing),
-    FERMENT_BARREL("growthcraft_cellar", "ferment_barrel", GrowthcraftMachine::fermenting),
+    FRUIT_PRESS("growthcraft_cellar", "fruit_press", GrowthcraftMachine::pressing, Screen.of("growthcraft_cellar:textures/guis/fruitpress_gui.png", 40, 14, 100, 58)
+            .itemIn(45, 35).fluidOut(89, 17, 16, 52).itemOut(116, 17).moving(63, 34, 25, 16, 176, 0, Screen.From.LEFT)),
+    BREW_KETTLE("growthcraft_cellar", "brew_kettle", GrowthcraftMachine::brewing, Screen.of("growthcraft_cellar:textures/guis/brew_kettle_gui.png", 14, 14, 148, 58)
+            .tool(19, 17).fluidIn(46, 17, 16, 52).itemIn(80, 35).fluidOut(114, 17, 16, 52).itemOut(141, 17)
+            .moving(98, 30, 9, 28, 176, 0, Screen.From.TOP).heat(67, 53, 176, 28)),
+    CULTURE_JAR("growthcraft_cellar", "culture_jar", GrowthcraftMachine::culturing, Screen.of("growthcraft_cellar:textures/guis/gui_ferment_jar.png", 32, 11, 72, 64)
+            .fluidIn(36, 14, 16, 58).itemOut(80, 35).moving(55, 35, 22, 17, 176, 0, Screen.From.LEFT).heat(82, 56, 176, 17)),
+    FERMENT_BARREL("growthcraft_cellar", "ferment_barrel", GrowthcraftMachine::fermenting, Screen.of("growthcraft_cellar:textures/guis/fermentbarrel_gui.png", 12, 14, 102, 58)
+            .itemIn(43, 53).fluidIn(63, 17, 50, 52).moving(49, 20, 12, 29, 176, 0, Screen.From.BOTTOM).moving(39, 21, 9, 29, 188, 0, Screen.From.BOTTOM).thenTank()),
     PANCHEON("growthcraft_milk", "pancheon", GrowthcraftMachine::separating),
     CHURN("growthcraft_milk", "churn", GrowthcraftMachine::churning),
     CHEESE_VAT("growthcraft_milk", "cheese_vat", GrowthcraftMachine::cheeseMaking),
@@ -59,8 +64,15 @@ public enum GrowthcraftMachine implements Machine {
     private final String modId;
     private final String block;
     private final Consumer<List<MachineRecipe>> reader;
+    /** Null for a machine without a window. */
+    private final Screen window;
 
     GrowthcraftMachine(String modId, String block, Consumer<List<MachineRecipe>> reader) {
+        this(modId, block, reader, null);
+    }
+
+    GrowthcraftMachine(String modId, String block, Consumer<List<MachineRecipe>> reader, Screen window) {
+        this.window = window;
         this.modId = modId;
         this.block = block;
         this.reader = reader;
@@ -84,6 +96,11 @@ public enum GrowthcraftMachine implements Machine {
     @Override
     public ItemStack stack() {
         return new ItemStack(Item.getByNameOrId(modId + ":" + block));
+    }
+
+    @Override
+    public Screen screen(MachineRecipe recipe) {
+        return window == null ? Machine.super.screen(recipe) : window;
     }
 
     /**
@@ -126,7 +143,10 @@ public enum GrowthcraftMachine implements Machine {
             List<ItemStack> items = recipe.getInputItemStack().getItemStacks();
             MachineRecipe page = new MachineRecipe().in(recipe.getInputFluidStack()).in(items).out(recipe.getFluidStack()).time(recipe.getTime());
             boolean lid = !items.isEmpty() && recipe.matchesRecipe(recipe.getInputFluidStack(), items.get(0), true);
-            page.note(lid ? "heat_lid" : "heat_no_lid");
+            page.heated(lid ? "heat_lid" : "heat_no_lid");
+            if (lid) {
+                page.with(new ItemStack(Item.getByNameOrId("growthcraft_cellar:brew_kettle_lid")));
+            }
             residue(page, recipe.getResidue());
             pages.add(page);
         }
@@ -136,7 +156,7 @@ public enum GrowthcraftMachine implements Machine {
         List<ICultureRecipe> recipes = list(CulturingRegistry.class, CellarRegistry.instance().culturing());
         for (ICultureRecipe recipe : recipes) {
             MachineRecipe page = new MachineRecipe().in(recipe.getInputFluidStack()).out(recipe.getOutputItemStack()).time(recipe.getTime());
-            pages.add(recipe.getRequiredHeat() > 0 ? page.note("heat") : page);
+            pages.add(recipe.getRequiredHeat() > 0 ? page.heated("heat") : page);
         }
     }
 
@@ -172,10 +192,10 @@ public enum GrowthcraftMachine implements Machine {
         FluidStack whey = GrowthcraftMilkFluids.whey.asFluidStack(VAT_WHEY);
         pages.add(new MachineRecipe().inFluid(tagged(MilkFluidTags.MILK, VAT_MILK)).in(GrowthcraftMilkFluids.rennet.asFluidStack(VAT_RENNET))
                 .in(GrowthcraftMilkItems.starterCulture.asStack()).out(GrowthcraftMilkFluids.curds.asFluidStack(VAT_MILK)).out(whey)
-                .time(VAT_TIME).note("heat_sword"));
+                .time(VAT_TIME).heated("heat_sword"));
         pages.add(new MachineRecipe().inFluid(tagged(MilkFluidTags.WHEY, VAT_MILK))
                 .out(GrowthcraftMilkItems.SimpleCheeseTypes.RICOTTA.getFluids().asFluidStack(VAT_MILK)).out(whey)
-                .time(VAT_TIME).note("heat_sword"));
+                .time(VAT_TIME).heated("heat_sword"));
         List<ICheeseVatRecipe> recipes = list(CheeseVatRegistry.class, MilkRegistry.instance().cheeseVat());
         for (ICheeseVatRecipe recipe : recipes) {
             MachineRecipe page = new MachineRecipe();
@@ -187,7 +207,7 @@ public enum GrowthcraftMachine implements Machine {
             }
             recipe.getOutputFluidStacks().forEach(page::out);
             recipe.getOutputItemStacks().forEach(page::out);
-            pages.add(page.time(VAT_TIME).note("heat"));
+            pages.add(page.time(VAT_TIME).heated("heat"));
         }
     }
 

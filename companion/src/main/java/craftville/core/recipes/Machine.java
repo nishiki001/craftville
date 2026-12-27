@@ -19,6 +19,11 @@ public interface Machine {
 
     List<MachineRecipe> recipes();
 
+    /** How the page of this recipe looks. */
+    default Screen screen(MachineRecipe recipe) {
+        return Screen.around(recipe);
+    }
+
     default String uid() {
         return Tags.MOD_ID + "." + id();
     }

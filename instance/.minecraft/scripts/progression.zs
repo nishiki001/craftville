@@ -63,13 +63,20 @@ recipes.addShaped("coke_oven_brick_red", <railcraft:coke_oven_red> * 4,
      [<minecraft:sand:1>, <minecraft:brick>, <minecraft:sand:1>]]);
 
 // Railcraft's steam engines work, but this version comes without their recipes. Same shape as BuildCraft's engines.
-// The hobbyist's engine makes its own steam, so it is the first engine of all. The other two need a boiler.
+// The hobbyist's engine makes its own steam, so it is the first engine of all. The other two need a boiler, and each is
+// built out of the one before it.
 recipes.addShaped("steam_engine_hobby", <railcraft:engine_steam_hobby>,
     [[<ore:nuggetGold>, <ore:nuggetGold>, <ore:nuggetGold>], [null, glassPane, null], [<ore:gearBronze>, <minecraft:piston>, <ore:gearBronze>]]);
 recipes.addShaped("steam_engine_low", <railcraft:engine_steam_low>,
-    [[plateIron, plateIron, plateIron], [null, glassPane, null], [<ore:gearIron>, <minecraft:piston>, <ore:gearIron>]]);
+    [[plateIron, plateIron, plateIron], [null, <railcraft:engine_steam_hobby>, null], [<ore:gearIron>, <minecraft:piston>, <ore:gearIron>]]);
 recipes.addShaped("steam_engine_high", <railcraft:engine_steam_high>,
-    [[plateSteel, plateSteel, plateSteel], [null, glassPane, null], [<ore:gearSteel>, <minecraft:piston>, <ore:gearSteel>]]);
+    [[plateSteel, plateSteel, plateSteel], [null, <railcraft:engine_steam_low>, null], [<ore:gearSteel>, <minecraft:piston>, <ore:gearSteel>]]);
+// The turbine is the last of the steam engines, and the best of the others is what turns it.
+recipes.remove(<railcraft:steam_turbine>);
+recipes.addShaped("steam_turbine", <railcraft:steam_turbine> * 4,
+    [[<ore:blockSteel>, plateSteel, <ore:blockSteel>],
+     [plateSteel, <railcraft:engine_steam_high>, plateSteel],
+     [<ore:blockSteel>, <railcraft:charge:5>, <ore:blockSteel>]]);
 
 // A firebox is lined with plates.
 recipes.remove(<railcraft:boiler_firebox_solid>);
@@ -138,6 +145,25 @@ recipes.addShaped("mining_well", <buildcraftfactory:mining_well>,
     [[plateSteel, redstone, plateSteel],
      [plateSteel, <ore:gearIron>, plateSteel],
      [plateSteel, <minecraft:iron_pickaxe>, plateSteel]]);
+
+// Oil is work of its own: a pump of steel that a chipset watches over, and a distiller that a better one does.
+val oilTank = <buildcraftfactory:tank>;
+recipes.remove(<buildcraftfactory:pump>);
+recipes.addShaped("pump", <buildcraftfactory:pump>,
+    [[plateSteel, <buildcraftsilicon:redstone_chipset:1>, plateSteel],
+     [plateSteel, <ore:gearIron>, plateSteel],
+     [oilTank, <minecraft:bucket>, oilTank]]);
+recipes.remove(<buildcraftfactory:distiller>);
+recipes.addShaped("distiller", <buildcraftfactory:distiller>,
+    [[plateSteel, goldChipset, plateSteel],
+     [oilTank, <ore:gearDiamond>, oilTank],
+     [plateSteel, <minecraft:redstone_torch>, plateSteel]]);
+
+// The Aether opens only to water in a skyroot bucket (see aether_legacy.cfg), and skyroot grows up there. Wood that Forestry's
+// carpenter has soaked in seed oil will do for the first one.
+val oiledStick = <forestry:oak_stick>;
+recipes.addShaped("first_skyroot_bucket", <aether_legacy:skyroot_bucket:0>,
+    [[oiledStick, null, oiledStick], [null, oiledStick, null]]);
 
 // A laser is a lens and a diamond ingot; the table it shines on is set with khnumite from Atum.
 recipes.remove(<buildcraftsilicon:laser>);
@@ -261,6 +287,20 @@ recipes.addShaped("advanced_machine_block", advancedMachineBlock,
     [[<ore:gemZanite>, carbon, <ore:gemZanite>], [alloy, machineBlock, alloy], [<ore:gemZanite>, carbon, <ore:gemZanite>]]);
 recipes.addShaped("advanced_machine_block_turned", advancedMachineBlock,
     [[<ore:gemZanite>, alloy, <ore:gemZanite>], [carbon, machineBlock, carbon], [<ore:gemZanite>, alloy, <ore:gemZanite>]]);
+
+// The Tropics: IC2's sawmill cuts the mugs, the carpenter mixes the drink with spirit (see PinaColada in Craftville Core), and
+// a beach chair has a mug in each arm. Without these nobody gets there early.
+recipes.remove(<tropicraft:bamboo_mug>);
+recipes.remove(<tropicraft:cocktail>);
+val bambooStick = <tropicraft:bamboo_stick>;
+val mug = <tropicraft:bamboo_mug>;
+for colour in 0 .. 16 {
+    val chair = <tropicraft:chair>.definition.makeStack(15 - colour);
+    val wool = <minecraft:wool>.definition.makeStack(colour);
+    recipes.remove(chair);
+    recipes.addShaped("beach_chair_" ~ colour, chair,
+        [[bambooStick, wool, bambooStick], [mug, wool, mug], [bambooStick, wool, bambooStick]]);
+}
 
 // Reactors are clad in zirconium, as real ones are. It comes from the Tropics.
 val chamberPlate = <ic2:itemmisc:259>;

@@ -21,8 +21,8 @@ import java.util.Set;
 @Mod(modid = "craftvillerecipetest", name = "Craftville Recipe Page Tests", version = "1", dependencies = "required-after:craftvillecore;after:*")
 public class RecipePageTests {
 
-    /** What the two rows of slots and the text below them can hold. */
-    private static final int MOST_IN = 6, MOST_OUT = 4, MOST_NOTES = 3;
+    /** What there is room for below the screen. */
+    private static final int MOST_NOTES = 3;
 
     /** Any wrong ingredient spoils a drink, so these need no recipe. */
     private static final String SPOILED = "_poisoned";
@@ -47,7 +47,7 @@ public class RecipePageTests {
             }
             Set<String> products = new HashSet<>();
             for (MachineRecipe recipe : recipes) {
-                check(recipe, problems);
+                check(machine, recipe, problems);
                 products.addAll(products(recipe));
             }
             List<MachineRecipe> unfiltered = machine instanceof GrowthcraftMachine ? ((GrowthcraftMachine) machine).allRecipes() : recipes;
@@ -75,9 +75,9 @@ public class RecipePageTests {
         return products;
     }
 
-    private static void check(MachineRecipe recipe, List<String> problems) {
+    private static void check(Machine machine, MachineRecipe recipe, List<String> problems) {
         int in = recipe.itemsIn.size() + recipe.fluidsIn.size(), out = recipe.itemsOut.size() + recipe.fluidsOut.size();
-        if (in == 0 || in > MOST_IN || out == 0 || out > MOST_OUT || recipe.notes.isEmpty() || recipe.notes.size() > MOST_NOTES) {
+        if (in == 0 || out == 0 || !machine.screen(recipe).fits(recipe) || recipe.notes.isEmpty() || recipe.notes.size() > MOST_NOTES) {
             problems.add("does not fit the page: " + recipe);
         }
         for (List<ItemStack> items : recipe.itemsIn) {

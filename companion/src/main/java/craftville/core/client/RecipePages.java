@@ -28,9 +28,10 @@ public class RecipePages implements IModPlugin {
 
     @Override
     public void register(IModRegistry registry) {
-        IDrawable slot = registry.getJeiHelpers().getGuiHelper().getSlotDrawable();
+        IGuiHelper gui = registry.getJeiHelpers().getGuiHelper();
         for (Machine machine : machines()) {
-            registry.addRecipes(machine.recipes().stream().map(recipe -> new MachinePage(recipe, slot)).collect(Collectors.toList()), machine.uid());
+            IDrawable icon = gui.createDrawableIngredient(machine.stack());
+            registry.addRecipes(machine.recipes().stream().map(recipe -> new MachinePage(machine, recipe, icon, gui)).collect(Collectors.toList()), machine.uid());
             registry.addRecipeCatalyst(machine.stack(), machine.uid());
         }
     }

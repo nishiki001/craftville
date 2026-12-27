@@ -103,6 +103,17 @@ public class ProgressionTests {
         gate(all, "railcraft:battery_zinc_silver:0", "advancedrocketry:spacechestplate:0");
         gate(all, "betterwithaddons:japanmat:11", "ic2:blockelectric:0");
         gate(all, "aether_legacy:zanite_gemstone:0", "ic2:blockmachinemv:0", "libvulpes:structuremachine:0");
+        gate(all, "forestry:oak_stick:0", "aether_legacy:skyroot_bucket:0", "aether_legacy:zanite_gemstone:0", "aether_legacy:gravitite_sword:0");
+        gate(all, "forestry:sturdy_machine:0", "aether_legacy:zanite_gemstone:0", "tropicraft:zirconium:0");
+        gate(all, "ic2:blockmachinelv:0", "tropicraft:bamboo_mug:0", "tropicraft:chair:0", "tropicraft:zirconium:0", "tropicraft:portal_enchanter:0");
+        gate(all, "extratrees:machine:6", "tropicraft:cocktail:0", "tropicraft:zirconium:0");
+        gate(all, "atum:scarab:0", "atum:khnumite:0");
+        gate(all, "arsmagica2:essence_arcane:0", "theaurorian:moonstoneingot:0");
+        gate(all, "railcraft:engine_steam_hobby:0", "railcraft:engine_steam_low:0", "railcraft:engine_steam_high:0", "railcraft:steam_turbine:0");
+        gate(all, "railcraft:engine_steam_high:0", "railcraft:steam_turbine:0", "railcraft:generic:7");
+        gate(all, "buildcraftsilicon:redstone_chipset:1", "buildcraftfactory:pump:0");
+        gate(all, "buildcraftsilicon:redstone_chipset:2", "buildcraftfactory:distiller:0");
+        gate(all, BLAST_FURNACE, "buildcraftfactory:pump:0", "buildcraftfactory:distiller:0", "railcraft:steam_turbine:0");
         gate(all, "tropicraft:zirconium:0", "ic2:blockchambers:0");
         gate(all, "ic2:itembatcrystal:0", "arsmagica2:crafting_altar:0", "arsmagica2:essence_refiner:0", "arsmagica2:greater_focus:0", "theaurorian:aurorianportalframebricks:0");
         gate(all, "theaurorian:moonstoneingot:0", "advancedsolars:advancedsolarpanel:0");
@@ -265,6 +276,11 @@ public class ProgressionTests {
         machine("craftvillecore:spring_egg:0", "betterwithaddons:aqueduct:0", "betterwithaddons:cherrybox:0", "minecraft:egg:0");
         // The turbine is the first thing that makes enough charge for the crusher.
         machine("railcraft:generic:7", "railcraft:rock_crusher:0", "railcraft:steam_turbine:0", "minecraft:obsidian:0");
+        machine("forestry:oak_stick:0", "forestry:carpenter:0", "forestry:squeezer:0", "minecraft:log:0");
+        machine("tropicraft:bamboo_mug:0", "ic2:blockmachinelv2:7", "tropicraft:bundle:1");
+        machine("tropicraft:cocktail:0", "forestry:carpenter:0", "extratrees:machine:6", "extratrees:machine:5", "extratrees:machine:4", "tropicraft:bamboo_mug:0",
+                "tropicraft:pineapple:0", "tropicraft:coconut:0");
+        realms();
         machine("arsmagica2:essence_arcane:0", "arsmagica2:essence_refiner:0", "arsmagica2:arcane_ash:0");
         // Advanced Rocketry's other metal parts, and the blocks a chisel makes out of others, are not lying around either.
         for (String item : items) {
@@ -300,6 +316,27 @@ public class ProgressionTests {
         machine("forestry:soldering_iron:0", "forestry:carpenter:0", "minecraft:iron_ingot:0", "railcraft:ingot:5");
         machine("forestry:portable_alyzer:0", "forestry:carpenter:0", "minecraft:diamond:0", "railcraft:ingot:2");
         machine("betterwithaddons:thorn_rose:0", "betterwithmods:cooking_pot:1", "minecraft:cactus:0", "minecraft:double_plant:4");
+    }
+
+    /** What comes from another dimension needs the key to it. */
+    private void realms() {
+        realm("aether_legacy", "aether_legacy:skyroot_bucket:0");
+        realm("atum", "atum:scarab:0");
+        realm("theaurorian", "theaurorian:aurorianportalframebricks:0");
+        realm("tropicraft", "tropicraft:chair:0", "tropicraft:cocktail:0");
+        // Dug up or dropped there, but also unpacked from a block of it.
+        machine("aether_legacy:zanite_gemstone:0", "aether_legacy:skyroot_bucket:0");
+        machine("atum:khnumite:0", "atum:scarab:0");
+        machine("tropicraft:azurite:0", "tropicraft:chair:0", "tropicraft:cocktail:0");
+        machine("tropicraft:zircon:0", "tropicraft:chair:0", "tropicraft:cocktail:0");
+    }
+
+    private void realm(String mod, String... key) {
+        for (String item : new ArrayList<>(items)) {
+            if (item.startsWith(mod + ":") && !made.contains(item) && !AT_HOME.contains(item)) {
+                machine(item, key);
+            }
+        }
     }
 
     private void machine(String result, String... needs) {
@@ -409,8 +446,11 @@ public class ProgressionTests {
         return stack.getItem().getRegistryName() + ":" + meta;
     }
 
+    /** Grows in the Overworld as well. */
+    private static final Collection<String> AT_HOME = Arrays.asList("tropicraft:bamboo_shoot:0", "tropicraft:pineapple:0", "tropicraft:coconut:0", "tropicraft:flower:0");
+
     /** Drops, world finds and Better With Mods machine products that also have a recipe, such as unpacking a block of them. */
     private static final Collection<String> FOUND = Arrays.asList("minecraft:leather:0", "minecraft:string:0", "minecraft:soul_sand:0",
-            "minecraft:wheat:0", "aether_legacy:zanite_gemstone:0", "betterwithmods:material:3", "betterwithmods:material:6", "betterwithmods:material:17", "betterwithmods:material:21", "minecraft:gravel:0", "minecraft:sand:1",
+            "minecraft:wheat:0", "betterwithmods:material:3", "betterwithmods:material:6", "betterwithmods:material:17", "betterwithmods:material:21", "minecraft:gravel:0", "minecraft:sand:1",
             "minecraft:milk_bucket:0", "minecraft:egg:0", "betterwithmods:material:2");
 }

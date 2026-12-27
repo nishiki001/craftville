@@ -1,0 +1,10 @@
+{
+    "package": "craftville.core.mixin",
+    "required": true,
+    "minVersion": "0.8",
+    "compatibilityLevel": "JAVA_8",
+    "mixins": ["SunsetMixin"],
+    "injectors": {
+        "defaultRequire": 1
+    }
+}

@@ -1,9 +1,11 @@
 package craftville.core.test;
 
 import craftville.core.CraftvilleCore;
+import craftville.core.recipes.PinaColada;
 import craftville.core.recipes.StoneMacerator;
 import craftville.core.water.HotSpring;
 import craftville.core.water.SpringGenerator;
+import forestry.api.recipes.RecipeManagers;
 import ic2.api.classic.recipe.ClassicRecipes;
 import ic2.api.classic.recipe.machine.IMachineRecipeList;
 import ic2.core.block.machine.low.TileEntityStoneMacerator;
@@ -11,8 +13,10 @@ import mods.railcraft.api.charge.Charge;
 import mods.railcraft.api.crafting.Crafters;
 import mods.railcraft.common.blocks.structures.TileTankWater;
 import net.minecraft.block.Block;
+import net.minecraft.entity.player.EntityPlayer;
 import net.minecraft.init.Blocks;
 import net.minecraft.init.Items;
+import net.minecraft.item.Item;
 import net.minecraft.item.ItemStack;
 import net.minecraft.nbt.NBTTagCompound;
 import net.minecraft.tileentity.TileEntity;
@@ -23,6 +27,8 @@ import net.minecraft.world.WorldServer;
 import net.minecraft.world.chunk.Chunk;
 import net.minecraftforge.common.DimensionManager;
 import net.minecraftforge.common.MinecraftForge;
+import net.minecraftforge.common.util.FakePlayerFactory;
+import net.minecraftforge.event.entity.living.LivingEntityUseItemEvent;
 import net.minecraftforge.fluids.capability.CapabilityFluidHandler;
 import net.minecraftforge.fluids.capability.IFluidHandler;
 import net.minecraftforge.fml.common.Loader;
@@ -34,6 +40,8 @@ import net.minecraftforge.items.CapabilityItemHandler;
 import net.minecraftforge.items.IItemHandler;
 import net.minecraftforge.items.ItemHandlerHelper;
 import net.minecraftforge.oredict.OreDictionary;
+import net.tropicraft.core.common.drinks.Drink;
+import net.tropicraft.core.common.drinks.MixerRecipes;
 import zmaster587.advancedRocketry.tile.multiblock.machine.TileChemicalReactor;
 import zmaster587.libVulpes.interfaces.IRecipe;
 import zmaster587.libVulpes.recipe.RecipesMachine;
@@ -60,7 +68,7 @@ public class WaterTests {
     @Mod.EventHandler
     public void started(FMLServerStartedEvent event) {
         if (Loader.isModLoaded("betterwithaddons") && Loader.isModLoaded("railcraft") && Loader.isModLoaded("ic2")
-                && Loader.isModLoaded("advancedrocketry") && Loader.isModLoaded("buildcraftenergy") && Loader.isModLoaded("extratrees")) {
+                && Loader.isModLoaded("advancedrocketry") && Loader.isModLoaded("buildcraftenergy") && Loader.isModLoaded("extratrees") && Loader.isModLoaded("tropicraft")) {
             MinecraftForge.EVENT_BUS.register(this);
         }
     }
@@ -83,6 +91,7 @@ public class WaterTests {
             rockCrusher();
             rocketFuel();
             batteries();
+            pinaColada();
             generator();
         } else if (tick == WATER_ARRIVES) {
             baths();
@@ -249,7 +258,7 @@ public class WaterTests {
         }
     }
 
-    /** Oil or alcohol and oxygen make rocket fuel, and hydrogen does not. */
+    /** Oil and oxygen make rocket fuel, and hydrogen does not. */
     private void rocketFuel() {
         List<IRecipe> recipes = RecipesMachine.getInstance().getRecipes(TileChemicalReactor.class);
         List<String> ways = new ArrayList<>();
@@ -258,8 +267,31 @@ public class WaterTests {
                 recipe.getFluidIngredients().forEach(fluid -> ways.add(fluid.getFluid().getName()));
             }
         }
-        check(ways.equals(Arrays.asList("oxygen", "fuel_light", "oxygen", "binnie.spirit.neutral")), "rocket fuel is made of " + ways);
+        check(ways.equals(Arrays.asList("oxygen", "fuel_light")), "rocket fuel is made of " + ways);
         check(recipes.size() > 100, "the chemical reactor lost its other recipes: " + recipes.size());
+    }
+
+    /** Only the right drink takes a player along, and only for as long as it makes dizzy. */
+    private void pinaColada() {
+        EntityPlayer player = FakePlayerFactory.getMinecraft(world);
+        check(!PinaColada.hasJustDrunk(player), "a sober player goes to the Tropics");
+        drink(player, new ItemStack(Items.FISH, 1, 3));
+        drink(player, MixerRecipes.getItemStack(Drink.lemonade));
+        check(!PinaColada.hasJustDrunk(player), "any food or drink leads to the Tropics");
+        drink(player, MixerRecipes.getItemStack(Drink.pinaColada));
+        check(PinaColada.hasJustDrunk(player), "a piña colada does not lead to the Tropics");
+        long now = world.getTotalWorldTime();
+        world.getWorldInfo().setWorldTotalTime(now + 300);
+        check(!PinaColada.hasJustDrunk(player), "a piña colada works for ever");
+        world.getWorldInfo().setWorldTotalTime(now);
+        ItemStack bamboo = new ItemStack(Item.getByNameOrId("tropicraft:bundle"), 1, 1);
+        check(ClassicRecipes.sawMill.getRecipeInAndOutput(bamboo, true) != null, "the sawmill cuts no mugs");
+        long mixes = RecipeManagers.carpenterManager.recipes().stream().filter(recipe -> ItemStack.areItemStacksEqual(recipe.getCraftingGridRecipe().getOutput(), MixerRecipes.getItemStack(Drink.pinaColada))).count();
+        check(mixes == 1, "the carpenter has " + mixes + " recipes for a piña colada");
+    }
+
+    private static void drink(EntityPlayer player, ItemStack stack) {
+        MinecraftForge.EVENT_BUS.post(new LivingEntityUseItemEvent.Finish(player, stack, 0, ItemStack.EMPTY));
     }
 
     /** Springs stand on level ground only, and the land around the spawn has some. */
