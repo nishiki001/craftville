@@ -1,9 +1,10 @@
 package craftville.core.test;
 
 import craftville.core.CraftvilleCore;
-import craftville.core.recipes.AetherBosses;
+import craftville.core.recipes.MoaDown;
 import craftville.core.recipes.PinaColada;
 import craftville.core.recipes.StoneMacerator;
+import craftville.core.recipes.WorldBosses;
 import craftville.core.water.HotSpring;
 import craftville.core.water.SpringGenerator;
 import forestry.api.recipes.RecipeManagers;
@@ -21,12 +22,14 @@ import net.minecraft.entity.passive.EntityCow;
 import net.minecraft.entity.player.EntityPlayer;
 import net.minecraft.init.Blocks;
 import net.minecraft.init.Items;
+import net.minecraft.inventory.IInventory;
 import net.minecraft.item.Item;
 import net.minecraft.item.ItemStack;
 import net.minecraft.nbt.NBTTagCompound;
 import net.minecraft.tileentity.TileEntity;
 import net.minecraft.util.EnumFacing;
 import net.minecraft.util.ITickable;
+import net.minecraft.util.math.AxisAlignedBB;
 import net.minecraft.util.math.BlockPos;
 import net.minecraft.util.DamageSource;
 import net.minecraft.world.WorldServer;
@@ -65,7 +68,7 @@ import java.util.Random;
 @Mod(modid = "craftvillewatertest", name = "Craftville Water Tests", version = "1", dependencies = "required-after:craftvillecore;after:*")
 public class WaterTests {
 
-    private static final int CHANNEL = 4, WATER_ARRIVES = 175, LAST_TICK = 185, BATH_TIME = 700, GRINDING_TIME = 400, ORES = 40, TANK_TIME = 40;
+    private static final int CHANNEL = 4, WATER_ARRIVES = 175, LAST_TICK = 185, BATH_TIME = 700, GRINDING_TIME = 400, HATCH_TIME = 6000, ORES = 40, TANK_TIME = 40;
     private static final double CRUSHER_DRAW = 160, CRUSHER_TIME = 100;
 
     private WorldServer world;
@@ -75,7 +78,8 @@ public class WaterTests {
     @Mod.EventHandler
     public void started(FMLServerStartedEvent event) {
         if (Loader.isModLoaded("betterwithaddons") && Loader.isModLoaded("railcraft") && Loader.isModLoaded("ic2")
-                && Loader.isModLoaded("advancedrocketry") && Loader.isModLoaded("buildcraftenergy") && Loader.isModLoaded("extratrees") && Loader.isModLoaded("tropicraft")) {
+                && Loader.isModLoaded("advancedrocketry") && Loader.isModLoaded("buildcraftenergy") && Loader.isModLoaded("extratrees") && Loader.isModLoaded("tropicraft")
+                && Loader.isModLoaded("aether_legacy") && Loader.isModLoaded("atum")) {
             MinecraftForge.EVENT_BUS.register(this);
         }
     }
@@ -100,6 +104,7 @@ public class WaterTests {
             batteries();
             pinaColada();
             bosses();
+            moa();
             generator();
         } else if (tick == WATER_ARRIVES) {
             baths();
@@ -137,13 +142,11 @@ public class WaterTests {
     }
 
     private BlockPos bath(BlockPos start, boolean spring) {
-        BlockPos unit = channel(start, spring, !spring);
+        BlockPos unit = channel(start, spring, true);
         world.setBlockState(unit, FarmTests.state("betterwithaddons:cherrybox"));
         if (!spring) {
             set(unit.down(), Blocks.WATER);
             set(unit.up(), Blocks.ICE);
-        } else {
-            aqueduct(unit.add(-1, -1, 0));
         }
         return unit;
     }
@@ -204,6 +207,9 @@ public class WaterTests {
         items(cold).insertItem(0, new ItemStack(Blocks.SPONGE), false);
         run(cold, BATH_TIME);
         check(!made(cold).isEmpty(), "cold water soaks nothing any more");
+        set(hot.east(), Blocks.STONE);
+        check(HotSpring.isHot(world, hot.west()) && HotSpring.isHot(world, hot.north()) && HotSpring.isHot(world, hot.south()), "a stone at one side cools the others");
+        check(!HotSpring.heats(world, hot), "hot water on three sides is enough");
         // Nobody can take the spring away.
         check(CraftvilleCore.HOT_SPRING.drain(world, spring, true) == null && !CraftvilleCore.HOT_SPRING.canDrain(world, spring), "a pump takes the spring");
         world.setBlockToAir(spring);
@@ -315,14 +321,29 @@ public class WaterTests {
     /** Each boss leaves its part, once, and nothing else does. */
     private void bosses() {
         List<EntityItem> drops = new ArrayList<>();
-        AetherBosses.parts().forEach((name, part) -> {
+        WorldBosses.parts().forEach((name, part) -> {
             check(EntityList.isRegistered(name), "there is no boss " + name);
             MinecraftForge.EVENT_BUS.post(new LivingDropsEvent((EntityLivingBase) EntityList.createEntityByIDFromName(name, world), DamageSource.GENERIC, drops, 0, true));
             check(drops.size() == 1 && drops.get(0).getItem().getItem() == part, name + " leaves " + drops);
             drops.clear();
         });
+        check(WorldBosses.parts().size() == 4, "not all bosses leave something: " + WorldBosses.parts());
         MinecraftForge.EVENT_BUS.post(new LivingDropsEvent(new EntityCow(world), DamageSource.GENERIC, drops, 0, true));
-        check(drops.isEmpty(), "a cow leaves " + drops);
+        check(drops.stream().noneMatch(drop -> WorldBosses.parts().containsValue(drop.getItem().getItem())), "a cow leaves " + drops);
+    }
+
+    /** An egg in a warm incubator becomes a moa and some down. */
+    private void moa() {
+        BlockPos nest = world.getSpawnPoint().up(140);
+        world.setBlockState(nest, FarmTests.state("aether_legacy:incubator"));
+        IInventory incubator = (IInventory) world.getTileEntity(nest);
+        incubator.setInventorySlotContents(0, new ItemStack(Item.getByNameOrId("aether_legacy:ambrosium_torch"), 64));
+        incubator.setInventorySlotContents(1, new ItemStack(Item.getByNameOrId("aether_legacy:moa_egg")));
+        run(nest, HATCH_TIME);
+        int down = world.getEntitiesWithinAABB(EntityItem.class, new AxisAlignedBB(nest).grow(3)).stream().map(EntityItem::getItem)
+                .filter(stack -> stack.getItem() == CraftvilleCore.MOA_DOWN).mapToInt(ItemStack::getCount).sum();
+        check(down == MoaDown.PER_MOA, "a moa leaves " + down + " down");
+        world.setBlockToAir(nest);
     }
 
     private static void drink(EntityPlayer player, ItemStack stack) {

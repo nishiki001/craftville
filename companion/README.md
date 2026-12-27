@@ -28,13 +28,17 @@ Forestry plants in the wrong dimension when one player owns farms in several; th
 
 ## Hot springs
 
-With Better With Addons installed, hot springs rise on open, level ground. Bathing in one heals. No bucket or pump can carry the water, but an aqueduct can, as long as its channel runs all the way from the spring. On the way it stays teal and steams. A soaking unit at the end of such an aqueduct needs no pool around it and no ice on top. It turns clay into spring salt, which counts as saltpeter, and eggs into hot spring eggs.
+With Better With Addons installed, hot springs rise on open, level ground. Bathing in one heals. No bucket or pump can carry the water, but an aqueduct can, as long as its channel runs all the way from the spring. On the way it stays teal and steams. A soaking unit with such water on all four sides needs no pool and no ice on top. It turns clay into spring salt, which counts as saltpeter, and eggs into hot spring eggs.
 
 An aqueduct that ends at a Railcraft water tank also fills the tank.
 
-## The Aether's bosses
+## Treasures of other worlds
 
-The Slider, the Valkyrie Queen and the Sun Spirit each leave a part of the Aether Gyroscope besides their key. The parts have no recipe; the gyroscope's own is up to the pack.
+Four items without a use of their own, for packs that lock a tier of machines behind each world: the Eye of Ra (Atum), the Aether Gyroscope, the Tidal Pearl (the Tropics) and the Moon Core (the Aurorian). Their recipes are up to the pack. These parts for them come from the worlds themselves:
+
+- A pharaoh leaves his sun disc.
+- The Slider, the Valkyrie Queen and the Sun Spirit each leave a part of the gyroscope besides their key.
+- A moa that hatches in an incubator leaves two pieces of moa down.
 
 ## Machines
 

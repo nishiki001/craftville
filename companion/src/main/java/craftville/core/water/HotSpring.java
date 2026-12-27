@@ -51,15 +51,15 @@ public final class HotSpring {
         return ItemStack.EMPTY;
     }
 
-    /** Whether an aqueduct with hot water ends at a side of the block. */
+    /** Whether hot water in aqueducts runs all around the block. */
     public static boolean heats(World world, BlockPos block) {
         for (EnumFacing side : EnumFacing.HORIZONTALS) {
             BlockPos water = block.offset(side);
-            if (world.isBlockLoaded(water) && isHot(world, water)) {
-                return true;
+            if (!world.isBlockLoaded(water) || !isHot(world, water)) {
+                return false;
             }
         }
-        return false;
+        return true;
     }
 
     public static boolean isHot(IBlockAccess world, BlockPos pos) {

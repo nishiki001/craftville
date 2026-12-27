@@ -11,6 +11,13 @@ item.craftvillecore.queen_feather.info=Left behind by the Valkyrie Queen, the bo
 item.craftvillecore.sun_ember.name=Ember of the Sun Spirit
 item.craftvillecore.sun_ember.info=Left behind by the Sun Spirit, the boss of the Aether's gold dungeons. Only its own ice balls, hit back at it, hurt it.
 item.craftvillecore.gyroscope.name=Aether Gyroscope
+item.craftvillecore.moa_down.name=Moa Down
+item.craftvillecore.moa_down.info=Left in the nest when a moa hatches in the Aether's incubator. Wild moas lay the eggs.
+item.craftvillecore.sun_disc.name=Pharaoh's Sun Disc
+item.craftvillecore.sun_disc.info=Left behind by the pharaohs of Atum. They sleep in sarcophagi, deep inside the pyramids.
+item.craftvillecore.eye_of_ra.name=Eye of Ra
+item.craftvillecore.tidal_pearl.name=Tidal Pearl
+item.craftvillecore.moon_core.name=Moon Core
 tile.craftvillecore.hot_spring.name=Hot Spring
 tile.craftvillecore.spring_vent.name=Spring Vent
 fluid.hot_spring_water=Hot Spring Water
@@ -37,8 +44,8 @@ craftvillecore.recipe.churns=Work the churn %s times
 craftvillecore.recipe.dried=Hang the curds to dry first
 craftvillecore.recipe.whole_barrel=One item per barrel
 craftvillecore.recipe.maybe_second=Every other time a second one
-craftvillecore.recipe.hot_water=An aqueduct from a hot spring
-craftvillecore.recipe.hot_aqueduct=has to end at its side
+craftvillecore.recipe.hot_water=Hot spring water in aqueducts
+craftvillecore.recipe.hot_aqueduct=on all four sides
 
 # Better With Addons has no title for its pot in the recipe viewer.
 inv.nabe.name=Nabe

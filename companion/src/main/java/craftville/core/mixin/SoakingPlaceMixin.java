@@ -8,7 +8,7 @@ import org.spongepowered.asm.mixin.injection.At;
 import org.spongepowered.asm.mixin.injection.Inject;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable;
 
-/** A hot bath needs no pool around the soaking unit and no ice on top, only the aqueduct at its side. */
+/** A hot bath needs no ice on top of the soaking unit and no water below it, only aqueducts with hot water on all four sides. */
 @Mixin(value = TileEntitySoakingBox.class, remap = false)
 abstract class SoakingPlaceMixin extends TileEntityCherryBox {
 

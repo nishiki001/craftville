@@ -165,7 +165,18 @@ val oiledStick = <forestry:oak_stick>;
 recipes.addShaped("first_skyroot_bucket", <aether_legacy:skyroot_bucket:0>,
     [[oiledStick, null, oiledStick], [null, oiledStick, null]]);
 
-// A laser is a lens and a diamond ingot; the table it shines on is set with khnumite from Atum.
+// Every other world has a treasure, made with the machines of that world and what its bosses leave behind. It is a tool: the
+// next tier's machines are built with it, and it stays. Atum has the Eye of Ra. Ceramic comes out of its kiln, linen off its
+// spinning wheel, and the sun disc belongs to the pharaoh.
+val eyeOfRa = <craftvillecore:eye_of_ra>;
+val ceramic = <atum:ceramic_white>;
+val linen = <atum:linen_cloth>;
+recipes.addShaped("eye_of_ra", eyeOfRa,
+    [[ceramic, linen, ceramic],
+     [<ore:ingotKhnumite>, <craftvillecore:sun_disc>, <ore:ingotKhnumite>],
+     [ceramic, linen, ceramic]]);
+
+// A laser is a lens and a diamond ingot; the table it shines on is set with khnumite, and the Eye of Ra lines the beam up.
 recipes.remove(<buildcraftsilicon:laser>);
 recipes.addShaped("laser", <buildcraftsilicon:laser>,
     [[redstone, redstone, obsidian],
@@ -175,7 +186,7 @@ recipes.addShaped("laser", <buildcraftsilicon:laser>,
 recipes.remove(<buildcraftsilicon:assembly_table>);
 recipes.addShaped("assembly_table", <buildcraftsilicon:assembly_table>,
     [[obsidian, <ore:ingotKhnumite>, obsidian],
-     [obsidian, redstone, obsidian],
+     [obsidian, eyeOfRa.reuse(), obsidian],
      [obsidian, <ore:gearDiamond>, obsidian]]);
 
 // The quarry digs with a pickaxe from the soulforged steel anvil, and a chipset tells it where.
@@ -242,6 +253,22 @@ recipes.addShaped("macerator", <ic2:blockmachinelv:3>,
     [[<minecraft:flint>, <minecraft:flint>, <minecraft:flint>],
      [<ic2:itemmisc:451>, machineBlock, <ic2:itemmisc:451>],
      [cobble, diamondIngot, cobble]]);
+
+// The Aether has a gyroscope: the altar makes the gravitite float, the freezer makes rings that turn without rubbing, the
+// incubator hatches a moa for its down, and the three bosses each have a part. A compressor has to press dead straight.
+val gyroscope = <craftvillecore:gyroscope>;
+val floating = <aether_legacy:enchanted_gravitite>;
+val coldRing = <aether_legacy:ice_ring>;
+val down = <craftvillecore:moa_down>;
+recipes.addShaped("gyroscope", gyroscope,
+    [[floating, <craftvillecore:queen_feather>, floating],
+     [coldRing, <craftvillecore:sun_ember>, coldRing],
+     [down, <craftvillecore:slider_heart>, down]]);
+recipes.remove(<ic2:blockmachinelv:5>);
+recipes.addShaped("compressor", <ic2:blockmachinelv:5>,
+    [[<ore:stone>, gyroscope.reuse(), <ore:stone>],
+     [<ore:stone>, machineBlock, <ore:stone>],
+     [<ore:stone>, <ic2:itemmisc:451>, <ore:stone>]]);
 
 recipes.remove(<ic2:itemmisc:451>);
 // A chipset is a couple of minutes of one laser, so it makes two.
@@ -311,9 +338,19 @@ recipes.addShaped("reactor_chamber", <ic2:blockchambers:0>,
 // without which there is no greater focus.
 val vinteum = <arsmagica2:vinteum_dust>;
 val energyCrystal = <ic2:itembatcrystal:*>;
+// The Tropics have a pearl out of the sifter, set in crystals that only grow there. It pulls at magic as the moon does at the sea.
+val tidalPearl = <craftvillecore:tidal_pearl>;
+val shell = <tropicraft:shell:*>;
+for pearl in [<tropicraft:white_pearl>, <tropicraft:black_pearl>] as crafttweaker.item.IItemStack[] {
+    mods.jei.JEI.addDescription(pearl, "Lies in the sand, now and then. Right-click a sifter with sand to look for it.");
+}
+recipes.addShaped("tidal_pearl", tidalPearl,
+    [[<ore:gemZirconium>, shell, <ore:gemZirconium>],
+     [<tropicraft:eudialyte>, <tropicraft:black_pearl> | <tropicraft:white_pearl>, <tropicraft:eudialyte>],
+     [<ore:gemZirconium>, shell, <ore:gemZirconium>]]);
 recipes.remove(<arsmagica2:crafting_altar>);
 recipes.addShaped("crafting_altar", <arsmagica2:crafting_altar>,
-    [[<ore:stone>, vinteum, <ore:stone>],
+    [[<ore:stone>, tidalPearl.reuse(), <ore:stone>],
      [energyCrystal, advancedMachineBlock, energyCrystal],
      [<ore:stone>, vinteum, <ore:stone>]]);
 recipes.remove(<arsmagica2:essence_refiner>);
@@ -359,11 +396,16 @@ recipes.addShaped("small_plate_press", <advancedrocketry:platepress>,
     [[plateSteel, <minecraft:piston>, plateSteel],
      [plateSteel, casing, plateSteel],
      [<ore:ingotIron>, <ore:ingotIron>, <ore:ingotIron>]]);
+// The Aurorian has a core that its own forge makes by moonlight, of the Moon Queen's trophy and an ingot from the scrapper. It
+// lights the first furnace of the space age, and all the other machines come out of that one.
+val moonCore = <craftvillecore:moon_core>;
+mods.jei.JEI.addDescription(<theaurorian:trophymoonqueen>, "The Moon Queen leaves it behind. Her temple floats in the Aurorian, and takes the amulets of the Keeper and the Spider Mother to get into.");
+mods.theaurorian.MoonlightForge.addRecipe(<theaurorian:trophymoonqueen>, <theaurorian:aurorianiteingot>, moonCore);
 recipes.remove(<advancedrocketry:arcfurnace>);
 recipes.addShaped("electric_arc_furnace", <advancedrocketry:arcfurnace>,
     [[<minecraft:netherbrick>, userInterface, <minecraft:netherbrick>],
      [<advancedrocketry:ic:4>, casing, <advancedrocketry:ic:4>],
-     [<minecraft:netherbrick>, <advancedrocketry:ic:3>, <minecraft:netherbrick>]]);
+     [<minecraft:netherbrick>, moonCore.reuse(), <minecraft:netherbrick>]]);
 recipes.remove(<libvulpes:coalgenerator>);
 recipes.addShaped("coal_generator", <libvulpes:coalgenerator>,
     [[null, <libvulpes:battery:0>, null], [plateSteel, casing, plateSteel], [null, <minecraft:furnace>, null]]);
@@ -401,18 +443,10 @@ recipes.addShaped("rocket_engine", <advancedrocketry:rocketmotor>,
     [[<ore:ingotSteel>, <ore:ingotSteel>, <ore:ingotSteel>],
      [<ore:gemZirconium>, <ore:plateTitanium>, <ore:gemZirconium>],
      [<ore:plateTitanium>, null, <ore:plateTitanium>]]);
-// What the three bosses of the Aether leave behind keeps a rocket upright: one floats, one steers, one burns.
-val gyroscope = <craftvillecore:gyroscope>;
-val floating = <aether_legacy:enchanted_gravitite>;
-val zanite = <aether_legacy:zanite_gemstone>;
-recipes.addShaped("gyroscope", gyroscope,
-    [[floating, <craftvillecore:queen_feather>, floating],
-     [zanite, <craftvillecore:sun_ember>, zanite],
-     [floating, <craftvillecore:slider_heart>, floating]]);
 // Khnumite from Atum guides the machine that puts the rocket together, as it did the lasers.
 recipes.remove(<advancedrocketry:rocketbuilder>);
 recipes.addShaped("rocket_assembler", <advancedrocketry:rocketbuilder>,
-    [[<ore:stickTitanium>, gyroscope, <ore:stickTitanium>],
+    [[<ore:stickTitanium>, userInterface, <ore:stickTitanium>],
      [<advancedrocketry:ic:3>, casing, <advancedrocketry:ic:3>],
      [<ore:gearTitanium>, <ore:ingotKhnumite>, <ore:gearTitanium>]]);
 // Moonstone from the Aurorian, gravitite from the Aether, a focus from the arcane and a blade's steel from the tatara.

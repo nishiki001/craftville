@@ -1,9 +1,10 @@
 package craftville.core.client;
 
-import craftville.core.recipes.AetherBosses;
+import craftville.core.CraftvilleCore;
 import craftville.core.recipes.GrowthcraftMachine;
 import craftville.core.recipes.Machine;
 import craftville.core.recipes.PackMachine;
+import craftville.core.recipes.WorldBosses;
 import mezz.jei.api.IGuiHelper;
 import mezz.jei.api.IModPlugin;
 import mezz.jei.api.IModRegistry;
@@ -38,8 +39,9 @@ public class RecipePages implements IModPlugin {
             registry.addRecipes(machine.recipes().stream().map(recipe -> new MachinePage(machine, recipe, icon, gui)).collect(Collectors.toList()), machine.uid());
             registry.addRecipeCatalyst(machine.stack(), machine.uid());
         }
+        WorldBosses.parts().values().forEach(part -> describe(registry, part));
         if (Loader.isModLoaded("aether_legacy")) {
-            AetherBosses.parts().values().forEach(part -> describe(registry, part));
+            describe(registry, CraftvilleCore.MOA_DOWN);
         }
     }
 

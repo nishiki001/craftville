@@ -3,8 +3,11 @@ package craftville.core.test;
 import com.google.gson.JsonElement;
 import com.google.gson.JsonObject;
 import com.google.gson.JsonParser;
-import craftville.core.recipes.AetherBosses;
+import craftville.core.recipes.WorldBosses;
 import forestry.api.core.ForestryAPI;
+import net.minecraft.entity.player.EntityPlayer;
+import net.minecraft.inventory.Container;
+import net.minecraft.inventory.InventoryCrafting;
 import net.minecraft.item.Item;
 import net.minecraft.item.ItemStack;
 import net.minecraft.item.crafting.FurnaceRecipes;
@@ -123,9 +126,13 @@ public class ProgressionTests {
                 "advancedrocketry:cuttingmachine:0", "advancedrocketry:rocketbuilder:0", "advancedrocketry:rocketmotor:0");
         gate(all, "tropicraft:zirconium:0", "advancedrocketry:rocketmotor:0");
         gate(all, "atum:khnumite:0", "advancedrocketry:rocketbuilder:0");
-        for (Item part : AetherBosses.parts().values()) {
-            gate(all, name(new ItemStack(part)), "craftvillecore:gyroscope:0", "advancedrocketry:rocketbuilder:0");
-        }
+        // Every world's machines and bosses lead to its treasure, and that to the next tier.
+        treasure(all, "craftvillecore:eye_of_ra:0", ASSEMBLY_TABLE, "atum:kiln:0", "atum:spinning_wheel:0", "atum:khnumite:0", "craftvillecore:sun_disc:0");
+        treasure(all, "craftvillecore:gyroscope:0", "ic2:blockmachinelv:5", "aether_legacy:enchanter:0", "aether_legacy:freezer:0", "aether_legacy:incubator:0",
+                "craftvillecore:slider_heart:0", "craftvillecore:queen_feather:0", "craftvillecore:sun_ember:0");
+        treasure(all, "craftvillecore:tidal_pearl:0", "arsmagica2:crafting_altar:0", "tropicraft:sifter:0", "tropicraft:cocktail:0", "tropicraft:eudialyte:0");
+        treasure(all, "craftvillecore:moon_core:0", ARC_FURNACE, "theaurorian:moonlightforge:0", "theaurorian:trophymoonqueen:0", "theaurorian:keeperamulet:0", "theaurorian:darkamulet:0");
+        gate(all, "ic2:blockmachinelv:5", "ic2:blockmachinemv:0");
         gate(all, "minecraft:ice:0", "betterwithaddons:japanmat:11");
         gate(all, "ic2:itemmisc:452", ASSEMBLER, "advancedrocketry:ic:0");
         for (String part : new String[]{"betterwithaddons:japanmat:24", "buildcraftsilicon:redstone_chipset:4", "aether_legacy:enchanted_gravitite:0", "arsmagica2:greater_focus:0", "theaurorian:moonstoneingot:0"}) {
@@ -276,6 +283,8 @@ public class ProgressionTests {
         machine("advancedrocketry:wafer:0", "advancedrocketry:cuttingmachine:0", "libvulpes:productboule:3");
         machine("advancedrocketry:itemcircuitplate:0", ASSEMBLER, "minecraft:gold_ingot:0", "advancedrocketry:wafer:0");
         machine("advancedrocketry:ic:0", "advancedrocketry:cuttingmachine:0", "advancedrocketry:itemcircuitplate:0");
+        machine("ic2:itemmisc:256", "ic2:blockmachinelv:5", "ic2:itemmisc:255");
+        machine("ic2:itemmisc:257", "ic2:blockmachinelv:5", "ic2:itemmisc:56");
         machine("ic2:itemmisc:8", "ic2:blockmachinelv:15", "minecraft:clay:0");
         machine("craftvillecore:spring_salt:0", "betterwithaddons:aqueduct:0", "betterwithaddons:cherrybox:0", "minecraft:clay_ball:0");
         machine("craftvillecore:spring_egg:0", "betterwithaddons:aqueduct:0", "betterwithaddons:cherrybox:0", "minecraft:egg:0");
@@ -323,13 +332,45 @@ public class ProgressionTests {
         machine("betterwithaddons:thorn_rose:0", "betterwithmods:cooking_pot:1", "minecraft:cactus:0", "minecraft:double_plant:4");
     }
 
+    /** The treasure takes all of the parts, and the machine takes the treasure and leaves it whole. */
+    private void treasure(Map<String, Way> all, String treasure, String machine, String... parts) {
+        for (String part : parts) {
+            gate(all, part, treasure, machine);
+        }
+        gate(all, treasure, machine);
+        for (IRecipe recipe : ForgeRegistries.RECIPES) {
+            if (name(recipe.getRecipeOutput()).equals(machine)) {
+                InventoryCrafting grid = new InventoryCrafting(new Container() {
+                    @Override
+                    public boolean canInteractWith(EntityPlayer player) {
+                        return true;
+                    }
+                }, 3, 3);
+                for (int slot = 0; slot < recipe.getIngredients().size(); slot++) {
+                    ItemStack[] choices = recipe.getIngredients().get(slot).getMatchingStacks();
+                    grid.setInventorySlotContents(slot, choices.length == 0 ? ItemStack.EMPTY : choices[0].copy());
+                }
+                check(recipe.getRemainingItems(grid).stream().anyMatch(left -> name(left).equals(treasure)), machine + " uses up " + treasure);
+            }
+        }
+    }
+
     /** What comes from another dimension needs the key to it. */
     private void realms() {
+        machine("atum:ceramic_white:0", "atum:kiln:0", "atum:marl:0");
+        machine("atum:linen_thread:0", "atum:spinning_wheel:0", "atum:flax:0");
+        machine("aether_legacy:ice_ring:0", "aether_legacy:freezer:0", "aether_legacy:iron_ring:0");
+        machine("aether_legacy:enchanted_gravitite:0", "aether_legacy:enchanter:0", "aether_legacy:gravitite_ore:0");
+        machine("craftvillecore:moa_down:0", "aether_legacy:incubator:0", "aether_legacy:moa_egg:0");
+        machine("tropicraft:white_pearl:0", "tropicraft:sifter:0", "minecraft:sand:0");
+        machine("tropicraft:black_pearl:0", "tropicraft:sifter:0", "minecraft:sand:0");
+        machine("theaurorian:trophymoonqueen:0", "theaurorian:keeperamulet:0", "theaurorian:darkamulet:0");
+        machine("craftvillecore:moon_core:0", "theaurorian:moonlightforge:0", "theaurorian:trophymoonqueen:0", "theaurorian:aurorianiteingot:0");
         realm("aether_legacy", "aether_legacy:skyroot_bucket:0");
         realm("atum", "atum:scarab:0");
         realm("theaurorian", "theaurorian:aurorianportalframebricks:0");
         realm("tropicraft", "tropicraft:cocktail:0");
-        AetherBosses.parts().values().forEach(part -> machine(name(new ItemStack(part)), "aether_legacy:skyroot_bucket:0"));
+        WorldBosses.parts().forEach((boss, part) -> machine(name(new ItemStack(part)), boss.getNamespace().equals("atum") ? "atum:scarab:0" : "aether_legacy:skyroot_bucket:0"));
         // Dug up or dropped there, but also unpacked from a block of it.
         machine("aether_legacy:zanite_gemstone:0", "aether_legacy:skyroot_bucket:0");
         machine("atum:khnumite:0", "atum:scarab:0");

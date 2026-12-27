@@ -10,26 +10,29 @@ import net.minecraft.util.ResourceLocation;
 import net.minecraftforge.event.entity.living.LivingDropsEvent;
 import net.minecraftforge.fml.common.eventhandler.SubscribeEvent;
 
-import java.util.Collections;
 import java.util.LinkedHashMap;
 import java.util.Map;
 
-/** Each boss of the Aether leaves a part of the gyroscope that the first rocket needs, besides the key to its treasure. */
-public final class AetherBosses {
+/** What the bosses of other worlds leave behind for that world's treasure, besides their own loot. */
+public final class WorldBosses {
 
     private static final Map<ResourceLocation, Item> PARTS = new LinkedHashMap<>();
 
     static {
+        PARTS.put(new ResourceLocation("atum", "pharaoh"), CraftvilleCore.SUN_DISC);
         PARTS.put(new ResourceLocation("aether_legacy", "slider"), CraftvilleCore.SLIDER_HEART);
         PARTS.put(new ResourceLocation("aether_legacy", "valkyrie_queen"), CraftvilleCore.QUEEN_FEATHER);
         PARTS.put(new ResourceLocation("aether_legacy", "sun_spirit"), CraftvilleCore.SUN_EMBER);
     }
 
-    private AetherBosses() {
+    private WorldBosses() {
     }
 
+    /** Only of the bosses that are there. */
     public static Map<ResourceLocation, Item> parts() {
-        return Collections.unmodifiableMap(PARTS);
+        Map<ResourceLocation, Item> parts = new LinkedHashMap<>(PARTS);
+        parts.keySet().removeIf(boss -> !EntityList.isRegistered(boss));
+        return parts;
     }
 
     /** Like the boss's key, a part neither burns nor blows up. */

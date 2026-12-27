@@ -2,11 +2,12 @@ package craftville.core;
 
 import craftville.core.farming.FarmCrops;
 import craftville.core.farming.ItemFarmTube;
-import craftville.core.recipes.AetherBosses;
+import craftville.core.recipes.MoaDown;
 import craftville.core.recipes.OreCrushing;
 import craftville.core.recipes.PinaColada;
 import craftville.core.recipes.RocketFuel;
 import craftville.core.recipes.StoneMacerator;
+import craftville.core.recipes.WorldBosses;
 import craftville.core.water.BlockHotSpring;
 import craftville.core.water.BlockSpringVent;
 import craftville.core.water.SpringGenerator;
@@ -39,10 +40,17 @@ public class CraftvilleCore {
     public static final ItemFarmTube TUBE = new ItemFarmTube();
     public static final Item SPRING_SALT = named(new Item(), "spring_salt").setCreativeTab(CreativeTabs.MATERIALS);
     public static final Item SPRING_EGG = named(new ItemFood(5, 0.8F, false), "spring_egg");
+    /** Parts of the treasures, from bosses and an incubator. */
+    public static final Item SUN_DISC = named(new Item(), "sun_disc").setCreativeTab(CreativeTabs.MATERIALS);
     public static final Item SLIDER_HEART = named(new Item(), "slider_heart").setCreativeTab(CreativeTabs.MATERIALS);
     public static final Item QUEEN_FEATHER = named(new Item(), "queen_feather").setCreativeTab(CreativeTabs.MATERIALS);
     public static final Item SUN_EMBER = named(new Item(), "sun_ember").setCreativeTab(CreativeTabs.MATERIALS);
-    public static final Item GYROSCOPE = named(new Item(), "gyroscope").setCreativeTab(CreativeTabs.MATERIALS);
+    public static final Item MOA_DOWN = named(new Item(), "moa_down").setCreativeTab(CreativeTabs.MATERIALS);
+    /** One treasure for each world, a tool for the machines of the next tier. */
+    public static final Item EYE_OF_RA = named(new Item(), "eye_of_ra").setCreativeTab(CreativeTabs.MATERIALS).setMaxStackSize(1);
+    public static final Item GYROSCOPE = named(new Item(), "gyroscope").setCreativeTab(CreativeTabs.MATERIALS).setMaxStackSize(1);
+    public static final Item TIDAL_PEARL = named(new Item(), "tidal_pearl").setCreativeTab(CreativeTabs.MATERIALS).setMaxStackSize(1);
+    public static final Item MOON_CORE = named(new Item(), "moon_core").setCreativeTab(CreativeTabs.MATERIALS).setMaxStackSize(1);
     public static final BlockHotSpring HOT_SPRING = new BlockHotSpring();
     public static final BlockSpringVent SPRING_VENT = new BlockSpringVent();
 
@@ -57,7 +65,7 @@ public class CraftvilleCore {
 
     @SubscribeEvent
     public static void registerItems(RegistryEvent.Register<Item> event) {
-        event.getRegistry().registerAll(TUBE, SPRING_SALT, SPRING_EGG, SLIDER_HEART, QUEEN_FEATHER, SUN_EMBER, GYROSCOPE);
+        event.getRegistry().registerAll(TUBE, SPRING_SALT, SPRING_EGG, SUN_DISC, SLIDER_HEART, QUEEN_FEATHER, SUN_EMBER, MOA_DOWN, EYE_OF_RA, GYROSCOPE, TIDAL_PEARL, MOON_CORE);
         // What a spring leaves behind is mostly saltpeter.
         OreDictionary.registerOre("dustSaltpeter", SPRING_SALT);
     }
@@ -76,8 +84,9 @@ public class CraftvilleCore {
         if (Loader.isModLoaded("betterwithaddons")) {
             GameRegistry.registerWorldGenerator(new SpringGenerator(), 0);
         }
+        MinecraftForge.EVENT_BUS.register(WorldBosses.class);
         if (Loader.isModLoaded("aether_legacy")) {
-            MinecraftForge.EVENT_BUS.register(AetherBosses.class);
+            MinecraftForge.EVENT_BUS.register(MoaDown.class);
         }
     }
 

@@ -4,7 +4,7 @@ ids.json keeps the number of every quest. Players' progress hangs on those numbe
 Raise VERSION with every change that should reach worlds that already exist."""
 import json, math, os, random
 
-VERSION = 6
+VERSION = 7
 HERE = os.path.dirname(os.path.abspath(__file__))
 BOOK = os.path.join(HERE, '../instance/.minecraft/config/betterquesting/DefaultQuests.json')
 IDS = os.path.join(HERE, 'ids.json')
@@ -56,8 +56,11 @@ def layout(keys):
     followed = {a for _, a in links}
     lonely = [k for k in keys if not parents[k] and k not in followed]
     roots = [k for k in keys if not parents[k] and k in followed]
-    # A quest that starts something further on stands right in front of it.
-    first = {r: 0 if branches[r] else min(depth(k) for k, a in links if a == r) - 1 for r in roots}
+    # A quest that only starts something further on stands right below it.
+    below = {k: [] for k in keys}
+    for root in [r for r in roots if not branches[r]]:
+        below[next(k for k, a in links if a == root)].append(root)
+        roots.remove(root)
     order = {None: roots, **branches}
 
     def place():
@@ -65,24 +68,28 @@ def layout(keys):
         def put(key, column):
             """Puts the branch with its first quest as high as it goes; returns its rows as {column: (top, bottom)}."""
             rows, mine = {}, []
-            for child in order[key]:
-                below = put(child, column + 1)
-                down = max((rows[c][1] + 1 - below[c][0] for c in below if c in rows), default=0)
+            for n, child in enumerate(order[key]):
+                branch = put(child, column + 1)
+                # Half a row more keeps a branch apart from its neighbours; single quests stand close together.
+                gap = 1.5 if n and (order[child] or order[order[key][n - 1]]) else 1
+                down = max((rows[c][1] + gap - branch[c][0] for c in branch if c in rows), default=0)
                 move(child, down)
                 mine.append(spots[child][1])
-                for c, (top, bottom) in below.items():
+                for c, (top, bottom) in branch.items():
                     rows[c] = (rows[c][0] if c in rows else top + down, bottom + down)
             spots[key] = (column, (mine[0] + mine[-1]) / 2 if mine else 0.0)
-            rows[column] = (spots[key][1], spots[key][1])
+            for n, start in enumerate(below[key], 1):
+                spots[start] = (column, spots[key][1] + n)
+            rows[column] = (spots[key][1], spots[key][1] + len(below[key]))
             return rows
         def move(key, down):
             spots[key] = (spots[key][0], spots[key][1] + down)
-            for child in order[key]:
-                move(child, down)
+            for other in order[key] + below[key]:
+                move(other, down)
         for root in order[None]:
-            rows = put(root, first[root])
+            rows = put(root, 0)
             move(root, down := max(free.get(c, 0) - top for c, (top, _) in rows.items()))
-            free.update({c: bottom + down + 1 for c, (_, bottom) in rows.items()})
+            free.update({c: bottom + down + 1.5 for c, (_, bottom) in rows.items()})
         return spots
 
     def price(spots):
@@ -102,7 +109,7 @@ def layout(keys):
         else:
             group[:] = before
 
-    drawn = [(k, trunk[k]) for k in trunk]
+    drawn = [(k, trunk[k]) for k in trunk] + [(k, start) for k in keys for start in below[k][:1]]
     def length(link):
         return math.dist(spots[link[0]], spots[link[1]])
     for link in sorted((l for l in links if l not in drawn), key=length):

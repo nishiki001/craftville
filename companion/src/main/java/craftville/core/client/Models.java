@@ -38,8 +38,8 @@ public final class Models {
         for (SpecialFarm farm : SpecialFarm.values()) {
             ModelLoader.setCustomModelResourceLocation(CraftvilleCore.TUBE, farm.ordinal(), model);
         }
-        for (Item item : new Item[]{CraftvilleCore.SPRING_SALT, CraftvilleCore.SPRING_EGG, CraftvilleCore.SLIDER_HEART, CraftvilleCore.QUEEN_FEATHER,
-                CraftvilleCore.SUN_EMBER, CraftvilleCore.GYROSCOPE}) {
+        for (Item item : new Item[]{CraftvilleCore.SPRING_SALT, CraftvilleCore.SPRING_EGG, CraftvilleCore.SUN_DISC, CraftvilleCore.SLIDER_HEART, CraftvilleCore.QUEEN_FEATHER, CraftvilleCore.SUN_EMBER,
+                CraftvilleCore.MOA_DOWN, CraftvilleCore.EYE_OF_RA, CraftvilleCore.GYROSCOPE, CraftvilleCore.TIDAL_PEARL, CraftvilleCore.MOON_CORE}) {
             ModelLoader.setCustomModelResourceLocation(item, 0, new ModelResourceLocation(item.getRegistryName(), "inventory"));
         }
         ModelResourceLocation water = new ModelResourceLocation(CraftvilleCore.HOT_SPRING.getRegistryName(), "normal");
