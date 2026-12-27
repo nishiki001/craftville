@@ -4,6 +4,13 @@ item.craftvillecore.electron_tube.alien.name=Alien Electron Tube
 item.craftvillecore.electron_tube.spirit.name=Spirit Electron Tube
 item.craftvillecore.spring_salt.name=Spring Salt
 item.craftvillecore.spring_egg.name=Hot Spring Egg
+item.craftvillecore.slider_heart.name=Slider's Heart
+item.craftvillecore.slider_heart.info=Left behind by the Slider, the boss of the Aether's bronze dungeons. It only minds a pickaxe.
+item.craftvillecore.queen_feather.name=Valkyrie Queen's Feather
+item.craftvillecore.queen_feather.info=Left behind by the Valkyrie Queen, the boss of the Aether's silver dungeons. She fights whoever brings her ten medals of her valkyries.
+item.craftvillecore.sun_ember.name=Ember of the Sun Spirit
+item.craftvillecore.sun_ember.info=Left behind by the Sun Spirit, the boss of the Aether's gold dungeons. Only its own ice balls, hit back at it, hurt it.
+item.craftvillecore.gyroscope.name=Aether Gyroscope
 tile.craftvillecore.hot_spring.name=Hot Spring
 tile.craftvillecore.spring_vent.name=Spring Vent
 fluid.hot_spring_water=Hot Spring Water
@@ -30,8 +37,8 @@ craftvillecore.recipe.churns=Work the churn %s times
 craftvillecore.recipe.dried=Hang the curds to dry first
 craftvillecore.recipe.whole_barrel=One item per barrel
 craftvillecore.recipe.maybe_second=Every other time a second one
-craftvillecore.recipe.hot_water=Needs hot spring water, brought
-craftvillecore.recipe.hot_aqueduct=to the unit by an aqueduct
+craftvillecore.recipe.hot_water=An aqueduct from a hot spring
+craftvillecore.recipe.hot_aqueduct=has to end at its side
 
 # Better With Addons has no title for its pot in the recipe viewer.
 inv.nabe.name=Nabe

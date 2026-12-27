@@ -1,0 +1,47 @@
+package craftville.core.recipes;
+
+import craftville.core.CraftvilleCore;
+import net.minecraft.entity.Entity;
+import net.minecraft.entity.EntityList;
+import net.minecraft.entity.item.EntityItem;
+import net.minecraft.item.Item;
+import net.minecraft.item.ItemStack;
+import net.minecraft.util.ResourceLocation;
+import net.minecraftforge.event.entity.living.LivingDropsEvent;
+import net.minecraftforge.fml.common.eventhandler.SubscribeEvent;
+
+import java.util.Collections;
+import java.util.LinkedHashMap;
+import java.util.Map;
+
+/** Each boss of the Aether leaves a part of the gyroscope that the first rocket needs, besides the key to its treasure. */
+public final class AetherBosses {
+
+    private static final Map<ResourceLocation, Item> PARTS = new LinkedHashMap<>();
+
+    static {
+        PARTS.put(new ResourceLocation("aether_legacy", "slider"), CraftvilleCore.SLIDER_HEART);
+        PARTS.put(new ResourceLocation("aether_legacy", "valkyrie_queen"), CraftvilleCore.QUEEN_FEATHER);
+        PARTS.put(new ResourceLocation("aether_legacy", "sun_spirit"), CraftvilleCore.SUN_EMBER);
+    }
+
+    private AetherBosses() {
+    }
+
+    public static Map<ResourceLocation, Item> parts() {
+        return Collections.unmodifiableMap(PARTS);
+    }
+
+    /** Like the boss's key, a part neither burns nor blows up. */
+    @SubscribeEvent
+    public static void onDrops(LivingDropsEvent event) {
+        Entity boss = event.getEntity();
+        Item part = PARTS.get(EntityList.getKey(boss));
+        if (part != null) {
+            EntityItem drop = new EntityItem(boss.world, boss.posX, boss.posY + 0.5, boss.posZ, new ItemStack(part));
+            drop.setEntityInvulnerable(true);
+            drop.setDefaultPickupDelay();
+            event.getDrops().add(drop);
+        }
+    }
+}

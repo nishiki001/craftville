@@ -2,6 +2,7 @@ package craftville.core;
 
 import craftville.core.farming.FarmCrops;
 import craftville.core.farming.ItemFarmTube;
+import craftville.core.recipes.AetherBosses;
 import craftville.core.recipes.OreCrushing;
 import craftville.core.recipes.PinaColada;
 import craftville.core.recipes.RocketFuel;
@@ -38,6 +39,10 @@ public class CraftvilleCore {
     public static final ItemFarmTube TUBE = new ItemFarmTube();
     public static final Item SPRING_SALT = named(new Item(), "spring_salt").setCreativeTab(CreativeTabs.MATERIALS);
     public static final Item SPRING_EGG = named(new ItemFood(5, 0.8F, false), "spring_egg");
+    public static final Item SLIDER_HEART = named(new Item(), "slider_heart").setCreativeTab(CreativeTabs.MATERIALS);
+    public static final Item QUEEN_FEATHER = named(new Item(), "queen_feather").setCreativeTab(CreativeTabs.MATERIALS);
+    public static final Item SUN_EMBER = named(new Item(), "sun_ember").setCreativeTab(CreativeTabs.MATERIALS);
+    public static final Item GYROSCOPE = named(new Item(), "gyroscope").setCreativeTab(CreativeTabs.MATERIALS);
     public static final BlockHotSpring HOT_SPRING = new BlockHotSpring();
     public static final BlockSpringVent SPRING_VENT = new BlockSpringVent();
 
@@ -52,7 +57,7 @@ public class CraftvilleCore {
 
     @SubscribeEvent
     public static void registerItems(RegistryEvent.Register<Item> event) {
-        event.getRegistry().registerAll(TUBE, SPRING_SALT, SPRING_EGG);
+        event.getRegistry().registerAll(TUBE, SPRING_SALT, SPRING_EGG, SLIDER_HEART, QUEEN_FEATHER, SUN_EMBER, GYROSCOPE);
         // What a spring leaves behind is mostly saltpeter.
         OreDictionary.registerOre("dustSaltpeter", SPRING_SALT);
     }
@@ -70,6 +75,9 @@ public class CraftvilleCore {
     public void init(FMLInitializationEvent event) {
         if (Loader.isModLoaded("betterwithaddons")) {
             GameRegistry.registerWorldGenerator(new SpringGenerator(), 0);
+        }
+        if (Loader.isModLoaded("aether_legacy")) {
+            MinecraftForge.EVENT_BUS.register(AetherBosses.class);
         }
     }
 

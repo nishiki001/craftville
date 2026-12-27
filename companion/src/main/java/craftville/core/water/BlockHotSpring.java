@@ -23,7 +23,7 @@ import java.util.Random;
 /** The water of a hot spring. No pump or tank takes it: it cools down on the way, unless it runs in an aqueduct. */
 public class BlockHotSpring extends BlockFluidClassic {
 
-    private static final int KELVIN = 340, COLOR = 0xFFB8F0E0, BATH_TIME = 100, BATH_CHECK = 40;
+    private static final int KELVIN = 340, BATH_TIME = 100, BATH_CHECK = 40;
 
     public BlockHotSpring() {
         super(fluid(), Material.WATER);
@@ -32,7 +32,7 @@ public class BlockHotSpring extends BlockFluidClassic {
     }
 
     private static Fluid fluid() {
-        Fluid fluid = new Fluid("hot_spring_water", new ResourceLocation("blocks/water_still"), new ResourceLocation("blocks/water_flow"), COLOR);
+        Fluid fluid = new Fluid("hot_spring_water", new ResourceLocation(Tags.MOD_ID, "blocks/spring_still"), new ResourceLocation(Tags.MOD_ID, "blocks/spring_flow"));
         FluidRegistry.registerFluid(fluid.setTemperature(KELVIN));
         return fluid;
     }
@@ -58,6 +58,11 @@ public class BlockHotSpring extends BlockFluidClassic {
     @Override
     @SideOnly(Side.CLIENT)
     public void randomDisplayTick(IBlockState state, World world, BlockPos pos, Random random) {
+        steam(world, pos, random);
+    }
+
+    @SideOnly(Side.CLIENT)
+    public static void steam(World world, BlockPos pos, Random random) {
         if (world.isAirBlock(pos.up())) {
             world.spawnParticle(EnumParticleTypes.CLOUD, pos.getX() + random.nextDouble(), pos.getY() + 1, pos.getZ() + random.nextDouble(), 0, 0.08, 0);
         }

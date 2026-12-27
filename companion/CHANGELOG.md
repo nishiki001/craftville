@@ -8,6 +8,8 @@
 - Bloodwood in tree farms in the Nether.
 - Recipe pages for all of Growthcraft's machines in Just Enough Items and Had Enough Items, drawn like the machines' own windows.
 - Hot springs, whose water only an aqueduct can carry; spring salt and hot spring eggs, and recipe pages for them.
+- Water in an aqueduct is teal and steams while it comes from a hot spring.
+- The bosses of the Aether each leave a part of the Aether Gyroscope.
 - Aqueducts fill Railcraft's water tanks.
 
 ### Changed

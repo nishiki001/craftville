@@ -3,6 +3,7 @@ package craftville.core.test;
 import com.google.gson.JsonElement;
 import com.google.gson.JsonObject;
 import com.google.gson.JsonParser;
+import craftville.core.recipes.AetherBosses;
 import forestry.api.core.ForestryAPI;
 import net.minecraft.item.Item;
 import net.minecraft.item.ItemStack;
@@ -105,7 +106,7 @@ public class ProgressionTests {
         gate(all, "aether_legacy:zanite_gemstone:0", "ic2:blockmachinemv:0", "libvulpes:structuremachine:0");
         gate(all, "forestry:oak_stick:0", "aether_legacy:skyroot_bucket:0", "aether_legacy:zanite_gemstone:0", "aether_legacy:gravitite_sword:0");
         gate(all, "forestry:sturdy_machine:0", "aether_legacy:zanite_gemstone:0", "tropicraft:zirconium:0");
-        gate(all, "ic2:blockmachinelv:0", "tropicraft:bamboo_mug:0", "tropicraft:chair:0", "tropicraft:zirconium:0", "tropicraft:portal_enchanter:0");
+        gate(all, "ic2:blockmachinelv:0", "tropicraft:bamboo_mug:0", "tropicraft:zirconium:0", "tropicraft:portal_enchanter:0");
         gate(all, "extratrees:machine:6", "tropicraft:cocktail:0", "tropicraft:zirconium:0");
         gate(all, "atum:scarab:0", "atum:khnumite:0");
         gate(all, "arsmagica2:essence_arcane:0", "theaurorian:moonstoneingot:0");
@@ -122,6 +123,10 @@ public class ProgressionTests {
                 "advancedrocketry:cuttingmachine:0", "advancedrocketry:rocketbuilder:0", "advancedrocketry:rocketmotor:0");
         gate(all, "tropicraft:zirconium:0", "advancedrocketry:rocketmotor:0");
         gate(all, "atum:khnumite:0", "advancedrocketry:rocketbuilder:0");
+        for (Item part : AetherBosses.parts().values()) {
+            gate(all, name(new ItemStack(part)), "craftvillecore:gyroscope:0", "advancedrocketry:rocketbuilder:0");
+        }
+        gate(all, "minecraft:ice:0", "betterwithaddons:japanmat:11");
         gate(all, "ic2:itemmisc:452", ASSEMBLER, "advancedrocketry:ic:0");
         for (String part : new String[]{"betterwithaddons:japanmat:24", "buildcraftsilicon:redstone_chipset:4", "aether_legacy:enchanted_gravitite:0", "arsmagica2:greater_focus:0", "theaurorian:moonstoneingot:0"}) {
             gate(all, part, "advancedrocketry:guidancecomputer:0");
@@ -293,7 +298,7 @@ public class ProgressionTests {
         // These only lie around in Atum, and the scarab is the way there.
         unavailable.addAll(Arrays.asList("atum:crunchy_golden_scarab:0", "atum:crunchy_scarab:0"));
         machine("betterwithmods:steel_pickaxe:0", "betterwithmods:steel_anvil:0", "betterwithmods:material:14");
-        machine("betterwithaddons:japanmat:11", "betterwithaddons:japanmat:10");
+        machine("betterwithaddons:japanmat:11", "betterwithaddons:japanmat:10", "betterwithaddons:cherrybox:0", "minecraft:ice:0");
         for (String item : new String[]{"cherrybox:0", "cherrybox:1", "nabe:0", "tatara:0", "netted_screen:0", "crop_rice:0", "crop_rush:0", "crop_tea:0",
                 "yumi:0", "ya:0"}) {
             machine("betterwithaddons:" + item, "betterwithaddons:ancestry_infuser:0");
@@ -323,12 +328,13 @@ public class ProgressionTests {
         realm("aether_legacy", "aether_legacy:skyroot_bucket:0");
         realm("atum", "atum:scarab:0");
         realm("theaurorian", "theaurorian:aurorianportalframebricks:0");
-        realm("tropicraft", "tropicraft:chair:0", "tropicraft:cocktail:0");
+        realm("tropicraft", "tropicraft:cocktail:0");
+        AetherBosses.parts().values().forEach(part -> machine(name(new ItemStack(part)), "aether_legacy:skyroot_bucket:0"));
         // Dug up or dropped there, but also unpacked from a block of it.
         machine("aether_legacy:zanite_gemstone:0", "aether_legacy:skyroot_bucket:0");
         machine("atum:khnumite:0", "atum:scarab:0");
-        machine("tropicraft:azurite:0", "tropicraft:chair:0", "tropicraft:cocktail:0");
-        machine("tropicraft:zircon:0", "tropicraft:chair:0", "tropicraft:cocktail:0");
+        machine("tropicraft:azurite:0", "tropicraft:cocktail:0");
+        machine("tropicraft:zircon:0", "tropicraft:cocktail:0");
     }
 
     private void realm(String mod, String... key) {

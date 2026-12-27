@@ -1,6 +1,7 @@
 package craftville.core.test;
 
 import craftville.core.CraftvilleCore;
+import craftville.core.recipes.AetherBosses;
 import craftville.core.recipes.PinaColada;
 import craftville.core.recipes.StoneMacerator;
 import craftville.core.water.HotSpring;
@@ -13,6 +14,10 @@ import mods.railcraft.api.charge.Charge;
 import mods.railcraft.api.crafting.Crafters;
 import mods.railcraft.common.blocks.structures.TileTankWater;
 import net.minecraft.block.Block;
+import net.minecraft.entity.EntityList;
+import net.minecraft.entity.EntityLivingBase;
+import net.minecraft.entity.item.EntityItem;
+import net.minecraft.entity.passive.EntityCow;
 import net.minecraft.entity.player.EntityPlayer;
 import net.minecraft.init.Blocks;
 import net.minecraft.init.Items;
@@ -23,11 +28,13 @@ import net.minecraft.tileentity.TileEntity;
 import net.minecraft.util.EnumFacing;
 import net.minecraft.util.ITickable;
 import net.minecraft.util.math.BlockPos;
+import net.minecraft.util.DamageSource;
 import net.minecraft.world.WorldServer;
 import net.minecraft.world.chunk.Chunk;
 import net.minecraftforge.common.DimensionManager;
 import net.minecraftforge.common.MinecraftForge;
 import net.minecraftforge.common.util.FakePlayerFactory;
+import net.minecraftforge.event.entity.living.LivingDropsEvent;
 import net.minecraftforge.event.entity.living.LivingEntityUseItemEvent;
 import net.minecraftforge.fluids.capability.CapabilityFluidHandler;
 import net.minecraftforge.fluids.capability.IFluidHandler;
@@ -92,6 +99,7 @@ public class WaterTests {
             rocketFuel();
             batteries();
             pinaColada();
+            bosses();
             generator();
         } else if (tick == WATER_ARRIVES) {
             baths();
@@ -129,10 +137,14 @@ public class WaterTests {
     }
 
     private BlockPos bath(BlockPos start, boolean spring) {
-        BlockPos unit = channel(start, spring, true);
-        set(unit.down(), Blocks.WATER);
+        BlockPos unit = channel(start, spring, !spring);
         world.setBlockState(unit, FarmTests.state("betterwithaddons:cherrybox"));
-        set(unit.up(), Blocks.ICE);
+        if (!spring) {
+            set(unit.down(), Blocks.WATER);
+            set(unit.up(), Blocks.ICE);
+        } else {
+            aqueduct(unit.add(-1, -1, 0));
+        }
         return unit;
     }
 
@@ -161,12 +173,17 @@ public class WaterTests {
         BlockPos spring = hot.add(-CHANNEL - 2, 1, 0);
         check(world.getBlockState(spring).getBlock() == CraftvilleCore.HOT_SPRING, "the vent makes no spring");
         check(world.getBlockState(spring.add(CHANNEL, -1, 0)).getBlock().getRegistryName().getPath().equals("aqueduct_water"), "hot water does not run in an aqueduct");
-        check(Boolean.TRUE.equals(HotSpring.reaches(world, hot)), "the spring does not reach the soaking unit");
-        check(Boolean.FALSE.equals(HotSpring.reaches(world, cold)), "river water is taken for hot");
+        check(HotSpring.heats(world, hot), "the spring does not reach the soaking unit");
+        check(!HotSpring.heats(world, cold), "river water is taken for hot");
         for (BlockPos unit : new BlockPos[]{hot, cold, cut}) {
             check(items(unit).insertItem(0, new ItemStack(Items.CLAY_BALL, 4), false).isEmpty(), "the soaking unit takes no clay");
         }
         set(cut.add(1 - CHANNEL, 0, 0), Blocks.STONE);
+        // What is left behind the stone dries up, one block after the other.
+        for (int x = 2 - CHANNEL; x < 0; x++) {
+            BlockPos water = cut.add(x, 0, 0);
+            world.getBlockState(water).getBlock().updateTick(world, water, world.getBlockState(water), world.rand);
+        }
         run(hot, BATH_TIME);
         run(cold, BATH_TIME);
         run(cut, BATH_TIME);
@@ -174,9 +191,14 @@ public class WaterTests {
         check(made(cold).isEmpty(), "cold water makes " + made(cold));
         check(made(cut).isEmpty(), "a cut aqueduct makes " + made(cut));
 
-        TileEntity unit = world.getTileEntity(hot);
+        TileEntity unit = world.getTileEntity(spring.add(CHANNEL, -1, 0));
         NBTTagCompound saved = unit.writeToNBT(new NBTTagCompound());
-        check(saved.getBoolean("craftvilleHot"), "the unit forgets that its water is hot");
+        check(saved.getBoolean("craftvilleHot"), "the aqueduct forgets that its water is hot");
+        items(hot).extractItem(0, 64, false);
+        items(hot).extractItem(1, 64, false);
+        items(hot).insertItem(0, new ItemStack(Blocks.SPONGE), false);
+        run(hot, BATH_TIME);
+        check(made(hot).isEmpty(), "a unit without a pool and ice soaks " + made(hot));
         // An ordinary recipe still works in either.
         items(cold).extractItem(0, 64, false);
         items(cold).insertItem(0, new ItemStack(Blocks.SPONGE), false);
@@ -288,6 +310,19 @@ public class WaterTests {
         check(ClassicRecipes.sawMill.getRecipeInAndOutput(bamboo, true) != null, "the sawmill cuts no mugs");
         long mixes = RecipeManagers.carpenterManager.recipes().stream().filter(recipe -> ItemStack.areItemStacksEqual(recipe.getCraftingGridRecipe().getOutput(), MixerRecipes.getItemStack(Drink.pinaColada))).count();
         check(mixes == 1, "the carpenter has " + mixes + " recipes for a piña colada");
+    }
+
+    /** Each boss leaves its part, once, and nothing else does. */
+    private void bosses() {
+        List<EntityItem> drops = new ArrayList<>();
+        AetherBosses.parts().forEach((name, part) -> {
+            check(EntityList.isRegistered(name), "there is no boss " + name);
+            MinecraftForge.EVENT_BUS.post(new LivingDropsEvent((EntityLivingBase) EntityList.createEntityByIDFromName(name, world), DamageSource.GENERIC, drops, 0, true));
+            check(drops.size() == 1 && drops.get(0).getItem().getItem() == part, name + " leaves " + drops);
+            drops.clear();
+        });
+        MinecraftForge.EVENT_BUS.post(new LivingDropsEvent(new EntityCow(world), DamageSource.GENERIC, drops, 0, true));
+        check(drops.isEmpty(), "a cow leaves " + drops);
     }
 
     private static void drink(EntityPlayer player, ItemStack stack) {

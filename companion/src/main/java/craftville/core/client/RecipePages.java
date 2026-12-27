@@ -1,5 +1,6 @@
 package craftville.core.client;
 
+import craftville.core.recipes.AetherBosses;
 import craftville.core.recipes.GrowthcraftMachine;
 import craftville.core.recipes.Machine;
 import craftville.core.recipes.PackMachine;
@@ -8,7 +9,10 @@ import mezz.jei.api.IModPlugin;
 import mezz.jei.api.IModRegistry;
 import mezz.jei.api.JEIPlugin;
 import mezz.jei.api.gui.IDrawable;
+import mezz.jei.api.ingredients.VanillaTypes;
 import mezz.jei.api.recipe.IRecipeCategoryRegistration;
+import net.minecraft.item.Item;
+import net.minecraft.item.ItemStack;
 import net.minecraftforge.fml.common.Loader;
 
 import java.util.ArrayList;
@@ -34,6 +38,14 @@ public class RecipePages implements IModPlugin {
             registry.addRecipes(machine.recipes().stream().map(recipe -> new MachinePage(machine, recipe, icon, gui)).collect(Collectors.toList()), machine.uid());
             registry.addRecipeCatalyst(machine.stack(), machine.uid());
         }
+        if (Loader.isModLoaded("aether_legacy")) {
+            AetherBosses.parts().values().forEach(part -> describe(registry, part));
+        }
+    }
+
+    /** What no machine makes says itself where it comes from. */
+    private static void describe(IModRegistry registry, Item item) {
+        registry.addIngredientInfo(new ItemStack(item), VanillaTypes.ITEM, item.getTranslationKey() + ".info");
     }
 
     private static List<Machine> machines() {

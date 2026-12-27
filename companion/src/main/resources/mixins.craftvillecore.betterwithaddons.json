@@ -3,7 +3,8 @@
     "required": true,
     "minVersion": "0.8",
     "compatibilityLevel": "JAVA_8",
-    "mixins": ["SoakingUnitMixin"],
+    "mixins": ["AqueductWaterMixin", "SoakingUnitMixin", "SoakingPlaceMixin"],
+    "client": ["AqueductLookMixin"],
     "injectors": {
         "defaultRequire": 1
     }

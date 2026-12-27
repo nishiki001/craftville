@@ -28,9 +28,13 @@ Forestry plants in the wrong dimension when one player owns farms in several; th
 
 ## Hot springs
 
-With Better With Addons installed, hot springs rise on open, level ground. Bathing in one heals. No bucket or pump can carry the water, but an aqueduct can, as long as its channel runs all the way from the spring. A soaking unit in that water turns clay into spring salt, which counts as saltpeter, and eggs into hot spring eggs.
+With Better With Addons installed, hot springs rise on open, level ground. Bathing in one heals. No bucket or pump can carry the water, but an aqueduct can, as long as its channel runs all the way from the spring. On the way it stays teal and steams. A soaking unit at the end of such an aqueduct needs no pool around it and no ice on top. It turns clay into spring salt, which counts as saltpeter, and eggs into hot spring eggs.
 
 An aqueduct that ends at a Railcraft water tank also fills the tank.
+
+## The Aether's bosses
+
+The Slider, the Valkyrie Queen and the Sun Spirit each leave a part of the Aether Gyroscope besides their key. The parts have no recipe; the gyroscope's own is up to the pack.
 
 ## Machines
 

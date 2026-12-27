@@ -250,6 +250,12 @@ recipes.addShaped("electronic_circuit", <ic2:itemmisc:451> * 2,
      [redstone, <buildcraftsilicon:redstone_chipset:0>, redstone],
      [<ic2:itemcable:1>, <ic2:itemcable:1>, <ic2:itemcable:1>]]);
 
+// Dissolving saltpeter takes so much heat that water freezes. The salt of a hot spring is saltpeter, so ice does not take a
+// winter or the Aether.
+val saltpeter = <ore:dustSaltpeter>;
+recipes.addShaped("saltpeter_ice", <minecraft:ice>,
+    [[null, saltpeter, null], [saltpeter, <minecraft:water_bucket>, saltpeter], [null, saltpeter, null]]);
+
 // The salt of a hot spring is what makes a battery rechargeable.
 recipes.remove(<ic2:itembatre>);
 recipes.addShaped("re_battery", <ic2:itembatre>,
@@ -288,19 +294,10 @@ recipes.addShaped("advanced_machine_block", advancedMachineBlock,
 recipes.addShaped("advanced_machine_block_turned", advancedMachineBlock,
     [[<ore:gemZanite>, alloy, <ore:gemZanite>], [carbon, machineBlock, carbon], [<ore:gemZanite>, alloy, <ore:gemZanite>]]);
 
-// The Tropics: IC2's sawmill cuts the mugs, the carpenter mixes the drink with spirit (see PinaColada in Craftville Core), and
-// a beach chair has a mug in each arm. Without these nobody gets there early.
+// The Tropics: IC2's sawmill cuts the mug, the carpenter mixes the drink with spirit, and only that drink takes anybody along
+// (see PinaColada in Craftville Core). The beach chair alone is just a chair.
 recipes.remove(<tropicraft:bamboo_mug>);
 recipes.remove(<tropicraft:cocktail>);
-val bambooStick = <tropicraft:bamboo_stick>;
-val mug = <tropicraft:bamboo_mug>;
-for colour in 0 .. 16 {
-    val chair = <tropicraft:chair>.definition.makeStack(15 - colour);
-    val wool = <minecraft:wool>.definition.makeStack(colour);
-    recipes.remove(chair);
-    recipes.addShaped("beach_chair_" ~ colour, chair,
-        [[bambooStick, wool, bambooStick], [mug, wool, mug], [bambooStick, wool, bambooStick]]);
-}
 
 // Reactors are clad in zirconium, as real ones are. It comes from the Tropics.
 val chamberPlate = <ic2:itemmisc:259>;
@@ -404,10 +401,18 @@ recipes.addShaped("rocket_engine", <advancedrocketry:rocketmotor>,
     [[<ore:ingotSteel>, <ore:ingotSteel>, <ore:ingotSteel>],
      [<ore:gemZirconium>, <ore:plateTitanium>, <ore:gemZirconium>],
      [<ore:plateTitanium>, null, <ore:plateTitanium>]]);
+// What the three bosses of the Aether leave behind keeps a rocket upright: one floats, one steers, one burns.
+val gyroscope = <craftvillecore:gyroscope>;
+val floating = <aether_legacy:enchanted_gravitite>;
+val zanite = <aether_legacy:zanite_gemstone>;
+recipes.addShaped("gyroscope", gyroscope,
+    [[floating, <craftvillecore:queen_feather>, floating],
+     [zanite, <craftvillecore:sun_ember>, zanite],
+     [floating, <craftvillecore:slider_heart>, floating]]);
 // Khnumite from Atum guides the machine that puts the rocket together, as it did the lasers.
 recipes.remove(<advancedrocketry:rocketbuilder>);
 recipes.addShaped("rocket_assembler", <advancedrocketry:rocketbuilder>,
-    [[<ore:stickTitanium>, userInterface, <ore:stickTitanium>],
+    [[<ore:stickTitanium>, gyroscope, <ore:stickTitanium>],
      [<advancedrocketry:ic:3>, casing, <advancedrocketry:ic:3>],
      [<ore:gearTitanium>, <ore:ingotKhnumite>, <ore:gearTitanium>]]);
 // Moonstone from the Aurorian, gravitite from the Aether, a focus from the arcane and a blade's steel from the tatara.
