@@ -34,7 +34,7 @@ On the way you visit Atum, the Aether, the Tropics and the Aurorian. Each has so
 - A bed takes a saw and hemp. Until then, look for a village that sells straw beds.
 - Vanilla's tools break right away. That is on purpose: the quest book shows what to use.
 
-By nishiki001 and Claude, an AI by Anthropic. You are welcome to fork the pack and its mods.
+By nishiki001 and Claude, an AI by Anthropic.
 
 ## Mods and thanks
 

@@ -28,4 +28,4 @@ It also changes other mods. Some of this is always on:
 
 It was made for and tested on Cleanroom. It has not been tested on plain Forge.
 
-By nishiki001 and Claude, an AI by Anthropic. Fork it, change it, use it in your own pack.
+By nishiki001 and Claude, an AI by Anthropic.
