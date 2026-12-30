@@ -1,5 +1,6 @@
 **Summary:** From a hand crank to a rocket, through the lesser-known corners of good old mods. 399 quests, one real lock per stage.
 
+**Name:** Craftville - Crank to Rocket (the plain name was taken, colons are not allowed) · **Licence:** MIT
 **Files:** the zip that `python3 release/curseforge.py` builds · Minecraft 1.12.2 · Forge · beta
 **Reward points:** leave them off, because of the art in Electrical Age
 **Source:** https://github.com/nishiki001/craftville
@@ -29,7 +30,7 @@ On the way you visit Atum, the Aether, the Tropics and the Aurorian. Each has so
 
 - **The first start takes longer.** The pack runs on [Cleanroom](https://cleanroommc.com), a modern successor to Forge 1.12.2. Cleanroom Relauncher downloads it and Java 25 by itself, about 500 MB, so you need to be online.
 - **Memory:** give it 6 GB.
-- **This is a beta.** Nobody has played it from start to finish yet. Tell us where it is too hard, too easy or stuck.
+- **This is a beta.** Nobody has played it from start to finish yet. [Tell us](https://github.com/nishiki001/craftville/issues) where it is too hard, too easy or stuck.
 - A bed takes a saw and hemp. Until then, look for a village that sells straw beds.
 - Vanilla's tools break right away. That is on purpose: the quest book shows what to use.
 
